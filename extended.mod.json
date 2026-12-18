@@ -1,6 +1,7 @@
 {
   "$schema" : "https://shroudforge.net/schemas/1.8.0/extended.mod.schema.json",
   "changelog" : [
+    "1.0.4 (18 Dec 2026): Fixed: with Kiln running its own ShroudForge, the skill tree did not load.",
     "1.0.3: Decreased the companion resummon cooldown to 60s.",
     "1.0.2: Increased companion health to improve survivability.",
     "1.0.1: Fixed missing link between Bash/Shockwave and Warrior tree.",
