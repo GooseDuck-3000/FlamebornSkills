@@ -70,7 +70,7 @@ return {
         description = { En_Us = "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat "
             .. "to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to "
             .. "call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> "
-            .. (TESTING and "20 seconds (test value)" or "5 minutes") .. " after each summon, shared by all companions. "
+            .. (TESTING and "20 seconds (test value)" or "60 seconds") .. " after each summon, shared by all companions. "
             .. "The wolf leaves when you leave the world." },
         -- shared companion buffs, pet AI program, whistle sound, and call FX live in lib/pets.lua
         -- (hosted under wolf_companion so all GUIDs remain unchanged).

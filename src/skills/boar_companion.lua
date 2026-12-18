@@ -62,7 +62,7 @@ return {
         description = { En_Us = "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a "
             .. "<b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat "
             .. "to call your boar to you. You can only have one companion.\n\n"
-            .. "<b>Cooldown:</b> 5 minutes after each summon, shared by all companions. The boar leaves when you leave the world." },
+            .. "<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world." },
         -- the shared summon effect with the whistle (SPAWN_VFX has no sound)
         -- attention -0.2 on top of the 1.0 the copied component starts at: total 0.8, above the player (0) and the Wolf (0),
         -- so enemies lean towards the boar (the tank) without ignoring the player

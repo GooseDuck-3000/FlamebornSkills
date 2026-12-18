@@ -50,7 +50,7 @@ return {
         description = { En_Us = "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a "
             .. "<b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. "
             .. "Press it again out of combat to call your companion to you. You can only have one companion.\n\n"
-            .. "<b>Cooldown:</b> 5 minutes after each summon, shared by all companions. The sabertooth leaves when you leave the world." },
+            .. "<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world." },
         programs = { pets.pet_program({ name = "tiger_ai", hp_flat = 270, hp_per_lvl = 72, taunt_hex = "0000a0bf" }) },
         program = pets.node_program({ template = "template:tiger", vfx = pets.CALL_FX }),
         arsenals = {

@@ -31,10 +31,10 @@ local TS = "targetSelectionSetup.parameters."
 local SEC = 1000000000
 local AHEAD = "00000000cdcccc3d00000040"   -- float3 (0, 0.1, 2.0): 2 m in front, lifted a little
 -- Testing (setting "Load test skills"): 20 s cooldown, and not kept in the save (cleared on entering a
--- world). Normal: 5 minutes, saved. Read when the tree is built (a change needs a restart, like the setting itself).
+-- world). Normal: 60 seconds, saved. Read when the tree is built (a change needs a restart, like the setting itself).
 local TESTING = false
 pcall(function() TESTING = shroudforge.settings.get("load_test_ops", false) == true end)
-local SUMMON_COOLDOWN_NS = (TESTING and 20 or 300) * SEC   -- from every summon
+local SUMMON_COOLDOWN_NS = (TESTING and 20 or 60) * SEC   -- from every summon
 local GENS = 8                            -- generation buffs (an old pet survives only if exactly 8k summons pass)
 
 -- The pet program (build/programs.lua: GUID = guid_for("<slug>:<name>")), hosted by skills/wolf_companion.lua
@@ -217,7 +217,7 @@ function M.node_program(spec)
                 {
                     { "ecall", "applyBuff", "$lock", "$root", "_", "_", "$short" }, { "pop" },
                     -- reward keeping the pet alive, not punish its death: every summon starts
-                    -- the 5 minute cooldown
+                    -- the summon cooldown
                     { "ecall", "applyBuff", "$cd", "$root", "_", "_", "$cdlife" }, { "pop" },
                     { "ecall", "getTransform", "$tr", "_", "$root" }, { "pop" },
                     { "ecall", "applyOffset", "$dst", "$tr", "$ahead", "_", "_" }, { "pop" },
@@ -287,7 +287,7 @@ function M.shared_buffs()
     mend_fx.apply_type = "ResetTime"
     list[#list + 1] = mend_fx
 
-    -- summon cooldown (5 min, or 20 s with Load test skills), kept in save and through death.
+    -- summon cooldown (60 s, or 20 s with Load test skills), kept in save and through death.
     local cd = marker("cooldown", "Cooldown: Companion", SUMMON_COOLDOWN_NS)
     cd.slot, cd.hidden, cd.hide_duration, cd.saved, cd.despawn_on_death = "Debuff", false, false, not TESTING, false
     cd.description = "You can summon a companion again when this ends."

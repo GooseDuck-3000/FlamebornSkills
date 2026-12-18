@@ -1,7 +1,7 @@
 -- Wolf Companion (runtime part): the shared Skill key (ingame/hotkey.lua) with a bow in
 -- hand. Lua decides and asks the DLL (skills.apply_buff) for a short hidden trigger buff on the player; the node's
 -- program does the rest (skills/wolf_companion.lua):
---   * no wolf ("alive" buff absent on the player), out of combat and no summon cooldown (5 min) -> "summon"
+--   * no wolf ("alive" buff absent on the player), out of combat and no summon cooldown (60 s) -> "summon"
 --     (anywhere, not only inside a base area);
 --   * wolf alive and out of combat (neither InCombat nor HasAggro) -> "recall".
 -- Tracking (development log, setting "Load test skills"): the wolf is the actor carrying the "wolf" buff (its own

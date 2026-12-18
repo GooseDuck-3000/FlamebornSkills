@@ -1,4 +1,4 @@
--- Flameborn Skills 1.0.2
+-- Flameborn Skills 1.0.3
 -- Entry point.
 --   pregame: build the skill tree from skills/*.lua (+ test/, tuning/)   -> build/
 --   ingame:  one update loop for what the game data cannot do            -> ingame/loop.lua
