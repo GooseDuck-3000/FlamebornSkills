@@ -356,15 +356,17 @@ return {
         id_guid = true,           -- the element table's Lightning node (lib/elemental_effects.lua)
         cost = 2, max_level = 0,
         name = { En_Us = "Electromancy" },
-        description = { En_Us = "<b>Eternal Voltaic Arrows</b> (and their bursts) and <b>Chain Lightning</b> <b>Electrify</b> enemies: they lose <b>3%%</b> of their "
-            .. "max stamina every second for 8 seconds (+5%% per point of Intelligence or Dexterity), "
-            .. "emptying it stuns the enemy.\n\n<b>Vile Poison</b> on an Electrified enemy, or Electrify on a poisoned one, turns into "
-            .. "<b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> "
-            .. "stamina loss; hitting such an enemy spreads it to every enemy within <b>4 m</b>.\n\n"
-            .. "<b>Encrusted in Frost</b> on an Electrified enemy, or Electrify on an encrusted one, grants you "
-            .. "<b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n"
-            .. "<b>Scorched</b> on an Electrified enemy, or Electrify on a scorched one, <b>ionizes</b> it: enemies within "
-            .. "<b>3 m</b> are pulled toward it for 6 seconds." },
+        description = { En_Us = "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> "
+            .. "spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second "
+            .. "(+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> "
+            .. "from a Voltaic Arrow electrifies every enemy it hits.\n\n"
+            .. "With the matching skill, Electrified combines with the other elemental debuffs:\n\n"
+            .. "<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as "
+            .. "poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n"
+            .. "<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical "
+            .. "or magical damage.\n\n"
+            .. "<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it "
+            .. "for 6 seconds." },
         programs = {
             drain_program("drain_tick", DRAIN_PCT_HEX, true),   -- with the lightning flash
             drain_program("static_drain", STATIC_PCT_HEX),   -- Static Poison's stamina part

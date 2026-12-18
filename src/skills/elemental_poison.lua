@@ -76,12 +76,17 @@ return {
         id_guid = true,
         cost = 2, max_level = 0,
         name = { En_Us = "Venomancy" },
-        description = { En_Us = "<b>Poison Arrows</b> and <b>Acid Bite</b> inflict <b>Vile Poison</b>: the enemy takes "
-            .. "<b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second for 8 seconds. Acid Bite's ground poisons too. "
-            .. "An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits.\n\n"
-            .. "Vile Poison on an enemy <b>Encrusted in Frost</b>, or frost on a poisoned one, turns into <b>Frozen Poison</b> for "
-            .. "10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and <b>10%%</b> of the hit's "
-            .. "damage as poison every <b>half second</b>.\n\nAcid Bite's own weakness does not stack with these: the highest applies." },
+        description = { En_Us = "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its "
+            .. "acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and "
+            .. "<b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every "
+            .. "enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\n"
+            .. "With the matching skill, Vile Poison combines with the other elemental debuffs:\n\n"
+            .. "<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy "
+            .. "within <b>3 m</b>.\n\n"
+            .. "<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of "
+            .. "50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n"
+            .. "<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as "
+            .. "poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>." },
         -- keeps the Flameborn Skills hit watcher on the player (Fire + Poison's blast; lib/hit_watcher.lua); otherwise the node is
         -- a flag
         program = require("lib.hit_watcher").node_program(),

@@ -41,8 +41,8 @@ return {
         cost = 2, max_level = 3,
         name = { En_Us = "Fresh Air" },
         description = { En_Us = "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> "
-            .. "and Stamina starts to recharge sooner, up to <b>0.3 seconds</b> at level 3." },
-        per_level = { En_Us = "<b>%k</b> Base Stamina Regeneration, recharge starts <b>0.1 seconds</b> sooner" },
+            .. "and you get <b>-0.1s</b> stamina recharge delay per level." },
+        per_level = { En_Us = "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay" },
         configs = {
             { config_id = 921759303, attribute = STAMINA_RECHARGE_MOD },   -- Attribute (Rebound's own)
             { config_id = 168593383, scale_factor = PER_LEVEL },           -- Value: +15 % per level

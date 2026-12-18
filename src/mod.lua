@@ -1,4 +1,4 @@
--- Flameborn Skills 1.0.4
+-- Flameborn Skills 1.0.5
 -- Entry point.
 --   pregame: build the skill tree from skills/*.lua (+ test/, tuning/)   -> build/
 --   ingame:  one update loop for what the game data cannot do            -> ingame/loop.lua
@@ -60,6 +60,14 @@ end
 do
     local ok, err = pcall(function() require("build.item_fixes").run() end)
     if not ok then log.err("item fixes: " .. tostring(err)) end
+end
+-- Test only: "+1 <our skill>" perks on the Sacrificial Vukah Daggers (test/skill_perk.lua). An optional module:
+-- test/ is not in the release, so it is loaded with pcall(require, ...).
+if with_test then
+    local okm, perk = pcall(require, "test.skill_perk")
+    local ok, err = okm, perk
+    if okm then ok, err = pcall(perk.run) end
+    if not ok then log.err("skill perk test: " .. tostring(err)) end
 end
 log.info(string.format("done: %d applied, %d skipped, %d errors; restart required for changes to show",
     report.applied, report.skipped, report.errors))

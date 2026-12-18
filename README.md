@@ -2,7 +2,7 @@
 # Flameborn Skills
 
 A skill tree overhaul for **Enshrouded**: 67 new skills placed into the game's own skill tree, a few vanilla skills
-reworked, and some bugfixes thrown in for good measure. More to come, actively maintained and developed. Balanced around more enemy density and more boss health world options.
+reworked, and some bugfixes thrown in for good measure. More to come, actively maintained and developed. Balanced around more enemy density and more boss health world options. Works with **Shroudforge** and **Kiln**, just install the mod as you would!
 
 ## General
 Ranged damage dealers reign supreme for one reason: Melee needs to go in melee range -> Gets staggered -> Can't DPS and also dies. This makes the melee gameplay frustrating and much weaker than ranged playstyles. So first of all, melee now gets two nodes that aim to remove stagger while light and heavy attacking respectively. Melee can now deal damage, enjoy. 
@@ -169,6 +169,19 @@ More nerfs and buffs will be added after Christmas.
 | Power Parry | Text only: the tooltip now says that it fills the enemy's stun bar faster. |
 | Kick | Pushes back and sends enemies flying. Use around ledges for memes. |
 | Sneak Attack | Entering combat also grants Ambush: +100% dagger damage and +50% movement speed for 5 s (45 s cooldown). |
+
+### Coming soon!
+I'm working on this mod actively, so more stuff will come soon:
+- Cross-mod support
+- Item bonuses to skills from this mod on vanilla items
+- A few item/spell tweaks
+- More nodes (!!) to enable even cooler multiclassing  
+  - More beastmaster stuff  
+  - Improvements to mage  
+  - Bomb expansion  
+  - More goodies for melee  
+  - Sneak attack rework  
+  - Healer becomes a true support class  
 
 ### Vanilla bugfixes
 More to come as i find them. 

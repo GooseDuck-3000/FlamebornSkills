@@ -167,11 +167,14 @@ function M.run(files)
             ctx.src = ctx.src or {}
             ctx.src[op.slug] = op.clone_of
 
-            -- Texts: new tags for name/description, reuse or create per-level.
+            -- Texts: new tags for name/description, reuse or create per-level. A node without configs (its clone source's or
+            -- its own) whose text tag has no arguments shows its text unformatted: text.plain writes "%%" as "%" there.
+            local has_configs = text.count(n.configs) > 0 or #(op.configs or {}) > 0
             local function tag(field, texts, existing)
                 if not texts then return end
                 local tid = ids.text(op.slug, field)
                 if text.exists(ctx.s, tid) then return log.err(op.slug .. ": text tag collision " .. field) end
+                texts = text.plain(ctx.s, texts, existing, has_configs, op.slug .. " " .. field)
                 text.add(ctx.s, tid, texts, existing)
                 return tid
             end
@@ -192,7 +195,7 @@ function M.run(files)
             end
             for _, c in ipairs(op.configs or {}) do
                 H.set_config({ op = "set_config", node = id, config_id = c.config_id, value = c.value,
-                    scale_factor = c.scale_factor, attribute = c.attribute })
+                    scale_factor = c.scale_factor, attribute = c.attribute, format = c.format })
             end
             -- Own buff (route A): `buff = { base_id, name, description, impact, lifetime_ns, configs }` adds a buff
             -- record at commit (build/buffs.lua). Its GUID is known now, for the program below.
@@ -400,7 +403,9 @@ function M.run(files)
             if not n then return bad(op, "node not found") end
             local field = ({ name = "name", description = "description", per_level = "perLevelEffectDescription" })[op.field]
             if not field then return bad(op, "bad field") end
-            if not text.set(ctx.s, n[field].value, op.texts) then return bad(op, "text tag missing") end
+            local texts = text.plain(ctx.s, op.texts, n[field].value, text.count(n.configs) > 0,
+                tostring(op.node) .. " " .. op.field)
+            if not text.set(ctx.s, n[field].value, texts) then return bad(op, "text tag missing") end
             report.applied = report.applied + 1
         end
 
@@ -413,7 +418,8 @@ function M.run(files)
             local tid = ids.text(key, op.field)
             local ok, prev = ids.claim(ctx.reg, tid, key .. ":" .. op.field)
             if not ok or text.exists(ctx.s, tid) then return bad(op, "text id collision") end
-            text.add(ctx.s, tid, op.texts, n[field].value)
+            local texts = text.plain(ctx.s, op.texts, n[field].value, text.count(n.configs) > 0, key .. " " .. op.field)
+            text.add(ctx.s, tid, texts, n[field].value)
             n[field].value = tid
             report.applied = report.applied + 1
         end
@@ -423,6 +429,18 @@ function M.run(files)
             if not n then return bad(op, "node not found") end
             local c, kind = find_config(n, op.config_id)
             if not c then return bad(op, "config " .. tostring(op.config_id) .. " not found") end
+            -- `format`: how a %k shows the value (keen valueFormat: "Percentage" 0.15 -> 15%, "Normal" -0.1 -> -0.1, "Duration";
+            -- OBSERVED in the vanilla configs, dumper 0.35.3). With or without a value change.
+            if op.format then
+                local okf, errf = pcall(function() c.value.valueFormat = op.format end)
+                if not okf or tostring(c.value.valueFormat) ~= op.format then
+                    return bad(op, "format " .. op.format .. " not set (" .. tostring(errf or c.value.valueFormat) .. ")")
+                end
+                if op.attribute == nil and op.scale_factor == nil and op.value == nil then
+                    report.applied = report.applied + 1
+                    return
+                end
+            end
             if op.attribute then
                 if tostring(c.type) ~= "keen::impact::AttributeReferenceConfig" then return bad(op, "config is not an attribute reference") end
                 if op.expect and tostring(c.value.value) ~= op.expect then return bad(op, "expect mismatch: " .. tostring(c.value.value)) end

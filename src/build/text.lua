@@ -99,6 +99,42 @@ local function pick(texts, lang)
     return texts[lang] or texts.En_Us or select(2, next(texts))
 end
 
+-- Entries of a native or Lua list.
+local function count(x)
+    if x == nil then return 0 end
+    local n = 0
+    for _ in ipairs(x) do n = n + 1 end
+    if n == 0 then pcall(function() n = #x end) end
+    return n
+end
+
+-- "%%" in game text: the game formats a node's or buff's text (then "%%" shows as "%", "%k" as a value) only when the
+-- text tag has arguments OR the record (node or buff) has configs; otherwise it shows the text as written, "%%" included.
+-- VERIFIED (user 2026-12-18): formatted: Rebound clones (both), Ambush buff (configs only), Sneak Attack's
+-- detached text (vanilla arguments only); shown with "%%": clones of config-less nodes without configs of their own
+-- (Smithing, Drenched Dog, Artillery, Point Blank, Mend Pet, Venom Boss Bane, Bard's Melody, Pyromancy, Venomancy,
+-- Cryomancy, Arrow Burst) and buffs without configs (Melody: Heartseeker); a node program alone does not format.
+-- So skill files always write "%%" for a percent sign, and plain() turns it into "%" for a text that will not be
+-- formatted. Every such text is listed in the startup log (flush).
+function M.plain(s, texts, args_from, has_configs, label)
+    if has_configs then return texts end
+    if args_from then
+        local tag = find_fast(s.langs[1], args_from)
+        if tag and count(tag.arguments) > 0 then return texts end
+    end
+    local out, changed = {}, false
+    for lang, v in pairs(texts) do
+        local w = v:gsub("%%%%", "%%")
+        out[lang] = w
+        if w ~= v then changed = true end
+    end
+    if not changed then return texts end
+    s.plain = s.plain or {}
+    s.plain[#s.plain + 1] = label
+    return out
+end
+M.count = count
+
 -- Copy argument metadata from an existing tag (`args_from`) so %k markers keep working.
 function M.add(s, id, texts, args_from)
     for _, l in ipairs(s.langs) do
@@ -141,6 +177,10 @@ function M.flush(s)
     end
     if #off > 0 then log.err("text index: length mismatch (" .. table.concat(off, ", ") .. ")")
     else log.info(string.format("text index: %d text(s) added, lists and index agree", s.added or 0)) end
+    if s.plain then
+        log.info(string.format("text: %d unformatted text(s), \"%%%%\" written as \"%%\": %s", #s.plain,
+            table.concat(s.plain, ", ")))
+    end
     for _, l in ipairs(s.langs) do
         if l.dirty then
             collectgarbage("collect")

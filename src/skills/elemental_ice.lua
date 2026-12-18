@@ -43,8 +43,17 @@ return {
         id_guid = true,
         cost = 2, max_level = 0,
         name = { En_Us = "Cryomancy" },
-        description = { En_Us = "Hits with <b>Eternal Ice Arrows</b> and <b>Ice Bolt</b> encrust the enemy in frost: its movement speed is reduced "
-            .. "by <b>50%%</b> for 8 seconds.\n\nAn <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits." },
+        description = { En_Us = "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its "
+            .. "frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces "
+            .. "Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\n"
+            .. "With the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n"
+            .. "<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more "
+            .. "physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n"
+            .. "<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> "
+            .. "a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in "
+            .. "frost.\n\n"
+            .. "<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or "
+            .. "magical damage." },
         extra_buffs = {
             {
                 name = "encrusted",   -- GUID ids.guid_for("elemental_ice:encrusted:buff") = lib/elemental_effects.lua `debuff`

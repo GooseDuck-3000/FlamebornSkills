@@ -253,15 +253,18 @@ return {
         id_guid = true,
         cost = 2, max_level = 0,
         name = { En_Us = "Pyromancy" },
-        description = { En_Us = "<b>Eternal Fire Arrows</b>, <b>Fire Bolt</b> and <b>Fire Ball</b> scorch the enemy for 8 "
-            .. "seconds: it takes <b>10%%</b> of the hit's damage every second.\n\n"
-            .. "The flames spread: enemies within <b>2.5 m</b> of a scorched enemy take <b>5%%</b> of the hit's damage every second.\n\n"
-            .. "An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\n"
-            .. "<b>Vile Poison</b> on a scorched enemy, or fire on a poisoned one, makes it <b>explode</b>: <b>50%%</b> of the hit's "
-            .. "damage to every enemy within <b>3 m</b>.\n\n"
-            .. "<b>Encrusted in Frost</b> on a scorched enemy, or fire on an encrusted one, causes <b>Thermal Shock</b>: the enemy is "
-            .. "<b>50%%</b> slower, and after 3 seconds a blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> "
-            .. "and encrusts them in frost." },
+        description = { En_Us = "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire "
+            .. "Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire "
+            .. "every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow "
+            .. "Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\n"
+            .. "With the matching skill, Scorched combines with the other elemental debuffs:\n\n"
+            .. "<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy "
+            .. "within <b>3 m</b>.\n\n"
+            .. "<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after "
+            .. "<b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and "
+            .. "encrusts them in frost.\n\n"
+            .. "<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> "
+            .. "toward it for 6 seconds." },
         -- keeps the Flameborn Skills hit watcher on the player (Fire + Poison's blast; lib/hit_watcher.lua); otherwise the
         -- node is a flag
         program = hit_watcher.node_program(),

@@ -104,6 +104,8 @@ end
 -- `keenglish`; it looks the text up in the language tag collections under id = FNV-1a(GUID) (the LocaTag alone shows no
 -- text; Kiln docs: "locaId = FNV-1a(locaTag)"). So we create the LocaTag resource AND add a tag with that id to
 -- every language (build/text.lua). commit() logs whether a vanilla buff's name resolves the same way.
+local function textmod_plain(s, t, has_configs, label) return require("build.text").plain(s, t, nil, has_configs, label) end
+
 local function loca(s, guid, text, args_from)
     local ok, res = pcall(game.assets.create_resource, { keenglish = text, description = "" }, LOCA_TYPE, guid, 0)
     if not ok or not res then error("LocaTag " .. guid .. ": " .. tostring(res)) end
@@ -233,8 +235,14 @@ function M.commit(texts)
         r.slot = sp.slot or "Buff"
         r.applyType = sp.apply_type or "ResetTime"
         r.defaultLifeTime.value = math.floor(sp.lifetime_ns or 3000000000)
-        r.name = loca(texts, programs.guid_for(p.key .. ":buff:name"), sp.name)
-        r.description = loca(texts, programs.guid_for(p.key .. ":buff:description"), sp.description or "")
+        -- Buff texts have no arguments, so a buff without configs shows them unformatted: "%%" written as "%" there
+        -- (build/text.lua plain). Same type back (loca writes a string into the LocaTag).
+        local function shown(field, v)
+            if not texts or type(v) ~= "string" then return v end
+            return textmod_plain(texts, { En_Us = v }, #(sp.configs or {}) > 0, p.key .. " buff " .. field).En_Us
+        end
+        r.name = loca(texts, programs.guid_for(p.key .. ":buff:name"), shown("name", sp.name))
+        r.description = loca(texts, programs.guid_for(p.key .. ":buff:description"), shown("description", sp.description or ""))
         r.hideInUi = sp.hidden == true   -- `hidden = true`: no icon (vanilla has hidden helper buffs too)
         r.hideDurationInUi = sp.hide_duration ~= false
         r.isSaved = sp.saved == true                   -- `saved = true`: kept in the save (e.g. cooldowns)
