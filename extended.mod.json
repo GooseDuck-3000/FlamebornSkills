@@ -1,6 +1,7 @@
 {
   "$schema" : "https://shroudforge.net/schemas/1.8.0/extended.mod.schema.json",
   "changelog" : [
+    "1.0.1: Fixed missing link between Bash/Shockwave and Warrior tree.",
     "1.0.0: first public release."
   ],
   "enabled" : true,

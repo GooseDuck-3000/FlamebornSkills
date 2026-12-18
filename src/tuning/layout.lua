@@ -1,6 +1,6 @@
 -- EDITOR-OWNED (Better Skills editor: Ship view). The shipped tree: where each of our skills sits and what it links to,
 -- and the vanilla nodes' moves, links and unlinks. Plain data only. Built when "Load test skills" is off (build/compile.lua); a skill with no move here is not placed
--- and not built. A link naming an unplaced skill waits until both ends are placed. docs/editor.md#layers. Exported 2026-12-16 18:26, game 1326332.
+-- and not built. A link naming an unplaced skill waits until both ends are placed. docs/editor.md#layers. Exported 2026-12-18 12:01, game 1326332.
 return {
   ops = {
     { op = "move", node = 1003933989, x = 5567.666, y = 2797.087, expect = { x = 5620.716, y = 2868.555 } },   -- Shell Shock
@@ -17,7 +17,7 @@ return {
     { op = "move", node = 1444116688, x = 3776.966, y = 2735.113, expect = { x = 2602.451, y = 2603.966 } },   -- Dexterity
     { op = "move", node = 1587016302, x = 4684.311, y = 2685.45, expect = { x = 4705.163, y = 2787.05 } },   -- Cutthroat
     { op = "move", node = 1587746322, x = 5270.148, y = 5513.704, expect = { x = 5281.716, y = 5529.102 } },   -- Spirit
-    { op = "move", node = 168513822, x = 2288.862, y = 4987.793, expect = { x = 2119.682, y = 5087.104 } },   -- Shockwave
+    { op = "move", node = 168513822, x = 2377.131, y = 4940.858, expect = { x = 2119.682, y = 5087.104 } },   -- Shockwave
     { op = "move", node = 1707727214, x = 5882.393, y = 5086.8, expect = { x = 5798.507, y = 5263.37 } },   -- Spirit
     { op = "move", node = 174576457, x = 5714.128, y = 3539.108, expect = { x = 5333.804, y = 3642.186 } },   -- Sleight of Hand
     { op = "move", node = 1769595312, x = 3244.241, y = 2172.502, expect = { x = 3258.677, y = 1963.108 } },   -- Calm Spirit
@@ -36,7 +36,7 @@ return {
     { op = "move", node = 232558175, x = 3745.678, y = 3049.734, expect = { x = 3793.354, y = 2834.14 } },   -- Snake Eater
     { op = "move", node = 2346031477, x = 3177.591, y = 6145.618, expect = { x = 3213.361, y = 6050.775 } },   -- Nemesis
     { op = "move", node = 2357176191, x = 5522.235, y = 3290.17, expect = { x = 5456.277, y = 3391.711 } },   -- Blast and Cast
-    { op = "move", node = 2402369183, x = 2459.263, y = 4888.207, expect = { x = 2289.959, y = 4987.306 } },   -- Breach
+    { op = "move", node = 2402369183, x = 2547.377, y = 4841.007, expect = { x = 2289.959, y = 4987.306 } },   -- Breach
     { op = "move", node = 2460851263, x = 5467.105, y = 5467.105, expect = { x = 5714.128, y = 3539.108 } },   -- Arcane Concentration
     { op = "move", node = 2489448655, x = 2248.618, y = 4308.816, expect = { x = 2207.656, y = 4317.019 } },   -- Titan Edge
     { op = "move", node = 2500131673, x = 5197.886, y = 4691.6, expect = { x = 5166.356, y = 4738.817 } },   -- Necromancer
@@ -63,7 +63,7 @@ return {
     { op = "move", node = 3179300754, x = 4198.053, y = 1736.247, expect = { x = 4354.056, y = 1757.948 } },   -- Multi Shot
     { op = "move", node = 3242233909, x = 5780.509, y = 5246.726, expect = { x = 5183.561, y = 3998.234 } },   -- Counterstrike
     { op = "move", node = 3304713733, x = 1511.343, y = 3330.549, expect = { x = 1703.095, y = 3382.131 } },   -- Splash Dash
-    { op = "move", node = 3337133885, x = 2628.562, y = 4788.41, expect = { x = 2459.074, y = 4887.193 } },   -- Bash
+    { op = "move", node = 3337133885, x = 2716.55, y = 4741, expect = { x = 2459.074, y = 4887.193 } },   -- Bash
     { op = "move", node = 3390913916, x = 3742.653, y = 2540.515, expect = { x = 3725.198, y = 2445.01 } },   -- Bounty Bonanza
     { op = "move", node = 3408597457, x = 4081.882, y = 2124.587, expect = { x = 3987.803, y = 2077.505 } },   -- Bee Sting
     { op = "move", node = 3433516950, x = 1956.721, y = 4360.285, expect = { x = 1859.442, y = 4374.365 } },   -- Whirlwind Crescendo
@@ -74,12 +74,12 @@ return {
     { op = "move", node = 3651771067, x = 4950.522, y = 1933.503, expect = { x = 4804.12, y = 1874.998 } },   -- Dexterity
     { op = "move", node = 3655395818, x = 5438.019, y = 5206.641, expect = { x = 4278.703, y = 4278.215 } },   -- Saviour
     { op = "move", node = 3763211473, x = 6650.812, y = 4201.526, expect = { x = 4562.368, y = 6099.475 } },   -- Exalted
-    { op = "move", node = 3781823445, x = 2387.687, y = 4750.671, expect = { x = 2210.394, y = 4834.647 } },   -- Constitution
+    { op = "move", node = 3781823445, x = 2479.577, y = 4711.325, expect = { x = 2210.394, y = 4834.647 } },   -- Constitution
     { op = "move", node = 3804983481, x = 2377.631, y = 4434.712, expect = { x = 2422.857, y = 4420.925 } },   -- Relentless
     { op = "move", node = 3830325263, x = 3407.944, y = 2972.992, expect = { x = 3300.18, y = 2789.037 } },   -- Kick
     { op = "move", node = 3861731929, x = 5003.657, y = 5928.007, expect = { x = 4918.228, y = 5969.764 } },   -- Intelligence
     { op = "move", node = 3870348226, x = 4756.182, y = 5825.586, expect = { x = 4339.624, y = 5743.265 } },   -- Sting
-    { op = "move", node = 3904289011, x = 2543.22, y = 5020.048, expect = { x = 2383.271, y = 5133.63 } },   -- Strength
+    { op = "move", node = 3904289011, x = 2626.849, y = 4965.293, expect = { x = 2383.271, y = 5133.63 } },   -- Strength
     { op = "move", node = 4023524580, x = 2854.798, y = 3693.144, expect = { x = 2762.189, y = 3668.365 } },   -- Soaked Dog
     { op = "move", node = 4039776277, x = 3644.173, y = 6267.472, expect = { x = 3659.35, y = 6167.25 } },   -- Martyr
     { op = "move", node = 4071143870, x = 1900.464, y = 3437.431, expect = { x = 1955.158, y = 3451.933 } },   -- Athlete
@@ -427,5 +427,6 @@ return {
     { op = "set_class", node = "hook_dash", value = "Neutral" },
     { op = "set_class", node = "focus_tools", value = "Neutral" },
     { op = "link", a = "quick_roll", b = "fancy_footwork" },
+    { op = "link", a = 3904289011, b = 3141319256 },   -- Strength - Slasher
   },
 }
