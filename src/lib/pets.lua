@@ -324,12 +324,15 @@ end
 -- Companion level scaling (docs/data/enemy-stats.md):
 --   1. Health: BaseHP * (1 + 0.01 * clamp(L,1,50)) + (hp_flat + hp_per_lvl * L), applied to Health_Max_Adder once
 --      enemy_scaling populates Health_Max_Base (> 0), and healed on first application so the pet spawns at 100% HP.
+--      The whole max health (Health_Max_Base + that adder) is then multiplied by HP_MULT (companions
+--      died too fast); Mend Pet heals a share of max health, so it scales along.
 --   2. Damage: smoothstep S-curve m(L) = 0.35 + 0.65 * t^2 * (3 - 2*t), t = clamp(L-1, 0, 49) / 49, applied to
 --      DamageMod_Multiplier via Multiply (preserves world difficulty and co-op scaling).
 local HEALTH = "61f22138-a061-4b3f-a15e-35953e731112"
 local HEALTH_MAX_BASE = "99d04119-2cee-41c0-b886-c1d69c48963d"
 local HEALTH_MAX_ADDER = "e57246cd-ed4f-40ee-81db-0ddf7710be1d"
 local DAMAGE_MOD_MULT = "ee7181db-bb23-441d-b54e-a5351245f8fa"
+local HP_MULT = 2   -- whole number: the program computes in sint32
 
 local function scale_vars()
     return {
@@ -390,6 +393,9 @@ local function scale_tick(opts)
         { "gload", "$sc_base" }, { "gload", "$sc_clvl" }, { "imul" }, { "iconst", 100 }, { "idiv" },
         { "iconst", hp_flat }, { "iadd" },
         { "gload", "$sc_lvl" }, { "iconst", hp_per_lvl }, { "imul" }, { "iadd" },
+        -- x HP_MULT of the whole max health, the game's base included: sc_hp = sc_hp * M + sc_base * (M - 1)
+        { "iconst", HP_MULT }, { "imul" },
+        { "gload", "$sc_base" }, { "iconst", HP_MULT - 1 }, { "imul" }, { "iadd" },
         { "gstore", "$sc_hp" },
         { "iconst0" }, { "gstore", "$sc_hp_s" }, { "iconst0" }, { "gstore", "$sc_hp_g" },
         { "ecall", "applyAttributeValue", "$sc_hpa_attr", "$sc_addop", "$sc_hp_s", "$sc_hp_g", "$w", "_", "$sc_hp",

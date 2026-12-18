@@ -55,8 +55,9 @@ local function read_tree()
 end
 
 -- The skill tree SCREEN holds a fixed number of node widgets (vanilla 256; the DLL raises it, 7th value
--- of treeext.status). Past it the screen silently leaves nodes out, in hash order (vanilla Blink and Shrapnel Blast
--- vanished at 264 nodes); buying and effects are not affected. Display only, so it never makes the state "unsafe".
+-- of treeext.status; 4096 when Kiln draws the page and our screen patch stepped aside). Past it the screen silently
+-- leaves nodes out, in hash order (vanilla Blink and Shrapnel Blast vanished at 264 nodes); buying and effects are not
+-- affected. Display only, so it never makes the state "unsafe".
 local function check_screen(capacity)
     local t = tree_info
     capacity = tonumber(capacity)

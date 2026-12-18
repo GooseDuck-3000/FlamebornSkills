@@ -25,6 +25,10 @@ function M.sync(force)
         -- the pregame call (src/mod.lua) runs about 6 s before the DLL is loaded; the in-game tick applies
         -- the setting once it is (log "tree badges: ..."). Not an error.
         return
+    elseif not on and tostring(why):find("is not registered", 1, true) then
+        -- The hook is not installed (its own DLL line says why, e.g. Kiln hooks the node draw): badges are shown
+        -- as in vanilla, which is what "off" asks for. Only asking to hide them is an error.
+        sent_on = on
     elseif tostring(why) ~= refused then
         refused = tostring(why)
         log.err("tree badges: DLL refused: " .. refused)
