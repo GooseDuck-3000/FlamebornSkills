@@ -1,189 +1,229 @@
-# Better Skills
+![Flameborn Skills](assets/icons/banner_split_1.png)
+# Flameborn Skills
 
 A skill tree overhaul for **Enshrouded**: 67 new skills placed into the game's own skill tree, a few vanilla skills
-reworked, and the tree extended past the game's node limit. Every skill is a real node you buy with skill points, with
-its own icon and tooltip; nothing replaces the vanilla tree, it grows it.
+reworked, and some bugfixes thrown in for good measure. More to come, actively maintained and developed.
 
-<!-- TODO banner: a screenshot of the whole tree (setting "Skill tree zoom-out" at 50, badges hidden) -->
+## General
+Ranged damage dealers reign supreme for one reason: Melee needs to go in melee range -> Gets staggered -> Can't DPS and also dies. This makes the melee gameplay frustrating and much weaker than ranged playstyles. So first of all, melee now gets two nodes that aim to remove stagger while light and heavy attacking respectively. Melee can now deal damage, enjoy. 
 
-## Requirements
+Another problem, is that the vanilla game gives you so many skill points, but struggles to reward multiclassing explicitly. This means that players end up with more points than they need, and often reaching a point of "uhh what to get now" in the later stages. My goal is to have added enough nodes that the player now has to make meaningful choices about what to get, while making it worthwhile to grab specific nodes in other trees. Mod is still a work in progress, and i'm aiming to add more nodes soon.
 
-- **Enshrouded** on Steam (Windows).
-- **[ShroudForge](https://github.com/)** <!-- TODO link -->, the Lua mod loader. Tested with ShroudForge 1.8.4.
-- The mod includes a small native plugin (`bin/better_skills_native.dll`) that ShroudForge loads. It is built for one
-  exact game build; see [After a game update](#after-a-game-update).
+### ![alt text](assets/icons/label_survivor_32_nodes-1.png)
+Survivor was actually one of the first trees i made multiple additions to. It struggles a bit because it's generically good, but really is centered around "Desert Stomach". It has had a few additions focused on general exploration and traversal.
 
-## Install
-
-1. Install ShroudForge and start the game once, so it creates the `mods` folder.
-2. Download this repository (Code -> Download ZIP, or a release) and put the folder **aa-better-skills-core** into the
-   game's **mods** folder, so that the file Enshrouded\mods\aa-better-skills-core\mod.json exists.
-3. Start the game. The new skills appear in the skill tree; the startup log (ShroudForge's log folder) lists what was
-   applied.
-
-To uninstall, delete the folder. To play with the vanilla tree without uninstalling, turn off
-**Apply skill tree changes** in the mod's settings and restart.
-
-## The Skill key
-
-Several active skills share one key (default **G**, setting **Skill key**). What it does depends on the situation:
-
-| Situation | Skill |
+| New skill | Effect |
 |---|---|
-| Sitting | Smithing: repair your equipment |
-| Two-handed weapon in hand | Barbarian Shout |
-| Bow in hand, out of combat | Summon or call your companion (Boar, Wolf or Tiger) |
-| Wand or staff in hand | Begone! (vanilla, reworked) |
+| Marshwalker / Snowwalker | Mud and tar, or snow, slow you down 25%/50%/75% less. |
+| Smithing | Sitting, the Skill key repairs your equipment by 48% (10 min cooldown). |
+| Fresh Air | Out of combat and out of the Shroud: +15%/30%/45% stamina regeneration, and stamina starts to recharge 0.1/0.2/0.3 s sooner. |
+| But what about second 'last meal'? | Requires Last Meal: food buffs last their full duration again and persist through death. |
 
-## Skills
+### ![alt text](assets/icons/label_beastmaster_32_nodes-1.png)
+> \>Class is called beastmaster  
+> \>Looks inside  
+> \>No beasts  
 
-### Melee
+It also doesn't really contain valuable buffs or bonuses. Well now it has both beasts and has been made a bit more attractive to spec into by making the pathing a bit more generic. This tree likely has more stuff coming, but is already much more than in vanilla with the addition of the beast companions.
 
-| Skill | What it does |
+| New skill | Effect |
 |---|---|
-| Cleave | Sword and Greatsword hits have a 15 % chance to cleave the closest other enemy within 5 m and a 10 % chance to cleave the two closest. |
-| Maim | Axe and Great Axe hits may Maim (slow 50 % for 8 s) and Rend (the enemy bleeds for the hit's damage again over 5 s; crits always Rend). |
-| Sunder | Heavy attacks and Crash Down with Maces and Hammers break armor (+25 % physical damage taken); stunned enemies take +35 %; more stamina damage to bosses. |
-| Versatile Combatant | A hit with a Sword, Axe or Mace primes the other two: their next hit triggers its specialization for sure. |
-| Momentum | Each consecutive hit: +2 % damage and +3 % melee attack speed, up to +20 % / +30 %. Taking damage resets it. |
-| Cornered Beast | +1 % melee damage per 2 % Health missing, up to +40 % at 20 % Health. |
-| Indomitable | +1 % attack speed per 4 % Health missing, up to +20 % at 20 % Health. |
-| Riposte | Landing a Parry makes your next attack or spell a guaranteed critical hit. |
-| Consecrated Ground | Parrying with a Shield or Ward sets the ground ablaze; its strength follows your Parry. |
-| Death from Above | Crash Down with a two-handed weapon or daggers hits enemies within 4 m instead of 2.4 m. |
-| Barbarian Shout | With a two-handed weapon, the Skill key unleashes a shockwave that pushes enemies back and fills their stun bar. |
-| Evasion Lunge | Your melee Evasion Attack dashes further forward. |
-| Lightly Fortified | Enemy hits no longer interrupt your Heavy Attacks (you still take the damage). |
-| Heavily Fortified | Enemy hits no longer interrupt your Light Attacks or tool swings. |
-| Spellblade | One-handed weapon damage +5 % per point of Intelligence. |
-
-### Daggers
-
-| Skill | What it does |
-|---|---|
-| Flurry | Each dagger hit grants +1 Dexterity for 3 s, up to +10. |
-| Dagger Lunge | Your dagger heavy attack lunges three times as far. |
-| Poisoned Talons | Crash Down with Venomous Blades daggers always poisons. |
-| Venom Bane | Venomous Blades poison deals 15 % more damage to bosses. |
-
-### Bow
-
-| Skill | What it does |
-|---|---|
-| Steady Aim | Holding full draw: +20 % damage, +20 % more per second held, up to +100 %. |
-| Point Blank / Artillery | +25 % arrow damage close up (within 10 m) or far away (beyond 15 m), -25 % at the other range. Pick one. |
-| Far Shot | Arrows leave your bow 33 % faster: they fly farther and drop less. |
-| Quickdraw | For 3 s after a dodge, your bow draws faster. |
-| Dice and Slice | After a bow crit, your next melee attack within 10 s deals +50 %. |
-| Splinter Shot | Weak spot or backstab hits with simple arrows burst for half the damage on every enemy within 4 m. |
-| Arrow Burst | Splinter Shot also works with Fire, Ice, Lightning and Poison arrows. |
-| Steady Footing | Enemy hits no longer interrupt your dodges or drawing your bow. |
-| Scavenger Bane | More damage against Scavengers. |
-
-### Elements
-
-| Skill | What it does |
-|---|---|
-| Pyromancy | Eternal Fire Arrows, Fire Bolt and Fire Ball scorch for 8 s; the flames spread to enemies nearby. |
-| Cryomancy | Eternal Ice Arrows and Ice Bolt encrust in frost: -50 % movement speed for 8 s. |
-| Venomancy | Poison Arrows and Acid Bite inflict Vile Poison: +15 % physical damage taken and poison over time. Combines with frost into Frozen Poison. |
-| Electromancy | Eternal Voltaic Arrows and Chain Lightning drain enemy stamina until they are stunned. Combines with poison into Static Poison. |
-
-### Magic
-
-| Skill | What it does |
-|---|---|
-| Arcane Charge | Each melee hit shortens your next staff spell's charge time by 3 %, up to 60 %. |
-| Concentration | Cancel a staff spell and keep its casting progress for 5 s. |
-| Wandweaving | Wands fire faster, up to +24 % shots per second. |
-| Flame, protect me | Physical and magical armor per point of Spirit. |
-| Fancy Footwork | Move faster while aiming, charging or firing a bow, staff or wand. |
-
-### Companions
-
-| Skill | What it does |
-|---|---|
+| Scavenger Bane | +5%/10%/15% damage against Scavengers. |
+| Rat King | Melee, bow and throwable hits have a 5%/8%/11% chance to summon a Rat that fights for you for 15 s. |
+| Rat Mischief | Rat King can keep 1/2/3 more rats at a time. |
 | Boar Companion | Summon a Boar of your level: a tank that draws enemies to itself. |
-| Wolf Companion | Summon a Wolf of your level: balanced. |
+| Wolf Companion | Summon a Wolf of your level: a balanced companion. |
 | Tiger Companion | Summon a Sabertooth of your level: high damage, draws less attention. |
-| Mend Pet | Bandaging yourself also heals your companion over 10 s. |
-| Rat King | Melee, bow and throwable hits may summon a Rat that fights for you for 15 s. |
-| Rat Mischief | Rat King can keep more rats at a time. |
+| Mend Pet | Bandaging yourself also heals your companion: 4% of its Health per second for 10 s, plus 0.1% per level of yours (at most 8%). |
 
 One companion at a time. Summon and call it back with the Skill key while holding a bow, out of combat.
 
-### Survival and movement
+### ![alt text](assets/icons/label_ranger_32_nodes-1.png)
 
-| Skill | What it does |
+In vanilla ranger suffers from one big problem; "Explosive arrows rule, other arrows drool". Explosive Arrow Ranger is probably the most degenerate build in the game from a gameplay perspective (*maybe* tied with Wizard blizzard/PoF spam). The problem as I see it is that none of the other arrow types reach even a fraction of the sustained damage, crowd control, and burst of explosive arrows. While i initially set out to nerf Ranger (targeting explosive arrows specifically), Ranger actually ended up being one of the classes with the most new additions. The central idea here is simple: Reduce the power level of explosive arrows *slightly*, while giving the Ranger other tools and ways of dealing AoE damage that are also useful to other classes. The new tools are especially more party-play friendly, and are aimed at enabling better multiclassing for melees. 
+
+| New skill | Effect |
 |---|---|
-| Recovery / Rapid Recovery | Regenerate Health while injured, scaling with Constitution. |
-| Second Wind | Dropping below 20 % Health spends your Stamina and Mana for an instant heal (5 min cooldown). |
+| Steady Footing | Enemy hits no longer interrupt your dodges or drawing your bow (you still take the damage). Does not protect against boss attacks, long stuns or being thrown. |
+| Fancy Footwork | Move 15%/30%/45% faster while aiming/charging/firing a bow/staff/wand. |
+| Splinter Shot | Weak spot or backstab hits with simple arrows burst for half the damage on every enemy within 4 m. |
+| Arrow Burst | Splinter Shot also works with Fire, Ice, Lightning and Poison arrows. |
+| Point Blank / Artillery | +25% arrow damage close up (within 10 m) or far away (beyond 15 m), -25% at the other range. Pick one. |
+| Far Shot | Arrows are 15%/30%/45% faster. |
+| Quickdraw | For 3 s after a dodge, your bow draws 15%/30%/45% faster. |
+| Steady Aim | Holding full draw: +20% damage, +20% more per second held, up to +100%. |
+
+### ![alt text](assets/icons/label_assassin_32_nodes-1.png)
+Assassin is very weak in vanilla. Daggers are outmatched in damage by almost all other builds, stealth is a borderline completely useless mechanic,  and daggers don't have a strong identity. From this the approach becomes clear; Buff the damage output slightly, put something useful on Sneak Attack, and lean into the dagger identity of fast hits, hit and run, and poison. Assassin also gets easy access to a few more interesting movement options.
+
+| New skill | Effect |
+|---|---|
+| Flurry | Each dagger hit grants +1 Dexterity for 1/2/3 s, up to +10. Each point is +5% bow and dagger damage. |
+| Focus Gain: Daggers | +1 Focus per hit with daggers. |
+| Dice and Slice | After a bow crit, your next melee attack within 10 s deals 50% more damage. |
+| Venom Bane | Venomous Blades poison deals 15% more damage to bosses. |
+| Dagger Lunge | Your dagger heavy attack lunges much further. |
+| Pocket Bombs | Enemies hit by bomb blasts have a 17%/34%/51% chance to trigger a second explosion for 20%/40%/60% damage. Still weak, i might make a separate bomberman tree. |
+| Sapper | Explosive powder balls deal 12%/24%/36% more damage to terrain. |
+| Heater | Throw explosive powder balls 15%/30%/45% faster, so they fly farther. |
+
+### ![alt text](assets/icons/label_trickster_32_nodes-1.png)
+In vanilla this serves almost exclusively as a secondary tree for casters. My approach was try and make it useful for more builds. Trickster now houses one of the more complex additions in this mod; Elemental Effects and combos. These are meant to serve all characters, with a specific focus toward rangers and melees using a bow.
+
+| New skill | Effect |
+|---|---|
+| Pyromancy | Eternal Fire Arrows, Fire Bolt and Fire Ball scorch for 8 s (10% of the hit's damage per second); the flames spread to enemies nearby. Combines with other elements for special effects. |
+| Venomancy | Poison Arrows and Acid Bite inflict Vile Poison for 8 s: +15% physical damage taken and 12% of the hit's damage per second. Combines with other elements for special effects. |
+| Electromancy | Eternal Voltaic Arrows and Chain Lightning drain 3% of the enemy's stamina per second for 8 s; an empty bar stuns. Combines with other elements for special effects. |
+| Cryomancy | Eternal Ice Arrows and Ice Bolt encrust in frost: -50% movement speed for 8 s. Combines with other elements for special effects. |
+
+### ![alt text](assets/icons/label_wizard_32_nodes-1.png)
+Wizard is my favorite playstyle, but it suffers from some of the same degeneracy that Ranger does. The optimal strategy is to stay at the edge of casting range, and spamming blizzard/pof. While i haven't actually made large additions to the Wizard yet, some of this two-spell-spam is softened by the addition of the elemental combos in the trickster tree. Still WIP, i'm going to add more stuff to wizard to give them a reason to use other spells.
+
+| New skill | Effect |
+|---|---|
+| Concentration | Cancelling a staff spell keeps its casting progress for 5 s. Mages can now dodge. |
+
+### ![alt text](assets/icons/label_healer_32_nodes-1.png)
+Not really a full-fledged tree in vanilla, in my opinion. Like Trickster, its problem is that is just Wizard bonuses in disguise. It lacks a strong identity and is mostly comprised of generic "good skills", such as water aura and scaling health per INT. This tree will be getting more bonuses to strengthen its identity as a team- or summon-focused support, but for now the changes to it are fairly minimal, besides layout changes and a few separate (good!) additions.
+
+| New skill | Effect |
+|---|---|
 | Combat Medicine | Being hit no longer interrupts your bandages. |
-| Full Belly | Requires Last Meal: food buffs last their full duration again and persist through death. |
-| Fresh Air | More stamina regeneration out of combat and out of the Shroud. |
-| Drenched Dog | Wet and Soaked weaken you less and wear off sooner. |
-| Quick Roll | Each dodge carries you further. |
-| Aerobatics | Your glider turns faster. |
-| Hook Dash | The Giant Slayer Hook pulls you to any ground enemy, not only large ones. |
-| Marshwalker / Snowwalker | Mud and tar, or snow, slow you down 75 % less. |
-| Veil of Night | At night you move faster and enemies notice you less. |
+| Flame, protect me | +1/+2 physical and magical armor per point of Spirit. |
 
-### Utility
+### ![alt text](assets/icons/label_battlemage_32_nodes-1.png)
+>"And you call it a 'Battlemage' despite the fact it's obviously a wander?"  
+>"uhh Yes!"  
 
-| Skill | What it does |
+Battlemage tree retains all its wand bonuses but also gains a few skills that explicitly target the 1h Melee/Caster playstyle.
+
+| New skill | Effect |
 |---|---|
-| Smithing | Sitting, the Skill key repairs your equipment like a repair kit. |
-| Focus Gain (Weapons, Daggers, Two-Handed, Tools) | More Focus per hit with that kind of weapon or tool. |
-| Long Throw | Throw explosive powder balls faster and farther. |
-| Echoing Throwables | Enemies hit by a powder ball blast may trigger a second explosion. |
-| Sapper | Powder balls deal more damage to terrain. |
-| Melody: Heartseeker | Playing an instrument for 10 s grants a 30 min critical strike bonus, by instrument quality. |
-| Melody of the Sun | Playing an instrument at night, sheltered and warm, passes the night like sleeping. |
+| Wandweaving | Your wands fire 8%/16%/24% faster. |
+| Spellblade | One-handed weapon damage gains +3%/4%/5% per point of Intelligence. |
+| Arcane Charge | Each melee hit shortens your next spell's charge time by 1%/2%/3%, up to 20 stacks (20%/40%/60%). They last until you hit a staff spell. |
 
-Exact values per level are in each skill's tooltip in game.
+### ![alt text](assets/icons/label_guardian_32_nodes-1.png)
+Vanilla guardian is to melee what trickster is to caster; A tree that contains just a few "must have" skills for melee builds, with no strong identity of its own. My approach here was to lean into the paladin class fantasy giving 1h/shield its own specific damage avenue via a shield-parry skill, and putting the new battlemage nodes close to it.
+
+| New skill | Effect |
+|---|---|
+| Lightly Fortified | Enemy hits no longer interrupt your Heavy Attacks (you still take the damage). Does not protect against boss attacks, long stuns or being thrown. Vanilla heavy attacks have hyper armor, but this covers more cases.|
+| Evasive Strike | Your Evasion Attack dashes further forward, with every melee weapon. |
+| Momentum | Each consecutive hit grants a stacking +2% damage and +3% melee attack speed bonus, up to +20% / +30%. Taking damage resets it, and it times out after 8s of no hits. |
+| Consecrated Ground | Parrying with a Shield or Ward sets the ground beneath you ablaze: enemies inside burn twice per second, scales with parry power (10s internal cooldown). |
+
+### ![alt text](assets/icons/label_warrior_32_nodes-1.png)
+Again a tree with a fairly narrow spectrum of bonuses. Warrior now contains a few new nodes meant to differentiate, and give incentive to use, the games different weapon types.
+
+| New skill | Effect |
+|---|---|
+| Focus Gain: Weapons | +1 Focus per hit with weapons (not wands). |
+| Riposte | Landing a Parry makes your next attack or spell within 10 s a guaranteed critical hit. |
+| Maim | Axe and Great Axe hits have a 50% chance to Maim (50% slower for 8 s) and a 15% chance to Rend (the enemy bleeds for the hit's damage again over 5 s, up to 3 stacks; crits always Rend). |
+| Sunder | Heavy attacks and Crash Down with Maces and Hammers break armor: +25% physical damage taken for 6 s. Hitting a stunned enemy: +35% for 5 s. Your hits deal 25% more stamina damage to bosses. |
+| Cleave | Sword and Greatsword hits have a 15% chance to cleave the closest other enemy within 5 m and a 10% chance to cleave the two closest: they take the same damage and stagger. |
+| Versatile Combatant | A hit with a Sword, Axe or Mace whose specialization (Cleave, Maim, Sunder) you own primes the other two weapon types for 5 s: your next hit with one of them triggers its specialization for sure. |
+
+### ![alt text](assets/icons/label_barbarian_32_nodes-1.png)
+Barb gets stagger immunity during light-attacks. 2H builds can now play the game. Since this mod is balanced around a higher monster density than vanilla, the barb needed a few buffs. Those got thrown in, as well as a new active skill.
+
+| New skill | Effect |
+|---|---|
+| Heavily Fortified | Enemy hits no longer interrupt your Light Attacks or tool swings (you still take the damage). Does not protect against boss attacks, long stuns or being thrown. |
+| Focus Gain: Two-Handed | +1 Focus per hit with greatswords, greataxes and hammers. |
+| Indomitable | +1% attack speed per 4% Health missing, up to +20% at 20% Health. |
+| Cornered Beast | +1% melee damage per 2% Health missing, up to +40% at 20% Health. |
+| Barbarian Shout | With a two-handed weapon, the Skill key unleashes a shockwave that pushes enemies back and fills their stun bar, scaling with your Strength and level (20 s cooldown). |
+
+### ![alt text](assets/icons/label_athlete_32_nodes-1.png)
+A lacklustre tree with a couple of non-negotiables for melee builds. It has had a few slightly more interesting and situational options added. Don't ask why the swimming dodge had the capstone position in vanilla. Also buffed the wet dog.
+
+| New skill | Effect |
+|---|---|
+| Drenched Dog | Wet and Soaked reduce your Stamina and Stamina Regeneration by only 5%, and Wet lasts 3 minutes shorter. |
+| Crash Down: Impact | Crash Down with a two-handed weapon or daggers hits enemies within 4 m instead of 2.4 m. |
+| Crash Down: Talons | Crash Down with Venomous Blades daggers always poisons. |
+| Second Wind | When a hit drops you below 20% Health, you spend your Stamina and Mana down to 20% and regain 3 Health per point spent (3 min cooldown). |
+| Recovery / Rapid Recovery | While injured, regenerate 1 Health per 2 points of Constitution every 2 s. Rapid Recovery raises it to 2/3/4 Health. |
+
+### Generic or skills between trees
+
+| New skill | Effect |
+|---|---|
+| Focus Gain: Tools (inner neutral ring) | +1/+2/+3 Focus per hit with felling axes and pickaxes. |
+| Quick Roll | Your dodges move you 20%/40%/60% faster, so they cover more ground. Does not work with Blink. |
+| Aerobatics | Your glider turns 10%/20%/30% faster. |
+| Veil of Night | At night you move 5%/10%/15% faster and enemies notice you 5%/10%/15% less. |
+| Hook Dash (linked to Giant Slayer) | The Giant Slayer Hook pulls you to any ground enemy, not only large ones. |
+| Melody of the Sun | Playing an instrument at night, sheltered and warm, passes the night like sleeping. |
+| Melody: Heartseeker | Playing an instrument for 10 s grants a 30 min bonus: +2 / 4 / 6% critical chance with a Common / Rare / Epic instrument, and +5 / 10% critical damage with a Rare / Epic one. |
 
 ### Vanilla skills changed
+More nerfs and buffs will be added after Christmas.
 
 | Skill | Change |
 |---|---|
 | Begone! | With a wand or staff, the Skill key throws the magic punch. |
-| Kick | Also pushes hard and launches grounded enemies, with Begone!'s glow and trail. |
-| Sneak Attack | Entering combat also grants Ambush: +100 % dagger damage and +50 % movement speed for 5 s (45 s cooldown). |
+| Power Parry | Text only: the tooltip now says that it fills the enemy's stun bar faster. |
+| Kick | Pushes back and sends enemies flying. Use around ledges for memes. |
+| Sneak Attack | Entering combat also grants Ambush: +100% dagger damage and +50% movement speed for 5 s (45 s cooldown). |
 
-## Settings
+### Vanilla bugfixes
+More to come as i find them. 
 
-In ShroudForge's mod settings (changes need a restart unless noted):
-
-| Setting | Default | What it does |
+| Bug | Fix | Active |
 |---|---|---|
-| Apply skill tree changes | on | Off: start with the vanilla skill tree without uninstalling. |
-| Skill key | G | The shared key for the active skills above. |
-| Skill tree zoom-out (%) | 100 | How far the skill tree zooms out. 100 = vanilla; lower lets you see more of the bigger tree. |
-| Skill tree zoom: keep step count | off | With zoom-out below 100: off adds extra zoom steps, on spreads the same number of steps wider. |
-| DLL debug logging | off | Writes the native plugin's diagnostic lines to the log. Turn on only when asked to for a bug report. |
+| The highlight that bursts from a skill node when you buy it is drawn in the wrong place on the screen, sometimes off it. | It is centered on the node you bought. | Always |
+| The Warrior's Shockwave usually hits only the enemy you parried. | It hits every enemy within 4 m. | Always |
+| Explosive powder balls scale with Strength, although they are Ranger gear. | They scale with Dexterity, and so do their Pocket Bombs explosions. | Always |
+| Bronze Poison Arrows count as regular arrows; every other poison arrow is a special one. | They are special arrows: Multi Shot Trigger works with them instead of Multi Shot. | Always |
+| Begone!'s punch costs 30 Mana, but its hand glow and trail only show with 55 or more. | The punch and its effects need the same amount (50 Mana, Flameborn Skills' cost for Begone!). | With Begone! |
+| Any hit the game counts as yours ends your bandage's healing, including hits on your animal companion. | Hits on your companion no longer end it. With Combat Medicine, hits on you don't either. | With Mend Pet or Combat Medicine |
+
+## Requirements
+- **[ShroudForge](https://shroudforge.net)**, the Lua mod loader. Tested with ShroudForge 1.8.4.
+- Kiln comes with ShroudForge support.
+
+## Install
+
+1. Install ShroudForge.
+2. Download the zip of the latest release and unzip it into the game's **mods** folder, so that the file
+   Enshrouded\mods\flameborn-skills\mod.json exists.
+3. Start the game.
+
+**Always take backups when modding** I have tested the mod quite rigorously, but i recommend this as a best practice. Applies to characters AND worlds.
+
+To uninstall, delete the mod. To play with the vanilla tree without uninstalling, turn off
+**Apply skill tree changes** in the mod's settings and restart, you won't lose skill points as the vanilla game will simply give you a full respec (for free!).
 
 ## After a game update
 
-The skills themselves are game data and survive most updates. The native plugin is tied to one exact game build: after
-an update it refuses to start and says so in the log, and Better Skills waits for a new release. Until then:
+Flameborn Skills is made for one exact game version. After a game update, the mod might break. You won't lose skillpoints or anything like that, the tree will just break. You can disable the mod in ShroudForge options until a new version
+of Flameborn Skills is out. I also recommend you keep auto-updates off.
 
-- If the game or ShroudForge reports a problem, turn off **Apply skill tree changes** to play with the vanilla tree.
-- ShroudForge itself often needs an update after a game patch.
+If you start the game with the mod still enabled:
 
-## Bug reports
+- The log says `FLAMEBORN SKILLS CANNOT RUN ON THIS GAME`. Close the game **before loading a character**: in this one run the
+  bigger skill tree is already in place, but the part of the mod that makes it safe is not.
+- From the next start on the mod stays off and you get the vanilla skill tree. Once you install an updated
+  version, it switches itself back on.
 
-Open an issue with what happened, what you expected, and the ShroudForge log from that session. If asked, turn on
-**DLL debug logging**, reproduce the problem and attach the new log.
+ShroudForge itself often needs an update after a game patch, too (kiln usually ships these very fast).
+
+### Bug reports
+
+To report a bug turn on
+**DLL debug logging**, and give me the log. 
 
 Multiplayer has not been tested yet.
 
 ## Credits
 
-- **ShroudForge**, the mod loader that makes this possible. <!-- TODO author / link -->
-- **Kiln**, an MIT-licensed Enshrouded modding framework: research findings and patterns were learned from it. <!-- TODO link -->
-- Icons: the game's own icons, free RPG icon packs <!-- TODO pack names, authors, licences -->, and icons from the
-  Deadfire mod under its permissive licence <!-- TODO link -->.
+- **[ShroudForge](https://shroudforge.net)**, the mod loader that makes this possible.
+- **[Kiln](https://github.com/frostdev-ops/kiln)**, shoutout Felup. I gleaned some info from the resources of Kiln. 
+- Icons: the game's own icons, free RPG icon packs, and icons from Obsidian Entertainment's Pillars of Eternity II: Deadfire (i recommend this game a lot btw), as well as Larian Studios' Baldur's Gate 3 (also just fantastic).
 
 ## License
-
 [MIT](LICENSE). Enshrouded and its assets belong to Keen Games; this mod is not affiliated with or endorsed by them.
