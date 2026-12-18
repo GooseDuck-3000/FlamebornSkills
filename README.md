@@ -2,7 +2,7 @@
 # Flameborn Skills
 
 A skill tree overhaul for **Enshrouded**: 67 new skills placed into the game's own skill tree, a few vanilla skills
-reworked, and some bugfixes thrown in for good measure. More to come, actively maintained and developed.
+reworked, and some bugfixes thrown in for good measure. More to come, actively maintained and developed. Balanced around more enemy density and more boss health world options.
 
 ## General
 Ranged damage dealers reign supreme for one reason: Melee needs to go in melee range -> Gets staggered -> Can't DPS and also dies. This makes the melee gameplay frustrating and much weaker than ranged playstyles. So first of all, melee now gets two nodes that aim to remove stagger while light and heavy attacking respectively. Melee can now deal damage, enjoy. 

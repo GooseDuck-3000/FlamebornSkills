@@ -1,0 +1,72 @@
+{
+  "$schema" : "https://shroudforge.net/schemas/1.8.0/extended.mod.schema.json",
+  "changelog" : [
+    "1.0.0: first public release."
+  ],
+  "enabled" : true,
+  "groups" : [
+    {
+      "actions" : [],
+      "label" : "Settings",
+      "settings" : [
+        "apply_enabled",
+        "skill_key",
+        "dll_debug",
+        "tree_zoom_out_pct",
+        "tree_zoom_keep_count"
+      ]
+    }
+  ],
+  "schemaVersion" : 1,
+  "settings" : {
+    "apply_enabled" : {
+      "applyAt" : "restart",
+      "control" : "toggle",
+      "description" : "Turn off to start the game with the vanilla skill tree without uninstalling the mod.",
+      "label" : "Apply skill tree changes",
+      "value" : true
+    },
+    "dll_debug" : {
+      "applyAt" : "live",
+      "control" : "toggle",
+      "description" : "Writes the native plugin's diagnostic lines to the log. Turn on only when asked to for a bug report.",
+      "label" : "DLL debug logging",
+      "value" : false
+    },
+    "skill_key" : {
+      "applyAt" : "live",
+      "control" : "keybind",
+      "description" : "One key for several skills; the situation decides. Sitting: Smithing. Two-handed weapon in hand: Barbarian Shout. Bow in hand, out of combat: your companion. Wand or staff in hand: Begone! (default G).",
+      "label" : "Skill key",
+      "value" : "SDL:10"
+    },
+    "tree_zoom_keep_count" : {
+      "applyAt" : "restart",
+      "control" : "toggle",
+      "description" : "With zoom-out below 100: off adds extra zoom steps, on spreads the same number of steps wider.",
+      "enabledWhen" : {
+        "equals" : true,
+        "setting" : "apply_enabled"
+      },
+      "label" : "Skill tree zoom: keep step count",
+      "value" : false
+    },
+    "tree_zoom_out_pct" : {
+      "applyAt" : "restart",
+      "control" : "slider",
+      "description" : "How far the skill tree zooms out. 100 = vanilla; lower lets you see more of the bigger tree (50 = twice as far).",
+      "enabledWhen" : {
+        "equals" : true,
+        "setting" : "apply_enabled"
+      },
+      "label" : "Skill tree zoom-out (%)",
+      "max" : 100,
+      "min" : 10,
+      "step" : 5,
+      "value" : 100
+    }
+  },
+  "targets" : [
+    "client"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema" : "https://shroudforge.net/schemas/1.8.0/manifest.schema.json",
+  "authors" : [
+    "Goose/Andyroll"
+  ],
+  "capabilities" : [
+    "patch",
+    "runtime"
+  ],
+  "description" : "A medium-scale enhancement of the vanilla skill tree.",
+  "id" : "flameborn-skills",
+  "name" : "Flameborn Skills",
+  "version" : "1.0.0"
+}

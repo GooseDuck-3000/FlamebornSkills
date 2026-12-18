@@ -1,0 +1,80 @@
+-- PREGAME data: the vanilla two-handed hammers (two categories) and greataxes (ItemInfo GUIDs), for skill-gated attack
+-- variants (build/sequences.lua gated_variant). A fixed list, as build/sword_items.lua. Generated from the dumper's
+-- items.jsonl (game build 27063612), weapon categories fcd49b88-c31f-4368-b771-d52293c7f1d7,
+-- 4806aefc-6261-49d9-92f1-a3387ed4712c,
+-- b2ee33c7-f1ee-4e5c-b430-1ecc15000d26: 72.
+-- Refresh after game updates. Items without the source entry are skipped and logged at startup.
+return {
+    "89b63ad1-e8d6-4d13-8aff-dd919db39294",   -- Craft_Weapon_T3_2H_Lore_HammerEpic_ministory_19
+    "65f15b64-2166-4c6a-b2a8-26e19aeed158",   -- Craft_Weapon_T4_2H_Lore_HammerEpic_ministory_14
+    "d59aee69-751c-4a93-9d75-406ac5d47f9f",   -- Craft_Weapon_T4_2H_Lore_HammerEpic_ministory_19
+    "d386a371-7857-4fe6-812d-e880f303b8b5",   -- Craft_Weapon_T5_2H_Lore_HammerEpic_ministory_14
+    "8b7286b5-5c57-44d4-a9ee-4c7ec96aebf6",   -- Craft_Weapon_T5_2H_Lore_HammerEpic_ministory_19
+    "81ac2dbc-95fd-40fa-8155-3c58b686dbaf",   -- Craft_Weapon_T5_2H_Lore_Hammer_ministory_31
+    "c2878acf-ff8c-438e-9eb9-799aee718fef",   -- Craft_Weapon_T6_2H_Lore_HammerEpic_ministory_14
+    "80fef2e8-ff62-416c-a21d-313f2036960e",   -- Craft_Weapon_T6_2H_Lore_HammerEpic_ministory_19
+    "e5e6a685-0839-4274-a80d-17ad5aaab21a",   -- Craft_Weapon_T6_2H_Lore_Hammer_ministory_31
+    "cb433603-d6c5-4373-9264-a56f83eb27c4",   -- Craft_Weapon_T7_2H_Lore_HammerEpic_ministory_14
+    "ab16a9c6-f13d-447f-8812-91fc4e7220a7",   -- Craft_Weapon_T7_2H_Lore_HammerEpic_ministory_19
+    "dad3f6b6-505b-4567-a24a-9933a997b858",   -- Craft_Weapon_T7_2H_Lore_Hammer_ministory_31
+    "6b14353a-6f18-43b8-9dd0-ea907c89f76b",   -- Weapon_T3_2H_HammerEpic_01
+    "43b092a6-f4c7-4f45-bb18-fe66edd3f90a",   -- Weapon_T3_2H_Hammer_01
+    "37babd60-ce43-4f16-bbb9-0502b15901b2",   -- Weapon_T3_2H_Hammer_02
+    "97137d87-7126-4c27-8d5d-ff25b7d2d7b4",   -- Weapon_T3_2H_Lore_HammerEpic_ministory_19
+    "b9e8ddd8-65a1-456b-bb91-c3d605be2c6f",   -- Weapon_T4_2H_HammerEpic_01
+    "31eccd9e-c0e2-4d7a-adb1-b52616352494",   -- Weapon_T4_2H_Hammer_01
+    "ccf2d631-5e69-4c92-a88c-65929e1634f2",   -- Weapon_T4_2H_Hammer_02
+    "0e168e48-1e4d-4a51-999f-36acca73b9ea",   -- Weapon_T4_2H_Lore_HammerEpic_ministory_14
+    "9065c48a-570f-4858-b7c7-dda59de0c717",   -- Weapon_T5_2H_HammerEpic_01
+    "a4d765c2-530d-4b87-8fda-807ccc1221ba",   -- Weapon_T5_2H_HammerEpic_02
+    "40e12d72-9b3b-44bc-b498-5ccac74d7f1b",   -- Weapon_T5_2H_Hammer_01
+    "0485111a-5c31-4253-9501-4012505e96dc",   -- Weapon_T5_2H_Hammer_02
+    "2eef7bec-0860-4b41-bb59-b52e1ae3c10b",   -- Weapon_T6_2H_HammerEpic_01
+    "855b349b-e7ef-4322-b870-182409313e2f",   -- Weapon_T6_2H_HammerEpic_02
+    "e32b01cb-dedb-4dd1-adcb-5f768931cc0e",   -- Weapon_T6_2H_Hammer_01
+    "aacd1280-b0e5-435a-9cc4-5cd046a082c5",   -- Weapon_T6_2H_Hammer_02
+    "570ae95a-a2dd-4335-8319-5aaddc619ebe",   -- Weapon_T7_2H_HammerEpic_01
+    "518b893c-7747-4b97-9da8-da23faf2011d",   -- Weapon_T7_2H_HammerEpic_02
+    "9a49247a-474a-4acf-a175-be547303011e",   -- Weapon_T7_2H_Hammer_01
+    "fc12cc59-ffde-4e35-91e2-8e2d914f8d37",   -- Weapon_T7_2H_Hammer_02
+    "3fbde49d-4729-4b7e-9f9a-a752c9671e9c",   -- Weapon_TX_2H_Hammer_Fishing
+    "1bd3dbbd-1a2a-485f-9859-e25c0b00193d",   -- Weapon_TX_2H_Hammer_FogNest
+    "1ea3d538-5db6-4225-b17b-e5a5936142e1",   -- Weapon_TX_2H_Hammer_HollowHall
+    "25a6b01b-ceb5-4c85-b202-678fc4c0494e",   -- Craft_Weapon_T5_2H_Lore_Hammer_townsfolk_male_01_hint_01
+    "106b64b3-8b73-470f-b5e1-cd2a61071da8",   -- Craft_Weapon_T6_2H_Lore_Hammer_townsfolk_male_01_hint_01
+    "42097330-088b-4d3a-baa2-e111a4e438ec",   -- Craft_Weapon_T7_2H_Lore_Hammer_townsfolk_male_01_hint_01
+    "d29b565e-d9ea-4dad-9e02-5234f34f8826",   -- Weapon_T1_2H_HammerEpic_01
+    "69026f88-cb79-4622-8bb4-56ccceaf173f",   -- Weapon_T1_2H_Hammer_01
+    "e434cde7-7347-4c27-976a-8441c834a074",   -- Weapon_T2-TX_2H_Mace_Enemy_Scavenger_Heavy_DeepForest
+    "0fe0425c-4a15-47d5-b7c1-37a0083550ca",   -- Weapon_T2_2H_HammerEpic_01
+    "c55fd9f7-72d6-430f-b575-297b192838e2",   -- Weapon_T2_2H_HammerEpic_02
+    "4baa7324-9cd7-4675-adcc-86ea76de076a",   -- Weapon_T2_2H_Hammer_01
+    "f1e56979-9c21-4aaf-9c3a-447caef100cf",   -- Weapon_T4-TX_2H_Mace_Enemy_Scavenger_Heavy_Desert
+    "07a68eed-e64e-4999-af76-2695f46c86b5",   -- Weapon_T5_2H_Lore_Hammer_ministory_31
+    "4f6adaf9-3af4-46fa-b26c-1727e202f156",   -- Weapon_T5_2H_Lore_Hammer_townsfolk_male_01_hint_01
+    "8163d12a-cc48-483c-a299-e3318012be87",   -- Craft_Weapon_T6_2H_Lore_GreatAxeEpic_outpost
+    "b794fabe-6bfc-41cf-8fcc-8c0e844ab402",   -- Craft_Weapon_T6_2H_Lore_GreatAxeLeg_forge
+    "5d7c873f-34b4-4967-8e9d-4c0bad25c9b0",   -- Craft_Weapon_T7_2H_Lore_GreatAxeEpic_outpost
+    "00cc2fb2-7a8a-4e30-aa6e-98edddb5d295",   -- Craft_Weapon_T7_2H_Lore_GreatAxeLeg_forge
+    "5c5765d8-1117-45d7-8e69-0063241c08e3",   -- Weapon_T1_2H_GreatAxeEpic_01
+    "e630f86b-a17e-4b29-8f40-3c17b5bb6c29",   -- Weapon_T1_2H_GreatAxe_01
+    "a830c400-c560-43de-84bf-22a82375eb8f",   -- Weapon_T2_2H_GreatAxeEpic_01
+    "9b415722-9d6c-4ef3-bcd8-23df5c9d3f53",   -- Weapon_T3_2H_GreatAxeEpic_01
+    "ff1cde9f-96c6-4173-9780-8cb3623b7639",   -- Weapon_T4_2H_GreatAxeEpic_01
+    "251ec26f-aab1-49a5-98a8-a0d4976f4690",   -- Weapon_T5_2H_GreatAxeEpic_01
+    "904e7aab-6df2-4bb6-8684-8a38a4d4561b",   -- Weapon_T5_2H_GreatAxeEpic_02
+    "411cdb40-f7b2-4a3c-b586-abbfb0ed7aa4",   -- Weapon_T5_2H_GreatAxe_01
+    "0306b94b-316d-4dfc-86e9-732d112b85e4",   -- Weapon_T5_2H_GreatAxe_02
+    "995148f4-33ac-445c-b076-4845e1c4523b",   -- Weapon_T6_2H_GreatAxeEpic_01
+    "16b81fb3-baed-4298-877f-a45e4ec485ba",   -- Weapon_T6_2H_GreatAxeEpic_02
+    "7e79df82-83f1-4dd3-922b-56923bb15705",   -- Weapon_T6_2H_GreatAxe_01
+    "70d87b97-0ce0-46e7-970c-7ac962d2407a",   -- Weapon_T6_2H_GreatAxe_02
+    "87f87f85-354f-4752-a550-08354795458f",   -- Weapon_T6_2H_Lore_GreatAxeEpic_outpost
+    "ca4f2980-bd3f-480d-a309-96a0aef8db76",   -- Weapon_T6_2H_Lore_GreatAxeLeg_forge
+    "e62f87fb-e91d-481e-bd4d-0aa96c6b5157",   -- Weapon_T7_2H_GreatAxeEpic_01
+    "affda017-a35b-40bd-acb3-fc051cee1388",   -- Weapon_T7_2H_GreatAxeEpic_02
+    "7c26cf46-0f98-4ea7-8072-666a6bb3e318",   -- Weapon_T7_2H_GreatAxe_01
+    "3bca0fb3-464e-42c7-800e-305df5e46601",   -- Weapon_T7_2H_GreatAxe_02
+    "a17a2b41-531c-46b9-812b-3ff540aaea95",   -- Weapon_TX_2H_GreatAxe_Fishing
+    "59974a58-3b1f-473d-a6e8-20df5823ea7d",   -- Weapon_TX_2H_Greataxe_HollowHall
+}
