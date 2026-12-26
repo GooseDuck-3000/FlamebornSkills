@@ -1,0 +1,1593 @@
+{
+  "language": "tr-tr",
+  "name": "Türkçe",
+  "credits": [],
+  "texts": {
+    "node:focus_all_weapons": {
+      "name": {
+        "en": "Focus Gain: Weapons",
+        "text": ""
+      },
+      "description": {
+        "en": "Increases the Focus gained per hit by <b>1</b> with weapons. Wands are not affected.",
+        "text": ""
+      }
+    },
+    "node:focus_tools": {
+      "name": {
+        "en": "Focus Gain: Tools",
+        "text": ""
+      },
+      "description": {
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+1</b> Focus per hit",
+        "text": ""
+      }
+    },
+    "node:focus_daggers": {
+      "name": {
+        "en": "Focus Gain: Daggers",
+        "text": ""
+      },
+      "description": {
+        "en": "Increases the Focus gained per hit by <b>1</b> with daggers.",
+        "text": ""
+      }
+    },
+    "node:focus_two_handed": {
+      "name": {
+        "en": "Focus Gain: Two-Handed",
+        "text": ""
+      },
+      "description": {
+        "en": "Increases the Focus gained per hit by <b>1</b> with greatswords, greataxes and hammers.",
+        "text": ""
+      }
+    },
+    "buff:veil_of_night": {
+      "name": {
+        "en": "Veil of Night",
+        "text": ""
+      },
+      "description": {
+        "en": "Night: faster movement, enemies notice you less.",
+        "text": ""
+      }
+    },
+    "node:veil_of_night": {
+      "name": {
+        "en": "Veil of Night",
+        "text": ""
+      },
+      "description": {
+        "en": "At night, you move <b>%k</b> faster and enemies notice you <b>%k</b> less.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> movement speed and <b>-%k</b> enemy attention at night per level",
+        "text": ""
+      }
+    },
+    "node:venom_boss_bane": {
+      "name": {
+        "en": "Venom Bane",
+        "text": ""
+      },
+      "description": {
+        "en": "Poison from the <b>Venomous Blades</b> Dagger perk deals <b>15%%</b> more damage to bosses.",
+        "text": ""
+      }
+    },
+    "node:venom_plunge": {
+      "name": {
+        "en": "Crash Down: Talons",
+        "text": ""
+      },
+      "description": {
+        "en": "<b>Crash Down</b> with Daggers always poisons the enemies it hits when using Daggers with the <b>Venomous Blades</b> perk.",
+        "text": ""
+      }
+    },
+    "buff:smithing": {
+      "name": {
+        "en": "Cooldown: Smithing",
+        "text": ""
+      },
+      "description": {
+        "en": "Your tools need time before you can repair again.",
+        "text": ""
+      }
+    },
+    "node:smithing": {
+      "name": {
+        "en": "Smithing",
+        "text": ""
+      },
+      "description": {
+        "en": "While sitting, press the <b>Skill key</b> (default G) to repair your equipment by <b>48%%</b>, like a repair kit.\n\n<b>Cooldown:</b> 10 minutes",
+        "text": ""
+      }
+    },
+    "buff:barbarian_shout": {
+      "name": {
+        "en": "Cooldown: Shout",
+        "text": ""
+      },
+      "description": {
+        "en": "Your voice needs a moment before the next Shout.",
+        "text": ""
+      }
+    },
+    "node:barbarian_shout": {
+      "name": {
+        "en": "Barbarian Shout",
+        "text": ""
+      },
+      "description": {
+        "en": "With a <b>Two-Handed</b> weapon, press the <b>Skill key</b> (default G) to unleash a <b>Shockwave</b>: it pushes back nearby enemies and fills their <i>Stun Bar</i>, scaling with your Strength and level.\n\n<b>Cooldown:</b> 20 seconds",
+        "text": ""
+      }
+    },
+    "node:rat_king": {
+      "name": {
+        "en": "Rat King",
+        "text": ""
+      },
+      "description": {
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": ""
+      }
+    },
+    "node:rat_mischief": {
+      "name": {
+        "en": "Rat Mischief",
+        "text": ""
+      },
+      "description": {
+        "en": "<b>Rat King</b> can have <b>%k</b> more rats at a time.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>%k</b> rat per level",
+        "text": ""
+      }
+    },
+    "buff:wolf_companion:mend_fx": {
+      "name": {
+        "en": "Mend Pet",
+        "text": ""
+      },
+      "description": {
+        "en": "Your companion is being mended.",
+        "text": ""
+      }
+    },
+    "buff:wolf_companion:cooldown": {
+      "name": {
+        "en": "Cooldown: Companion",
+        "text": ""
+      },
+      "description": {
+        "en": "You can summon a companion again when this ends.",
+        "text": ""
+      }
+    },
+    "node:wolf_companion": {
+      "name": {
+        "en": "Wolf Companion",
+        "text": ""
+      },
+      "description": {
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": ""
+      }
+    },
+    "node:mend_pet": {
+      "name": {
+        "en": "Mend Pet",
+        "text": ""
+      },
+      "description": {
+        "en": "When you use a <b>Bandage</b> on yourself, your <b>Companion</b> is mended too: it regains <b>4%%</b> of its health every second for 10 seconds, <b>+0.1%%</b> per level of yours (at most <b>8%%</b>). Its healing is not interrupted by hits.",
+        "text": ""
+      }
+    },
+    "node:boar_companion": {
+      "name": {
+        "en": "Boar Companion",
+        "text": ""
+      },
+      "description": {
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": ""
+      }
+    },
+    "node:tiger_companion": {
+      "name": {
+        "en": "Tiger Companion",
+        "text": ""
+      },
+      "description": {
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": ""
+      }
+    },
+    "node:full_belly": {
+      "name": {
+        "en": "But what about second 'last meal'?",
+        "text": ""
+      },
+      "description": {
+        "en": "Requires <b>Last Meal</b>. Your Food buffs last their full duration again, and still persist through death.",
+        "text": ""
+      }
+    },
+    "buff:catch_breath": {
+      "name": {
+        "en": "Fresh Air",
+        "text": ""
+      },
+      "description": {
+        "en": "Out of combat and out of the Shroud: Stamina recharges sooner and faster.",
+        "text": ""
+      }
+    },
+    "node:catch_breath": {
+      "name": {
+        "en": "Fresh Air",
+        "text": ""
+      },
+      "description": {
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay",
+        "text": ""
+      }
+    },
+    "node:spellblade": {
+      "name": {
+        "en": "Spellblade",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>One-Handed</b> weapon damage is increased by <b>(2 + %k)</b> per point of <b>Intelligence</b>.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> one-handed damage per point of Intelligence",
+        "text": ""
+      }
+    },
+    "node:quick_roll": {
+      "name": {
+        "en": "Quick Roll",
+        "text": ""
+      },
+      "description": {
+        "en": "Each <b>dodge</b> carries you further: for <b>0.5</b> seconds after you start a dodge, you move <b>%k</b> faster.\n\nWorks with <b>Strategic Maneuver</b>. Does not work with <b>Blink</b>.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> movement speed during a dodge",
+        "text": ""
+      }
+    },
+    "buff:consecrated_parry:burn": {
+      "name": {
+        "en": "Consecrated Flames",
+        "text": ""
+      },
+      "description": {
+        "en": "Burning on consecrated ground.",
+        "text": ""
+      }
+    },
+    "node:consecrated_parry": {
+      "name": {
+        "en": "Consecrated Ground",
+        "text": ""
+      },
+      "description": {
+        "en": "Parrying with a <b>Shield</b> or <b>Ward</b> sets the ground beneath you ablaze. Enemies inside burn twice per second; the fire's strength follows your <b>Parry</b>.\n\n<b>Cooldown:</b> 10 seconds",
+        "text": ""
+      }
+    },
+    "buff:riposte": {
+      "name": {
+        "en": "Riposte",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next attack or spell is a critical hit.",
+        "text": ""
+      }
+    },
+    "node:riposte": {
+      "name": {
+        "en": "Riposte",
+        "text": ""
+      },
+      "description": {
+        "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
+        "text": ""
+      }
+    },
+    "buff:momentum:tier1": {
+      "name": {
+        "en": "Momentum I",
+        "text": ""
+      },
+      "description": {
+        "en": "Your consecutive hits deal 2%% more damage, and your melee attacks are 3%% faster. Taking damage resets it.",
+        "text": ""
+      }
+    },
+    "buff:momentum:tier2": {
+      "name": {
+        "en": "Momentum II",
+        "text": ""
+      },
+      "description": {
+        "en": "Your consecutive hits deal 4%% more damage, and your melee attacks are 6%% faster. Taking damage resets it.",
+        "text": ""
+      }
+    },
+    "buff:momentum:tier3": {
+      "name": {
+        "en": "Momentum III",
+        "text": ""
+      },
+      "description": {
+        "en": "Your consecutive hits deal 6%% more damage, and your melee attacks are 9%% faster. Taking damage resets it.",
+        "text": ""
+      }
+    },
+    "buff:momentum:tier4": {
+      "name": {
+        "en": "Momentum IV",
+        "text": ""
+      },
+      "description": {
+        "en": "Your consecutive hits deal 8%% more damage, and your melee attacks are 12%% faster. Taking damage resets it.",
+        "text": ""
+      }
+    },
+    "buff:momentum:tier5": {
+      "name": {
+        "en": "Momentum V",
+        "text": ""
+      },
+      "description": {
+        "en": "Your consecutive hits deal 10%% more damage, and your melee attacks are 15%% faster. Taking damage resets it.",
+        "text": ""
+      }
+    },
+    "buff:momentum:tier6": {
+      "name": {
+        "en": "Momentum VI",
+        "text": ""
+      },
+      "description": {
+        "en": "Your consecutive hits deal 12%% more damage, and your melee attacks are 18%% faster. Taking damage resets it.",
+        "text": ""
+      }
+    },
+    "buff:momentum:tier7": {
+      "name": {
+        "en": "Momentum VII",
+        "text": ""
+      },
+      "description": {
+        "en": "Your consecutive hits deal 14%% more damage, and your melee attacks are 21%% faster. Taking damage resets it.",
+        "text": ""
+      }
+    },
+    "buff:momentum:tier8": {
+      "name": {
+        "en": "Momentum VIII",
+        "text": ""
+      },
+      "description": {
+        "en": "Your consecutive hits deal 16%% more damage, and your melee attacks are 24%% faster. Taking damage resets it.",
+        "text": ""
+      }
+    },
+    "buff:momentum:tier9": {
+      "name": {
+        "en": "Momentum IX",
+        "text": ""
+      },
+      "description": {
+        "en": "Your consecutive hits deal 18%% more damage, and your melee attacks are 27%% faster. Taking damage resets it.",
+        "text": ""
+      }
+    },
+    "buff:momentum:tier10": {
+      "name": {
+        "en": "Momentum X",
+        "text": ""
+      },
+      "description": {
+        "en": "Your consecutive hits deal 20%% more damage, and your melee attacks are 30%% faster. Taking damage resets it.",
+        "text": ""
+      }
+    },
+    "node:momentum": {
+      "name": {
+        "en": "Momentum",
+        "text": ""
+      },
+      "description": {
+        "en": "Each consecutive <b>hit</b> increases your damage by <b>2%%</b> and your melee attack speed by <b>3%%</b>, up to <b>20%%</b> damage and <b>30%%</b> attack speed. Taking damage resets the bonus; it also fades 8 seconds after your last hit.",
+        "text": ""
+      }
+    },
+    "node:cleave": {
+      "name": {
+        "en": "Cleave",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>Sword</b> and <b>Greatsword</b> hits have a <b>15%%</b> chance to cleave the closest other enemy within <b>5 m</b> and a <b>10%%</b> chance to cleave the two closest: they take the same damage and stagger.",
+        "text": ""
+      }
+    },
+    "buff:maim:maimed": {
+      "name": {
+        "en": "Maimed",
+        "text": ""
+      },
+      "description": {
+        "en": "Movement speed reduced by 50 percent.",
+        "text": ""
+      }
+    },
+    "buff:maim:rend": {
+      "name": {
+        "en": "Rend",
+        "text": ""
+      },
+      "description": {
+        "en": "Bleeding: takes damage every half second.",
+        "text": ""
+      }
+    },
+    "buff:maim:rend2": {
+      "name": {
+        "en": "Rend",
+        "text": ""
+      },
+      "description": {
+        "en": "Bleeding: takes damage every half second.",
+        "text": ""
+      }
+    },
+    "buff:maim:rend3": {
+      "name": {
+        "en": "Rend",
+        "text": ""
+      },
+      "description": {
+        "en": "Bleeding: takes damage every half second.",
+        "text": ""
+      }
+    },
+    "node:maim": {
+      "name": {
+        "en": "Maim",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>Axe</b> and <b>Great Axe</b> hits have a <b>50%%</b> chance to <b>Maim</b> the enemy, reducing its movement speed by <b>50%%</b> for 8 seconds.\n\nHits have a <b>15%%</b> chance to <b>Rend</b> (<b>Critical hits</b> always): the enemy bleeds for the hit's damage again over 5 seconds. Stacks up to 3 times.",
+        "text": ""
+      }
+    },
+    "buff:sunder:sundered": {
+      "name": {
+        "en": "Sundered",
+        "text": ""
+      },
+      "description": {
+        "en": "Armor broken: takes 25 percent more physical damage.",
+        "text": ""
+      }
+    },
+    "buff:sunder:crushed": {
+      "name": {
+        "en": "Crushed",
+        "text": ""
+      },
+      "description": {
+        "en": "Takes 35 percent more physical damage.",
+        "text": ""
+      }
+    },
+    "node:sunder": {
+      "name": {
+        "en": "Sunder",
+        "text": ""
+      },
+      "description": {
+        "en": "<b>Heavy attacks</b> and <b>Crash Down</b> with <b>Maces</b> and <b>Hammers</b> break armor: the enemy takes <b>25%%</b> more physical damage for 6 seconds.\n\nHitting a <b>stunned</b> enemy makes it take <b>35%%</b> more physical damage for 5 seconds.\n\nYour hits deal <b>25%%</b> more stamina damage to <b>bosses</b>.",
+        "text": ""
+      }
+    },
+    "node:lightly_fortified": {
+      "name": {
+        "en": "Lightly Fortified",
+        "text": ""
+      },
+      "description": {
+        "en": "Enemy hits no longer <b>interrupt your Heavy Attacks</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
+        "text": ""
+      }
+    },
+    "node:heavily_fortified": {
+      "name": {
+        "en": "Heavily Fortified",
+        "text": ""
+      },
+      "description": {
+        "en": "Enemy hits no longer <b>interrupt your Light Attacks</b> or <b>Tool swings</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
+        "text": ""
+      }
+    },
+    "node:steady_footing": {
+      "name": {
+        "en": "Steady Footing",
+        "text": ""
+      },
+      "description": {
+        "en": "Enemy hits no longer <b>interrupt your Dodges</b> or <b>drawing your Bow</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
+        "text": ""
+      }
+    },
+    "buff:second_wind:cooldown": {
+      "name": {
+        "en": "Cooldown: Second Wind",
+        "text": ""
+      },
+      "description": {
+        "en": "Second Wind can trigger again when this ends.",
+        "text": ""
+      }
+    },
+    "buff:second_wind:proc": {
+      "name": {
+        "en": "Second Wind",
+        "text": ""
+      },
+      "description": {
+        "en": "You caught your second wind.",
+        "text": ""
+      }
+    },
+    "node:second_wind": {
+      "name": {
+        "en": "Second Wind",
+        "text": ""
+      },
+      "description": {
+        "en": "When a hit drops you below <b>20%%</b> Health, you instantly spend your <b>Stamina</b> and <b>Mana</b> down to <b>20%%</b> and regain <b>3 Health</b> for each point spent.\n\n<b>Cooldown:</b> 3 minutes.",
+        "text": ""
+      }
+    },
+    "node:cornered_beast": {
+      "name": {
+        "en": "Cornered Beast",
+        "text": ""
+      },
+      "description": {
+        "en": "Deal <b>1%%</b> more melee damage per <b>2%%</b> Health missing.\n\nMaximum: <b>+40%%</b> damage, reached at <b>20%%</b> of your maximum Health.",
+        "text": ""
+      }
+    },
+    "node:indomitable": {
+      "name": {
+        "en": "Indomitable",
+        "text": ""
+      },
+      "description": {
+        "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your next melee attack in a combo starts sooner.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
+        "text": ""
+      }
+    },
+    "buff:recovery": {
+      "name": {
+        "en": "Recovery",
+        "text": ""
+      },
+      "description": {
+        "en": "You regenerate Health based on your Constitution.",
+        "text": ""
+      }
+    },
+    "node:recovery": {
+      "name": {
+        "en": "Recovery",
+        "text": ""
+      },
+      "description": {
+        "en": "You regenerate <b>1</b> Health every 2 seconds per <b>2</b> points of <b>Constitution</b> while injured.",
+        "text": ""
+      }
+    },
+    "buff:rapid_recovery:rr1": {
+      "name": {
+        "en": "Rapid Recovery",
+        "text": ""
+      },
+      "description": {
+        "en": "You regenerate Health based on your Constitution.",
+        "text": ""
+      }
+    },
+    "buff:rapid_recovery:rr2": {
+      "name": {
+        "en": "Rapid Recovery",
+        "text": ""
+      },
+      "description": {
+        "en": "You regenerate Health based on your Constitution.",
+        "text": ""
+      }
+    },
+    "buff:rapid_recovery:rr3": {
+      "name": {
+        "en": "Rapid Recovery",
+        "text": ""
+      },
+      "description": {
+        "en": "You regenerate Health based on your Constitution.",
+        "text": ""
+      }
+    },
+    "node:rapid_recovery": {
+      "name": {
+        "en": "Rapid Recovery",
+        "text": ""
+      },
+      "description": {
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+1</b> Health per 2 points of Constitution",
+        "text": ""
+      }
+    },
+    "node:dagger_lunge": {
+      "name": {
+        "en": "Dagger Lunge",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>dagger heavy attack</b> lunges <b>three times</b> as far forward.",
+        "text": ""
+      }
+    },
+    "node:vs_scavenger": {
+      "name": {
+        "en": "Scavenger Bane",
+        "text": ""
+      },
+      "description": {
+        "en": "Damage against Scavengers is increased by <b>%k</b>.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> damage against Scavengers",
+        "text": ""
+      }
+    },
+    "node:arrow_burst_simple": {
+      "name": {
+        "en": "Splinter Shot",
+        "text": ""
+      },
+      "description": {
+        "en": "Hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> with a <b>simple arrow</b> (wood, flint, scrap, bone, metal, obsidian, moonstone or celestium) causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
+        "text": ""
+      }
+    },
+    "node:arrow_burst": {
+      "name": {
+        "en": "Arrow Burst",
+        "text": ""
+      },
+      "description": {
+        "en": "<b>Splinter Shot</b> also works with <b>Fire</b>, <b>Ice</b>, <b>Lightning</b> and <b>Poison Arrows</b>: hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
+        "text": ""
+      }
+    },
+    "node:evasion_lunge": {
+      "name": {
+        "en": "Evasive Strike",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>Evasion Attack</b> with a <b>melee weapon</b> dashes further forward.",
+        "text": ""
+      }
+    },
+    "node:persistent_caster": {
+      "name": {
+        "en": "Concentration",
+        "text": ""
+      },
+      "description": {
+        "en": "When you cancel a <b>staff</b> spell before it fires, you keep your casting progress for <b>5</b> seconds.",
+        "text": ""
+      }
+    },
+    "node:echoing_throwables": {
+      "name": {
+        "en": "Pocket Bombs",
+        "text": ""
+      },
+      "description": {
+        "en": "Every enemy hit by the blast of an <b>explosive powder ball</b> has a <b>%k</b> chance to trigger a secondary explosion in a small radius for <b>%k</b> damage.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> chance and <b>+%k</b> damage",
+        "text": ""
+      }
+    },
+    "node:marshwalker": {
+      "name": {
+        "en": "Marshwalker",
+        "text": ""
+      },
+      "description": {
+        "en": "Mud and tar slow you down <b>%k</b> less.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>%k</b> less slowdown",
+        "text": ""
+      }
+    },
+    "node:far_shot": {
+      "name": {
+        "en": "Far Shot",
+        "text": ""
+      },
+      "description": {
+        "en": "Arrows leave your <b>bow</b> <b>%k</b> faster: they fly farther and drop less.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> arrow speed",
+        "text": ""
+      }
+    },
+    "node:snowwalker": {
+      "name": {
+        "en": "Snowwalker",
+        "text": ""
+      },
+      "description": {
+        "en": "Snow slows you down <b>%k</b> less.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>%k</b> less slowdown",
+        "text": ""
+      }
+    },
+    "node:glider_turn": {
+      "name": {
+        "en": "Aerobatics",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>glider</b> turns <b>%k</b> faster.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> glider turn speed",
+        "text": ""
+      }
+    },
+    "node:hook_dash": {
+      "name": {
+        "en": "Hook Dash",
+        "text": ""
+      },
+      "description": {
+        "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
+        "text": ""
+      }
+    },
+    "buff:flurry:tier1": {
+      "name": {
+        "en": "Flurry I",
+        "text": ""
+      },
+      "description": {
+        "en": "Your recent dagger hits grant +1 Dexterity (+5%% bow and dagger damage).",
+        "text": ""
+      }
+    },
+    "buff:flurry:tier2": {
+      "name": {
+        "en": "Flurry II",
+        "text": ""
+      },
+      "description": {
+        "en": "Your recent dagger hits grant +2 Dexterity (+10%% bow and dagger damage).",
+        "text": ""
+      }
+    },
+    "buff:flurry:tier3": {
+      "name": {
+        "en": "Flurry III",
+        "text": ""
+      },
+      "description": {
+        "en": "Your recent dagger hits grant +3 Dexterity (+15%% bow and dagger damage).",
+        "text": ""
+      }
+    },
+    "buff:flurry:tier4": {
+      "name": {
+        "en": "Flurry IV",
+        "text": ""
+      },
+      "description": {
+        "en": "Your recent dagger hits grant +4 Dexterity (+20%% bow and dagger damage).",
+        "text": ""
+      }
+    },
+    "buff:flurry:tier5": {
+      "name": {
+        "en": "Flurry V",
+        "text": ""
+      },
+      "description": {
+        "en": "Your recent dagger hits grant +5 Dexterity (+25%% bow and dagger damage).",
+        "text": ""
+      }
+    },
+    "buff:flurry:tier6": {
+      "name": {
+        "en": "Flurry VI",
+        "text": ""
+      },
+      "description": {
+        "en": "Your recent dagger hits grant +6 Dexterity (+30%% bow and dagger damage).",
+        "text": ""
+      }
+    },
+    "buff:flurry:tier7": {
+      "name": {
+        "en": "Flurry VII",
+        "text": ""
+      },
+      "description": {
+        "en": "Your recent dagger hits grant +7 Dexterity (+35%% bow and dagger damage).",
+        "text": ""
+      }
+    },
+    "buff:flurry:tier8": {
+      "name": {
+        "en": "Flurry VIII",
+        "text": ""
+      },
+      "description": {
+        "en": "Your recent dagger hits grant +8 Dexterity (+40%% bow and dagger damage).",
+        "text": ""
+      }
+    },
+    "buff:flurry:tier9": {
+      "name": {
+        "en": "Flurry IX",
+        "text": ""
+      },
+      "description": {
+        "en": "Your recent dagger hits grant +9 Dexterity (+45%% bow and dagger damage).",
+        "text": ""
+      }
+    },
+    "buff:flurry:tier10": {
+      "name": {
+        "en": "Flurry X",
+        "text": ""
+      },
+      "description": {
+        "en": "Your recent dagger hits grant +10 Dexterity (+50%% bow and dagger damage).",
+        "text": ""
+      }
+    },
+    "node:flurry": {
+      "name": {
+        "en": "Flurry",
+        "text": ""
+      },
+      "description": {
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+1 second</b> per stack",
+        "text": ""
+      }
+    },
+    "buff:dice_and_slice": {
+      "name": {
+        "en": "Dice and Slice",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next melee attack deals 50%% more damage.",
+        "text": ""
+      }
+    },
+    "node:dice_and_slice": {
+      "name": {
+        "en": "Dice and Slice",
+        "text": ""
+      },
+      "description": {
+        "en": "After a <b>Critical Strike</b> with a <b>Bow</b>, the damage of your next <b>melee</b> attack within 10 seconds is increased by <b>50%%</b>.",
+        "text": ""
+      }
+    },
+    "buff:steady_aim:tier1": {
+      "name": {
+        "en": "Steady Aim I",
+        "text": ""
+      },
+      "description": {
+        "en": "Your held aim makes your next arrow deal 20%% more damage.",
+        "text": ""
+      }
+    },
+    "buff:steady_aim:tier2": {
+      "name": {
+        "en": "Steady Aim II",
+        "text": ""
+      },
+      "description": {
+        "en": "Your held aim makes your next arrow deal 40%% more damage.",
+        "text": ""
+      }
+    },
+    "buff:steady_aim:tier3": {
+      "name": {
+        "en": "Steady Aim III",
+        "text": ""
+      },
+      "description": {
+        "en": "Your held aim makes your next arrow deal 60%% more damage.",
+        "text": ""
+      }
+    },
+    "buff:steady_aim:tier4": {
+      "name": {
+        "en": "Steady Aim IV",
+        "text": ""
+      },
+      "description": {
+        "en": "Your held aim makes your next arrow deal 80%% more damage.",
+        "text": ""
+      }
+    },
+    "buff:steady_aim:tier5": {
+      "name": {
+        "en": "Steady Aim V",
+        "text": ""
+      },
+      "description": {
+        "en": "Your held aim makes your next arrow deal 100%% more damage.",
+        "text": ""
+      }
+    },
+    "node:steady_aim": {
+      "name": {
+        "en": "Steady Aim",
+        "text": ""
+      },
+      "description": {
+        "en": "Holding your <b>Bow</b> at full draw increases the damage of your shot by <b>20%%</b>, and by another <b>20%%</b> for every second you hold your aim, up to <b>100%%</b>.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier1": {
+      "name": {
+        "en": "Arcane Charge 1",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 1%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier2": {
+      "name": {
+        "en": "Arcane Charge 2",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 2%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier3": {
+      "name": {
+        "en": "Arcane Charge 3",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 3%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier4": {
+      "name": {
+        "en": "Arcane Charge 4",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 4%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier5": {
+      "name": {
+        "en": "Arcane Charge 5",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 5%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier6": {
+      "name": {
+        "en": "Arcane Charge 6",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 6%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier7": {
+      "name": {
+        "en": "Arcane Charge 7",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 7%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier8": {
+      "name": {
+        "en": "Arcane Charge 8",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 8%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier9": {
+      "name": {
+        "en": "Arcane Charge 9",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 9%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier10": {
+      "name": {
+        "en": "Arcane Charge 10",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 10%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier11": {
+      "name": {
+        "en": "Arcane Charge 11",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 11%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier12": {
+      "name": {
+        "en": "Arcane Charge 12",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 12%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier13": {
+      "name": {
+        "en": "Arcane Charge 13",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 13%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier14": {
+      "name": {
+        "en": "Arcane Charge 14",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 14%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier15": {
+      "name": {
+        "en": "Arcane Charge 15",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 15%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier16": {
+      "name": {
+        "en": "Arcane Charge 16",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 16%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier17": {
+      "name": {
+        "en": "Arcane Charge 17",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 17%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier18": {
+      "name": {
+        "en": "Arcane Charge 18",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 18%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier19": {
+      "name": {
+        "en": "Arcane Charge 19",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 19%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "buff:arcane_charge:tier20": {
+      "name": {
+        "en": "Arcane Charge 20",
+        "text": ""
+      },
+      "description": {
+        "en": "Your next staff spell charges 20%% faster per level of Arcane Charge.",
+        "text": ""
+      }
+    },
+    "node:arcane_charge": {
+      "name": {
+        "en": "Arcane Charge",
+        "text": ""
+      },
+      "description": {
+        "en": "Each <b>melee</b> hit on an enemy reduces the <b>Charge Time</b> of your next <b>staff</b> spell by <b>%k</b>, stacking up to <b>20</b> times. The stacks last until a staff spell hits.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>-%k</b> Charge Time per stack",
+        "text": ""
+      }
+    },
+    "node:combat_medicine": {
+      "name": {
+        "en": "Combat Medicine",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>Bandages</b> keep healing you in combat: being hit no longer interrupts them.",
+        "text": ""
+      }
+    },
+    "node:death_from_above": {
+      "name": {
+        "en": "Crash Down: Impact",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>Crash Down</b> with a <b>two-handed weapon</b> or <b>daggers</b> hits enemies within 4 m instead of 2.4 m.",
+        "text": ""
+      }
+    },
+    "node:point_blank": {
+      "name": {
+        "en": "Point Blank",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies within <b>10 m</b>, but <b>-25%%</b> beyond <b>15 m</b>. Does nothing if you also have <b>Artillery</b>.",
+        "text": ""
+      }
+    },
+    "node:artillery": {
+      "name": {
+        "en": "Artillery",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies beyond <b>15 m</b>, but <b>-25%%</b> within <b>10 m</b>. Replaces <b>Point Blank</b> if you have both.",
+        "text": ""
+      }
+    },
+    "buff:quickdraw": {
+      "name": {
+        "en": "Quickdraw",
+        "text": ""
+      },
+      "description": {
+        "en": "After a dodge: your bow draws faster.",
+        "text": ""
+      }
+    },
+    "node:quickdraw": {
+      "name": {
+        "en": "Quickdraw",
+        "text": ""
+      },
+      "description": {
+        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> bow draw speed after a dodge",
+        "text": ""
+      }
+    },
+    "node:versatile_combatant": {
+      "name": {
+        "en": "Versatile Combatant",
+        "text": ""
+      },
+      "description": {
+        "en": "A hit with a <b>Sword</b>, <b>Axe</b> or <b>Mace</b> whose specialization you know primes the other two weapon types for <b>5</b> seconds. Your next hit with one of them triggers its specialization for sure:\n\n<b>Cleave</b> strikes the two closest enemies, <b>Maim</b> slows and makes the enemy bleed, <b>Sunder</b> breaks armor and crushes with any attack, no stun needed.",
+        "text": ""
+      }
+    },
+    "buff:elemental_ice:encrusted": {
+      "name": {
+        "en": "Encrusted in Frost",
+        "text": ""
+      },
+      "description": {
+        "en": "Movement speed reduced by 50 percent.",
+        "text": ""
+      }
+    },
+    "node:elemental_ice": {
+      "name": {
+        "en": "Cryomancy",
+        "text": ""
+      },
+      "description": {
+        "en": "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\nWith the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.",
+        "text": ""
+      }
+    },
+    "buff:elemental_poison:vile": {
+      "name": {
+        "en": "Vile Poison",
+        "text": ""
+      },
+      "description": {
+        "en": "Poisoned: takes 15 percent more physical damage (not with Acid Bite's weakness: the highest applies).",
+        "text": ""
+      }
+    },
+    "buff:elemental_poison:frozen": {
+      "name": {
+        "en": "Frozen Poison",
+        "text": ""
+      },
+      "description": {
+        "en": "Movement speed reduced by 70 percent, takes 25 percent more physical damage, and poison damage every half second.",
+        "text": ""
+      }
+    },
+    "node:elemental_poison": {
+      "name": {
+        "en": "Venomancy",
+        "text": ""
+      },
+      "description": {
+        "en": "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\nWith the matching skill, Vile Poison combines with the other elemental debuffs:\n\n<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of 50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.",
+        "text": ""
+      }
+    },
+    "buff:elemental_fire:scorched": {
+      "name": {
+        "en": "Scorched",
+        "text": ""
+      },
+      "description": {
+        "en": "Takes fire damage every second and leaves a trail of fire.",
+        "text": ""
+      }
+    },
+    "buff:elemental_fire:fuse": {
+      "name": {
+        "en": "Thermal Shock",
+        "text": ""
+      },
+      "description": {
+        "en": "Fire and ice collide: explodes in 3 seconds, dealing the damage of the hit that lit it to everything around it.",
+        "text": ""
+      }
+    },
+    "buff:elemental_fire:trail_burn": {
+      "name": {
+        "en": "Burning Trail",
+        "text": ""
+      },
+      "description": {
+        "en": "Burning in a trail of fire.",
+        "text": ""
+      }
+    },
+    "node:elemental_fire": {
+      "name": {
+        "en": "Pyromancy",
+        "text": ""
+      },
+      "description": {
+        "en": "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\nWith the matching skill, Scorched combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
+        "text": ""
+      }
+    },
+    "buff:elemental_lightning:drain": {
+      "name": {
+        "en": "Electrified",
+        "text": ""
+      },
+      "description": {
+        "en": "Loses stamina every second.",
+        "text": ""
+      }
+    },
+    "buff:elemental_lightning:static": {
+      "name": {
+        "en": "Static Poison",
+        "text": ""
+      },
+      "description": {
+        "en": "Takes poison damage and loses stamina every second; hitting it spreads it to enemies nearby.",
+        "text": ""
+      }
+    },
+    "buff:elemental_lightning:static_shell": {
+      "name": {
+        "en": "Static Shell",
+        "text": ""
+      },
+      "description": {
+        "en": "The next hit you take deals no physical or magical damage. Poison still gets through.",
+        "text": ""
+      }
+    },
+    "node:elemental_lightning": {
+      "name": {
+        "en": "Electromancy",
+        "text": ""
+      },
+      "description": {
+        "en": "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second (+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> from a Voltaic Arrow electrifies every enemy it hits.\n\nWith the matching skill, Electrified combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
+        "text": ""
+      }
+    },
+    "node:flame_protect_me": {
+      "name": {
+        "en": "Flame, protect me",
+        "text": ""
+      },
+      "description": {
+        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+1</b> physical and magical armor per point of Spirit",
+        "text": ""
+      }
+    },
+    "node:sapper": {
+      "name": {
+        "en": "Sapper",
+        "text": ""
+      },
+      "description": {
+        "en": "<b>Explosive powder balls</b> (all three tiers) deal <b>%k</b> more damage to terrain.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> terrain damage per level",
+        "text": ""
+      }
+    },
+    "buff:bards_melody:tier1": {
+      "name": {
+        "en": "Melody: Heartseeker I",
+        "text": ""
+      },
+      "description": {
+        "en": "+2%% Critical Chance.",
+        "text": ""
+      }
+    },
+    "buff:bards_melody:tier2": {
+      "name": {
+        "en": "Melody: Heartseeker II",
+        "text": ""
+      },
+      "description": {
+        "en": "+4%% Critical Chance and +5%% Critical Damage.",
+        "text": ""
+      }
+    },
+    "buff:bards_melody:tier3": {
+      "name": {
+        "en": "Melody: Heartseeker III",
+        "text": ""
+      },
+      "description": {
+        "en": "+6%% Critical Chance and +10%% Critical Damage.",
+        "text": ""
+      }
+    },
+    "node:bards_melody": {
+      "name": {
+        "en": "Melody: Heartseeker",
+        "text": ""
+      },
+      "description": {
+        "en": "Playing a musical instrument for <b>10 seconds</b> grants a <b>30 minute</b> critical strike bonus based on instrument quality:\nCommon: <b>+2%%</b> Critical Chance.\nRare: <b>+4%%</b> Critical Chance, <b>+5%%</b> Critical Damage.\nEpic: <b>+6%%</b> Critical Chance, <b>+10%%</b> Critical Damage.",
+        "text": ""
+      }
+    },
+    "node:night_song": {
+      "name": {
+        "en": "Melody of the Sun",
+        "text": ""
+      },
+      "description": {
+        "en": "Playing a musical instrument at <b>night</b> while <b>sheltered</b> and <b>warm</b> accelerates the passage of night just like sleeping in a bed.",
+        "text": ""
+      }
+    },
+    "node:wandweaving": {
+      "name": {
+        "en": "Wandweaving",
+        "text": ""
+      },
+      "description": {
+        "en": "Your <b>wands</b> fire faster: the recovery after each shot is shortened, the casting motion is unchanged. <b>%k</b> more shots per second.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> wand fire rate",
+        "text": ""
+      }
+    },
+    "node:long_throw": {
+      "name": {
+        "en": "Heater",
+        "text": ""
+      },
+      "description": {
+        "en": "You throw <b>Explosive Powder Balls</b> of all tiers <b>%k</b> faster, so they fly farther.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> explosive powder ball velocity",
+        "text": ""
+      }
+    },
+    "node:fancy_footwork": {
+      "name": {
+        "en": "Fancy Footwork",
+        "text": ""
+      },
+      "description": {
+        "en": "You move <b>%k</b> faster while aiming, charging, or firing a <b>bow</b>, <b>staff</b>, or <b>wand</b>.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>+%k</b> movement speed while aiming or firing ranged weapons",
+        "text": ""
+      }
+    },
+    "node:drenched_dog": {
+      "name": {
+        "en": "Drenched Dog",
+        "text": ""
+      },
+      "description": {
+        "en": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>5%%</b> instead of <b>10%%</b>.\n<b>Wet</b> lasts <b>3</b> minutes shorter.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%%</b> but increases <b>Fire Resistance</b> by <b>30%%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
+        "text": ""
+      }
+    },
+    "vanilla:v_begone": {
+      "description": {
+        "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
+        "text": ""
+      }
+    },
+    "vanilla:v_kick": {
+      "description": {
+        "en": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force, hurls it back and up into the air and fills its <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\nThis counts as a heavy attack.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
+        "text": ""
+      }
+    },
+    "buff:v_sneak_attack:ambush": {
+      "name": {
+        "en": "Ambush",
+        "text": ""
+      },
+      "description": {
+        "en": "Entering combat: +100%% dagger damage and +50%% movement speed for 5 seconds.",
+        "text": ""
+      }
+    },
+    "vanilla:v_sneak_attack": {
+      "description": {
+        "en": "Perform a <b>Sneak Attack</b> by sneaking up to an unaware enemy and pressing <b>%k</b>.\n\n<b>Sneak Attack</b> deals <b>+900%%</b> increased damage.\n\nWhen you enter combat, your <b>dagger</b> damage is increased by <b>100%%</b> and your movement speed by <b>50%%</b> for <b>5</b> seconds, no more than once every <b>45</b> seconds.\n\nWands, Staves and Bows cannot perform Sneak Attacks.",
+        "text": ""
+      }
+    },
+    "vanilla:v_power_parry": {
+      "description": {
+        "en": "Your parries fill the enemy's <i>Stun Bar</i> by <b>%k</b> more. The Parry value of your equipment stays the same.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
+        "text": ""
+      },
+      "per_level": {
+        "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
+        "text": ""
+      }
+    }
+  }
+}

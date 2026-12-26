@@ -1,0 +1,112 @@
+{
+  "format": 1,
+  "side": "server",
+  "comment": "Flameborn Skills. Every entry, its pattern and how it was found: docs/data/sigdb-fragment.md.",
+  "symbols": {
+    "flameborn-skills/HitReactionCall": {
+      "find": [
+        {
+          "pattern": "48 8D 45 88 48 89 44 24 20 E8 {flameborn-skills/HitReactionDecide:rel32} 84 C0 0F 84 ?? ?? ?? ??",
+          "offset": 0
+        }
+      ]
+    },
+    "flameborn-skills/HitReactionReturn": {
+      "find": [
+        {
+          "pattern": "48 8D 45 88 48 89 44 24 20 E8 ?? ?? ?? ?? 84 C0 0F 84 ?? ?? ?? ??",
+          "offset": 14
+        }
+      ]
+    },
+    "flameborn-skills/GliderItemReturn": {
+      "find": [
+        {
+          "pattern": "83 7B 38 00 0F 84 ?? ?? ?? ?? 48 8B 95 ?? ?? ?? ?? 8B 4B 38 E8 ?? ?? ?? ?? 48 8B F8 48 85 C0 0F 84",
+          "offset": 25
+        }
+      ]
+    },
+    "flameborn-skills/HookAttachCall": {
+      "find": [
+        {
+          "pattern": "4D 8B 87 78 01 00 00 49 8B 97 70 01 00 00 49 8B 0F 45 8B 09 E8 ?? ?? ?? ?? 44 0F B6 E0 84 C0",
+          "offset": 20
+        }
+      ]
+    },
+    "flameborn-skills/HookAttachReturn": {
+      "find": [
+        {
+          "pattern": "4D 8B 87 78 01 00 00 49 8B 97 70 01 00 00 49 8B 0F 45 8B 09 E8 ?? ?? ?? ?? 44 0F B6 E0 84 C0",
+          "offset": 25
+        }
+      ]
+    },
+    "flameborn-skills/PetTurnSite": {
+      "find": [
+        {
+          "pattern": "48 8D 55 C0 48 8B CB 41 B8 40 01 00 00 E8 ?? ?? ?? ?? 84 C0",
+          "offset": 13
+        }
+      ]
+    },
+    "flameborn-skills/PetTurnWriteCall": {
+      "find": [
+        {
+          "pattern": "84 C0 0F 85 ?? ?? ?? ?? 48 8D 8D 80 00 00 00 E8 {flameborn-skills/TransformWriteHandle:rel32}",
+          "offset": 15
+        }
+      ]
+    },
+    "flameborn-skills/PetHitCall": {
+      "find": [
+        {
+          "pattern": "48 8D 8D 08 04 00 00 E8 ?? ?? ?? ?? 8B 9D F4 02 00 00",
+          "offset": 7
+        }
+      ]
+    },
+    "flameborn-skills/PetCollisionRoot": {
+      "find": [
+        {
+          "pattern": "48 85 C0 74 07 8B 40 04 41 89 04 24 80 7D 78 00 75 26",
+          "offset": 12
+        }
+      ]
+    },
+    "flameborn-skills/PetBlockCheck": {
+      "find": [
+        {
+          "pattern": "8B 45 60 44 8B C0 85 C0 48 8B 85 20 07 00 00 45 0F 44 C7 48 8B 48 30 48 8B 91 38 01 00 00 48 8B 09",
+          "offset": 19
+        }
+      ]
+    },
+    "flameborn-skills/PetCollisionEventRoot": {
+      "find": [
+        {
+          "pattern": "48 8B 4C 24 68 44 89 31 48 85 ED 74 05 8B 45 04 89 01 80 7C 24 30 00 75 14",
+          "offset": 18
+        }
+      ]
+    },
+    "flameborn-skills/SequenceStart": {
+      "find": [
+        {
+          "pattern": "48 89 6C 24 18 48 89 74 24 20 57 41 54 41 57 48 83 EC 40 41 83 79 10 00 4D 8D 61 10",
+          "offset": 19
+        }
+      ]
+    },
+    "flameborn-skills/FoodTimeScale": {
+      "find": [
+        {
+          "pattern": "0F B6 D0 49 8B C8 E8 ?? ?? ?? ?? 8B 44 24 ?? 0F 57 C9 44 38 7C 24 48",
+          "offset": 0
+        }
+      ],
+      "comment": "Full Belly: in the buff apply (applyBuffCore), the Last Meal flag handed to food_mult (the food time scale: settings food duration, x0.5 with Last Meal) at its call: movzx edx, al. al = IsUnlocked(Last Meal, [r12+38h], [r12+40h]) just before (the same answer is stored at [rsp+48h] for death persistence). Found 2026-12-26 from the core's food_mult pattern (48 8B 81 90 00 00 00 F3 0F 10 40 18 84 D2 74 08 F3 0F 59 05 .. C3, one match per exe): its caller in the buff apply; client 27410447 0x3B85F8, server 27410843 0x161145, identical bytes."
+    }
+  }
+}

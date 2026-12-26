@@ -1,15 +1,18 @@
-![Flameborn Skills](assets/icons/banner_split_1.png)
+![Flameborn Skills](source/assets/icons/banner_split_1.png)
 # Flameborn Skills
 
 A skill tree overhaul for **Enshrouded**: 67 new skills placed into the game's own skill tree, a few vanilla skills
-reworked, and some bugfixes thrown in for good measure. More to come, actively maintained and developed. Balanced around more enemy density and more boss health world options. Works with **Shroudforge** and **Kiln**, just install the mod as you would!
+reworked, and some bugfixes thrown in for good measure. More to come, actively maintained and developed. Balanced around more enemy density and more boss health world options. Needs **Kiln**, just install the mod via the launcher!
+
+## Requirements
+- **[Kiln](https://www.nexusmods.com/enshrouded/mods/301)**, the mod will not function without it. For multiplayer the server and all players need Kiln installed as well as the mod file. 
 
 ## General
 Ranged damage dealers reign supreme for one reason: Melee needs to go in melee range -> Gets staggered -> Can't DPS and also dies. This makes the melee gameplay frustrating and much weaker than ranged playstyles. So first of all, melee now gets two nodes that aim to remove stagger while light and heavy attacking respectively. Melee can now deal damage, enjoy. 
 
 Another problem, is that the vanilla game gives you so many skill points, but struggles to reward multiclassing explicitly. This means that players end up with more points than they need, and often reaching a point of "uhh what to get now" in the later stages. My goal is to have added enough nodes that the player now has to make meaningful choices about what to get, while making it worthwhile to grab specific nodes in other trees. Mod is still a work in progress, and i'm aiming to add more nodes soon.
 
-### ![alt text](assets/icons/label_survivor_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_survivor_32_nodes-1.png)
 Survivor was actually one of the first trees i made multiple additions to. It struggles a bit because it's generically good, but really is centered around "Desert Stomach". It has had a few additions focused on general exploration and traversal.
 
 | New skill | Effect |
@@ -19,7 +22,7 @@ Survivor was actually one of the first trees i made multiple additions to. It st
 | Fresh Air | Out of combat and out of the Shroud: +15%/30%/45% stamina regeneration, and stamina starts to recharge 0.1/0.2/0.3 s sooner. |
 | But what about second 'last meal'? | Requires Last Meal: food buffs last their full duration again and persist through death. |
 
-### ![alt text](assets/icons/label_beastmaster_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_beastmaster_32_nodes-1.png)
 > \>Class is called beastmaster  
 > \>Looks inside  
 > \>No beasts  
@@ -38,7 +41,7 @@ It also doesn't really contain valuable buffs or bonuses. Well now it has both b
 
 One companion at a time. Summon and call it back with the Skill key while holding a bow, out of combat.
 
-### ![alt text](assets/icons/label_ranger_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_ranger_32_nodes-1.png)
 
 In vanilla ranger suffers from one big problem; "Explosive arrows rule, other arrows drool". Explosive Arrow Ranger is probably the most degenerate build in the game from a gameplay perspective (*maybe* tied with Wizard blizzard/PoF spam). The problem as I see it is that none of the other arrow types reach even a fraction of the sustained damage, crowd control, and burst of explosive arrows. While i initially set out to nerf Ranger (targeting explosive arrows specifically), Ranger actually ended up being one of the classes with the most new additions. The central idea here is simple: Reduce the power level of explosive arrows *slightly*, while giving the Ranger other tools and ways of dealing AoE damage that are also useful to other classes. The new tools are especially more party-play friendly, and are aimed at enabling better multiclassing for melees. 
 
@@ -53,7 +56,7 @@ In vanilla ranger suffers from one big problem; "Explosive arrows rule, other ar
 | Quickdraw | For 3 s after a dodge, your bow draws 15%/30%/45% faster. |
 | Steady Aim | Holding full draw: +20% damage, +20% more per second held, up to +100%. |
 
-### ![alt text](assets/icons/label_assassin_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_assassin_32_nodes-1.png)
 Assassin is very weak in vanilla. Daggers are outmatched in damage by almost all other builds, stealth is a borderline completely useless mechanic,  and daggers don't have a strong identity. From this the approach becomes clear; Buff the damage output slightly, put something useful on Sneak Attack, and lean into the dagger identity of fast hits, hit and run, and poison. Assassin also gets easy access to a few more interesting movement options.
 
 | New skill | Effect |
@@ -67,7 +70,7 @@ Assassin is very weak in vanilla. Daggers are outmatched in damage by almost all
 | Sapper | Explosive powder balls deal 12%/24%/36% more damage to terrain. |
 | Heater | Throw explosive powder balls 15%/30%/45% faster, so they fly farther. |
 
-### ![alt text](assets/icons/label_trickster_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_trickster_32_nodes-1.png)
 In vanilla this serves almost exclusively as a secondary tree for casters. My approach was try and make it useful for more builds. Trickster now houses one of the more complex additions in this mod; Elemental Effects and combos. These are meant to serve all characters, with a specific focus toward rangers and melees using a bow.
 
 | New skill | Effect |
@@ -77,14 +80,14 @@ In vanilla this serves almost exclusively as a secondary tree for casters. My ap
 | Electromancy | Eternal Voltaic Arrows and Chain Lightning drain 3% of the enemy's stamina per second for 8 s; an empty bar stuns. Combines with other elements for special effects. |
 | Cryomancy | Eternal Ice Arrows and Ice Bolt encrust in frost: -50% movement speed for 8 s. Combines with other elements for special effects. |
 
-### ![alt text](assets/icons/label_wizard_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_wizard_32_nodes-1.png)
 Wizard is my favorite playstyle, but it suffers from some of the same degeneracy that Ranger does. The optimal strategy is to stay at the edge of casting range, and spamming blizzard/pof. While i haven't actually made large additions to the Wizard yet, some of this two-spell-spam is softened by the addition of the elemental combos in the trickster tree. Still WIP, i'm going to add more stuff to wizard to give them a reason to use other spells.
 
 | New skill | Effect |
 |---|---|
 | Concentration | Cancelling a staff spell keeps its casting progress for 5 s. Mages can now dodge. |
 
-### ![alt text](assets/icons/label_healer_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_healer_32_nodes-1.png)
 Not really a full-fledged tree in vanilla, in my opinion. Like Trickster, its problem is that is just Wizard bonuses in disguise. It lacks a strong identity and is mostly comprised of generic "good skills", such as water aura and scaling health per INT. This tree will be getting more bonuses to strengthen its identity as a team- or summon-focused support, but for now the changes to it are fairly minimal, besides layout changes and a few separate (good!) additions.
 
 | New skill | Effect |
@@ -92,7 +95,7 @@ Not really a full-fledged tree in vanilla, in my opinion. Like Trickster, its pr
 | Combat Medicine | Being hit no longer interrupts your bandages. |
 | Flame, protect me | +1/+2 physical and magical armor per point of Spirit. |
 
-### ![alt text](assets/icons/label_battlemage_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_battlemage_32_nodes-1.png)
 >"And you call it a 'Battlemage' despite the fact it's obviously a wander?"  
 >"uhh Yes!"  
 
@@ -104,7 +107,7 @@ Battlemage tree retains all its wand bonuses but also gains a few skills that ex
 | Spellblade | One-handed weapon damage gains +3%/4%/5% per point of Intelligence. |
 | Arcane Charge | Each melee hit shortens your next spell's charge time by 1%/2%/3%, up to 20 stacks (20%/40%/60%). They last until you hit a staff spell. |
 
-### ![alt text](assets/icons/label_guardian_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_guardian_32_nodes-1.png)
 Vanilla guardian is to melee what trickster is to caster; A tree that contains just a few "must have" skills for melee builds, with no strong identity of its own. My approach here was to lean into the paladin class fantasy giving 1h/shield its own specific damage avenue via a shield-parry skill, and putting the new battlemage nodes close to it.
 
 | New skill | Effect |
@@ -114,7 +117,7 @@ Vanilla guardian is to melee what trickster is to caster; A tree that contains j
 | Momentum | Each consecutive hit grants a stacking +2% damage and +3% melee attack speed bonus, up to +20% / +30%. Taking damage resets it, and it times out after 8s of no hits. |
 | Consecrated Ground | Parrying with a Shield or Ward sets the ground beneath you ablaze: enemies inside burn twice per second, scales with parry power (10s internal cooldown). |
 
-### ![alt text](assets/icons/label_warrior_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_warrior_32_nodes-1.png)
 Again a tree with a fairly narrow spectrum of bonuses. Warrior now contains a few new nodes meant to differentiate, and give incentive to use, the games different weapon types.
 
 | New skill | Effect |
@@ -126,7 +129,7 @@ Again a tree with a fairly narrow spectrum of bonuses. Warrior now contains a fe
 | Cleave | Sword and Greatsword hits have a 15% chance to cleave the closest other enemy within 5 m and a 10% chance to cleave the two closest: they take the same damage and stagger. |
 | Versatile Combatant | A hit with a Sword, Axe or Mace whose specialization (Cleave, Maim, Sunder) you own primes the other two weapon types for 5 s: your next hit with one of them triggers its specialization for sure. |
 
-### ![alt text](assets/icons/label_barbarian_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_barbarian_32_nodes-1.png)
 Barb gets stagger immunity during light-attacks. 2H builds can now play the game. Since this mod is balanced around a higher monster density than vanilla, the barb needed a few buffs. Those got thrown in, as well as a new active skill.
 
 | New skill | Effect |
@@ -137,7 +140,7 @@ Barb gets stagger immunity during light-attacks. 2H builds can now play the game
 | Cornered Beast | +1% melee damage per 2% Health missing, up to +40% at 20% Health. |
 | Barbarian Shout | With a two-handed weapon, the Skill key unleashes a shockwave that pushes enemies back and fills their stun bar, scaling with your Strength and level (20 s cooldown). |
 
-### ![alt text](assets/icons/label_athlete_32_nodes-1.png)
+### ![alt text](source/assets/icons/label_athlete_32_nodes-1.png)
 A lacklustre tree with a couple of non-negotiables for melee builds. It has had a few slightly more interesting and situational options added. Don't ask why the swimming dodge had the capstone position in vanilla. Also buffed the wet dog.
 
 | New skill | Effect |
@@ -195,47 +198,27 @@ More to come as i find them.
 | Begone!'s punch costs 30 Mana, but its hand glow and trail only show with 55 or more. | The punch and its effects need the same amount (50 Mana, Flameborn Skills' cost for Begone!). | With Begone! |
 | Any hit the game counts as yours ends your bandage's healing, including hits on your animal companion. | Hits on your companion no longer end it. With Combat Medicine, hits on you don't either. | With Mend Pet or Combat Medicine |
 
-## Requirements
-- **[ShroudForge](https://shroudforge.net)**, the Lua mod loader. Tested with ShroudForge 1.8.4.
-- Kiln comes with ShroudForge support.
-
 ## Install
 
-1. Install ShroudForge.
-2. Download the zip of the latest release and unzip it into the game's **mods** folder, so that the file
-   Enshrouded\mods\flameborn-skills\mod.json exists.
+1. Install Kiln.
+2. Download the zip of the latest release and add it via the Kiln launcher.
 3. Start the game.
 
-**Always take backups when modding** I have tested the mod quite rigorously, but i recommend this as a best practice. Applies to characters AND worlds.
+**Always take backups when modding.** Kiln does this automatically for characters AND worlds. But I still recommend this (you never know).
 
-To uninstall, delete the mod. To play with the vanilla tree without uninstalling, turn off
-**Apply skill tree changes** in the mod's settings and restart, you won't lose skill points as the vanilla game will simply give you a full respec (for free!).
-
-## After a game update
-
-Flameborn Skills is made for one exact game version. After a game update, the mod might break. You won't lose skillpoints or anything like that, the tree will just break. You can disable the mod in ShroudForge options until a new version
-of Flameborn Skills is out. I also recommend you keep auto-updates off.
-
-If you start the game with the mod still enabled:
-
-- The log says `FLAMEBORN SKILLS CANNOT RUN ON THIS GAME`. Close the game **before loading a character**: in this one run the
-  bigger skill tree is already in place, but the part of the mod that makes it safe is not.
-- From the next start on the mod stays off and you get the vanilla skill tree. Once you install an updated
-  version, it switches itself back on.
-
-ShroudForge itself often needs an update after a game patch, too (kiln usually ships these very fast).
+To uninstall, delete the mod via the Kiln launcher. To play with the vanilla tree without uninstalling, switch the mod off in Kiln, you won't lose skill points as the vanilla game will simply give you a full respec (for free!).
 
 ### Bug reports
 
 To report a bug turn on
 **DLL debug logging**, and give me the log. 
 
-Multiplayer has not been tested yet.
+Multiplayer has been tested, but might not be perfect yet. If you encounter issues, let me know!
 
 ## Credits
 
-- **[ShroudForge](https://shroudforge.net)**, the mod loader that makes this possible.
-- **[Kiln](https://github.com/frostdev-ops/kiln)**, shoutout Felup. I gleaned some info from the resources of Kiln. 
+- **[Kiln](https://github.com/frostdev-ops/kiln)**, massive shoutout to the Kiln team, without them this wouldn't be possible.  
+- **[ShroudForge](https://shroudforge.net)**, the mod loader that helped me get started on this project, and without which this mod would also not have happened.
 - Icons: the game's own icons, free RPG icon packs, and icons from Obsidian Entertainment's Pillars of Eternity II: Deadfire (i recommend this game a lot btw), as well as Larian Studios' Baldur's Gate 3 (also just fantastic).
 
 ## License
