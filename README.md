@@ -1,13 +1,19 @@
 ![Flameborn Skills](source/assets/icons/banner_split_1.png)
 # Flameborn Skills
-
 A skill tree overhaul for **Enshrouded**: 67 new skills placed into the game's own skill tree, a few vanilla skills
 reworked, and some bugfixes thrown in for good measure. More to come, actively maintained and developed. Balanced around more enemy density and more boss health world options. Needs **Kiln**, just install the mod via the launcher!
 
-## Requirements
+> [!IMPORTANT]
+> **Now with Multiplayer support!**
+
+> [!WARNING]
+> **Important if you're updating from 1.0.5!!**
+> You have to make sure to uninstall the old version of the mod completely from your `\Enshrouded\mods` folder. Failure to delete the old files can cause the mod to fail to load when trying to enter servers running the mod, or give conflicts when loading into a world.
+
+### Requirements
 - **[Kiln](https://www.nexusmods.com/enshrouded/mods/301)**, the mod will not function without it. For multiplayer the server and all players need Kiln installed as well as the mod file. 
 
-## General
+### General
 Ranged damage dealers reign supreme for one reason: Melee needs to go in melee range -> Gets staggered -> Can't DPS and also dies. This makes the melee gameplay frustrating and much weaker than ranged playstyles. So first of all, melee now gets two nodes that aim to remove stagger while light and heavy attacking respectively. Melee can now deal damage, enjoy. 
 
 Another problem, is that the vanilla game gives you so many skill points, but struggles to reward multiclassing explicitly. This means that players end up with more points than they need, and often reaching a point of "uhh what to get now" in the later stages. My goal is to have added enough nodes that the player now has to make meaningful choices about what to get, while making it worthwhile to grab specific nodes in other trees. Mod is still a work in progress, and i'm aiming to add more nodes soon.
@@ -152,7 +158,6 @@ A lacklustre tree with a couple of non-negotiables for melee builds. It has had 
 | Recovery / Rapid Recovery | While injured, regenerate 1 Health per 2 points of Constitution every 2 s. Rapid Recovery raises it to 2/3/4 Health. |
 
 ### Generic or skills between trees
-
 | New skill | Effect |
 |---|---|
 | Focus Gain: Tools (inner neutral ring) | +1/+2/+3 Focus per hit with felling axes and pickaxes. |
@@ -173,6 +178,30 @@ More nerfs and buffs will be added after Christmas.
 | Kick | Pushes back and sends enemies flying. Use around ledges for memes. |
 | Sneak Attack | Entering combat also grants Ambush: +100% dagger damage and +50% movement speed for 5 s (45 s cooldown). |
 
+### Vanilla bugfixes
+More to come as i find them. 
+
+| Bug | Fix | Active |
+|---|---|---|
+| The highlight that bursts from a skill node when you buy it is drawn in the wrong place on the screen, sometimes off it. | It is centered on the node you bought. | Always |
+| The Warrior's Shockwave usually hits only the enemy you parried. | It hits every enemy within 4 m. | Always |
+| Explosive powder balls scale with Strength, although they are Ranger gear. | They scale with Dexterity, and so do their Pocket Bombs explosions. | Always |
+| Bronze Poison Arrows count as regular arrows; every other poison arrow is a special one. | They are special arrows: Multi Shot Trigger works with them instead of Multi Shot. | Always |
+| Begone!'s punch costs 30 Mana, but its hand glow and trail only show with 55 or more. | The punch and its effects need the same amount (50 Mana, Flameborn Skills' cost for Begone!). | With Begone! |
+| Any hit the game counts as yours ends your bandage's healing, including hits on your animal companion. | Hits on your companion no longer end it. With Combat Medicine, hits on you don't either. | With Mend Pet or Combat Medicine |
+
+### Install
+1. Install Kiln.
+2. Download the zip of the latest release and add it via the Kiln launcher.
+3. Start the game.
+**Always take backups when modding.** Kiln does this automatically for characters AND worlds. But I still recommend this (you never know).
+To uninstall, delete the mod via the Kiln launcher. To play with the vanilla tree without uninstalling, switch the mod off in Kiln, you won't lose skill points as the vanilla game will simply give you a full respec (for free!).
+
+### Compatibility
+**[color=#00FF00]Spellblade (Kiln mod):[/color]** both mods run and work together! Cykelfar, the creator of Spellblade has a compatibility patch available under downloads on the [nexusmods page](https://www.nexusmods.com/enshrouded/mods/551). 
+
+**[color=#FFFF00]Ascension (ShroudLink mod):[/color]** both mods run together, but Ascension's **Paragon** tab currently shows the normal skill tree instead of the Paragon tree. Ascension itself still works: its points, attribute points and the MODS page are fine, you just can't see or buy Paragon skills on that tab. This happens with any Kiln mod that changes the game's skill tree (Spellblade too), not just this one. It's a clash between Kiln's skill-tree page and ShroudLink's addon, and it's been reported to the Kiln team. 
+
 ### Coming soon!
 I'm working on this mod actively, so more stuff will come soon:
 - Cross-mod support
@@ -186,40 +215,18 @@ I'm working on this mod actively, so more stuff will come soon:
   - Sneak attack rework  
   - Healer becomes a true support class  
 
-### Vanilla bugfixes
-More to come as i find them. 
-
-| Bug | Fix | Active |
-|---|---|---|
-| The highlight that bursts from a skill node when you buy it is drawn in the wrong place on the screen, sometimes off it. | It is centered on the node you bought. | Always |
-| The Warrior's Shockwave usually hits only the enemy you parried. | It hits every enemy within 4 m. | Always |
-| Explosive powder balls scale with Strength, although they are Ranger gear. | They scale with Dexterity, and so do their Pocket Bombs explosions. | Always |
-| Bronze Poison Arrows count as regular arrows; every other poison arrow is a special one. | They are special arrows: Multi Shot Trigger works with them instead of Multi Shot. | Always |
-| Begone!'s punch costs 30 Mana, but its hand glow and trail only show with 55 or more. | The punch and its effects need the same amount (50 Mana, Flameborn Skills' cost for Begone!). | With Begone! |
-| Any hit the game counts as yours ends your bandage's healing, including hits on your animal companion. | Hits on your companion no longer end it. With Combat Medicine, hits on you don't either. | With Mend Pet or Combat Medicine |
-
-## Install
-
-1. Install Kiln.
-2. Download the zip of the latest release and add it via the Kiln launcher.
-3. Start the game.
-
-**Always take backups when modding.** Kiln does this automatically for characters AND worlds. But I still recommend this (you never know).
-
-To uninstall, delete the mod via the Kiln launcher. To play with the vanilla tree without uninstalling, switch the mod off in Kiln, you won't lose skill points as the vanilla game will simply give you a full respec (for free!).
-
 ### Bug reports
-
 To report a bug turn on
 **DLL debug logging**, and give me the log. 
 
 Multiplayer has been tested, but might not be perfect yet. If you encounter issues, let me know!
 
-## Credits
-
+### Credits
 - **[Kiln](https://github.com/frostdev-ops/kiln)**, massive shoutout to the Kiln team, without them this wouldn't be possible.  
 - **[ShroudForge](https://shroudforge.net)**, the mod loader that helped me get started on this project, and without which this mod would also not have happened.
 - Icons: the game's own icons, free RPG icon packs, and icons from Obsidian Entertainment's Pillars of Eternity II: Deadfire (i recommend this game a lot btw), as well as Larian Studios' Baldur's Gate 3 (also just fantastic).
+- **Translators**
+  - French: Styx and Vryx (and thank you for testing!)
 
-## License
+### License
 [MIT](LICENSE). Enshrouded and its assets belong to Keen Games; this mod is not affiliated with or endorsed by them.

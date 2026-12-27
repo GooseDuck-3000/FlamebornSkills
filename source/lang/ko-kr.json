@@ -597,7 +597,7 @@
         "text": ""
       },
       "description": {
-        "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your next melee attack in a combo starts sooner.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
+        "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your melee attacks play faster.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
         "text": ""
       }
     },
@@ -1505,7 +1505,7 @@
         "text": ""
       },
       "description": {
-        "en": "Your <b>wands</b> fire faster: the recovery after each shot is shortened, the casting motion is unchanged. <b>%k</b> more shots per second.",
+        "en": "Your <b>wands</b> fire faster: the whole shot plays faster, casting motion included. <b>%k</b> more shots per second.",
         "text": ""
       },
       "per_level": {
