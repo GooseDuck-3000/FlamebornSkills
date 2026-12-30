@@ -1665,13 +1665,13 @@
         "machine": true
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "Por <b>3</b> segundos após uma <b>esquiva</b>, seu <b>arco</b> é puxado <b>%k</b> mais rápido.",
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "Por <b>(2 + %k)</b> segundos após uma <b>esquiva</b>, seu <b>arco</b> é puxado <b>%k</b> mais rápido.",
         "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "<b>+%k</b> de velocidade ao puxar o arco após esquivar",
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b> segundo, <b>+%k</b> de velocidade ao puxar o arco",
         "machine": true
       }
     },
@@ -2104,6 +2104,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "Cada inimigo atingido por uma <b>Flecha Impactante</b> tem <b>20%%</b> de chance de desencadear uma explosão secundária causando <b>40%%</b> de dano em um raio pequeno.",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "Cada alvo atingido por uma <b>Flecha Impactante</b> aumenta o dano dela em <b>10%%</b>, até <b>50%%</b>.",
         "machine": true
       }
     },

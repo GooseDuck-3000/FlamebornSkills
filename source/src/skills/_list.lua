@@ -1,4 +1,4 @@
--- Skill files to load, in order. Add a new skill by creating skills/<name>.lua and listing it here.
+-- Skill files to load, in order. Add a new skill by creating skills/<name>.lua (or .toml: data only, lib/toml_skill.lua) and listing it here.
 -- A file that changes a VANILLA skill is named v_<name>.lua (docs/mechanics/skill-tree.md#change-a-vanilla-skill).
 -- Commented-out entries are not loaded: parked ones stay in skills/, retired ones are deleted (git keeps them).
 return {
@@ -65,7 +65,7 @@ return {
     "rapid_blink",           -- shorter Blink recovery
     "v_power_parry",
     "v_wet_dog", "v_soaked_dog", "v_wanderlust",   -- cost only
-    "v_terror", "v_ranger", "v_fishermans_resolve", "v_swiftshot_sustenance", "v_echoing_explosives",
+    "v_terror", "v_ranger", "v_fishermans_resolve", "v_swiftshot_sustenance", "v_echoing_explosives", "v_shrapnel_blast",
     "v_barbarians_path", "v_titan_edge", "v_heavy_hitter",   -- the two-handed weapon nodes
     -- "v_venomous_blades",  -- parked: research placeholder (docs/flameborn-skills/skills/v-venomous-blades.md)
     "flurry",
@@ -94,4 +94,5 @@ return {
     "drenched_dog",          -- after vanilla Wet Dog / Soaked Dog
     "fire_evocation",        -- Fire Ball empowers and burns the caster, Fire Bolt can fire extra bolts (test build only)
     "breathing_technique",   -- stamina regeneration builds up faster
+    "frost_evocation",       -- every second Ice Bolt that hits the same enemy shatters for extra damage (test build only)
 }

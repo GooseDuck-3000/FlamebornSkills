@@ -1665,13 +1665,13 @@
         "machine": true
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "在<b>闪避</b>后的 <b>3</b> 秒内，你的<b>弓</b>拉弓速度加快 <b>%k</b>。",
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "在<b>闪避</b>后的 <b>(2 + %k)</b> 秒内，你的<b>弓</b>拉弓速度加快 <b>%k</b>。",
         "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "闪避后拉弓速度 <b>+%k</b>",
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b> 秒，拉弓速度 <b>+%k</b>",
         "machine": true
       }
     },
@@ -2104,6 +2104,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "被<b>爆炸箭矢</b>击中的每个敌人都有 <b>20%%</b> 的几率在小范围内触发二次爆炸，造成 <b>40%%</b> 的伤害。",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "<b>爆炸箭矢</b>每击中一个目标，其伤害提高 <b>10%%</b>，最多 <b>50%%</b>。",
         "machine": true
       }
     },

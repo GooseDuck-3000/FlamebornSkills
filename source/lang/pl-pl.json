@@ -1665,13 +1665,13 @@
         "machine": true
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "Przez <b>3</b> sekundy po <b>uniku</b> twój <b>łuk</b> napina się o <b>%k</b> szybciej.",
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "Przez <b>(2 + %k)</b> sekundy po <b>uniku</b> twój <b>łuk</b> napina się o <b>%k</b> szybciej.",
         "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "<b>+%k</b> prędkości napinania łuku po uniku",
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b> sekunda, <b>+%k</b> prędkości napinania łuku",
         "machine": true
       }
     },
@@ -2104,6 +2104,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "Każdy wróg trafiony <b>wybuchającą strzałą</b> ma <b>20%%</b> szans na wywołanie wtórnej eksplozji zadającej <b>40%%</b> obrażeń na małym obszarze.",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "Każdy cel trafiony <b>wybuchającą strzałą</b> zwiększa jej obrażenia o <b>10%%</b>, maksymalnie o <b>50%%</b>.",
         "machine": true
       }
     },

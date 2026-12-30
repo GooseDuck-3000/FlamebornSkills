@@ -1,6 +1,6 @@
 -- Quickdraw (Ranger node, 3 levels, 1 point each)
--- For 3 s after a dodge (counted from its end) the bow draws faster: draw SPEED +15 % per level (not draw time: -15 % time per level reached
--- +82 % speed at level 3, too fast). VERIFIED.
+-- For 2 s + 1 s per level after a dodge (3 / 4 / 5 s, counted from its end) the bow draws faster: draw SPEED +15 % per level (not draw
+-- time: -15 % time per level reached +82 % speed at level 3, too fast).
 -- Docs: docs/flameborn-skills/skills/quickdraw.md
 --
 -- Built as data (no Lua at run time, no DLL), Quick Roll's per-frame dodge trigger (skills/quick_roll.lua) with Fresh Air's level-scaled
@@ -9,9 +9,12 @@
 --     RangedCombat_Spell_ChargeDurationMod), retargeted to RangedCombat_Arrow_ChargeDurationMod, value +0.15 per level (the tooltip's
 --     %k), our own program. The program turns the speed bonus s into the time mod: Add (1 / (1 + s) - 1), i.e. time x 0.870 / 0.769 /
 --     0.690.
---   * program, every frame (`rvm`): isInState(Dodging = actor StateFlag 3). While dodging: deadline = now + 3 s and, if not yet
---     active, applyAttributeValue(attribute, Add, 1 / (1 + level value) - 1), so the roll uses up nothing of the 3 s. On the frame the dodge ends: the
---     buff (3 s, countdown shown). Dodging stays on through chained rolls: the 3 s follow the last one. At the deadline: revert. Shutdown (respec, death, world exit): revert, buff off.
+--   * program, every frame (`rvm`): isInState(Dodging = actor StateFlag 3). While dodging: deadline = now + $window and, if not yet
+--     active, applyAttributeValue(attribute, Add, 1 / (1 + level value) - 1), so the roll uses up nothing of the window. On the frame the dodge ends: the
+--     buff with the same time (applyBuff's lifetime argument replaces the buff's own; countdown shown). Dodging stays on through chained
+--     rolls: the window follows the last one.
+--   * $window = 2 s + 1 s per level, read from the level's speed bonus ($val) while dodging, so a level bought in between counts.
+--     At the deadline: revert. Shutdown (respec, death, world exit): revert, buff off.
 --   * The bow reads the attribute when its charge parameters refresh (leaving Holster, a cancel, after a shot; not on Aim ->
 --     AimAndCharge: docs/mechanics/attack-speed-and-animation.md, ranged state machine). A draw begun inside the window keeps the
 --     faster time to its end. A draw cancelled by the dodge comes back fast (VERIFIED).
@@ -25,7 +28,11 @@ local FLOAT_CONFIG_BUFF = 2886977219   -- a vanilla buff whose first simple conf
 local ARROW_CHARGE_DURATION_MOD = "cef2661a-eba1-47bb-839a-ac1588ad67d8"   -- RangedCombat_Arrow_ChargeDurationMod (player value 1)
 local MOVEMENT_MOD = "75f222d4-8cb9-4e4b-bb99-73f692d78f07"                -- only for the indicator buff's zero configs
 local ENEMY_ATTENTION = "57069383-e483-461b-bd7f-8f44c18e6391"
-local WINDOW_NS = 3000000000   -- 3 s from the end of the dodge
+local SECOND_NS = 1000000000
+local BASE_NS = 3 * SECOND_NS   -- level 1; one second more for each further level
+local PER_LEVEL = 0.15          -- draw speed
+local function float_bits(x) return (string.unpack("<I4", string.pack("<f", x))) end
+local LEVEL_2, LEVEL_3 = float_bits(1.5 * PER_LEVEL), float_bits(2.5 * PER_LEVEL)   -- between two levels' $val; positive floats compare as integers
 
 local function change(native)
     return { "ecall", native, "$attr", "$op", "$store", "$sign", "$root", "_", "$chg", site = "change" }   -- $chg: computed at apply
@@ -39,18 +46,19 @@ return {
         clone_of = QUICK_CHARGE, clone_expect = "Quick Charge",
         cost = 2, max_level = 3,
         name = { En_Us = "Quickdraw" },
-        description = { En_Us = "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster." },
-        per_level = { En_Us = "<b>+%k</b> bow draw speed after a dodge" },
+        description = { En_Us = "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster." },
+        per_level = { En_Us = "<b>+%k</b> second, <b>+%k</b> bow draw speed" },
+        tooltip_values = { 1, PER_LEVEL },   -- the seconds are the program's, so no config names them
         configs = {
             { config_id = 921759303, attribute = ARROW_CHARGE_DURATION_MOD },   -- Attribute (Quick Charge's own config)
             -- Value: +15 % draw speed per level (the program turns it into time)
-            { config_id = 168593383, scale_factor = 0.15 },
+            { config_id = 168593383, scale_factor = PER_LEVEL },
         },
         buff = {
             base_id = 3819962759,   -- plain visible "Buff" slot record (as Fresh Air)
             name = "Quickdraw",
             description = "After a dodge: your bow draws faster.",
-            lifetime_ns = WINDOW_NS,
+            lifetime_ns = BASE_NS,
             hide_duration = false,   -- show the countdown (restarts with every dodge, ResetTime)
             impact = "94c448fe-d497-4c9a-9cc7-612f52d7bd1f",   -- Nemesis's program, values 0 = indicator only
             configs = {
@@ -69,9 +77,10 @@ return {
                     { "was", "bool" },                               -- dodging on the previous frame
                     { "active", "bool" },                            -- 1 while the change is applied
                     { "until", "Time" },                             -- deadline (ms on the stack)
-                    { "window", "Time", ns = WINDOW_NS },
+                    { "window", "Time" },                            -- 3 / 4 / 5 s by level
+                    { "base", "Time", ns = BASE_NS },
+                    { "second", "Time", ns = SECOND_NS },
                     { "buff", "BuffTypeReference", guid = "buff" },
-                    { "life", "Time", ns = WINDOW_NS },
                     { "gone", "bool" },                              -- removeBuff's result (unused)
                     { "attr", "AttributeReference", config = 921759303 },
                     { "val", "float32", config = 168593383 },        -- the level's speed bonus (0.15 / 0.30 / 0.45)
@@ -89,6 +98,13 @@ return {
                     "loop:",
                     { "ecall", "isInState", "$dodging", "$root" }, { "brf", "calm" },
                     { "iconst1" }, { "gstore", "$was" },
+                    -- the window for the current level
+                    { "gload", "$base" }, { "gstore", "$window" },
+                    { "gload", "$val" }, { "iconst", LEVEL_2 }, { "ilt" }, { "brt", "sized" },
+                    { "gload", "$window" }, { "gload", "$second" }, { "iadd" }, { "gstore", "$window" },
+                    { "gload", "$val" }, { "iconst", LEVEL_3 }, { "ilt" }, { "brt", "sized" },
+                    { "gload", "$window" }, { "gload", "$second" }, { "iadd" }, { "gstore", "$window" },
+                    "sized:",
                     -- dodging: the window stays full
                     { "gload", "$window" }, { "ltime" }, { "iadd" }, { "gstore", "$until" },
                     { "gload", "$active" }, { "brt", "check" },
@@ -104,7 +120,7 @@ return {
                     { "gload", "$was" }, { "brf", "check" },
                     { "iconst0" }, { "gstore", "$was" },
                     -- the dodge is over: the countdown starts
-                    { "ecall", "applyBuff", "$buff", "$root", "_", "_", "$life" }, { "pop" },
+                    { "ecall", "applyBuff", "$buff", "$root", "_", "_", "$window" }, { "pop" },
                     "check:",
                     { "gload", "$active" }, { "brf", "frame" },
                     { "gload", "$until" }, { "ltime" }, { "ileq" }, { "brf", "frame" },   -- until <= now: expired

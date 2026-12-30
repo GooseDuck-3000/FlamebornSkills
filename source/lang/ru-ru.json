@@ -1665,13 +1665,13 @@
         "machine": true
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "В течение <b>3</b> секунд после <b>уклонения</b> ваш <b>лук</b> натягивается на <b>%k</b> быстрее.",
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "В течение <b>(2 + %k)</b> секунд после <b>уклонения</b> ваш <b>лук</b> натягивается на <b>%k</b> быстрее.",
         "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "<b>+%k</b> к скорости натяжения лука после уклонения",
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b> секунда, <b>+%k</b> к скорости натяжения лука",
         "machine": true
       }
     },
@@ -2104,6 +2104,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "Каждый враг, пораженный <b>взрывной стрелой</b>, с вероятностью <b>20%%</b> вызывает вторичный взрыв, наносящий <b>40%%</b> урона в небольшом радиусе.",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "Каждая цель, пораженная <b>взрывной стрелой</b>, увеличивает ее урон на <b>10%%</b>, максимум на <b>50%%</b>.",
         "machine": true
       }
     },

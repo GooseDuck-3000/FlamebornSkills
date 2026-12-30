@@ -1665,13 +1665,13 @@
         "machine": true
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "เป็นเวลา <b>3</b> วินาทีหลังการ <b>หลบหลีก</b> <b>ธนู</b> ของคุณจะง้างได้เร็วขึ้น <b>%k</b>",
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "เป็นเวลา <b>(2 + %k)</b> วินาทีหลังการ <b>หลบหลีก</b> <b>ธนู</b> ของคุณจะง้างได้เร็วขึ้น <b>%k</b>",
         "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "ความเร็วในการง้างธนู <b>+%k</b> หลังการหลบหลีก",
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b> วินาที ความเร็วในการง้างธนู <b>+%k</b>",
         "machine": true
       }
     },
@@ -2104,6 +2104,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "ศัตรูทุกตัวที่โดน<b>ลูกธนูระเบิด</b>จะมีโอกาส <b>20%%</b> ที่จะเกิดการระเบิดซ้ำในรัศมีแคบๆ สร้างความเสียหาย <b>40%%</b>",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "เป้าหมายแต่ละตัวที่โดน<b>ลูกธนูระเบิด</b>จะเพิ่มความเสียหายของมัน <b>10%%</b> สูงสุด <b>50%%</b>",
         "machine": true
       }
     },

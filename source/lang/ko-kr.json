@@ -1665,13 +1665,13 @@
         "machine": true
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "<b>회피</b> 후 <b>3</b>초 동안 <b>활</b>을 당기는 속도가 <b>%k</b> 빨라집니다.",
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "<b>회피</b> 후 <b>(2 + %k)</b>초 동안 <b>활</b>을 당기는 속도가 <b>%k</b> 빨라집니다.",
         "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "회피 후 활 당기기 속도 <b>+%k</b>",
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b>초, 활 당기기 속도 <b>+%k</b>",
         "machine": true
       }
     },
@@ -2104,6 +2104,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "<b>폭발 화살</b>에 적중한 모든 적은 <b>20%%</b> 확률로 좁은 반경에 <b>40%%</b> 피해의 2차 폭발을 일으킵니다.",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "<b>폭발 화살</b>에 적중한 대상 하나마다 피해가 <b>10%%</b>씩, 최대 <b>50%%</b>까지 증가합니다.",
         "machine": true
       }
     },

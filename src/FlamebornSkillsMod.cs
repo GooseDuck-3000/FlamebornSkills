@@ -21,6 +21,7 @@
 //     PetBar.cs: a hurt pet's health bar stays on screen (hooks of ours);
 //   * MurderOfCrows.cs: crows that fight for the player until combat ends, summoned when it starts (Kiln spawns and guard orders);
 //   * ConjurationTotems.cs: an owner's totems deal more damage and last longer (Kiln's spawn and damage events, a write to LifeTime);
+//   * FrostEvocation.cs: every second Ice Bolt that hits the same enemy shatters for extra damage;
 //   * FireEvocation.cs: Fire Ball empowers and burns the caster, Fire Bolt can fire extra bolts;
 //   * Shots.cs: launch speed of arrows and powder balls through Kiln's Combat.OnRelease (Far Shot, Heater);
 //   * SkillKey.cs: the shared Skill key (client key, server routing by context; Barbarian Shout);
@@ -77,6 +78,7 @@ public sealed class FlamebornSkillsMod : Mod
         Part("trap stun", () => TrapStun.Load(Log));
         Part("murder of crows", () => MurderOfCrows.Load(Log));
         Part("conjuration totems", () => ConjurationTotems.Load(Log));
+        Part("frost evocation", () => FrostEvocation.Load(Log));
         Part("fire evocation", () => FireEvocation.Load(Log));
         Part("skill key", () => SkillKey.Load(Log));
         Part("sequence swap", () => SequenceSwap.Load(Log));
@@ -105,6 +107,7 @@ public sealed class FlamebornSkillsMod : Mod
         Context.Tick.Pre += ThrownTraps.OnTick;
         Context.Tick.Pre += MurderOfCrows.OnTick;
         Context.Tick.Pre += ConjurationTotems.OnTick;
+        Context.Tick.Pre += FrostEvocation.OnTick;
         Context.Tick.Pre += FireEvocation.OnTick;
         Context.Tick.Pre += BlinkMana.OnTick;   // before the swap: who has the Mana
         Context.Tick.Pre += SequenceSwap.OnTick;
@@ -165,6 +168,7 @@ public sealed class FlamebornSkillsMod : Mod
         Concentration.Forget(e.Player.Entity);
         Pets.Forget(e.Player.Entity);
         MurderOfCrows.Forget(e.Player.Entity);
+        FrostEvocation.Forget(e.Player.Entity);
         FireEvocation.Forget(e.Player.Entity);
         OwnedNodes.Forget(e.Player.Entity);
     }
@@ -184,6 +188,7 @@ public sealed class FlamebornSkillsMod : Mod
         TrapStun.OnDamaged(e);
         ThrownTraps.OnDamaged(e);
         FireEvocation.OnDamaged(e);
+        FrostEvocation.OnDamaged(e);
     }
 
     [Subscribe]

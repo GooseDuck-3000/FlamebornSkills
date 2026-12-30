@@ -81,6 +81,7 @@ internal static class NodeIds
     public const uint WolfCompanion = 0x52d01443;   // wolf_companion
     public const uint DebugVitality = 0x1ec56834;   // debug_vitality (test build only)
     public const uint FireEvocation = 0x454de2df;   // fire_evocation (test build only)
+    public const uint FrostEvocation = 0x5fc874b9;   // frost_evocation (test build only)
 }
 
 internal static class BuffIds

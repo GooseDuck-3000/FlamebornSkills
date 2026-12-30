@@ -63,7 +63,7 @@ In vanilla ranger suffers from one big problem; "Explosive arrows rule, other ar
 | Arrow Burst | Splinter Shot also works with Fire, Ice, Lightning and Poison arrows. |
 | Point Blank / Artillery | +25% arrow damage close up (within 10 m) or far away (beyond 15 m), -25% at the other range. Pick one. |
 | Far Shot | Arrows are 15%/30%/45% faster. |
-| Quickdraw | For 3 s after a dodge, your bow draws 15%/30%/45% faster. |
+| Quickdraw | For 3/4/5 s after a dodge, your bow draws 15%/30%/45% faster. |
 | Steady Aim | Holding full draw: +20% damage, +20% more per second held, up to +100%. |
 
 
@@ -191,6 +191,7 @@ A lacklustre tree with a couple of non-negotiables for melee builds. It has had 
 | Heavy Hitter | Two-handed melee weapons attack 12% faster (was 10%). |
 | Terror | 15% stun chance per level (was 20%). |
 | Echoing Explosives | 20% chance for a second explosion with 40% damage (was 40% chance, 50% damage). |
+| Shrapnel Blast | The damage bonus per target hit now stops at 50% (was unlimited). |
 | Swiftshot Sustenance | Dagger kills can spawn a Stamina Orb too, not only bow kills. |
 | Fisherman's Resolve | +7 Fishing Endurance per level (was 5), and 5 more seconds of breath under water per level. |
 | Ranger | Renamed to Wingfoot, the effect stays the same. |

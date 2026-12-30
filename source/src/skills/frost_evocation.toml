@@ -1,0 +1,14 @@
+# Frost Evocation (Mage node, 3 levels, test build only): an Ice Bolt that damages an enemy primes it for 8 s; the same player's next Ice Bolt
+# on it shatters for 50 / 75 / 100 % more damage and uses the primer up.
+#
+# How: a node without a program; src/FrostEvocation.cs does the hits, the numbers live there and again here.
+# Docs: docs/flameborn-skills/skills/frost-evocation.md
+# **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
+class = "Mage"
+cost = 1
+levels = 3
+name = "Frost Evocation"
+# the 25 is the base, %k the value at the current level
+description = "<b>Ice Bolt</b> hits prime an enemy for <b>8</b> seconds.\nYour next Ice Bolt on it <b>shatters</b>:\n<b>(25 + %k)</b> more damage"
+per_level = "<b>+25%%</b> per level"
+values = [0.25]

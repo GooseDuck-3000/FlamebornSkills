@@ -1414,12 +1414,14 @@
         "text": "Tir vif"
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "Pendant <b>3</b> secondes après une <b>esquive</b>, votre <b>arc</b> se tend <b>%k</b> plus vite."
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "Pendant <b>(2 + %k)</b> secondes après une <b>esquive</b>, votre <b>arc</b> se tend <b>%k</b> plus vite.",
+        "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "<b>+%k</b> vitesse de tension de l’arc après une esquive"
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b> seconde, <b>+%k</b> vitesse de tension de l’arc",
+        "machine": true
       }
     },
     "node:versatile_combatant": {
@@ -1789,6 +1791,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "Chaque ennemi touché par une <b>Flèche explosive</b> a <b>20 %%</b> de chances de déclencher une explosion secondaire infligeant <b>40 %%</b> de dégâts dans un petit rayon.",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "Chaque cible touchée par une <b>Flèche explosive</b> augmente ses dégâts de <b>10 %%</b>, jusqu’à <b>50 %%</b>.",
         "machine": true
       }
     },

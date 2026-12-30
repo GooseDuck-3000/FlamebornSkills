@@ -4,13 +4,13 @@ Thank you for helping. Each file here is one language, the ones Enshrouded itsel
 
 | File | Language | File | Language |
 |---|---|---|---|
-| `de-de.json` | Deutsch | `ko-kr.json` | 한국어 |
-| `fr-fr.json` | Français | `pt-br.json` | Português (Brasil) |
-| `it-it.json` | Italiano | `th-th.json` | ไทย |
-| `es-es.json` | Español | `tr-tr.json` | Türkçe |
-| `ru-ru.json` | Русский | `zh-cn.json` | 简体中文 |
-| `pl-pl.json` | Polski | `zh-tw.json` | 繁體中文 |
-| `ja-jp.json` | 日本語 | `uk-ua.json` | Українська |
+| `aa-better-skills-kiln/source/lang/de-de.json` | Deutsch | `aa-better-skills-kiln/source/lang/ko-kr.json` | 한국어 |
+| `aa-better-skills-kiln/source/lang/fr-fr.json` | Français | `aa-better-skills-kiln/source/lang/pt-br.json` | Português (Brasil) |
+| `aa-better-skills-kiln/source/lang/it-it.json` | Italiano | `aa-better-skills-kiln/source/lang/th-th.json` | ไทย |
+| `aa-better-skills-kiln/source/lang/es-es.json` | Español | `aa-better-skills-kiln/source/lang/tr-tr.json` | Türkçe |
+| `aa-better-skills-kiln/source/lang/ru-ru.json` | Русский | `aa-better-skills-kiln/source/lang/zh-cn.json` | 简体中文 |
+| `aa-better-skills-kiln/source/lang/pl-pl.json` | Polski | `aa-better-skills-kiln/source/lang/zh-tw.json` | 繁體中文 |
+| `aa-better-skills-kiln/source/lang/ja-jp.json` | 日本語 | `aa-better-skills-kiln/source/lang/uk-ua.json` | Українська |
 
 ## How to translate
 

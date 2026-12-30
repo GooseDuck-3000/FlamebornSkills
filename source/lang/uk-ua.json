@@ -1665,13 +1665,13 @@
         "machine": true
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "Протягом <b>3</b> секунд після <b>ухилення</b> ваш <b>лук</b> натягується на <b>%k</b> швидше.",
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "Протягом <b>(2 + %k)</b> секунд після <b>ухилення</b> ваш <b>лук</b> натягується на <b>%k</b> швидше.",
         "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "<b>+%k</b> швидкості натягування лука після ухилення",
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b> секунда, <b>+%k</b> швидкості натягування лука",
         "machine": true
       }
     },
@@ -2104,6 +2104,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "Кожен ворог, уражений <b>вибуховою стрілою</b>, має <b>20%%</b> шансу спричинити вторинний вибух, який завдає <b>40%%</b> ушкодження в малому радіусі.",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "Кожна ціль, уражена <b>вибуховою стрілою</b>, збільшує її ушкодження на <b>10%%</b>, щонайбільше на <b>50%%</b>.",
         "machine": true
       }
     },

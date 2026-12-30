@@ -1665,13 +1665,13 @@
         "machine": true
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "Für <b>3</b> Sekunden nach einem <b>Ausweichen</b> spannt sich dein <b>Bogen</b> <b>%k</b> schneller.",
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "Für <b>(2 + %k)</b> Sekunden nach einem <b>Ausweichen</b> spannt sich dein <b>Bogen</b> <b>%k</b> schneller.",
         "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "<b>+%k</b> Bogen-Spanngeschwindigkeit nach einem Ausweichen",
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b> Sekunde, <b>+%k</b> Bogen-Spanngeschwindigkeit",
         "machine": true
       }
     },
@@ -2104,6 +2104,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "Jeder Gegner, der von einem <b>Explosionspfeil</b> getroffen wird, hat eine Chance von <b>20%%</b>, eine Sekundärexplosion für <b>40%%</b> Schaden in einem kleinen Radius auszulösen.",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "Jedes Ziel, das von einem <b>Explosionspfeil</b> getroffen wird, erhöht dessen Schaden um <b>10%%</b>, bis zu <b>50%%</b>.",
         "machine": true
       }
     },

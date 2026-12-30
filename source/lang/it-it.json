@@ -1665,13 +1665,13 @@
         "machine": true
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "Per <b>3</b> secondi dopo una <b>schivata</b>, il tuo <b>Arco</b> si tende il <b>%k</b> più velocemente.",
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "Per <b>(2 + %k)</b> secondi dopo una <b>schivata</b>, il tuo <b>Arco</b> si tende il <b>%k</b> più velocemente.",
         "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "<b>+%k</b> velocità di tensione dell'arco dopo una schivata",
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b> secondo, <b>+%k</b> velocità di tensione dell'arco",
         "machine": true
       }
     },
@@ -2104,6 +2104,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "Ogni nemico colpito da una <b>Freccia esplosiva</b> ha una probabilità del <b>20%%</b> di innescare un'esplosione secondaria in un piccolo raggio per <b>40%%</b> danni.",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "Ogni bersaglio colpito da una <b>Freccia esplosiva</b> ne aumenta i danni del <b>10%%</b>, fino al <b>50%%</b>.",
         "machine": true
       }
     },

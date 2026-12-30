@@ -1665,13 +1665,13 @@
         "machine": true
       },
       "description": {
-        "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": "<b>回避</b>後の<b>3</b>秒間、<b>弓</b>を引き絞る速度が<b>%k</b>上昇する。",
+        "en": "For <b>(2 + %k)</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
+        "text": "<b>回避</b>後の<b>(2 + %k)</b>秒間、<b>弓</b>を引き絞る速度が<b>%k</b>上昇する。",
         "machine": true
       },
       "per_level": {
-        "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": "回避後の弓引き絞り速度<b>+%k</b>",
+        "en": "<b>+%k</b> second, <b>+%k</b> bow draw speed",
+        "text": "<b>+%k</b>秒、弓引き絞り速度<b>+%k</b>",
         "machine": true
       }
     },
@@ -2104,6 +2104,13 @@
       "description": {
         "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
         "text": "<b>爆発矢</b>が命中したすべての敵は、<b>20%%</b>の確率で狭い範囲に<b>40%%</b>ダメージの二次爆発を発生させる。",
+        "machine": true
+      }
+    },
+    "vanilla:v_shrapnel_blast": {
+      "description": {
+        "en": "Every target hit with an <b>Explosive Arrow</b> increases its damage by <b>10%%</b>, up to <b>50%%</b>.",
+        "text": "<b>爆発矢</b>が命中した対象1体につき、そのダメージが<b>10%%</b>上昇する（最大<b>50%%</b>）。",
         "machine": true
       }
     },

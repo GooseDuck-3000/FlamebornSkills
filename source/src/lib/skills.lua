@@ -1,11 +1,25 @@
 -- Loads the skill definitions. Used by both phases:
 --   pregame (build/compile.lua) turns each skill's `node` into an add_node operation,
 --   ingame  (ingame/loop.lua)   needs the node ids the files register (id_guid).
--- A skill file returns { slug, node = {...} }.
+-- A skill file returns { slug, node = {...} }. A skill without a program of its own may be a data file instead: skills/<slug>.toml
+-- (lib/toml_skill.lua), listed in _list.lua like the others.
 local log = require("lib.log")
 local ids = require("lib.ids")
 
+local toml = require("lib.toml_skill")
+
 local M = {}
+
+-- require() for a skill: its .lua file, or its .toml file.
+local function load_file(folder, file)
+    local path = package.searchpath(folder .. "." .. file, (package.path:gsub("%.lua", ".toml")))
+    if not path then return require(folder .. "." .. file) end
+    if package.searchpath(folder .. "." .. file, package.path) then error("there is a .lua and a .toml file", 0) end
+    local f = assert(io.open(path, "rb"))
+    local text = f:read("a")
+    f:close()
+    return toml.skill(file, text)
+end
 
 -- True when a require error says this module does not exist (and not, say, a syntax error inside it).
 function M.is_missing(err, name)
@@ -26,7 +40,7 @@ local function load_folder(folder, out, seen)
     if type(list) ~= "table" then return end
     for _, file in ipairs(list) do
         local where = folder .. "/" .. tostring(file)
-        local ok, s = pcall(require, folder .. "." .. tostring(file))
+        local ok, s = pcall(load_file, folder, tostring(file))
         if not ok then
             log.err("failed to load " .. where .. ": " .. tostring(s))
         elseif type(s) ~= "table" or not ids.valid_slug(s.slug) then
