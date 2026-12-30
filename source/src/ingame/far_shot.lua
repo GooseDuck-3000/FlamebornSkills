@@ -1,5 +1,5 @@
 -- Far Shot: arrows from a bow leave it 15 % faster per level (speed only, gravity untouched).
--- Docs: docs/skills/far-shot.md
+-- Docs: docs/flameborn-skills/skills/far-shot.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 -- The DLL (native/src/far_shot.cpp) scales the launch velocity of each shot as it is spawned. This module only reports
 -- the level (as a factor) and the player's entity id: one node read per second, a DLL call only when something changed.

@@ -10,7 +10,7 @@
 --   * The terrain buffs' GUIDs: two are real (named in vanilla program 4903a7fc), the rest are constructed with
 --     docs/tools/fnv-preimage.ps1 (FNV-1a of the GUID = the buff id; docs/mechanics/buffs-and-attributes.md).
 -- Tar = 959210608 ("TarDebuff"; VERIFIED with the probe: the node lifts Movement_Mod in tar).
--- Docs: docs/skills/marshwalker.md
+-- Docs: docs/flameborn-skills/skills/marshwalker.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24):
 -- runs only for owners, in the game's VM, no Lua, no DLL.
 local terrain = require("lib.terrain_counter")   -- the program, shared with Snowwalker

@@ -1,5 +1,5 @@
 -- Venomous Blades (VANILLA skill): research placeholder, NOT loaded (commented out in skills/_list.lua).
--- Docs: docs/skills/v-venomous-blades.md
+-- Docs: docs/flameborn-skills/skills/v-venomous-blades.md
 --
 -- Vanilla nodes:
 --   * Venomous Blades (Ranger PassiveSkill, id = 1985702775, cost 2, raw text "Poison Blades"):
@@ -18,7 +18,7 @@
 -- Note: skills/venom_plunge.lua (Poisoned Talons) already patches a copy of 4abf7534 and retargets all 7 perks;
 --       skills/venom_boss_bane.lua (Venom Bane) already patches a copy of f10ff30e and retargets debuff 1598185391.
 --       Any future rework here must coordinate with those two patches so they don't overwrite each other.
---       Plan (not built yet): docs/skills/v-venomous-blades.md, Design: the 4abf7534 copy gets one
+--       Plan (not built yet): docs/flameborn-skills/skills/v-venomous-blades.md, Design: the 4abf7534 copy gets one
 --       owner and both changes splice into it; the 30 % branch becomes perk chance + 0.10; the poison counts as Vile Poison for
 --       the element mixes through an alias in lib/elemental_effects.lua.
 --

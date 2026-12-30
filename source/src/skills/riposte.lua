@@ -2,7 +2,7 @@
 -- +100 % critical chance for melee, ranged and magic, consumed by the first attack or spell hit. Every playstyle counts.
 -- There is no generic crit attribute, so the three per-type adders are raised.
 --
--- How (docs/skills/riposte.md), all in the node program (no Lua, no DLL):
+-- How (docs/flameborn-skills/skills/riposte.md), all in the node program (no Lua, no DLL):
 --   * every frame, parry events (forEachParryEvent, as Consecrated Ground): a parry by the player -> (re)apply the
 --     visible buff (10 s safety timeout) and, if not active yet, +1.0 to CritChance_Adder_Melee / _Ranged / _Magic and
 --     +0.25 to CritChance_Max (CritChance = clamp(Base x Mult + Adder, .., Max), Max 0.75: lifted to 1.0 so the
@@ -13,7 +13,7 @@
 --     hit already happened with the bonus (the event arrives after the hit). All hits of the same swing/spell in that
 --     frame share it.
 --   * the buff ending without a hit (10 s) also reverts; shutdown (respec, death, world exit) reverts.
--- VERIFIED in game: the buff appears on a parry and goes away on the next hit. Balancing open (docs/balance.md): strength, and whether all weapon types should count.
+-- VERIFIED in game: the buff appears on a parry and goes away on the next hit. Balancing open (docs/flameborn-skills/balance.md): strength, and whether all weapon types should count.
 local hitcat = require("lib.hit_category")
 local REBOUND = 2166505620
 local NEMESIS_NODE = 2346031477

@@ -23,7 +23,7 @@
 // function in the server exe (our fragment's server entry), the table from the server world as on a host.
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): an empty table
 // (nobody owns a copy's node) costs one read per sequence start; the table changes only with a player's nodes.
-// Docs: docs/skills/evasion-lunge.md, docs/mechanics/skill-gating.md "The one sequence start"; docs/data/sigdb-fragment.md
+// Docs: docs/flameborn-skills/skills/evasion-lunge.md, docs/mechanics/skill-gating.md "The one sequence start"; docs/data/sigdb-fragment.md
 namespace FlamebornSkills;
 
 using System.Collections.Frozen;
@@ -95,20 +95,21 @@ internal static unsafe class SequenceSwap
         return true;
     }
 
-    // tick thread
-    private static void Rebuild()
+    // tick thread; quiet: no log line (Rapid Blink's Mana, src/BlinkMana.cs, changes the table often)
+    internal static void Rebuild(bool quiet = false)
     {
         var next = new Dictionary<ulong, uint>();
         foreach (var s in SequenceSwaps.All)
         {
             if (!Present(s.Copy, s.Name)) continue;
             uint from = ReleaseEvent.SequenceIdOf(s.Vanilla), to = ReleaseEvent.SequenceIdOf(s.Copy);
-            foreach (var player in OwnedNodes.Owners(s.Node)) next[((ulong)player.Value << 32) | from] = to;
-            if (_local != 0 && LocalNodes.Contains(s.Node)) next[((ulong)_local << 32) | from] = to;
+            foreach (var player in OwnedNodes.Owners(s.Node))
+                if (!BlinkMana.Short(s.Node, player)) next[((ulong)player.Value << 32) | from] = to;
+            if (_local != 0 && LocalNodes.Contains(s.Node) && !BlinkMana.Short(s.Node, new EntityId(_local))) next[((ulong)_local << 32) | from] = to;
         }
         if (next.Count == _table.Count && next.All(kv => _table.TryGetValue(kv.Key, out var v) && v == kv.Value)) return;
         _table = next.ToFrozenDictionary();
-        _log?.Info($"sequence swap: {next.Count} swaps for {next.Keys.Select(k => k >> 32).Distinct().Count()} players");
+        if (!quiet) _log?.Info($"sequence swap: {next.Count} swaps for {next.Keys.Select(k => k >> 32).Distinct().Count()} players");
     }
 
     /// <summary>Notes every start of this copy (one copy at a time; tick thread, at load).</summary>
@@ -141,7 +142,7 @@ internal static unsafe class SequenceSwap
         _timed = Timed.ToFrozenDictionary(kv => kv.Key, kv => kv.Value.To);
     }
 
-    private static bool Present(Guid copy, string name)
+    internal static bool Present(Guid copy, string name)
     {
         if (Registered.Contains(copy)) return true;
         bool ok;

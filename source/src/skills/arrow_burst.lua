@@ -3,7 +3,7 @@
 -- the target included, takes half of the hit's damage with its weak-spot or backstab multiplier (the burst grid,
 -- lib/arrow_burst_code.lua). Bought behind Splinter Shot (skills/arrow_burst_simple.lua), which does the same for the
 -- simple arrows and owns the shared burst templates.
--- Docs: docs/skills/arrow-burst.md
+-- Docs: docs/flameborn-skills/skills/arrow-burst.md
 -- Built as data, no scan, no Lua, no DLL; nothing runs until an arrow lands:
 --   * node: a clone of Echoing Explosives (530860338), a flag; id_guid so the patched programs can check it.
 --   * patch "shot": a copy of the regular arrow program c0a8231a. After a landed hit (word 187, where `brt -> @187`

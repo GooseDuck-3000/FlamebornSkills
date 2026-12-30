@@ -2,7 +2,7 @@
 -- One-handed weapon damage scales with Intelligence: +3 / 4 / 5 % per point at level 1 / 2 / 3. VERIFIED:
 -- raises one-handed damage, no other weapon types.
 --
--- How (Veil of Night's pattern, docs/skills/veil-of-night.md; no DLL):
+-- How (Veil of Night's pattern, docs/flameborn-skills/skills/veil-of-night.md; no DLL):
 --   * node: a Rebound clone with our own program; its config 168593383 carries 0.01 per level.
 --     Levels, so that an item's skill bonus can raise it (it only raises nodes with levels).
 --   * node program: every second fetchAttribute(Intelligence, a sint32) -> bonus = Intelligence x (0.02 + 0.01 x level) (the `mul`
@@ -12,7 +12,7 @@
 --     change and apply the new one (fresh scratch variables, as Veil of Night). Buff renewed every second.
 --     Shutdown (respec, death, world exit): revert and remove.
 --   * buff "Spellblade": hidden marker, no effect of its own (Nemesis's program, values 0).
--- Docs: docs/skills/spellblade.md
+-- Docs: docs/flameborn-skills/skills/spellblade.md
 local REBOUND = 2166505620
 local NEMESIS_NODE = 2346031477
 local FLOAT_CONFIG_BUFF = 2886977219

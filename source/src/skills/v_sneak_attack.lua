@@ -1,5 +1,5 @@
 -- Sneak Attack rework (VANILLA skill changed; Ranger node). VERIFIED.
--- Docs: docs/skills/v-sneak-attack.md
+-- Docs: docs/flameborn-skills/skills/v-sneak-attack.md
 -- Vanilla Sneak Attack (Ranger, 606477139, cost 3, no program) stays as it is (+900 % damage on a sneak attack). Added: when
 -- you enter combat, +100 % dagger damage and +50 % movement speed for 5 seconds, shown as the buff "Ambush",
 -- at most once every 45 seconds.

@@ -46,5 +46,14 @@ internal static class PetArsenals
             ],
             Rules = [],
         }, true),
+        (new("1bca0cc3-c5a2-434a-82d8-2e512e3ca5d8"), "murder_of_crows_crow", new ArsenalSpec
+        {
+            From = new Guid("b4320010-373e-4693-b498-9e8fa26ba9bf"),
+            Attacks =
+            [
+                new ArsenalAttack { ModifyIndex = 0, Sequence = new Guid("d838c77a-2b10-4bc7-8171-152405fadad9"), Selection = [Is.Game("AngleToTargetConstrain", ("maxAngle", (object)40.0), ("minAngle", (object)0.0), ("negated", (object)false)), Is.Game("DistanceConstrain", ("max", (object)2.5), ("min", (object)0.0), ("negated", (object)false))] },
+                new ArsenalAttack { ModifyIndex = 1, Sequence = new Guid("62c2b0b3-72fb-4c82-a8fc-57d989b2f620"), Fields = new Dictionary<string, object> { ["minRange"] = 2 }, Selection = [Is.Game("AngleToTargetConstrain", ("maxAngle", (object)40.0), ("minAngle", (object)0.0), ("negated", (object)false)), Is.Game("DistanceConstrain", ("max", (object)20.0), ("min", (object)2.5), ("negated", (object)false))] },
+            ],
+        }, true),
     ];
 }

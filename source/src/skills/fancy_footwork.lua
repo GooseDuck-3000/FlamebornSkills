@@ -9,7 +9,7 @@
 --     smoothed effectiveMovementMod); reverts at once when InRangeCombat clears, and on shutdown (respec, death, world
 --     exit).
 -- Game text: "%%" is a literal %.
--- Docs: docs/skills/fancy-footwork.md
+-- Docs: docs/flameborn-skills/skills/fancy-footwork.md
 local REBOUND = 2166505620
 local MOVEMENT_MOD = "75f222d4-8cb9-4e4b-bb99-73f692d78f07"
 

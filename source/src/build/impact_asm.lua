@@ -73,11 +73,15 @@ M.TYPES = {
     -- program bfcd8d16 (its spawnEntity faction argument)
     ["ecs.Faction"] = { hash = 871012291, size = 1 },
     -- Physics queries (as the explosive arrow 12313fe2): StartQuery::queryId, StartQuery::colliderFlag
-    ["impact.QueryId"] = { hash = 2073429849, size = 4 },
-    ["impact.ColliderFlag"] = { hash = 2214366935, size = 2 },
+    ["ecs.QueryId"] = { hash = 2073429849, size = 4 },
+    ["ecs.ColliderFlags"] = { hash = 2214366935, size = 2 },
 }
 -- Natives: FNV-1a of the node name, argc (Kiln tools/impact/data/natives.json).
 M.NATIVES = {
+    -- our own C# native (src/Natives.cs): (player); result 1 = a ward, not a shield, in the off-hand slot
+    ["flameborn-skills.HoldsWard"] = { hash = 0x5bb0e96e, argc = 1 },
+    -- (player); result 1 = a two-handed melee weapon in hand
+    ["flameborn-skills.HoldsTwoHander"] = { hash = 0x099a1cc0, argc = 1 },
     getRoot = { hash = 0xbf5ad13b, argc = 1 },     -- (out root)
     getSelf = { hash = 0x01d09759, argc = 1 },     -- (out self): the entity running the program
     isDaytime = { hash = 0x52de54cc, argc = 0 },   -- result 1 = day
@@ -129,8 +133,8 @@ M.NATIVES = {
     -- Loop as the vanilla Shockwave program 48531bb8 does: index = 0 each frame, call until 0, compare the blocker
     -- with getRoot. Handler sub_1403E49D0 (IDA): outputs event fields 5 (blocker), 4 and 6 (unknown).
     forEachParryEvent = { hash = 0xc5453cfb, argc = 5 },
-    -- 25 arguments (handler sub_1403E3750). Slots (args[0] = first listed; docs/skills/rat-king.md, research):
-    -- full table docs/skills/momentum.md (types.lua field order). 2 wasBlockBroken, 4 wasCrit, 6 wasKillingBlow, 12 weaponCategory, 14 rootEntity, 15 sourceEntity, 21 healthChange,
+    -- 25 arguments (handler sub_1403E3750). Slots (args[0] = first listed; docs/flameborn-skills/skills/rat-king.md, research):
+    -- full table docs/flameborn-skills/skills/momentum.md (types.lua field order). 2 wasBlockBroken, 4 wasCrit, 6 wasKillingBlow, 12 weaponCategory, 14 rootEntity, 15 sourceEntity, 21 healthChange,
     -- 16 targetRootEntity, 17 targetEntity, 18 weaponEntity, 19 position, 23 index, 24 tick. Result 1 = an event.
     forEachHitEvent = { hash = 0x9f34f4ea, argc = 25 },
     -- (mask WeaponCategoryTypeMask, category WeaponCategoryReference); result 1 = the category's type bit is in the

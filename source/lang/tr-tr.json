@@ -6,1587 +6,2128 @@
     "node:focus_all_weapons": {
       "name": {
         "en": "Focus Gain: Weapons",
-        "text": ""
+        "text": "Odak Kazanımı: Silahlar",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with weapons. Wands are not affected.",
-        "text": ""
+        "text": "Silahlarla vuruş başına kazanılan Odağı <b>1</b> artırır. Değnekler etkilenmez.",
+        "machine": true
       }
     },
     "node:focus_tools": {
       "name": {
         "en": "Focus Gain: Tools",
-        "text": ""
+        "text": "Odak Kazanımı: Aletler",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": ""
+        "text": "Yarma baltaları ve kazmalarla vuruş başına kazanılan Odağı artırır.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Focus per hit",
-        "text": ""
+        "text": "Vuruş başına <b>+1</b> Odak",
+        "machine": true
       }
     },
     "node:focus_daggers": {
       "name": {
         "en": "Focus Gain: Daggers",
-        "text": ""
+        "text": "Odak Kazanımı: Hançerler",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with daggers.",
-        "text": ""
+        "text": "Hançerlerle vuruş başına kazanılan Odağı <b>1</b> artırır.",
+        "machine": true
       }
     },
     "node:focus_two_handed": {
       "name": {
         "en": "Focus Gain: Two-Handed",
-        "text": ""
+        "text": "Odak Kazanımı: Çift Elli",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with greatswords, greataxes and hammers.",
-        "text": ""
+        "text": "Büyükkılıçlar, büyük baltalar ve çekiçlerle vuruş başına kazanılan Odağı <b>1</b> artırır.",
+        "machine": true
       }
     },
     "buff:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "Gece Örtüsü",
+        "machine": true
       },
       "description": {
         "en": "Night: faster movement, enemies notice you less.",
-        "text": ""
+        "text": "Gece: daha hızlı hareket, düşmanlar seni daha az fark eder.",
+        "machine": true
       }
     },
     "node:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "Gece Örtüsü",
+        "machine": true
       },
       "description": {
         "en": "At night, you move <b>%k</b> faster and enemies notice you <b>%k</b> less.",
-        "text": ""
+        "text": "Geceleyin <b>%k</b> daha hızlı hareket edersin ve düşmanlar seni <b>%k</b> daha az fark eder.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed and <b>-%k</b> enemy attention at night per level",
-        "text": ""
+        "text": "Seviye başına geceleyin <b>+%k</b> hareket hızı ve <b>-%k</b> düşman dikkati",
+        "machine": true
       }
     },
     "node:venom_boss_bane": {
       "name": {
         "en": "Venom Bane",
-        "text": ""
+        "text": "Zehir Felaketi",
+        "machine": true
       },
       "description": {
         "en": "Poison from the <b>Venomous Blades</b> Dagger perk deals <b>15%%</b> more damage to bosses.",
-        "text": ""
+        "text": "<b>Zehirli Bıçaklar</b> Hançer yeteneğinin zehri patronlara <b>%%15</b> daha fazla hasar verir.",
+        "machine": true
       }
     },
     "node:venom_plunge": {
       "name": {
         "en": "Crash Down: Talons",
-        "text": ""
+        "text": "Aşağı Vurma: Pençeler",
+        "machine": true
       },
       "description": {
         "en": "<b>Crash Down</b> with Daggers always poisons the enemies it hits when using Daggers with the <b>Venomous Blades</b> perk.",
-        "text": ""
+        "text": "<b>Zehirli Bıçaklar</b> yeteneğine sahip Hançerlerle yapılan <b>Aşağı Vurma</b>, isabet ettiği düşmanları her zaman zehirler.",
+        "machine": true
       }
     },
     "buff:smithing": {
       "name": {
         "en": "Cooldown: Smithing",
-        "text": ""
+        "text": "Bekleme Süresi: Demircilik",
+        "machine": true
       },
       "description": {
         "en": "Your tools need time before you can repair again.",
-        "text": ""
+        "text": "Tekrar tamir edebilmek için aletlerinin biraz zamana ihtiyacı var.",
+        "machine": true
       }
     },
     "node:smithing": {
       "name": {
         "en": "Smithing",
-        "text": ""
+        "text": "Demircilik",
+        "machine": true
       },
       "description": {
         "en": "While sitting, press the <b>Skill key</b> (default G) to repair your equipment by <b>48%%</b>, like a repair kit.\n\n<b>Cooldown:</b> 10 minutes",
-        "text": ""
+        "text": "Otururken <b>Yetenek tuşuna</b> (varsayılan G) basarak ekipmanını bir tamir seti gibi <b>%%48</b> oranında tamir et.\n\n<b>Bekleme Süresi:</b> 10 dakika",
+        "machine": true
       }
     },
     "buff:barbarian_shout": {
       "name": {
         "en": "Cooldown: Shout",
-        "text": ""
+        "text": "Bekleme Süresi: Nara",
+        "machine": true
       },
       "description": {
         "en": "Your voice needs a moment before the next Shout.",
-        "text": ""
+        "text": "Bir sonraki Nara için sesinin biraz dinlenmesi gerekiyor.",
+        "machine": true
       }
     },
     "node:barbarian_shout": {
       "name": {
         "en": "Barbarian Shout",
-        "text": ""
+        "text": "Barbar Narası",
+        "machine": true
       },
       "description": {
         "en": "With a <b>Two-Handed</b> weapon, press the <b>Skill key</b> (default G) to unleash a <b>Shockwave</b>: it pushes back nearby enemies and fills their <i>Stun Bar</i>, scaling with your Strength and level.\n\n<b>Cooldown:</b> 20 seconds",
-        "text": ""
+        "text": "Bir <b>Çift Elli</b> silah kuşanmışken <b>Yetenek tuşuna</b> (varsayılan G) basarak bir <b>Şok Dalgası</b> sal: yakındaki düşmanları geri iter ve Kuvvetin ile seviyene göre <i>Sersemletme Çubuklarını</i> doldurur.\n\n<b>Bekleme Süresi:</b> 20 saniye",
+        "machine": true
       }
     },
     "node:rat_king": {
       "name": {
         "en": "Rat King",
-        "text": ""
+        "text": "Sıçan Kralı",
+        "machine": true
       },
       "description": {
-        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
-        "text": ""
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": "Bir yakın dövüş silahı, yay veya fırlatılabilir eşyayla yapılan her vuruşta, 20 saniye boyunca senin için savaşacak bir <b>Sıçan</b> çağırma şansı <b>(2 + %k)</b> olur. Aynı anda yalnızca bir sıçan; <b>Sıçan Sürüsü</b> sayıyı artırır.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> chance per level",
-        "text": ""
+        "text": "Seviye başına <b>%k</b> şans",
+        "machine": true
       }
     },
     "node:rat_mischief": {
       "name": {
         "en": "Rat Mischief",
-        "text": ""
+        "text": "Sıçan Sürüsü",
+        "machine": true
       },
       "description": {
         "en": "<b>Rat King</b> can have <b>%k</b> more rats at a time.",
-        "text": ""
+        "text": "<b>Sıçan Kralı</b> aynı anda <b>%k</b> daha fazla sıçana sahip olabilir.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> rat per level",
-        "text": ""
+        "text": "Seviye başına <b>%k</b> sıçan",
+        "machine": true
       }
     },
     "buff:wolf_companion:mend_fx": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "Yoldaş İyileştirme",
+        "machine": true
       },
       "description": {
         "en": "Your companion is being mended.",
-        "text": ""
+        "text": "Yoldaşın iyileştiriliyor.",
+        "machine": true
       }
     },
     "buff:wolf_companion:cooldown": {
       "name": {
         "en": "Cooldown: Companion",
-        "text": ""
+        "text": "Bekleme Süresi: Yoldaş",
+        "machine": true
       },
       "description": {
         "en": "You can summon a companion again when this ends.",
-        "text": ""
+        "text": "Bu etki sona erdiğinde tekrar bir yoldaş çağırabilirsin.",
+        "machine": true
       }
     },
     "node:wolf_companion": {
       "name": {
         "en": "Wolf Companion",
-        "text": ""
+        "text": "Kurt Yoldaş",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": "Elinde bir <b>Yay</b> varken çatışma dışında <b>Yetenek tuşuna</b> (varsayılan G) basarak seninle aynı seviyede, yanında savaşan bir <b>Kurt</b> çağır. Kurdunu yanına çağırmak için çatışma dışında tekrar bas. Göndermek için 5 saniye içinde iki kez çağır. Aynı anda yalnızca bir yoldaşın olabilir.\n\n<b>Bekleme Süresi:</b> Her çağırmadan sonra 60 saniye, tüm yoldaşlar için ortaktır. Dünyadan ayrıldığında kurt da ayrılır.",
+        "machine": true
       }
     },
     "node:mend_pet": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "Yoldaş İyileştirme",
+        "machine": true
       },
       "description": {
         "en": "When you use a <b>Bandage</b> on yourself, your <b>Companion</b> is mended too: it regains <b>4%%</b> of its health every second for 10 seconds, <b>+0.1%%</b> per level of yours (at most <b>8%%</b>). Its healing is not interrupted by hits.",
-        "text": ""
+        "text": "Kendine bir <b>Bandaj</b> kullandığında <b>Yoldaşın</b> da iyileşir: 10 saniye boyunca her saniye canının <b>%%4</b>'ünü ve seviyene göre <b>+%%0.1</b> daha fazlasını (en fazla <b>%%8</b>) yeniler. İyileşmesi darbe aldığında kesilmez.",
+        "machine": true
       }
     },
     "node:boar_companion": {
       "name": {
         "en": "Boar Companion",
-        "text": ""
+        "text": "Yaban Domuzu Yoldaş",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": "Elinde bir <b>Yay</b> varken çatışma dışında <b>Yetenek tuşuna</b> (varsayılan G) basarak seninle aynı seviyede, yanında savaşan ve düşmanların dikkatini üzerine çeken bir <b>Yaban Domuzu</b> çağır. Domuzunu yanına çağırmak için çatışma dışında tekrar bas. Göndermek için 5 saniye içinde iki kez çağır. Aynı anda yalnızca bir yoldaşın olabilir.\n\n<b>Bekleme Süresi:</b> Her çağırmadan sonra 60 saniye, tüm yoldaşlar için ortaktır. Dünyadan ayrıldığında yaban domuzu da ayrılır.",
+        "machine": true
       }
     },
     "node:tiger_companion": {
       "name": {
         "en": "Tiger Companion",
-        "text": ""
+        "text": "Kaplan Yoldaş",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": "Elinde bir <b>Yay</b> varken çatışma dışında <b>Yetenek tuşuna</b> (varsayılan G) basarak seninle aynı seviyede, senden daha az düşman dikkati çekerken yüksek kesme hasarı veren bir <b>Kılıçdiş</b> çağır. Yoldaşını yanına çağırmak için çatışma dışında tekrar bas. Göndermek için 5 saniye içinde iki kez çağır. Aynı anda yalnızca bir yoldaşın olabilir.\n\n<b>Bekleme Süresi:</b> Her çağırmadan sonra 60 saniye, tüm yoldaşlar için ortaktır. Dünyadan ayrıldığında kılıçdiş de ayrılır.",
+        "machine": true
       }
     },
     "node:full_belly": {
       "name": {
         "en": "But what about second 'last meal'?",
-        "text": ""
+        "text": "Peki ya ikinci 'son yemek'?",
+        "machine": true
       },
       "description": {
         "en": "Requires <b>Last Meal</b>. Your Food buffs last their full duration again, and still persist through death.",
-        "text": ""
+        "text": "<b>Son Yemek</b> gerektirir. Yiyecek güçlendirmelerin yeniden tam süresince devam eder ve ölümden sonra da kalıcı olur.",
+        "machine": true
       }
     },
     "buff:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "Taze Hava",
+        "machine": true
       },
       "description": {
         "en": "Out of combat and out of the Shroud: Stamina recharges sooner and faster.",
-        "text": ""
+        "text": "Çatışma ve Pus dışında: Enerji daha erken ve daha hızlı yenilenir.",
+        "machine": true
       }
     },
     "node:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "Taze Hava",
+        "machine": true
       },
       "description": {
         "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": ""
+        "text": "Çatışma dışında ve <b>Pus</b> dışındayken Temel Enerji Yenilemen <b>%k</b> artar ve seviye başına <b>-0.1 sn</b> enerji yenilenme gecikmesi kazanırsın.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay",
-        "text": ""
+        "text": "<b>%k</b> Temel Enerji Yenilemesi, <b>-0.1 sn</b> enerji yenilenme gecikmesi",
+        "machine": true
       }
     },
     "node:spellblade": {
       "name": {
         "en": "Spellblade",
-        "text": ""
+        "text": "Büyülü Kılıç",
+        "machine": true
       },
       "description": {
         "en": "Your <b>One-Handed</b> weapon damage is increased by <b>(2 + %k)</b> per point of <b>Intelligence</b>.",
-        "text": ""
+        "text": "<b>Tek Elli</b> silah hasarın her <b>Zekâ</b> puanı başına <b>(2 + %k)</b> artar.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> one-handed damage per point of Intelligence",
-        "text": ""
+        "text": "Zekâ puanı başına <b>+%k</b> tek elli silah hasarı",
+        "machine": true
       }
     },
     "node:quick_roll": {
       "name": {
         "en": "Quick Roll",
-        "text": ""
+        "text": "Hızlı Yuvarlanma",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dodge</b> carries you further: for <b>0.5</b> seconds after you start a dodge, you move <b>%k</b> faster.\n\nWorks with <b>Strategic Maneuver</b>. Does not work with <b>Blink</b>.",
-        "text": ""
+        "text": "Her <b>kaçınma</b> seni daha uzağa taşır: kaçınmaya başladıktan sonraki <b>0.5</b> saniye boyunca <b>%k</b> daha hızlı hareket edersin.\n\n<b>Stratejik Manevra</b> ile çalışır. <b>Sıçrama</b> ile çalışmaz.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed during a dodge",
-        "text": ""
+        "text": "Kaçınma sırasında <b>+%k</b> hareket hızı",
+        "machine": true
       }
     },
     "buff:consecrated_parry:burn": {
       "name": {
         "en": "Consecrated Flames",
-        "text": ""
+        "text": "Kutsanmış Alevler",
+        "machine": true
       },
       "description": {
         "en": "Burning on consecrated ground.",
-        "text": ""
+        "text": "Kutsanmış zeminde yanıyor.",
+        "machine": true
       }
     },
     "node:consecrated_parry": {
       "name": {
         "en": "Consecrated Ground",
-        "text": ""
+        "text": "Kutsanmış Zemin",
+        "machine": true
       },
       "description": {
         "en": "Parrying with a <b>Shield</b> or <b>Ward</b> sets the ground beneath you ablaze. Enemies inside burn twice per second; the fire's strength follows your <b>Parry</b>.\n\n<b>Cooldown:</b> 10 seconds",
-        "text": ""
+        "text": "Bir <b>Kalkan</b> veya <b>Büyü Kalkanı</b> ile savuşturmak altındaki zemini tutuşturur. İçindeki düşmanlar saniyede iki kez yanar; ateşin gücü <b>Savuşturma</b> değerine göre artar.\n\n<b>Bekleme Süresi:</b> 10 saniye",
+        "machine": true
       }
     },
     "buff:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "Karşı Hamle",
+        "machine": true
       },
       "description": {
         "en": "Your next attack or spell is a critical hit.",
-        "text": ""
+        "text": "Bir sonraki saldırın veya büyün kritik vuruş olur.",
+        "machine": true
       }
     },
     "node:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "Karşı Hamle",
+        "machine": true
       },
       "description": {
         "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
-        "text": ""
+        "text": "Başarılı bir <b>Savuşturma</b> yapmak, 10 saniye içindeki bir sonraki <b>saldırını veya büyünü</b> garantili <b>kritik vuruş</b> yapar (yakın dövüş, menzilli ve büyü için +%%100 kritik şansı).",
+        "machine": true
+      }
+    },
+    "node:spiked_shell": {
+      "name": {
+        "en": "Spiked Shell",
+        "text": "Dikenli Kabuk",
+        "machine": true
+      },
+      "description": {
+        "en": "Blocking an attack with a <b>Shield</b> deals <b>%k</b> of your <b>physical armor</b> as <b>blunt damage</b> to the attacker and makes it flinch.",
+        "text": "Bir saldırıyı <b>Kalkan</b> ile engellemek, saldırgana <b>fiziksel zırhının</b> <b>%k</b> kadarı <b>ezici hasar</b> verir ve onu sendeletir.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of your physical armor as damage",
+        "text": "Fiziksel zırhının <b>+%k</b> kadarı hasar",
+        "machine": true
+      }
+    },
+    "buff:thrown_traps:vulnerable": {
+      "name": {
+        "en": "Vulnerable",
+        "text": "Savunmasız",
+        "machine": true
+      },
+      "description": {
+        "en": "Hit by a Snap Trap: all physical and elemental resistances lowered by 15 percent.",
+        "text": "Bir Ani Tuzak tarafından vuruldu: tüm fiziksel ve element dirençleri yüzde 15 azaldı.",
+        "machine": true
+      }
+    },
+    "node:thrown_traps": {
+      "name": {
+        "en": "Thrown Traps",
+        "text": "Fırlatılan Tuzaklar",
+        "machine": true
+      },
+      "description": {
+        "en": "You can craft <b>Throwing Snap Traps</b> at the Workbench: thrown where you aim, they snap shut on the first enemy, damage and stun it, and leave it <b>Vulnerable</b> for <b>15</b> seconds: all its physical and elemental resistances are lowered by <b>15%%</b>. Their damage grows with your level, <b>Strength</b> and <b>Dexterity</b>.",
+        "text": "Tezgâhta <b>Fırlatılan Ani Tuzaklar</b> üretebilirsin: nişan aldığın yere fırlatıldığında ilk düşmanın üzerine kapanır, hasar verip sersemletir ve <b>15</b> saniye boyunca <b>Savunmasız</b> bırakır: tüm fiziksel ve element dirençleri <b>%%15</b> azalır. Hasarları seviyene, <b>Kuvvet</b> ve <b>Beceriklilik</b> puanına göre artar.",
+        "machine": true
+      }
+    },
+    "node:murder_of_crows": {
+      "name": {
+        "en": "Murder of Crows",
+        "text": "Karga Sürüsü",
+        "machine": true
+      },
+      "description": {
+        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
+        "text": "Çatışmaya girdiğinde, yetenek seviyesi başına bir <b>Karga</b> süzülüp iner ve çatışma bitene kadar senin için savaşır.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+1</b> crow",
+        "text": "<b>+1</b> karga",
+        "machine": true
+      }
+    },
+    "node:conjuration_totems": {
+      "name": {
+        "en": "Conjuration: Totems",
+        "text": "Çağrı: Totemler",
+        "machine": true
+      },
+      "description": {
+        "en": "Your <b>Totems</b> deal <b>%k</b> more damage and last <b>(2 + %k)</b> seconds longer.",
+        "text": "<b>Totemlerin</b> <b>%k</b> daha fazla hasar verir ve <b>(2 + %k)</b> saniye daha uzun süre kalır.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+7%%</b> damage, <b>+1</b> second",
+        "text": "<b>+%%7</b> hasar, <b>+1</b> saniye",
+        "machine": true
       }
     },
     "buff:momentum:tier1": {
       "name": {
         "en": "Momentum I",
-        "text": ""
+        "text": "İvme I",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 2%% more damage, and your melee attacks are 3%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ardışık vuruşların %%2 daha fazla hasar verir ve yakın dövüş saldırıların %%3 daha hızlıdır. Hasar almak bunu sıfırlar.",
+        "machine": true
       }
     },
     "buff:momentum:tier2": {
       "name": {
         "en": "Momentum II",
-        "text": ""
+        "text": "İvme II",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 4%% more damage, and your melee attacks are 6%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ardışık vuruşların %%4 daha fazla hasar verir ve yakın dövüş saldırıların %%6 daha hızlıdır. Hasar almak bunu sıfırlar.",
+        "machine": true
       }
     },
     "buff:momentum:tier3": {
       "name": {
         "en": "Momentum III",
-        "text": ""
+        "text": "İvme III",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 6%% more damage, and your melee attacks are 9%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ardışık vuruşların %%6 daha fazla hasar verir ve yakın dövüş saldırıların %%9 daha hızlıdır. Hasar almak bunu sıfırlar.",
+        "machine": true
       }
     },
     "buff:momentum:tier4": {
       "name": {
         "en": "Momentum IV",
-        "text": ""
+        "text": "İvme IV",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 8%% more damage, and your melee attacks are 12%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ardışık vuruşların %%8 daha fazla hasar verir ve yakın dövüş saldırıların %%12 daha hızlıdır. Hasar almak bunu sıfırlar.",
+        "machine": true
       }
     },
     "buff:momentum:tier5": {
       "name": {
         "en": "Momentum V",
-        "text": ""
+        "text": "İvme V",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 10%% more damage, and your melee attacks are 15%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ardışık vuruşların %%10 daha fazla hasar verir ve yakın dövüş saldırıların %%15 daha hızlıdır. Hasar almak bunu sıfırlar.",
+        "machine": true
       }
     },
     "buff:momentum:tier6": {
       "name": {
         "en": "Momentum VI",
-        "text": ""
+        "text": "İvme VI",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 12%% more damage, and your melee attacks are 18%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ardışık vuruşların %%12 daha fazla hasar verir ve yakın dövüş saldırıların %%18 daha hızlıdır. Hasar almak bunu sıfırlar.",
+        "machine": true
       }
     },
     "buff:momentum:tier7": {
       "name": {
         "en": "Momentum VII",
-        "text": ""
+        "text": "İvme VII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 14%% more damage, and your melee attacks are 21%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ardışık vuruşların %%14 daha fazla hasar verir ve yakın dövüş saldırıların %%21 daha hızlıdır. Hasar almak bunu sıfırlar.",
+        "machine": true
       }
     },
     "buff:momentum:tier8": {
       "name": {
         "en": "Momentum VIII",
-        "text": ""
+        "text": "İvme VIII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 16%% more damage, and your melee attacks are 24%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ardışık vuruşların %%16 daha fazla hasar verir ve yakın dövüş saldırıların %%24 daha hızlıdır. Hasar almak bunu sıfırlar.",
+        "machine": true
       }
     },
     "buff:momentum:tier9": {
       "name": {
         "en": "Momentum IX",
-        "text": ""
+        "text": "İvme IX",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 18%% more damage, and your melee attacks are 27%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ardışık vuruşların %%18 daha fazla hasar verir ve yakın dövüş saldırıların %%27 daha hızlıdır. Hasar almak bunu sıfırlar.",
+        "machine": true
       }
     },
     "buff:momentum:tier10": {
       "name": {
         "en": "Momentum X",
-        "text": ""
+        "text": "İvme X",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 20%% more damage, and your melee attacks are 30%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ardışık vuruşların %%20 daha fazla hasar verir ve yakın dövüş saldırıların %%30 daha hızlıdır. Hasar almak bunu sıfırlar.",
+        "machine": true
       }
     },
     "node:momentum": {
       "name": {
         "en": "Momentum",
-        "text": ""
+        "text": "İvme",
+        "machine": true
       },
       "description": {
         "en": "Each consecutive <b>hit</b> increases your damage by <b>2%%</b> and your melee attack speed by <b>3%%</b>, up to <b>20%%</b> damage and <b>30%%</b> attack speed. Taking damage resets the bonus; it also fades 8 seconds after your last hit.",
-        "text": ""
+        "text": "Ardışık her <b>vuruş</b> hasarını <b>%%2</b> ve yakın dövüş saldırı hızını <b>%%3</b> artırır; en fazla <b>%%20</b> hasar ve <b>%%30</b> saldırı hızına ulaşır. Hasar almak bonusu sıfırlar; ayrıca son vuruşundan 8 saniye sonra kaybolur.",
+        "machine": true
       }
     },
     "node:cleave": {
       "name": {
         "en": "Cleave",
-        "text": ""
+        "text": "Biçme",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Sword</b> and <b>Greatsword</b> hits have a <b>15%%</b> chance to cleave the closest other enemy within <b>5 m</b> and a <b>10%%</b> chance to cleave the two closest: they take the same damage and stagger.",
-        "text": ""
+        "text": "<b>Kılıç</b> ve <b>Büyükkılıç</b> vuruşlarının <b>5 m</b> içindeki en yakın diğer düşmanı biçme şansı <b>%%15</b>, en yakın iki düşmanı biçme şansı <b>%%10</b> olur: aynı hasarı alır ve sendelerler.",
+        "machine": true
       }
     },
     "buff:maim:maimed": {
       "name": {
         "en": "Maimed",
-        "text": ""
+        "text": "Sakatlanmış",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "Hareket hızı yüzde 50 azaldı.",
+        "machine": true
       }
     },
     "buff:maim:rend": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Parçalama",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Kanama: her yarım saniyede bir hasar alır.",
+        "machine": true
       }
     },
     "buff:maim:rend2": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Parçalama",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Kanama: her yarım saniyede bir hasar alır.",
+        "machine": true
       }
     },
     "buff:maim:rend3": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Parçalama",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Kanama: her yarım saniyede bir hasar alır.",
+        "machine": true
       }
     },
     "node:maim": {
       "name": {
         "en": "Maim",
-        "text": ""
+        "text": "Sakatlama",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Axe</b> and <b>Great Axe</b> hits have a <b>50%%</b> chance to <b>Maim</b> the enemy, reducing its movement speed by <b>50%%</b> for 8 seconds.\n\nHits have a <b>15%%</b> chance to <b>Rend</b> (<b>Critical hits</b> always): the enemy bleeds for the hit's damage again over 5 seconds. Stacks up to 3 times.",
-        "text": ""
+        "text": "<b>Balta</b> ve <b>Büyük Balta</b> vuruşlarının düşmanı <b>Sakatlama</b> şansı <b>%%50</b> olur; 8 saniye boyunca hareket hızını <b>%%50</b> azaltır.\n\nVuruşların <b>Parçalama</b> uygulama şansı <b>%%15</b> olur (<b>Kritik vuruşlar</b> her zaman uygular): düşman 5 saniye boyunca vuruşun hasarı kadar tekrar kanama hasarı alır. En fazla 3 kez birikir.",
+        "machine": true
       }
     },
     "buff:sunder:sundered": {
       "name": {
         "en": "Sundered",
-        "text": ""
+        "text": "Zırhı Kırık",
+        "machine": true
       },
       "description": {
         "en": "Armor broken: takes 25 percent more physical damage.",
-        "text": ""
+        "text": "Zırh kırıldı: yüzde 25 daha fazla fiziksel hasar alır.",
+        "machine": true
       }
     },
     "buff:sunder:crushed": {
       "name": {
         "en": "Crushed",
-        "text": ""
+        "text": "Ezilmiş",
+        "machine": true
       },
       "description": {
         "en": "Takes 35 percent more physical damage.",
-        "text": ""
+        "text": "Yüzde 35 daha fazla fiziksel hasar alır.",
+        "machine": true
       }
     },
     "node:sunder": {
       "name": {
         "en": "Sunder",
-        "text": ""
+        "text": "Zırh Kırma",
+        "machine": true
       },
       "description": {
         "en": "<b>Heavy attacks</b> and <b>Crash Down</b> with <b>Maces</b> and <b>Hammers</b> break armor: the enemy takes <b>25%%</b> more physical damage for 6 seconds.\n\nHitting a <b>stunned</b> enemy makes it take <b>35%%</b> more physical damage for 5 seconds.\n\nYour hits deal <b>25%%</b> more stamina damage to <b>bosses</b>.",
-        "text": ""
+        "text": "<b>Gürz</b> ve <b>Çekiçlerle</b> yapılan <b>Ağır saldırılar</b> ve <b>Aşağı Vurma</b> zırh kırar: düşman 6 saniye boyunca <b>%%25</b> daha fazla fiziksel hasar alır.\n\n<b>Sersemlemiş</b> bir düşmana vurmak, onun 5 saniye boyunca <b>%%35</b> daha fazla fiziksel hasar almasını sağlar.\n\nVuruşların <b>patronlara</b> <b>%%25</b> daha fazla enerji hasarı verir.",
+        "machine": true
       }
     },
     "node:lightly_fortified": {
       "name": {
         "en": "Lightly Fortified",
-        "text": ""
+        "text": "Hafif Tahkimat",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Heavy Attacks</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Düşman vuruşları artık <b>Ağır Saldırılarını kesintiye uğratmaz</b>. Hasarı yine de alırsın.\n\nPatron saldırılarına, uzun sersemletmelere veya fırlatılmaya karşı korumaz.",
+        "machine": true
       }
     },
     "node:heavily_fortified": {
       "name": {
         "en": "Heavily Fortified",
-        "text": ""
+        "text": "Ağır Tahkimat",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Light Attacks</b> or <b>Tool swings</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Düşman vuruşları artık <b>Hafif Saldırılarını</b> veya <b>Alet savuruşlarını kesintiye uğratmaz</b>. Hasarı yine de alırsın.\n\nPatron saldırılarına, uzun sersemletmelere veya fırlatılmaya karşı korumaz.",
+        "machine": true
       }
     },
     "node:steady_footing": {
       "name": {
         "en": "Steady Footing",
-        "text": ""
+        "text": "Sağlam Duruş",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Dodges</b> or <b>drawing your Bow</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Düşman vuruşları artık <b>Kaçınmalarını</b> veya <b>Yayını germeni kesintiye uğratmaz</b>. Hasarı yine de alırsın.\n\nPatron saldırılarına, uzun sersemletmelere veya fırlatılmaya karşı korumaz.",
+        "machine": true
       }
     },
     "buff:second_wind:cooldown": {
       "name": {
         "en": "Cooldown: Second Wind",
-        "text": ""
+        "text": "Bekleme Süresi: İkinci Nefes",
+        "machine": true
       },
       "description": {
         "en": "Second Wind can trigger again when this ends.",
-        "text": ""
+        "text": "Bu etki sona erdiğinde İkinci Nefes tekrar tetiklenebilir.",
+        "machine": true
       }
     },
     "buff:second_wind:proc": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "İkinci Nefes",
+        "machine": true
       },
       "description": {
         "en": "You caught your second wind.",
-        "text": ""
+        "text": "İkinci nefesini topladın.",
+        "machine": true
       }
     },
     "node:second_wind": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "İkinci Nefes",
+        "machine": true
       },
       "description": {
         "en": "When a hit drops you below <b>20%%</b> Health, you instantly spend your <b>Stamina</b> and <b>Mana</b> down to <b>20%%</b> and regain <b>3 Health</b> for each point spent.\n\n<b>Cooldown:</b> 3 minutes.",
-        "text": ""
+        "text": "Bir darbe Canını <b>%%20</b>'nin altına düşürdüğünde, anında <b>Enerjini</b> ve <b>Mananı</b> <b>%%20</b>'ye kadar harcar ve harcanan her puan için <b>3 Can</b> yenilersin.\n\n<b>Bekleme Süresi:</b> 3 dakika.",
+        "machine": true
       }
     },
     "node:cornered_beast": {
       "name": {
         "en": "Cornered Beast",
-        "text": ""
+        "text": "Köşeye Sıkışmış Canavar",
+        "machine": true
       },
       "description": {
         "en": "Deal <b>1%%</b> more melee damage per <b>2%%</b> Health missing.\n\nMaximum: <b>+40%%</b> damage, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "Eksik her <b>%%2</b> Can başına <b>%%1</b> daha fazla yakın dövüş hasarı ver.\n\nAzami: Maksimum Canının <b>%%20</b>'sinde ulaşılan <b>+%%40</b> hasar.",
+        "machine": true
       }
     },
     "node:indomitable": {
       "name": {
         "en": "Indomitable",
-        "text": ""
+        "text": "Boyun Eğmez",
+        "machine": true
       },
       "description": {
         "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your melee attacks play faster.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "Eksik her <b>%%4</b> Can başına <b>%%1</b> daha hızlı saldır: yakın dövüş saldırıların daha hızlı gerçekleşir.\n\nAzami: Maksimum Canının <b>%%20</b>'sinde ulaşılan <b>+%%20</b> saldırı hızı.",
+        "machine": true
       }
     },
     "buff:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "İyileşme",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Bünyene bağlı olarak Can yenilersin.",
+        "machine": true
       }
     },
     "node:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "İyileşme",
+        "machine": true
       },
       "description": {
         "en": "You regenerate <b>1</b> Health every 2 seconds per <b>2</b> points of <b>Constitution</b> while injured.",
-        "text": ""
+        "text": "Yaralıyken her <b>2</b> <b>Bünye</b> puanı başına 2 saniyede bir <b>1</b> Can yenilersin.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr1": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Hızlı İyileşme",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Bünyene bağlı olarak Can yenilersin.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr2": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Hızlı İyileşme",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Bünyene bağlı olarak Can yenilersin.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr3": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Hızlı İyileşme",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Bünyene bağlı olarak Can yenilersin.",
+        "machine": true
       }
     },
     "node:rapid_recovery": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Hızlı İyileşme",
+        "machine": true
       },
       "description": {
         "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": ""
+        "text": "<b>İyileşme</b> seni daha fazla iyileştirir: her <b>2</b> <b>Bünye</b> puanı için 2 saniyede bir 1 yerine <b>2</b> / <b>3</b> / <b>4</b> Can (seviye 1 / 2 / 3) yenilersin.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Health per 2 points of Constitution",
-        "text": ""
+        "text": "Her 2 Bünye puanı başına <b>+1</b> Can",
+        "machine": true
       }
     },
     "node:dagger_lunge": {
       "name": {
         "en": "Dagger Lunge",
-        "text": ""
+        "text": "Hançer Atılışı",
+        "machine": true
       },
       "description": {
         "en": "Your <b>dagger heavy attack</b> lunges <b>three times</b> as far forward.",
-        "text": ""
+        "text": "<b>Hançer ağır saldırın</b> ileriye doğru <b>üç kat</b> daha uzağa atılır.",
+        "machine": true
       }
     },
     "node:vs_scavenger": {
       "name": {
         "en": "Scavenger Bane",
-        "text": ""
+        "text": "Leşçi Felaketi",
+        "machine": true
       },
       "description": {
         "en": "Damage against Scavengers is increased by <b>%k</b>.",
-        "text": ""
+        "text": "Leşçilere karşı verilen hasar <b>%k</b> artar.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> damage against Scavengers",
-        "text": ""
+        "text": "Leşçilere karşı <b>+%k</b> hasar",
+        "machine": true
       }
     },
     "node:arrow_burst_simple": {
       "name": {
         "en": "Splinter Shot",
-        "text": ""
+        "text": "Kıymık Atışı",
+        "machine": true
       },
       "description": {
         "en": "Hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> with a <b>simple arrow</b> (wood, flint, scrap, bone, metal, obsidian, moonstone or celestium) causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>Basit bir okla</b> (ahşap, çakmaktaşı, hurda, kemik, metal, obsidiyen, aytaşı veya selestyum) bir <b>zayıf noktaya</b> vurmak veya bir düşmanı <b>arkadan</b> vurmak, zayıf nokta veya arkadan saldırı bonusuyla birlikte vuruş hasarının <b>yarısını</b> <b>4 m</b> içindeki her düşmana veren bir patlamaya yol açar.",
+        "machine": true
       }
     },
     "node:arrow_burst": {
       "name": {
         "en": "Arrow Burst",
-        "text": ""
+        "text": "Ok Patlaması",
+        "machine": true
       },
       "description": {
         "en": "<b>Splinter Shot</b> also works with <b>Fire</b>, <b>Ice</b>, <b>Lightning</b> and <b>Poison Arrows</b>: hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>Kıymık Atışı</b> ayrıca <b>Ateş</b>, <b>Buz</b>, <b>Yıldırım</b> ve <b>Zehirli Oklarla</b> da çalışır: bir <b>zayıf noktaya</b> vurmak veya bir düşmanı <b>arkadan</b> vurmak, zayıf nokta veya arkadan saldırı bonusuyla birlikte vuruş hasarının <b>yarısını</b> <b>4 m</b> içindeki her düşmana veren bir patlamaya yol açar.",
+        "machine": true
       }
     },
     "node:evasion_lunge": {
       "name": {
         "en": "Evasive Strike",
-        "text": ""
+        "text": "Kaçış Hamlesi",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Evasion Attack</b> with a <b>melee weapon</b> dashes further forward.",
-        "text": ""
+        "text": "Bir <b>yakın dövüş silahıyla</b> yaptığın <b>Kaçış Saldırısı</b> ileriye doğru daha uzağa atılır.",
+        "machine": true
       }
     },
     "node:persistent_caster": {
       "name": {
         "en": "Concentration",
-        "text": ""
+        "text": "Yoğunlaşma",
+        "machine": true
       },
       "description": {
         "en": "When you cancel a <b>staff</b> spell before it fires, you keep your casting progress for <b>5</b> seconds.",
-        "text": ""
+        "text": "Bir <b>asa</b> büyüsünü ateşlemeden önce iptal ettiğinde, büyü yapma ilerlemeni <b>5</b> saniye boyunca korursun.",
+        "machine": true
       }
     },
     "node:echoing_throwables": {
       "name": {
         "en": "Pocket Bombs",
-        "text": ""
+        "text": "Cep Bombaları",
+        "machine": true
       },
       "description": {
         "en": "Every enemy hit by the blast of an <b>explosive powder ball</b> has a <b>%k</b> chance to trigger a secondary explosion in a small radius for <b>%k</b> damage.",
-        "text": ""
+        "text": "Bir <b>patlayıcı toz topunun</b> patlamasından etkilenen her düşman, küçük bir yarıçapta <b>%k</b> hasar veren ikincil bir patlama tetikleme şansına (<b>%k</b>) sahiptir.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> chance and <b>+%k</b> damage",
-        "text": ""
+        "text": "<b>+%k</b> şans ve <b>+%k</b> hasar",
+        "machine": true
       }
     },
     "node:marshwalker": {
       "name": {
         "en": "Marshwalker",
-        "text": ""
+        "text": "Bataklık Gezgini",
+        "machine": true
       },
       "description": {
         "en": "Mud and tar slow you down <b>%k</b> less.",
-        "text": ""
+        "text": "Çamur ve katran seni <b>%k</b> daha az yavaşlatır.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "<b>%k</b> daha az yavaşlama",
+        "machine": true
       }
     },
     "node:far_shot": {
       "name": {
         "en": "Far Shot",
-        "text": ""
+        "text": "Uzak Atış",
+        "machine": true
       },
       "description": {
         "en": "Arrows leave your <b>bow</b> <b>%k</b> faster: they fly farther and drop less.",
-        "text": ""
+        "text": "Oklar <b>yayından</b> <b>%k</b> daha hızlı çıkar: daha uzağa uçar ve daha az düşer.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> arrow speed",
-        "text": ""
+        "text": "<b>+%k</b> ok hızı",
+        "machine": true
       }
     },
     "node:snowwalker": {
       "name": {
         "en": "Snowwalker",
-        "text": ""
+        "text": "Kar Gezgini",
+        "machine": true
       },
       "description": {
         "en": "Snow slows you down <b>%k</b> less.",
-        "text": ""
+        "text": "Kar seni <b>%k</b> daha az yavaşlatır.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "<b>%k</b> daha az yavaşlama",
+        "machine": true
       }
     },
     "node:glider_turn": {
       "name": {
         "en": "Aerobatics",
-        "text": ""
+        "text": "Akrobasi",
+        "machine": true
       },
       "description": {
         "en": "Your <b>glider</b> turns <b>%k</b> faster.",
-        "text": ""
+        "text": "<b>Planörün</b> <b>%k</b> daha hızlı döner.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> glider turn speed",
-        "text": ""
+        "text": "<b>+%k</b> planör dönüş hızı",
+        "machine": true
+      }
+    },
+    "buff:grabbing_hook:rooted": {
+      "name": {
+        "en": "Rooted",
+        "text": "Köklenmiş",
+        "machine": true
+      },
+      "description": {
+        "en": "Rooted in place: cannot move.",
+        "text": "Olduğu yere köklendi: hareket edemez.",
+        "machine": true
+      }
+    },
+    "node:grabbing_hook": {
+      "name": {
+        "en": "Grabbing Hook",
+        "text": "Kavrayan Kanca",
+        "machine": true
+      },
+      "description": {
+        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
+        "text": "<b>Oturtan Kanca</b> sadece uçanları değil <b>herhangi</b> bir düşmanı daha hızlı bir şekilde sana doğru çeker. Çekilen düşmanlar <b>2</b> saniye boyunca olduğu yere <b>köklenir</b>.\n\n<b>Kanca Atılışı</b> bu yetenekten önce gelir.",
+        "machine": true
+      }
+    },
+    "node:feather_fall": {
+      "name": {
+        "en": "Levitation",
+        "text": "Havalanma",
+        "machine": true
+      },
+      "description": {
+        "en": "Casting a <b>staff</b> spell while airborne slows down your fall briefly. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast.\n\n<b>Cost:</b> 10 Mana per second",
+        "text": "Havadayken bir <b>asa</b> büyüsü yapmak düşüşünü kısa süreliğine yavaşlatır. Her büyü seni hafifçe yükseltir ve düşme hasarını sıfırlar; büyü yaparken hareket etmeye devam edersin.\n\n<b>Maliyet:</b> Saniyede 10 Mana",
+        "machine": true
       }
     },
     "node:hook_dash": {
       "name": {
         "en": "Hook Dash",
-        "text": ""
+        "text": "Kanca Atılışı",
+        "machine": true
       },
       "description": {
         "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
-        "text": ""
+        "text": "<b>Dev Katili Kancası</b> seni sadece büyük olanlara değil, <b>herhangi bir</b> yer düşmanına doğru çeker.",
+        "machine": true
+      }
+    },
+    "node:rapid_blink": {
+      "name": {
+        "en": "Rapid Blink",
+        "text": "Hızlı Sıçrama",
+        "machine": true
+      },
+      "description": {
+        "en": "You recover faster from <b>Blink</b>: you can move, jump, block and attack again <b>55%%</b> sooner, and chain Blinks faster while moving. Without enough Mana, Blink works as usual.\n\n<b>Cost:</b> 10 Mana per Blink\n\nRequires <b>Blink</b>.",
+        "text": "<b>Sıçrama</b> sonrası daha çabuk toparlanırsın: <b>%%55</b> daha erken tekrar hareket edebilir, zıplayabilir, engelleyebilir ve saldırabilirsin; hareket halindeyken Sıçramaları daha hızlı art arda kullanabilirsin. Yeterli Mana yoksa Sıçrama normal şekilde çalışır.\n\n<b>Maliyet:</b> Sıçrama başına 10 Mana\n\n<b>Sıçrama</b> gerektirir.",
+        "machine": true
       }
     },
     "buff:flurry:tier1": {
       "name": {
         "en": "Flurry I",
-        "text": ""
+        "text": "Sağanak I",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +1 Dexterity (+5%% bow and dagger damage).",
-        "text": ""
+        "text": "Son hançer vuruşların +1 Beceriklilik (+%%5 yay ve hançer hasarı) kazandırır.",
+        "machine": true
       }
     },
     "buff:flurry:tier2": {
       "name": {
         "en": "Flurry II",
-        "text": ""
+        "text": "Sağanak II",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +2 Dexterity (+10%% bow and dagger damage).",
-        "text": ""
+        "text": "Son hançer vuruşların +2 Beceriklilik (+%%10 yay ve hançer hasarı) kazandırır.",
+        "machine": true
       }
     },
     "buff:flurry:tier3": {
       "name": {
         "en": "Flurry III",
-        "text": ""
+        "text": "Sağanak III",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +3 Dexterity (+15%% bow and dagger damage).",
-        "text": ""
+        "text": "Son hançer vuruşların +3 Beceriklilik (+%%15 yay ve hançer hasarı) kazandırır.",
+        "machine": true
       }
     },
     "buff:flurry:tier4": {
       "name": {
         "en": "Flurry IV",
-        "text": ""
+        "text": "Sağanak IV",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +4 Dexterity (+20%% bow and dagger damage).",
-        "text": ""
+        "text": "Son hançer vuruşların +4 Beceriklilik (+%%20 yay ve hançer hasarı) kazandırır.",
+        "machine": true
       }
     },
     "buff:flurry:tier5": {
       "name": {
         "en": "Flurry V",
-        "text": ""
+        "text": "Sağanak V",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +5 Dexterity (+25%% bow and dagger damage).",
-        "text": ""
+        "text": "Son hançer vuruşların +5 Beceriklilik (+%%25 yay ve hançer hasarı) kazandırır.",
+        "machine": true
       }
     },
     "buff:flurry:tier6": {
       "name": {
         "en": "Flurry VI",
-        "text": ""
+        "text": "Sağanak VI",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +6 Dexterity (+30%% bow and dagger damage).",
-        "text": ""
+        "text": "Son hançer vuruşların +6 Beceriklilik (+%%30 yay ve hançer hasarı) kazandırır.",
+        "machine": true
       }
     },
     "buff:flurry:tier7": {
       "name": {
         "en": "Flurry VII",
-        "text": ""
+        "text": "Sağanak VII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +7 Dexterity (+35%% bow and dagger damage).",
-        "text": ""
+        "text": "Son hançer vuruşların +7 Beceriklilik (+%%35 yay ve hançer hasarı) kazandırır.",
+        "machine": true
       }
     },
     "buff:flurry:tier8": {
       "name": {
         "en": "Flurry VIII",
-        "text": ""
+        "text": "Sağanak VIII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +8 Dexterity (+40%% bow and dagger damage).",
-        "text": ""
+        "text": "Son hançer vuruşların +8 Beceriklilik (+%%40 yay ve hançer hasarı) kazandırır.",
+        "machine": true
       }
     },
     "buff:flurry:tier9": {
       "name": {
         "en": "Flurry IX",
-        "text": ""
+        "text": "Sağanak IX",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +9 Dexterity (+45%% bow and dagger damage).",
-        "text": ""
+        "text": "Son hançer vuruşların +9 Beceriklilik (+%%45 yay ve hançer hasarı) kazandırır.",
+        "machine": true
       }
     },
     "buff:flurry:tier10": {
       "name": {
         "en": "Flurry X",
-        "text": ""
+        "text": "Sağanak X",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +10 Dexterity (+50%% bow and dagger damage).",
-        "text": ""
+        "text": "Son hançer vuruşların +10 Beceriklilik (+%%50 yay ve hançer hasarı) kazandırır.",
+        "machine": true
       }
     },
     "node:flurry": {
       "name": {
         "en": "Flurry",
-        "text": ""
+        "text": "Sağanak",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": ""
+        "text": "Canlı bir düşmana isabet eden her <b>hançer</b> savuruşu kısa süreliğine, 3. seviyede en fazla <b>3 saniye</b> boyunca <b>+1 Beceriklilik</b> kazandırır. Her birikim kendi başına sona erer ve en fazla <b>+10 Beceriklilik</b> birikir.\n\nBeceriklilik, yay ve hançer hasarını puan başına %%5 artırır.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1 second</b> per stack",
-        "text": ""
+        "text": "Birikim başına <b>+1 saniye</b>",
+        "machine": true
+      }
+    },
+    "node:sidestep": {
+      "name": {
+        "en": "Sidestep",
+        "text": "Yan Adım",
+        "machine": true
+      },
+      "description": {
+        "en": "Each <b>dodge</b> grants <b>1</b> stack of <b>Flurry</b>, which lasts as long as the stacks of your current Flurry level.\n\nRequires <b>Flurry</b>. Works with <b>Strategic Maneuver</b>, not with <b>Blink</b>.",
+        "text": "Her <b>kaçınma</b>, mevcut Sağanak seviyenin birikimleri kadar süren <b>1</b> <b>Sağanak</b> birikimi kazandırır.\n\n<b>Sağanak</b> gerektirir. <b>Stratejik Manevra</b> ile çalışır, <b>Sıçrama</b> ile çalışmaz.",
+        "machine": true
       }
     },
     "buff:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "Doğrama",
+        "machine": true
       },
       "description": {
         "en": "Your next melee attack deals 50%% more damage.",
-        "text": ""
+        "text": "Bir sonraki yakın dövüş saldırın %%50 daha fazla hasar verir.",
+        "machine": true
       }
     },
     "node:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "Doğrama",
+        "machine": true
       },
       "description": {
         "en": "After a <b>Critical Strike</b> with a <b>Bow</b>, the damage of your next <b>melee</b> attack within 10 seconds is increased by <b>50%%</b>.",
-        "text": ""
+        "text": "Bir <b>Yay</b> ile <b>Kritik Vuruş</b> yaptıktan sonra, 10 saniye içindeki bir sonraki <b>yakın dövüş</b> saldırının hasarı <b>%%50</b> artar.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier1": {
       "name": {
         "en": "Steady Aim I",
-        "text": ""
+        "text": "Sabit Nişan I",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 20%% more damage.",
-        "text": ""
+        "text": "Tuttuğun nişan, bir sonraki okunun %%20 daha fazla hasar vermesini sağlar.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier2": {
       "name": {
         "en": "Steady Aim II",
-        "text": ""
+        "text": "Sabit Nişan II",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 40%% more damage.",
-        "text": ""
+        "text": "Tuttuğun nişan, bir sonraki okunun %%40 daha fazla hasar vermesini sağlar.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier3": {
       "name": {
         "en": "Steady Aim III",
-        "text": ""
+        "text": "Sabit Nişan III",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 60%% more damage.",
-        "text": ""
+        "text": "Tuttuğun nişan, bir sonraki okunun %%60 daha fazla hasar vermesini sağlar.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier4": {
       "name": {
         "en": "Steady Aim IV",
-        "text": ""
+        "text": "Sabit Nişan IV",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 80%% more damage.",
-        "text": ""
+        "text": "Tuttuğun nişan, bir sonraki okunun %%80 daha fazla hasar vermesini sağlar.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier5": {
       "name": {
         "en": "Steady Aim V",
-        "text": ""
+        "text": "Sabit Nişan V",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 100%% more damage.",
-        "text": ""
+        "text": "Tuttuğun nişan, bir sonraki okunun %%100 daha fazla hasar vermesini sağlar.",
+        "machine": true
       }
     },
     "node:steady_aim": {
       "name": {
         "en": "Steady Aim",
-        "text": ""
+        "text": "Sabit Nişan",
+        "machine": true
       },
       "description": {
         "en": "Holding your <b>Bow</b> at full draw increases the damage of your shot by <b>20%%</b>, and by another <b>20%%</b> for every second you hold your aim, up to <b>100%%</b>.",
-        "text": ""
+        "text": "<b>Yayını</b> tam gerginlikte tutmak atışının hasarını <b>%%20</b> artırır ve nişanını tuttuğun her saniye için en fazla <b>%%100</b>'e kadar <b>%%20</b> daha ekler.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier1": {
       "name": {
         "en": "Arcane Charge 1",
-        "text": ""
+        "text": "Gizemli Yük 1",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 1%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%1 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier2": {
       "name": {
         "en": "Arcane Charge 2",
-        "text": ""
+        "text": "Gizemli Yük 2",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 2%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%2 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier3": {
       "name": {
         "en": "Arcane Charge 3",
-        "text": ""
+        "text": "Gizemli Yük 3",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 3%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%3 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier4": {
       "name": {
         "en": "Arcane Charge 4",
-        "text": ""
+        "text": "Gizemli Yük 4",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 4%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%4 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier5": {
       "name": {
         "en": "Arcane Charge 5",
-        "text": ""
+        "text": "Gizemli Yük 5",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 5%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%5 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier6": {
       "name": {
         "en": "Arcane Charge 6",
-        "text": ""
+        "text": "Gizemli Yük 6",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 6%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%6 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier7": {
       "name": {
         "en": "Arcane Charge 7",
-        "text": ""
+        "text": "Gizemli Yük 7",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 7%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%7 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier8": {
       "name": {
         "en": "Arcane Charge 8",
-        "text": ""
+        "text": "Gizemli Yük 8",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 8%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%8 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier9": {
       "name": {
         "en": "Arcane Charge 9",
-        "text": ""
+        "text": "Gizemli Yük 9",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 9%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%9 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier10": {
       "name": {
         "en": "Arcane Charge 10",
-        "text": ""
+        "text": "Gizemli Yük 10",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 10%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%10 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier11": {
       "name": {
         "en": "Arcane Charge 11",
-        "text": ""
+        "text": "Gizemli Yük 11",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 11%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%11 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier12": {
       "name": {
         "en": "Arcane Charge 12",
-        "text": ""
+        "text": "Gizemli Yük 12",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 12%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%12 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier13": {
       "name": {
         "en": "Arcane Charge 13",
-        "text": ""
+        "text": "Gizemli Yük 13",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 13%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%13 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier14": {
       "name": {
         "en": "Arcane Charge 14",
-        "text": ""
+        "text": "Gizemli Yük 14",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 14%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%14 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier15": {
       "name": {
         "en": "Arcane Charge 15",
-        "text": ""
+        "text": "Gizemli Yük 15",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 15%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%15 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier16": {
       "name": {
         "en": "Arcane Charge 16",
-        "text": ""
+        "text": "Gizemli Yük 16",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 16%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%16 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier17": {
       "name": {
         "en": "Arcane Charge 17",
-        "text": ""
+        "text": "Gizemli Yük 17",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 17%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%17 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier18": {
       "name": {
         "en": "Arcane Charge 18",
-        "text": ""
+        "text": "Gizemli Yük 18",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 18%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%18 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier19": {
       "name": {
         "en": "Arcane Charge 19",
-        "text": ""
+        "text": "Gizemli Yük 19",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 19%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%19 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier20": {
       "name": {
         "en": "Arcane Charge 20",
-        "text": ""
+        "text": "Gizemli Yük 20",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 20%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Bir sonraki asa büyün, Gizemli Yük seviyesi başına %%20 daha hızlı yüklenir.",
+        "machine": true
       }
     },
     "node:arcane_charge": {
       "name": {
         "en": "Arcane Charge",
-        "text": ""
+        "text": "Gizemli Yük",
+        "machine": true
       },
       "description": {
         "en": "Each <b>melee</b> hit on an enemy reduces the <b>Charge Time</b> of your next <b>staff</b> spell by <b>%k</b>, stacking up to <b>20</b> times. The stacks last until a staff spell hits.",
-        "text": ""
+        "text": "Bir düşmana yapılan her <b>yakın dövüş</b> vuruşu, bir sonraki <b>asa</b> büyünün <b>Yükleme Süresini</b> <b>%k</b> azaltır; en fazla <b>20</b> kez birikir. Birikimler bir asa büyüsü isabet edene kadar sürer.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>-%k</b> Charge Time per stack",
-        "text": ""
+        "text": "Birikim başına <b>-%k</b> Yükleme Süresi",
+        "machine": true
       }
     },
     "node:combat_medicine": {
       "name": {
         "en": "Combat Medicine",
-        "text": ""
+        "text": "Savaş Tıbbı",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Bandages</b> keep healing you in combat: being hit no longer interrupts them.",
-        "text": ""
+        "text": "<b>Bandajların</b> çatışma sırasında da seni iyileştirmeye devam eder: darbe almak artık onları kesintiye uğratmaz.",
+        "machine": true
       }
     },
     "node:death_from_above": {
       "name": {
         "en": "Crash Down: Impact",
-        "text": ""
+        "text": "Aşağı Vurma: Darbe",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Crash Down</b> with a <b>two-handed weapon</b> or <b>daggers</b> hits enemies within 4 m instead of 2.4 m.",
-        "text": ""
+        "text": "<b>Çift elli bir silah</b> veya <b>hançerlerle</b> yaptığın <b>Aşağı Vurma</b>, 2.4 m yerine 4 m içindeki düşmanlara isabet eder.",
+        "machine": true
       }
     },
     "node:point_blank": {
       "name": {
         "en": "Point Blank",
-        "text": ""
+        "text": "Yakın Mesafe",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies within <b>10 m</b>, but <b>-25%%</b> beyond <b>15 m</b>. Does nothing if you also have <b>Artillery</b>.",
-        "text": ""
+        "text": "<b>Okların</b> <b>10 m</b> içindeki düşmanlara <b>+%%25</b>, ancak <b>15 m</b> ötesine <b>-%%25</b> hasar verir. <b>Topçu Ateşi</b> yeteneğin de varsa hiçbir etkisi olmaz.",
+        "machine": true
       }
     },
     "node:artillery": {
       "name": {
         "en": "Artillery",
-        "text": ""
+        "text": "Topçu Ateşi",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies beyond <b>15 m</b>, but <b>-25%%</b> within <b>10 m</b>. Replaces <b>Point Blank</b> if you have both.",
-        "text": ""
+        "text": "<b>Okların</b> <b>15 m</b> ötesindeki düşmanlara <b>+%%25</b>, ancak <b>10 m</b> içine <b>-%%25</b> hasar verir. İkisine de sahipsen <b>Yakın Mesafe</b>'nin yerini alır.",
+        "machine": true
       }
     },
     "buff:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "Hızlı Çekiş",
+        "machine": true
       },
       "description": {
         "en": "After a dodge: your bow draws faster.",
-        "text": ""
+        "text": "Kaçınma sonrası: yayın daha hızlı gerilir.",
+        "machine": true
       }
     },
     "node:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "Hızlı Çekiş",
+        "machine": true
       },
       "description": {
         "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": ""
+        "text": "Bir <b>kaçınmadan</b> sonraki <b>3</b> saniye boyunca <b>yayın</b> <b>%k</b> daha hızlı gerilir.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": ""
+        "text": "Kaçınma sonrası <b>+%k</b> yay germe hızı",
+        "machine": true
       }
     },
     "node:versatile_combatant": {
       "name": {
         "en": "Versatile Combatant",
-        "text": ""
+        "text": "Çok Yönlü Savaşçı",
+        "machine": true
       },
       "description": {
         "en": "A hit with a <b>Sword</b>, <b>Axe</b> or <b>Mace</b> whose specialization you know primes the other two weapon types for <b>5</b> seconds. Your next hit with one of them triggers its specialization for sure:\n\n<b>Cleave</b> strikes the two closest enemies, <b>Maim</b> slows and makes the enemy bleed, <b>Sunder</b> breaks armor and crushes with any attack, no stun needed.",
-        "text": ""
+        "text": "Uzmanlığını bildiğin bir <b>Kılıç</b>, <b>Balta</b> veya <b>Gürz</b> ile vurmak diğer iki silah türünü <b>5</b> saniye boyunca hazırlar. Bunlardan biriyle yapacağın bir sonraki vuruş uzmanlığını kesin olarak tetikler:\n\n<b>Biçme</b> en yakın iki düşmana vurur, <b>Sakatlama</b> düşmanı yavaşlatır ve kanatır, <b>Zırh Kırma</b> ise sersemletme gerektirmeden herhangi bir saldırıyla zırhı kırar ve ezer.",
+        "machine": true
       }
     },
     "buff:elemental_ice:encrusted": {
       "name": {
         "en": "Encrusted in Frost",
-        "text": ""
+        "text": "Buzla Kaplı",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "Hareket hızı yüzde 50 azaldı.",
+        "machine": true
       }
     },
     "node:elemental_ice": {
       "name": {
         "en": "Cryomancy",
-        "text": ""
+        "text": "Buz Büyücülüğü",
+        "machine": true
       },
       "description": {
         "en": "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\nWith the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.",
-        "text": ""
+        "text": "Buz Büyücülüğü, <b>Ebedî Buz Oklarının</b> ve <b>Buz Atışı</b> büyüsünün (ve donmuş zemininin) 8 saniye boyunca <b>Buzla Kaplı</b> uygulamasını sağlar: düşman <b>%%50</b> daha yavaş hareket eder. Buz Atışı'nın kendi yavaşlatmasının yerini alır. Ebedî Buz Oku'ndan çıkan bir <b>Ok Patlaması</b> isabet ettiği her düşmanı buzla kaplar.\n\nEşleşen yetenekle birlikte Buzla Kaplı diğer element zayıflatmalarıyla birleşir:\n\n<b>Alçak Zehir</b> (Zehir Büyücülüğü): 10 saniye boyunca <b>Donmuş Zehir</b>: <b>%%70</b> daha yavaş, <b>%%25</b> daha fazla fiziksel hasar alır ve zehir <b>iki kat hızlı</b> işler.\n\n<b>Kavrulmuş</b> (Ateş Büyücülüğü): <b>Termal Şok</b>: düşman <b>%%50</b> daha yavaştır ve <b>3 saniye</b> sonra bir buz patlaması <b>3 m</b> içindeki her düşmana vuruş hasarının <b>%%100</b>'ünü verir ve onları buzla kaplar.\n\n<b>Elektriklenmiş</b> (Yıldırım Büyücülüğü): <b>Statik Kabuk</b> kazanırsın: alacağın bir sonraki darbe fiziksel veya büyüsel hasar vermez.",
+        "machine": true
       }
     },
     "buff:elemental_poison:vile": {
       "name": {
         "en": "Vile Poison",
-        "text": ""
+        "text": "Alçak Zehir",
+        "machine": true
       },
       "description": {
         "en": "Poisoned: takes 15 percent more physical damage (not with Acid Bite's weakness: the highest applies).",
-        "text": ""
+        "text": "Zehirli: yüzde 15 daha fazla fiziksel hasar alır (Asit Isırığı'nın zayıflatmasıyla birikmez: en yüksek olan uygulanır).",
+        "machine": true
       }
     },
     "buff:elemental_poison:frozen": {
       "name": {
         "en": "Frozen Poison",
-        "text": ""
+        "text": "Donmuş Zehir",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 70 percent, takes 25 percent more physical damage, and poison damage every half second.",
-        "text": ""
+        "text": "Hareket hızı yüzde 70 azaldı, yüzde 25 daha fazla fiziksel hasar alır ve her yarım saniyede bir zehir hasarı alır.",
+        "machine": true
       }
     },
     "node:elemental_poison": {
       "name": {
         "en": "Venomancy",
-        "text": ""
+        "text": "Zehir Büyücülüğü",
+        "machine": true
       },
       "description": {
         "en": "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\nWith the matching skill, Vile Poison combines with the other elemental debuffs:\n\n<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of 50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "Zehir Büyücülüğü, <b>Zehirli Oklarının</b> ve <b>Asit Isırığı</b> büyüsünün (konisi ve asit zemini) 8 saniye boyunca <b>Alçak Zehir</b> uygulamasını sağlar: düşman <b>%%15</b> daha fazla fiziksel hasar alır ve her saniye vuruş hasarının <b>%%12</b>'si kadar zehir hasarı alır. Zehirli Ok'tan çıkan bir <b>Ok Patlaması</b> isabet ettiği her düşmanı zehirler. Asit Isırığı'nın kendi zayıflatması bununla birikmez: en yüksek olan uygulanır.\n\nEşleşen yetenekle birlikte Alçak Zehir diğer element zayıflatmalarıyla birleşir:\n\n<b>Kavrulmuş</b> (Ateş Büyücülüğü): düşman <b>patlar</b> ve <b>3 m</b> içindeki her düşmana vuruş hasarının <b>%%50</b>'si kadar hasar verir.\n\n<b>Buzla Kaplı</b> (Buz Büyücülüğü): 10 saniye boyunca <b>Donmuş Zehir</b>: (%%50 yerine) <b>%%70</b> daha yavaş, <b>%%25</b> daha fazla fiziksel hasar alır ve zehir <b>iki kat hızlı</b> işler.\n\n<b>Elektriklenmiş</b> (Yıldırım Büyücülüğü): 10 saniye boyunca <b>Statik Zehir</b>: her saniye vuruş hasarının <b>%%20</b>'si kadar zehir hasarı ve <b>%%4</b> enerji kaybı; vuruşların bunu <b>4 m</b> içindeki her düşmana yayar.",
+        "machine": true
       }
     },
     "buff:elemental_fire:scorched": {
       "name": {
         "en": "Scorched",
-        "text": ""
+        "text": "Kavrulmuş",
+        "machine": true
       },
       "description": {
         "en": "Takes fire damage every second and leaves a trail of fire.",
-        "text": ""
+        "text": "Her saniye ateş hasarı alır ve arkasında bir ateş izi bırakır.",
+        "machine": true
       }
     },
     "buff:elemental_fire:fuse": {
       "name": {
         "en": "Thermal Shock",
-        "text": ""
+        "text": "Termal Şok",
+        "machine": true
       },
       "description": {
         "en": "Fire and ice collide: explodes in 3 seconds, dealing the damage of the hit that lit it to everything around it.",
-        "text": ""
+        "text": "Ateş ve buz çarpışır: 3 saniye içinde patlar ve onu tutuşturan vuruşun hasarını etrafındaki her şeye verir.",
+        "machine": true
       }
     },
     "buff:elemental_fire:trail_burn": {
       "name": {
         "en": "Burning Trail",
-        "text": ""
+        "text": "Yanan İz",
+        "machine": true
       },
       "description": {
         "en": "Burning in a trail of fire.",
-        "text": ""
+        "text": "Bir ateş izinde yanıyor.",
+        "machine": true
       }
     },
     "node:elemental_fire": {
       "name": {
         "en": "Pyromancy",
-        "text": ""
+        "text": "Ateş Büyücülüğü",
+        "machine": true
       },
       "description": {
         "en": "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\nWith the matching skill, Scorched combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "Ateş Büyücülüğü, <b>Ebedî Ateş Oklarının</b> ve <b>Ateş Oku</b> ile <b>Ateş Topu</b> büyülerinin 8 saniye boyunca <b>Kavrulmuş</b> uygulamasını sağlar: düşman her saniye vuruş hasarının <b>%%10</b>'u kadar ateş hasarı alır ve alevler saniyede <b>%%5</b> oranında <b>2.5 m</b> içindeki düşmanlara yayılır. Ebedî Ateş Oku'ndan çıkan bir <b>Ok Patlaması</b> isabet ettiği her düşmanı kavurur.\n\nEşleşen yetenekle birlikte Kavrulmuş diğer element zayıflatmalarıyla birleşir:\n\n<b>Alçak Zehir</b> (Zehir Büyücülüğü): düşman <b>patlar</b> ve <b>3 m</b> içindeki her düşmana vuruş hasarının <b>%%50</b>'si kadar hasar verir.\n\n<b>Buzla Kaplı</b> (Buz Büyücülüğü): <b>Termal Şok</b>: düşman <b>%%50</b> daha yavaştır ve <b>3 saniye</b> sonra bir buz patlaması <b>3 m</b> içindeki her düşmana vuruş hasarının <b>%%100</b>'ünü verir ve onları buzla kaplar.\n\n<b>Elektriklenmiş</b> (Yıldırım Büyücülüğü): düşman <b>iyonize olur</b>: 6 saniye boyunca <b>3 m</b> içindeki her düşmanı kendisine doğru çeker.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:drain": {
       "name": {
         "en": "Electrified",
-        "text": ""
+        "text": "Elektriklenmiş",
+        "machine": true
       },
       "description": {
         "en": "Loses stamina every second.",
-        "text": ""
+        "text": "Her saniye enerji kaybeder.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static": {
       "name": {
         "en": "Static Poison",
-        "text": ""
+        "text": "Statik Zehir",
+        "machine": true
       },
       "description": {
         "en": "Takes poison damage and loses stamina every second; hitting it spreads it to enemies nearby.",
-        "text": ""
+        "text": "Her saniye zehir hasarı alır ve enerji kaybeder; ona vurmak etkiyi yakındaki düşmanlara yayar.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static_shell": {
       "name": {
         "en": "Static Shell",
-        "text": ""
+        "text": "Statik Kabuk",
+        "machine": true
       },
       "description": {
         "en": "The next hit you take deals no physical or magical damage. Poison still gets through.",
-        "text": ""
+        "text": "Alacağın bir sonraki darbe fiziksel veya büyüsel hasar vermez. Zehir yine de işler.",
+        "machine": true
       }
     },
     "node:elemental_lightning": {
       "name": {
         "en": "Electromancy",
-        "text": ""
+        "text": "Yıldırım Büyücülüğü",
+        "machine": true
       },
       "description": {
         "en": "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second (+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> from a Voltaic Arrow electrifies every enemy it hits.\n\nWith the matching skill, Electrified combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "Yıldırım Büyücülüğü, <b>Ebedî Voltaik Oklarının</b> ve <b>Zincirleme Yıldırım</b> büyüsünün 8 saniye boyunca <b>Elektriklenmiş</b> uygulamasını sağlar: düşman her saniye maksimum enerjisinin <b>%%3</b>'ünü kaybeder (Beceriklilik ve Zekâ başına +%%5) ve enerjisini boşaltmak düşmanı <b>sersemletir</b>. Voltaik Ok'tan çıkan bir <b>Ok Patlaması</b> isabet ettiği her düşmanı elektrikler.\n\nEşleşen yetenekle birlikte Elektriklenmiş diğer element zayıflatmalarıyla birleşir:\n\n<b>Alçak Zehir</b> (Zehir Büyücülüğü): 10 saniye boyunca <b>Statik Zehir</b>: her saniye vuruş hasarının <b>%%20</b>'si kadar zehir hasarı ve <b>%%4</b> enerji kaybı; vuruşların bunu <b>4 m</b> içindeki her düşmana yayar.\n\n<b>Buzla Kaplı</b> (Buz Büyücülüğü): <b>Statik Kabuk</b> kazanırsın: alacağın bir sonraki darbe fiziksel veya büyüsel hasar vermez.\n\n<b>Kavrulmuş</b> (Ateş Büyücülüğü): düşman <b>iyonize olur</b>: 6 saniye boyunca <b>3 m</b> içindeki her düşmanı kendisine doğru çeker.",
+        "machine": true
       }
     },
     "node:flame_protect_me": {
       "name": {
         "en": "Flame, protect me",
-        "text": ""
+        "text": "Alev, beni koru",
+        "machine": true
       },
       "description": {
         "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": ""
+        "text": "Her <b>Ruh</b> puanı için fiziksel ve büyüsel zırh kazanırsın.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> physical and magical armor per point of Spirit",
-        "text": ""
+        "text": "Ruh puanı başına <b>+1</b> fiziksel ve büyüsel zırh",
+        "machine": true
       }
     },
     "node:sapper": {
       "name": {
         "en": "Sapper",
-        "text": ""
+        "text": "Lağımcı",
+        "machine": true
       },
       "description": {
         "en": "<b>Explosive powder balls</b> (all three tiers) deal <b>%k</b> more damage to terrain.",
-        "text": ""
+        "text": "<b>Patlayıcı toz topları</b> (üç aşamanın tamamı) araziye <b>%k</b> daha fazla hasar verir.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> terrain damage per level",
-        "text": ""
+        "text": "Seviye başına araziye <b>+%k</b> hasar",
+        "machine": true
       }
     },
     "buff:bards_melody:tier1": {
       "name": {
         "en": "Melody: Heartseeker I",
-        "text": ""
+        "text": "Melodi: Kalp Avcısı I",
+        "machine": true
       },
       "description": {
         "en": "+2%% Critical Chance.",
-        "text": ""
+        "text": "+%%2 Kritik Şans.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier2": {
       "name": {
         "en": "Melody: Heartseeker II",
-        "text": ""
+        "text": "Melodi: Kalp Avcısı II",
+        "machine": true
       },
       "description": {
         "en": "+4%% Critical Chance and +5%% Critical Damage.",
-        "text": ""
+        "text": "+%%4 Kritik Şans ve +%%5 Kritik Hasar.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier3": {
       "name": {
         "en": "Melody: Heartseeker III",
-        "text": ""
+        "text": "Melodi: Kalp Avcısı III",
+        "machine": true
       },
       "description": {
         "en": "+6%% Critical Chance and +10%% Critical Damage.",
-        "text": ""
+        "text": "+%%6 Kritik Şans ve +%%10 Kritik Hasar.",
+        "machine": true
       }
     },
     "node:bards_melody": {
       "name": {
         "en": "Melody: Heartseeker",
-        "text": ""
+        "text": "Melodi: Kalp Avcısı",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument for <b>10 seconds</b> grants a <b>30 minute</b> critical strike bonus based on instrument quality:\nCommon: <b>+2%%</b> Critical Chance.\nRare: <b>+4%%</b> Critical Chance, <b>+5%%</b> Critical Damage.\nEpic: <b>+6%%</b> Critical Chance, <b>+10%%</b> Critical Damage.",
-        "text": ""
+        "text": "Bir müzik aletini <b>10 saniye</b> çalmak, alet kalitesine göre <b>30 dakikalık</b> kritik vuruş bonusu sağlar:\nSıradan: <b>+%%2</b> Kritik Şans.\nNadir: <b>+%%4</b> Kritik Şans, <b>+%%5</b> Kritik Hasar.\nDestansı: <b>+%%6</b> Kritik Şans, <b>+%%10</b> Kritik Hasar.",
+        "machine": true
       }
     },
     "node:night_song": {
       "name": {
         "en": "Melody of the Sun",
-        "text": ""
+        "text": "Güneşin Melodisi",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument at <b>night</b> while <b>sheltered</b> and <b>warm</b> accelerates the passage of night just like sleeping in a bed.",
-        "text": ""
+        "text": "<b>Geceleyin</b> <b>korunaklı</b> ve <b>sıcak</b> bir yerdeyken müzik aleti çalmak, tıpkı bir yatakta uyumak gibi gecenin geçişini hızlandırır.",
+        "machine": true
       }
     },
     "node:wandweaving": {
       "name": {
         "en": "Wandweaving",
-        "text": ""
+        "text": "Değnek Örme",
+        "machine": true
       },
       "description": {
         "en": "Your <b>wands</b> fire faster: the whole shot plays faster, casting motion included. <b>%k</b> more shots per second.",
-        "text": ""
+        "text": "<b>Değneklerin</b> daha hızlı ateş eder: büyü yapma hareketi dahil tüm atış daha hızlı gerçekleşir. Saniyede <b>%k</b> daha fazla atış.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> wand fire rate",
-        "text": ""
+        "text": "<b>+%k</b> değnek ateş hızı",
+        "machine": true
       }
     },
     "node:long_throw": {
       "name": {
         "en": "Heater",
-        "text": ""
+        "text": "Güçlü Fırlatış",
+        "machine": true
       },
       "description": {
         "en": "You throw <b>Explosive Powder Balls</b> of all tiers <b>%k</b> faster, so they fly farther.",
-        "text": ""
+        "text": "Tüm aşamalardaki <b>Patlayıcı Toz Toplarını</b> <b>%k</b> daha hızlı fırlatırsın, böylece daha uzağa uçarlar.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> explosive powder ball velocity",
-        "text": ""
+        "text": "<b>+%k</b> patlayıcı toz topu hızı",
+        "machine": true
       }
     },
     "node:fancy_footwork": {
       "name": {
         "en": "Fancy Footwork",
-        "text": ""
+        "text": "Kıvrak Adımlar",
+        "machine": true
       },
       "description": {
         "en": "You move <b>%k</b> faster while aiming, charging, or firing a <b>bow</b>, <b>staff</b>, or <b>wand</b>.",
-        "text": ""
+        "text": "Bir <b>yay</b>, <b>asa</b> veya <b>değnek</b> ile nişan alırken, yüklerken veya ateş ederken <b>%k</b> daha hızlı hareket edersin.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed while aiming or firing ranged weapons",
-        "text": ""
+        "text": "Menzilli silahlarla nişan alırken veya ateş ederken <b>+%k</b> hareket hızı",
+        "machine": true
       }
     },
     "node:drenched_dog": {
       "name": {
         "en": "Drenched Dog",
-        "text": ""
+        "text": "Sırılsıklam Köpek",
+        "machine": true
       },
       "description": {
         "en": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>5%%</b> instead of <b>10%%</b>.\n<b>Wet</b> lasts <b>3</b> minutes shorter.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%%</b> but increases <b>Fire Resistance</b> by <b>30%%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
-        "text": ""
+        "text": "<b>Islak</b> ve <b>Sırılsıklam</b> zayıflatmalarının etkisini azaltır.\n\nEnerji ve Enerji Yenilemesi <b>%%10</b> yerine <b>%%5</b> azalır.\n<b>Islak</b> <b>3</b> dakika daha kısa sürer.\n\n<b>Islak</b> \n<b>15</b> dakikalığına Enerji ve Enerji Yenilemesini <b>%%30</b> azaltır. Sıcaklık, kalan süreyi azaltır.\n\n<b>Sırılsıklam</b> \n<b>30</b> saniyeliğine Enerji ve Enerji Yenilemesini <b>%%30</b> azaltır. Ayrıca <b>Buz ve Şok Direnci</b>'ni <b>%%30</b> azaltır ama <b>Ateş Direnci</b>'ni <b>%%30</b> artırır.\n<b>Sırılsıklam</b> etkisi düşmanlara uygulanabilir.\nSıcaklık, <b>Sırılsıklam</b> etkisinin süresini azaltmaz ve etki sona erdiğinde <b>Islak</b> zayıflatmasına dönüşür.",
+        "machine": true
+      }
+    },
+    "node:breathing_technique": {
+      "name": {
+        "en": "Breathing Technique",
+        "text": "Nefes Tekniği",
+        "machine": true
+      },
+      "description": {
+        "en": "Your Stamina Regeneration builds up to its full speed in <b>%k</b> less time.",
+        "text": "Enerji Yenileme hızının tam hıza ulaşma süresi <b>%k</b> azalır.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>-%k</b> build-up time",
+        "text": "<b>-%k</b> hızlanma süresi",
+        "machine": true
       }
     },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
-        "text": ""
+        "text": "Düşmanları geriye iten ve sersemleten, büyülü bir yumruk.\n\nManan yettiği sürece Silahsız saldırılarının yerine geçer.\nElinde bir değnek veya asa varken fırlatmak için Yetenek tuşuna bas: yumruk isabet ettiğinde gücü hedefin 3 m yakınındaki her düşmana yankılanır.\n\n<b>Maliyet:</b> %k Mana",
+        "machine": true
       }
     },
     "vanilla:v_kick": {
       "description": {
         "en": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force, hurls it back and up into the air and fills its <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\nThis counts as a heavy attack.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "Bir Yakın Dövüş silahı kuşandığın sırada blok yaparken saldırarak Tekme atabilirsin.\n\nTekme az hasar verir fakat hedefe muazzam bir kuvvetle çarpar, onu geriye ve havaya savurur ve <i>Sersemletme Çubuğunu</i> doldurur.\n\n<i>Sersemletme Çubuğu</i> Beceriklilik puanı ile doğru oranda artar.\nSersemleme süresi düşmanın boyutuna bağlıdır.\nBu, ağır saldırı sayılır.\n\n<b>Afallatma</b> \nBloklama yapan düşmanlara saldırmak veya saldırılarını savuşturmak <i>Sersemletme Çubuklarını</i> onlar <b>afallayana</b> kadar doldurur.\n<b>Afallamış</b> düşmanlar Acımasız Saldırılara açıktır.",
+        "machine": true
       }
     },
     "buff:v_sneak_attack:ambush": {
       "name": {
         "en": "Ambush",
-        "text": ""
+        "text": "Pusu",
+        "machine": true
       },
       "description": {
         "en": "Entering combat: +100%% dagger damage and +50%% movement speed for 5 seconds.",
-        "text": ""
+        "text": "Çatışmaya girerken: 5 saniye boyunca +%%100 hançer hasarı ve +%%50 hareket hızı.",
+        "machine": true
       }
     },
     "vanilla:v_sneak_attack": {
       "description": {
         "en": "Perform a <b>Sneak Attack</b> by sneaking up to an unaware enemy and pressing <b>%k</b>.\n\n<b>Sneak Attack</b> deals <b>+900%%</b> increased damage.\n\nWhen you enter combat, your <b>dagger</b> damage is increased by <b>100%%</b> and your movement speed by <b>50%%</b> for <b>5</b> seconds, no more than once every <b>45</b> seconds.\n\nWands, Staves and Bows cannot perform Sneak Attacks.",
-        "text": ""
+        "text": "Habersiz bir düşmana gizlice yaklaşıp <b>%k</b> ile bir <b>Gizli Saldırı</b> gerçekleştir.\n\n<b>Gizli Saldırı</b> <b>+%%900</b> fazladan hasar verir.\n\nÇatışmaya girdiğinde, <b>hançer</b> hasarın <b>%%100</b> ve hareket hızın <b>%%50</b> artar; <b>5</b> saniye sürer ve en fazla <b>45</b> saniyede bir tetiklenir.\n\nDeğnekler, Asalar ve Yaylar Gizli Saldırı gerçekleştirmek için kullanılamaz.",
+        "machine": true
       }
     },
     "vanilla:v_power_parry": {
       "description": {
         "en": "Your parries fill the enemy's <i>Stun Bar</i> by <b>%k</b> more. The Parry value of your equipment stays the same.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "Savuşturmaların düşmanın <i>Sersemletme Çubuğunu</i> <b>%k</b> daha fazla doldurur. Ekipmanının Savuşturma değeri aynı kalır.\n\n<b>Savuşturma</b>\nHerhangi bir Yakın Dövüş silahı, Büyü Kalkanı veya Kalkan kuşandığında savuşturma yapabilirsin. İyi zamanlanmış bir engelleme, saldırıyı <b>savuşturur</b> ve düşmanın <i>Sersemletme Çubuğu</i>'nu doldurur.\nSavuşturma yapmak için düşmanın veya fırlatılan cismin üzerinde bir <b>parlama</b> görmeyi bekle.\n\n<b>Afallatma</b> \nBloklama yapan düşmanlara saldırmak veya saldırılarını savuşturmak <i>Sersemletme Çubuklarını</i> onlar <b>afallayana</b> kadar doldurur.\n<b>Afallamış</b> düşmanlar Acımasız Saldırılara açıktır.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
-        "text": ""
+        "text": "Savuşturma ve seviye başına <b>%k</b> daha fazla <i>Sersemletme Çubuğu</i> dolumu",
+        "machine": true
+      }
+    },
+    "vanilla:v_ranger": {
+      "name": {
+        "en": "Wingfoot",
+        "text": "Kanatayak",
+        "machine": true
+      },
+      "description": {
+        "en": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+        "text": "Beceriklilik veDayanıklılık niteliklerin <b>%k</b> artar.\n\nTemel Enerji Yenilemesi <b>%k</b> artar."
+      },
+      "per_level": {
+        "en": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+        "text": "Seviye başına <b>%k</b> Beceriklilik ve Dayanıklılık.\nSeviye başına <b>%k</b> Enerji Yenileme."
+      }
+    },
+    "vanilla:v_fishermans_resolve": {
+      "description": {
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
+        "text": "Balık Tutma Dayanıklılığını <b>%k</b> artırır.\n\nBöylece kancaya kapılan balıklara karşı uzun süre mücadele verebilirsin.\n\nSeviye başına su altında nefesini <b>5</b> saniye daha uzun tutabilirsin.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level",
+        "text": "Seviye başına <b>%k</b> Balık Tutma Dayanıklılığı ve <b>5</b> saniye nefes",
+        "machine": true
+      }
+    },
+    "vanilla:v_swiftshot_sustenance": {
+      "description": {
+        "en": "Defeating an enemy with a Bow or Dagger has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+        "text": "Bir düşmanı Yay veya Hançerle alt ettiğinde <b>%k</b> ihtimalle bir Enerji Küresi oluşur.\n\nKüre topladığında ilgili değerin <b>%%10</b>'u dolar.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": "Seviye başına <b>%k</b> ihtimal"
+      }
+    },
+    "vanilla:v_echoing_explosives": {
+      "description": {
+        "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
+        "text": "<b>Patlayan Ok</b> ile vurulan her düşman, küçük bir yarıçap içinde <b>%%40</b> hasar veren ikincil bir patlama tetikleme konusunda <b>%%20</b> ihtimale sahiptir.",
+        "machine": true
+      }
+    },
+    "vanilla:v_barbarians_path": {
+      "description": {
+        "en": "Damage with Two-Handed Axes, Clubs, Hammers and Greatswords is increased by <b>%k</b>.",
+        "text": "Çift Elli Baltalar, Sopalar, Çekiçler ve Büyükkılıçlar ile verilen hasar <b>%k</b> artar.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> damage per level",
+        "text": "Seviye başına <b>%k</b> hasar"
+      }
+    },
+    "vanilla:v_titan_edge": {
+      "description": {
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
+        "text": "Çift Elli bir yakın dövüş silahı tutarken seviye 1 / 2 / 3'te Kritik Şansın <b>1 / 2 / 3%%</b> ve Kritik Hasarın <b>5 / 10 / 15%%</b> artar.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level",
+        "text": "Seviye başına <b>%%1</b> Kritik Şans ve <b>%k</b> Kritik Hasar",
+        "machine": true
       }
     }
   }

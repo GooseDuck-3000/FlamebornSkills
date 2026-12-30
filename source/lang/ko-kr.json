@@ -6,1587 +6,2128 @@
     "node:focus_all_weapons": {
       "name": {
         "en": "Focus Gain: Weapons",
-        "text": ""
+        "text": "집중력 획득: 무기",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with weapons. Wands are not affected.",
-        "text": ""
+        "text": "무기로 적중할 때마다 얻는 집중력이 <b>1</b> 증가합니다. 완드는 적용되지 않습니다.",
+        "machine": true
       }
     },
     "node:focus_tools": {
       "name": {
         "en": "Focus Gain: Tools",
-        "text": ""
+        "text": "집중력 획득: 도구",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": ""
+        "text": "벌목용 도끼와 곡괭이로 적중할 때마다 얻는 집중력이 증가합니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Focus per hit",
-        "text": ""
+        "text": "적중당 집중력 <b>+1</b>",
+        "machine": true
       }
     },
     "node:focus_daggers": {
       "name": {
         "en": "Focus Gain: Daggers",
-        "text": ""
+        "text": "집중력 획득: 단검",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with daggers.",
-        "text": ""
+        "text": "단검으로 적중할 때마다 얻는 집중력이 <b>1</b> 증가합니다.",
+        "machine": true
       }
     },
     "node:focus_two_handed": {
       "name": {
         "en": "Focus Gain: Two-Handed",
-        "text": ""
+        "text": "집중력 획득: 양손 무기",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with greatswords, greataxes and hammers.",
-        "text": ""
+        "text": "대검, 대형 도끼, 망치로 적중할 때마다 얻는 집중력이 <b>1</b> 증가합니다.",
+        "machine": true
       }
     },
     "buff:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "밤의 장막",
+        "machine": true
       },
       "description": {
         "en": "Night: faster movement, enemies notice you less.",
-        "text": ""
+        "text": "밤: 이동 속도가 빨라지고 적이 플레이어를 덜 인식합니다.",
+        "machine": true
       }
     },
     "node:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "밤의 장막",
+        "machine": true
       },
       "description": {
         "en": "At night, you move <b>%k</b> faster and enemies notice you <b>%k</b> less.",
-        "text": ""
+        "text": "밤에는 이동 속도가 <b>%k</b> 빨라지고 적이 플레이어를 <b>%k</b> 덜 인식합니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed and <b>-%k</b> enemy attention at night per level",
-        "text": ""
+        "text": "레벨당 밤 이동 속도 <b>+%k</b> 및 적 인식 감소 <b>-%k</b>",
+        "machine": true
       }
     },
     "node:venom_boss_bane": {
       "name": {
         "en": "Venom Bane",
-        "text": ""
+        "text": "맹독의 파멸",
+        "machine": true
       },
       "description": {
         "en": "Poison from the <b>Venomous Blades</b> Dagger perk deals <b>15%%</b> more damage to bosses.",
-        "text": ""
+        "text": "단검 특전 <b>독 칼날</b>로 인한 독이 보스에게 주는 피해가 <b>15%%</b> 증가합니다.",
+        "machine": true
       }
     },
     "node:venom_plunge": {
       "name": {
         "en": "Crash Down: Talons",
-        "text": ""
+        "text": "분쇄 공격: 발톱",
+        "machine": true
       },
       "description": {
         "en": "<b>Crash Down</b> with Daggers always poisons the enemies it hits when using Daggers with the <b>Venomous Blades</b> perk.",
-        "text": ""
+        "text": "<b>독 칼날</b> 특전이 있는 단검으로 <b>분쇄 공격</b>을 사용하면 적중한 적을 항상 중독시킵니다.",
+        "machine": true
       }
     },
     "buff:smithing": {
       "name": {
         "en": "Cooldown: Smithing",
-        "text": ""
+        "text": "재사용 대기시간: 대장장이",
+        "machine": true
       },
       "description": {
         "en": "Your tools need time before you can repair again.",
-        "text": ""
+        "text": "다시 수리할 수 있을 때까지 도구가 회복될 시간이 필요합니다.",
+        "machine": true
       }
     },
     "node:smithing": {
       "name": {
         "en": "Smithing",
-        "text": ""
+        "text": "대장장이",
+        "machine": true
       },
       "description": {
         "en": "While sitting, press the <b>Skill key</b> (default G) to repair your equipment by <b>48%%</b>, like a repair kit.\n\n<b>Cooldown:</b> 10 minutes",
-        "text": ""
+        "text": "앉아 있는 동안 <b>스킬 키</b>(기본값 G)를 누르면 수리 키트처럼 장비를 <b>48%%</b> 수리합니다.\n\n<b>재사용 대기시간:</b> 10분",
+        "machine": true
       }
     },
     "buff:barbarian_shout": {
       "name": {
         "en": "Cooldown: Shout",
-        "text": ""
+        "text": "재사용 대기시간: 함성",
+        "machine": true
       },
       "description": {
         "en": "Your voice needs a moment before the next Shout.",
-        "text": ""
+        "text": "다음 함성을 지르기 전에 잠시 숨을 고를 시간이 필요합니다.",
+        "machine": true
       }
     },
     "node:barbarian_shout": {
       "name": {
         "en": "Barbarian Shout",
-        "text": ""
+        "text": "야만용사의 함성",
+        "machine": true
       },
       "description": {
         "en": "With a <b>Two-Handed</b> weapon, press the <b>Skill key</b> (default G) to unleash a <b>Shockwave</b>: it pushes back nearby enemies and fills their <i>Stun Bar</i>, scaling with your Strength and level.\n\n<b>Cooldown:</b> 20 seconds",
-        "text": ""
+        "text": "<b>양손</b> 무기를 든 상태에서 <b>스킬 키</b>(기본값 G)를 누르면 <b>충격파</b>를 방출하여 주변 적을 밀어내고 힘과 레벨에 비례해 적의 <i>기절 막대</i>를 채웁니다.\n\n<b>재사용 대기시간:</b> 20초",
+        "machine": true
       }
     },
     "node:rat_king": {
       "name": {
         "en": "Rat King",
-        "text": ""
+        "text": "쥐 왕",
+        "machine": true
       },
       "description": {
-        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
-        "text": ""
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": "근접 무기, 활 또는 투척 무기로 적중할 때마다 <b>(2 + %k)</b> 확률로 20초 동안 함께 싸우는 <b>쥐</b>를 소환합니다. 한 번에 한 마리만 소환 가능하며, <b>쥐들의 장난</b>으로 최대 수가 늘어납니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> chance per level",
-        "text": ""
+        "text": "레벨당 확률 <b>%k</b>",
+        "machine": true
       }
     },
     "node:rat_mischief": {
       "name": {
         "en": "Rat Mischief",
-        "text": ""
+        "text": "쥐들의 장난",
+        "machine": true
       },
       "description": {
         "en": "<b>Rat King</b> can have <b>%k</b> more rats at a time.",
-        "text": ""
+        "text": "<b>쥐 왕</b>으로 한 번에 소환할 수 있는 쥐가 <b>%k</b>마리 늘어납니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> rat per level",
-        "text": ""
+        "text": "레벨당 쥐 <b>%k</b>마리",
+        "machine": true
       }
     },
     "buff:wolf_companion:mend_fx": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "동료 치유",
+        "machine": true
       },
       "description": {
         "en": "Your companion is being mended.",
-        "text": ""
+        "text": "동료가 치유되고 있습니다.",
+        "machine": true
       }
     },
     "buff:wolf_companion:cooldown": {
       "name": {
         "en": "Cooldown: Companion",
-        "text": ""
+        "text": "재사용 대기시간: 동료",
+        "machine": true
       },
       "description": {
         "en": "You can summon a companion again when this ends.",
-        "text": ""
+        "text": "이 효과가 끝나면 다시 동료를 소환할 수 있습니다.",
+        "machine": true
       }
     },
     "node:wolf_companion": {
       "name": {
         "en": "Wolf Companion",
-        "text": ""
+        "text": "늑대 동료",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": "<b>활</b>을 손에 든 상태에서 비전투 중에 <b>스킬 키</b>(기본값 G)를 누르면 자신과 같은 레벨의 <b>늑대</b>를 소환해 함께 싸웁니다. 비전투 중에 다시 누르면 늑대를 곁으로 부릅니다. 5초 안에 두 번 부르면 돌려보냅니다. 동료는 한 번에 하나만 데리고 다닐 수 있습니다.\n\n<b>재사용 대기시간:</b> 소환 후 60초(모든 동료 공유). 월드를 떠나면 늑대도 사라집니다.",
+        "machine": true
       }
     },
     "node:mend_pet": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "동료 치유",
+        "machine": true
       },
       "description": {
         "en": "When you use a <b>Bandage</b> on yourself, your <b>Companion</b> is mended too: it regains <b>4%%</b> of its health every second for 10 seconds, <b>+0.1%%</b> per level of yours (at most <b>8%%</b>). Its healing is not interrupted by hits.",
-        "text": ""
+        "text": "자신에게 <b>붕대</b>를 사용하면 <b>동료</b>도 함께 치유되어 10초 동안 매초 최대 체력의 <b>4%%</b>를 회복하며, 플레이어 레벨당 <b>+0.1%%</b>(최대 <b>8%%</b>)가 추가됩니다. 동료의 치유는 피격으로 중단되지 않습니다.",
+        "machine": true
       }
     },
     "node:boar_companion": {
       "name": {
         "en": "Boar Companion",
-        "text": ""
+        "text": "멧돼지 동료",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": "<b>활</b>을 손에 든 상태에서 비전투 중에 <b>스킬 키</b>(기본값 G)를 누르면 자신과 같은 레벨의 <b>멧돼지</b>를 소환해 함께 싸우며 적의 주의를 끌게 합니다. 비전투 중에 다시 누르면 멧돼지를 곁으로 부릅니다. 5초 안에 두 번 부르면 돌려보냅니다. 동료는 한 번에 하나만 데리고 다닐 수 있습니다.\n\n<b>재사용 대기시간:</b> 소환 후 60초(모든 동료 공유). 월드를 떠나면 멧돼지도 사라집니다.",
+        "machine": true
       }
     },
     "node:tiger_companion": {
       "name": {
         "en": "Tiger Companion",
-        "text": ""
+        "text": "호랑이 동료",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": "<b>활</b>을 손에 든 상태에서 비전투 중에 <b>스킬 키</b>(기본값 G)를 누르면 자신과 같은 레벨의 <b>검치호</b>를 소환해 플레이어보다 적의 주의를 덜 끌면서 높은 베기 피해를 입힙니다. 비전투 중에 다시 누르면 동료를 곁으로 부릅니다. 5초 안에 두 번 부르면 돌려보냅니다. 동료는 한 번에 하나만 데리고 다닐 수 있습니다.\n\n<b>재사용 대기시간:</b> 소환 후 60초(모든 동료 공유). 월드를 떠나면 검치호도 사라집니다.",
+        "machine": true
       }
     },
     "node:full_belly": {
       "name": {
         "en": "But what about second 'last meal'?",
-        "text": ""
+        "text": "두 번째 '마지막 식사'는요?",
+        "machine": true
       },
       "description": {
         "en": "Requires <b>Last Meal</b>. Your Food buffs last their full duration again, and still persist through death.",
-        "text": ""
+        "text": "<b>마지막 식사</b>가 필요합니다. 음식 버프가 다시 전체 지속 시간 동안 유지되며, 사망 후에도 계속 남습니다.",
+        "machine": true
       }
     },
     "buff:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "신선한 공기",
+        "machine": true
       },
       "description": {
         "en": "Out of combat and out of the Shroud: Stamina recharges sooner and faster.",
-        "text": ""
+        "text": "비전투 및 어둠의 장막 외부: 기력 재생이 더 빠르고 일찍 시작됩니다.",
+        "machine": true
       }
     },
     "node:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "신선한 공기",
+        "machine": true
       },
       "description": {
         "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": ""
+        "text": "비전투 상태이고 <b>어둠의 장막</b> 밖에 있을 때 기본 기력 재생이 <b>%k</b> 증가하고, 레벨당 기력 재생 지연 시간이 <b>-0.1초</b> 감소합니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay",
-        "text": ""
+        "text": "기본 기력 재생 <b>%k</b>, 기력 재생 지연 <b>-0.1초</b>",
+        "machine": true
       }
     },
     "node:spellblade": {
       "name": {
         "en": "Spellblade",
-        "text": ""
+        "text": "주문검",
+        "machine": true
       },
       "description": {
         "en": "Your <b>One-Handed</b> weapon damage is increased by <b>(2 + %k)</b> per point of <b>Intelligence</b>.",
-        "text": ""
+        "text": "<b>지능</b> 1포인트당 <b>한 손</b> 무기 피해가 <b>(2 + %k)</b> 증가합니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> one-handed damage per point of Intelligence",
-        "text": ""
+        "text": "지능 1포인트당 한 손 무기 피해 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:quick_roll": {
       "name": {
         "en": "Quick Roll",
-        "text": ""
+        "text": "빠른 구르기",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dodge</b> carries you further: for <b>0.5</b> seconds after you start a dodge, you move <b>%k</b> faster.\n\nWorks with <b>Strategic Maneuver</b>. Does not work with <b>Blink</b>.",
-        "text": ""
+        "text": "<b>회피</b>할 때마다 더 멀리 이동합니다. 회피 시작 후 <b>0.5</b>초 동안 이동 속도가 <b>%k</b> 빨라집니다.\n\n<b>전략적 기동</b>과 함께 작동합니다. <b>점멸</b>에는 적용되지 않습니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed during a dodge",
-        "text": ""
+        "text": "회피 중 이동 속도 <b>+%k</b>",
+        "machine": true
       }
     },
     "buff:consecrated_parry:burn": {
       "name": {
         "en": "Consecrated Flames",
-        "text": ""
+        "text": "신성한 불꽃",
+        "machine": true
       },
       "description": {
         "en": "Burning on consecrated ground.",
-        "text": ""
+        "text": "신성화된 땅 위에서 불타고 있습니다.",
+        "machine": true
       }
     },
     "node:consecrated_parry": {
       "name": {
         "en": "Consecrated Ground",
-        "text": ""
+        "text": "신성화된 땅",
+        "machine": true
       },
       "description": {
         "en": "Parrying with a <b>Shield</b> or <b>Ward</b> sets the ground beneath you ablaze. Enemies inside burn twice per second; the fire's strength follows your <b>Parry</b>.\n\n<b>Cooldown:</b> 10 seconds",
-        "text": ""
+        "text": "<b>방패</b>나 <b>와드</b>로 패리하면 발밑의 땅이 불타오릅니다. 범위 내의 적은 매초 2회 화상 피해를 입으며, 불꽃의 위력은 <b>패리</b> 수치에 비례합니다.\n\n<b>재사용 대기시간:</b> 10초",
+        "machine": true
       }
     },
     "buff:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "반격",
+        "machine": true
       },
       "description": {
         "en": "Your next attack or spell is a critical hit.",
-        "text": ""
+        "text": "다음 공격이나 주문이 반드시 치명타로 적중합니다.",
+        "machine": true
       }
     },
     "node:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "반격",
+        "machine": true
       },
       "description": {
         "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
-        "text": ""
+        "text": "<b>패리</b>에 성공하면 10초 이내의 다음 <b>공격 또는 주문</b>이 반드시 <b>크리티컬</b>이 됩니다(근접, 원거리, 마법 크리티컬 확률 +100%%).",
+        "machine": true
+      }
+    },
+    "node:spiked_shell": {
+      "name": {
+        "en": "Spiked Shell",
+        "text": "가시 껍질",
+        "machine": true
+      },
+      "description": {
+        "en": "Blocking an attack with a <b>Shield</b> deals <b>%k</b> of your <b>physical armor</b> as <b>blunt damage</b> to the attacker and makes it flinch.",
+        "text": "<b>방패</b>로 공격을 방어하면 공격자에게 자신의 <b>물리 방어력</b>의 <b>%k</b>만큼 <b>둔기 피해</b>를 주고 움찔하게 만듭니다.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of your physical armor as damage",
+        "text": "물리 방어력의 <b>+%k</b>만큼 피해",
+        "machine": true
+      }
+    },
+    "buff:thrown_traps:vulnerable": {
+      "name": {
+        "en": "Vulnerable",
+        "text": "취약",
+        "machine": true
+      },
+      "description": {
+        "en": "Hit by a Snap Trap: all physical and elemental resistances lowered by 15 percent.",
+        "text": "쥐덫에 적중됨: 모든 물리 및 속성 저항이 15퍼센트 감소합니다.",
+        "machine": true
+      }
+    },
+    "node:thrown_traps": {
+      "name": {
+        "en": "Thrown Traps",
+        "text": "투척 덫",
+        "machine": true
+      },
+      "description": {
+        "en": "You can craft <b>Throwing Snap Traps</b> at the Workbench: thrown where you aim, they snap shut on the first enemy, damage and stun it, and leave it <b>Vulnerable</b> for <b>15</b> seconds: all its physical and elemental resistances are lowered by <b>15%%</b>. Their damage grows with your level, <b>Strength</b> and <b>Dexterity</b>.",
+        "text": "작업대에서 <b>투척용 쥐덫</b>을 제작할 수 있습니다. 조준한 위치에 던지면 처음 닿은 적에게 닫히며 피해를 주고 기절시킨 뒤, <b>15</b>초 동안 <b>취약</b> 상태로 만들어 모든 물리 및 속성 저항을 <b>15%%</b> 감소시킵니다. 피해량은 레벨, <b>힘</b>, <b>민첩</b>에 따라 증가합니다.",
+        "machine": true
+      }
+    },
+    "node:murder_of_crows": {
+      "name": {
+        "en": "Murder of Crows",
+        "text": "까마귀 떼",
+        "machine": true
+      },
+      "description": {
+        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
+        "text": "전투에 돌입하면 스킬 레벨당 <b>까마귀</b> 1마리가 날아와 전투가 끝날 때까지 함께 싸웁니다.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+1</b> crow",
+        "text": "까마귀 <b>+1</b>",
+        "machine": true
+      }
+    },
+    "node:conjuration_totems": {
+      "name": {
+        "en": "Conjuration: Totems",
+        "text": "소환술: 토템",
+        "machine": true
+      },
+      "description": {
+        "en": "Your <b>Totems</b> deal <b>%k</b> more damage and last <b>(2 + %k)</b> seconds longer.",
+        "text": "<b>토템</b>의 피해량이 <b>%k</b> 증가하고 지속 시간이 <b>(2 + %k)</b>초 늘어납니다.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+7%%</b> damage, <b>+1</b> second",
+        "text": "피해량 <b>+7%%</b>, <b>+1</b>초",
+        "machine": true
       }
     },
     "buff:momentum:tier1": {
       "name": {
         "en": "Momentum I",
-        "text": ""
+        "text": "기세 I",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 2%% more damage, and your melee attacks are 3%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "연속 적중으로 피해량이 2%% 증가하고 근접 공격 속도가 3%% 빨라집니다. 피해를 받으면 초기화됩니다.",
+        "machine": true
       }
     },
     "buff:momentum:tier2": {
       "name": {
         "en": "Momentum II",
-        "text": ""
+        "text": "기세 II",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 4%% more damage, and your melee attacks are 6%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "연속 적중으로 피해량이 4%% 증가하고 근접 공격 속도가 6%% 빨라집니다. 피해를 받으면 초기화됩니다.",
+        "machine": true
       }
     },
     "buff:momentum:tier3": {
       "name": {
         "en": "Momentum III",
-        "text": ""
+        "text": "기세 III",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 6%% more damage, and your melee attacks are 9%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "연속 적중으로 피해량이 6%% 증가하고 근접 공격 속도가 9%% 빨라집니다. 피해를 받으면 초기화됩니다.",
+        "machine": true
       }
     },
     "buff:momentum:tier4": {
       "name": {
         "en": "Momentum IV",
-        "text": ""
+        "text": "기세 IV",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 8%% more damage, and your melee attacks are 12%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "연속 적중으로 피해량이 8%% 증가하고 근접 공격 속도가 12%% 빨라집니다. 피해를 받으면 초기화됩니다.",
+        "machine": true
       }
     },
     "buff:momentum:tier5": {
       "name": {
         "en": "Momentum V",
-        "text": ""
+        "text": "기세 V",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 10%% more damage, and your melee attacks are 15%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "연속 적중으로 피해량이 10%% 증가하고 근접 공격 속도가 15%% 빨라집니다. 피해를 받으면 초기화됩니다.",
+        "machine": true
       }
     },
     "buff:momentum:tier6": {
       "name": {
         "en": "Momentum VI",
-        "text": ""
+        "text": "기세 VI",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 12%% more damage, and your melee attacks are 18%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "연속 적중으로 피해량이 12%% 증가하고 근접 공격 속도가 18%% 빨라집니다. 피해를 받으면 초기화됩니다.",
+        "machine": true
       }
     },
     "buff:momentum:tier7": {
       "name": {
         "en": "Momentum VII",
-        "text": ""
+        "text": "기세 VII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 14%% more damage, and your melee attacks are 21%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "연속 적중으로 피해량이 14%% 증가하고 근접 공격 속도가 21%% 빨라집니다. 피해를 받으면 초기화됩니다.",
+        "machine": true
       }
     },
     "buff:momentum:tier8": {
       "name": {
         "en": "Momentum VIII",
-        "text": ""
+        "text": "기세 VIII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 16%% more damage, and your melee attacks are 24%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "연속 적중으로 피해량이 16%% 증가하고 근접 공격 속도가 24%% 빨라집니다. 피해를 받으면 초기화됩니다.",
+        "machine": true
       }
     },
     "buff:momentum:tier9": {
       "name": {
         "en": "Momentum IX",
-        "text": ""
+        "text": "기세 IX",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 18%% more damage, and your melee attacks are 27%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "연속 적중으로 피해량이 18%% 증가하고 근접 공격 속도가 27%% 빨라집니다. 피해를 받으면 초기화됩니다.",
+        "machine": true
       }
     },
     "buff:momentum:tier10": {
       "name": {
         "en": "Momentum X",
-        "text": ""
+        "text": "기세 X",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 20%% more damage, and your melee attacks are 30%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "연속 적중으로 피해량이 20%% 증가하고 근접 공격 속도가 30%% 빨라집니다. 피해를 받으면 초기화됩니다.",
+        "machine": true
       }
     },
     "node:momentum": {
       "name": {
         "en": "Momentum",
-        "text": ""
+        "text": "기세",
+        "machine": true
       },
       "description": {
         "en": "Each consecutive <b>hit</b> increases your damage by <b>2%%</b> and your melee attack speed by <b>3%%</b>, up to <b>20%%</b> damage and <b>30%%</b> attack speed. Taking damage resets the bonus; it also fades 8 seconds after your last hit.",
-        "text": ""
+        "text": "연속으로 <b>적중</b>할 때마다 피해량이 <b>2%%</b>, 근접 공격 속도가 <b>3%%</b> 증가하여 최대 피해량 <b>20%%</b>, 공격 속도 <b>30%%</b>까지 오릅니다. 피해를 받으면 보너스가 초기화되며, 마지막 적중 후 8초가 지나도 사라집니다.",
+        "machine": true
       }
     },
     "node:cleave": {
       "name": {
         "en": "Cleave",
-        "text": ""
+        "text": "가르기",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Sword</b> and <b>Greatsword</b> hits have a <b>15%%</b> chance to cleave the closest other enemy within <b>5 m</b> and a <b>10%%</b> chance to cleave the two closest: they take the same damage and stagger.",
-        "text": ""
+        "text": "<b>검</b>과 <b>대검</b>으로 적중 시 <b>15%%</b> 확률로 <b>5 m</b> 내 가장 가까운 다른 적 1명을, <b>10%%</b> 확률로 가장 가까운 적 2명을 함께 베어 동일한 피해와 경직을 줍니다.",
+        "machine": true
       }
     },
     "buff:maim:maimed": {
       "name": {
         "en": "Maimed",
-        "text": ""
+        "text": "불구",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "이동 속도가 50퍼센트 감소했습니다.",
+        "machine": true
       }
     },
     "buff:maim:rend": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "찢기",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "출혈: 0.5초마다 피해를 입습니다.",
+        "machine": true
       }
     },
     "buff:maim:rend2": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "찢기",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "출혈: 0.5초마다 피해를 입습니다.",
+        "machine": true
       }
     },
     "buff:maim:rend3": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "찢기",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "출혈: 0.5초마다 피해를 입습니다.",
+        "machine": true
       }
     },
     "node:maim": {
       "name": {
         "en": "Maim",
-        "text": ""
+        "text": "불구",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Axe</b> and <b>Great Axe</b> hits have a <b>50%%</b> chance to <b>Maim</b> the enemy, reducing its movement speed by <b>50%%</b> for 8 seconds.\n\nHits have a <b>15%%</b> chance to <b>Rend</b> (<b>Critical hits</b> always): the enemy bleeds for the hit's damage again over 5 seconds. Stacks up to 3 times.",
-        "text": ""
+        "text": "<b>도끼</b>와 <b>대형 도끼</b>로 적중 시 <b>50%%</b> 확률로 적을 <b>불구</b>로 만들어 8초 동안 이동 속도를 <b>50%%</b> 감소시킵니다.\n\n적중 시 <b>15%%</b> 확률로 <b>찢기</b>를 유발해(<b>크리티컬</b> 시 항상 발동) 5초에 걸쳐 해당 타격과 같은 피해를 출혈로 입힙니다. 최대 3회 중첩됩니다.",
+        "machine": true
       }
     },
     "buff:sunder:sundered": {
       "name": {
         "en": "Sundered",
-        "text": ""
+        "text": "방어구 파쇄",
+        "machine": true
       },
       "description": {
         "en": "Armor broken: takes 25 percent more physical damage.",
-        "text": ""
+        "text": "방어구가 파쇄되어 받는 물리 피해가 25퍼센트 증가합니다.",
+        "machine": true
       }
     },
     "buff:sunder:crushed": {
       "name": {
         "en": "Crushed",
-        "text": ""
+        "text": "분쇄됨",
+        "machine": true
       },
       "description": {
         "en": "Takes 35 percent more physical damage.",
-        "text": ""
+        "text": "받는 물리 피해가 35퍼센트 증가합니다.",
+        "machine": true
       }
     },
     "node:sunder": {
       "name": {
         "en": "Sunder",
-        "text": ""
+        "text": "파쇄",
+        "machine": true
       },
       "description": {
         "en": "<b>Heavy attacks</b> and <b>Crash Down</b> with <b>Maces</b> and <b>Hammers</b> break armor: the enemy takes <b>25%%</b> more physical damage for 6 seconds.\n\nHitting a <b>stunned</b> enemy makes it take <b>35%%</b> more physical damage for 5 seconds.\n\nYour hits deal <b>25%%</b> more stamina damage to <b>bosses</b>.",
-        "text": ""
+        "text": "<b>둔기</b>와 <b>망치</b>로 <b>강공격</b> 및 <b>분쇄 공격</b>을 가하면 적의 방어구를 부수어 6초 동안 적이 받는 물리 피해를 <b>25%%</b> 증가시킵니다.\n\n<b>기절한</b> 적을 맞히면 5초 동안 받는 물리 피해가 <b>35%%</b> 증가합니다.\n\n<b>보스</b>에게 주는 기력 피해가 <b>25%%</b> 증가합니다.",
+        "machine": true
       }
     },
     "node:lightly_fortified": {
       "name": {
         "en": "Lightly Fortified",
-        "text": ""
+        "text": "가벼운 강인함",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Heavy Attacks</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "적의 공격에 맞아도 <b>강공격이 중단되지 않습니다</b>. 피해는 그대로 받습니다.\n\n보스의 공격, 긴 기절, 날려버리기에는 적용되지 않습니다.",
+        "machine": true
       }
     },
     "node:heavily_fortified": {
       "name": {
         "en": "Heavily Fortified",
-        "text": ""
+        "text": "무거운 강인함",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Light Attacks</b> or <b>Tool swings</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "적의 공격에 맞아도 <b>약공격</b>이나 <b>도구 휘두르기</b>가 중단되지 않습니다. 피해는 그대로 받습니다.\n\n보스의 공격, 긴 기절, 날려버리기에는 적용되지 않습니다.",
+        "machine": true
       }
     },
     "node:steady_footing": {
       "name": {
         "en": "Steady Footing",
-        "text": ""
+        "text": "굳건한 디딤",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Dodges</b> or <b>drawing your Bow</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "적의 공격에 맞아도 <b>회피</b>나 <b>활 시위 당기기</b>가 중단되지 않습니다. 피해는 그대로 받습니다.\n\n보스의 공격, 긴 기절, 날려버리기에는 적용되지 않습니다.",
+        "machine": true
       }
     },
     "buff:second_wind:cooldown": {
       "name": {
         "en": "Cooldown: Second Wind",
-        "text": ""
+        "text": "재사용 대기시간: 재기",
+        "machine": true
       },
       "description": {
         "en": "Second Wind can trigger again when this ends.",
-        "text": ""
+        "text": "이 효과가 끝나면 재기가 다시 발동할 수 있습니다.",
+        "machine": true
       }
     },
     "buff:second_wind:proc": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "재기",
+        "machine": true
       },
       "description": {
         "en": "You caught your second wind.",
-        "text": ""
+        "text": "다시 숨을 고르고 기운을 되찾았습니다.",
+        "machine": true
       }
     },
     "node:second_wind": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "재기",
+        "machine": true
       },
       "description": {
         "en": "When a hit drops you below <b>20%%</b> Health, you instantly spend your <b>Stamina</b> and <b>Mana</b> down to <b>20%%</b> and regain <b>3 Health</b> for each point spent.\n\n<b>Cooldown:</b> 3 minutes.",
-        "text": ""
+        "text": "피격으로 체력이 <b>20%%</b> 미만으로 떨어지면 즉시 <b>기력</b>과 <b>마나</b>를 <b>20%%</b>까지 소모하고, 소모한 포인트당 <b>체력 3</b>을 회복합니다.\n\n<b>재사용 대기시간:</b> 3분.",
+        "machine": true
       }
     },
     "node:cornered_beast": {
       "name": {
         "en": "Cornered Beast",
-        "text": ""
+        "text": "궁지에 몰린 짐승",
+        "machine": true
       },
       "description": {
         "en": "Deal <b>1%%</b> more melee damage per <b>2%%</b> Health missing.\n\nMaximum: <b>+40%%</b> damage, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "잃은 체력 <b>2%%</b>당 근접 피해가 <b>1%%</b> 증가합니다.\n\n최대: <b>+40%%</b> 피해(최대 체력의 <b>20%%</b>일 때 도달).",
+        "machine": true
       }
     },
     "node:indomitable": {
       "name": {
         "en": "Indomitable",
-        "text": ""
+        "text": "불굴",
+        "machine": true
       },
       "description": {
         "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your melee attacks play faster.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "잃은 체력 <b>4%%</b>당 공격 속도가 <b>1%%</b> 빨라져 근접 공격을 더 빠르게 실행합니다.\n\n최대: <b>+20%%</b> 공격 속도(최대 체력의 <b>20%%</b>일 때 도달).",
+        "machine": true
       }
     },
     "buff:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "회복",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "체질에 비례하여 체력이 재생됩니다.",
+        "machine": true
       }
     },
     "node:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "회복",
+        "machine": true
       },
       "description": {
         "en": "You regenerate <b>1</b> Health every 2 seconds per <b>2</b> points of <b>Constitution</b> while injured.",
-        "text": ""
+        "text": "부상을 입은 동안 <b>체질</b> <b>2</b>포인트당 2초마다 체력을 <b>1</b> 회복합니다.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr1": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "빠른 회복",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "체질에 비례하여 체력이 재생됩니다.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr2": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "빠른 회복",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "체질에 비례하여 체력이 재생됩니다.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr3": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "빠른 회복",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "체질에 비례하여 체력이 재생됩니다.",
+        "machine": true
       }
     },
     "node:rapid_recovery": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "빠른 회복",
+        "machine": true
       },
       "description": {
         "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": ""
+        "text": "<b>회복</b>의 치유량이 증가합니다. <b>체질</b> <b>2</b>포인트당 2초마다 1 대신 <b>2</b> / <b>3</b> / <b>4</b>(레벨 1 / 2 / 3)의 체력을 회복합니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Health per 2 points of Constitution",
-        "text": ""
+        "text": "체질 2포인트당 체력 <b>+1</b>",
+        "machine": true
       }
     },
     "node:dagger_lunge": {
       "name": {
         "en": "Dagger Lunge",
-        "text": ""
+        "text": "단검 돌진",
+        "machine": true
       },
       "description": {
         "en": "Your <b>dagger heavy attack</b> lunges <b>three times</b> as far forward.",
-        "text": ""
+        "text": "<b>단검 강공격</b> 시 앞으로 돌진하는 거리가 <b>3배</b>로 늘어납니다.",
+        "machine": true
       }
     },
     "node:vs_scavenger": {
       "name": {
         "en": "Scavenger Bane",
-        "text": ""
+        "text": "스캐빈저 학살자",
+        "machine": true
       },
       "description": {
         "en": "Damage against Scavengers is increased by <b>%k</b>.",
-        "text": ""
+        "text": "스캐빈저에게 주는 피해가 <b>%k</b> 증가합니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> damage against Scavengers",
-        "text": ""
+        "text": "스캐빈저 대상 피해 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:arrow_burst_simple": {
       "name": {
         "en": "Splinter Shot",
-        "text": ""
+        "text": "파편 사격",
+        "machine": true
       },
       "description": {
         "en": "Hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> with a <b>simple arrow</b> (wood, flint, scrap, bone, metal, obsidian, moonstone or celestium) causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>일반 화살</b>(나무, 부싯돌, 고철, 뼈, 금속, 흑요석, 문스톤, 셀레스티움)로 <b>약점</b>을 맞히거나 <b>뒤에서</b> 적을 쏘면 파열이 일어나 <b>4 m</b> 내 모든 적에게 약점 또는 배후 공격 보너스가 포함된 적중 피해의 <b>절반</b>을 입힙니다.",
+        "machine": true
       }
     },
     "node:arrow_burst": {
       "name": {
         "en": "Arrow Burst",
-        "text": ""
+        "text": "화살 폭발",
+        "machine": true
       },
       "description": {
         "en": "<b>Splinter Shot</b> also works with <b>Fire</b>, <b>Ice</b>, <b>Lightning</b> and <b>Poison Arrows</b>: hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>파편 사격</b>이 <b>화염 화살</b>, <b>얼음 화살</b>, <b>번개 화살</b>, <b>독화살</b>에도 적용됩니다. <b>약점</b>을 맞히거나 <b>뒤에서</b> 적을 쏘면 파열이 일어나 <b>4 m</b> 내 모든 적에게 약점 또는 배후 공격 보너스가 포함된 적중 피해의 <b>절반</b>을 입힙니다.",
+        "machine": true
       }
     },
     "node:evasion_lunge": {
       "name": {
         "en": "Evasive Strike",
-        "text": ""
+        "text": "회피 일격",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Evasion Attack</b> with a <b>melee weapon</b> dashes further forward.",
-        "text": ""
+        "text": "<b>근접 무기</b>로 사용하는 <b>회피 공격</b>이 앞으로 더 멀리 돌진합니다.",
+        "machine": true
       }
     },
     "node:persistent_caster": {
       "name": {
         "en": "Concentration",
-        "text": ""
+        "text": "정신 집중",
+        "machine": true
       },
       "description": {
         "en": "When you cancel a <b>staff</b> spell before it fires, you keep your casting progress for <b>5</b> seconds.",
-        "text": ""
+        "text": "<b>지팡이</b> 주문을 발사하기 전에 취소해도 시전 진행도가 <b>5</b>초 동안 유지됩니다.",
+        "machine": true
       }
     },
     "node:echoing_throwables": {
       "name": {
         "en": "Pocket Bombs",
-        "text": ""
+        "text": "주머니 폭탄",
+        "machine": true
       },
       "description": {
         "en": "Every enemy hit by the blast of an <b>explosive powder ball</b> has a <b>%k</b> chance to trigger a secondary explosion in a small radius for <b>%k</b> damage.",
-        "text": ""
+        "text": "<b>폭발성 화약 덩어리</b>의 폭발에 맞은 적마다 <b>%k</b> 확률로 좁은 범위에 2차 폭발을 일으켜 <b>%k</b>의 피해를 입힙니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> chance and <b>+%k</b> damage",
-        "text": ""
+        "text": "확률 <b>+%k</b> 및 피해 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:marshwalker": {
       "name": {
         "en": "Marshwalker",
-        "text": ""
+        "text": "늪지 보행자",
+        "machine": true
       },
       "description": {
         "en": "Mud and tar slow you down <b>%k</b> less.",
-        "text": ""
+        "text": "진흙과 타르로 인한 이동 속도 감소가 <b>%k</b> 줄어듭니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "감속 감소 <b>%k</b>",
+        "machine": true
       }
     },
     "node:far_shot": {
       "name": {
         "en": "Far Shot",
-        "text": ""
+        "text": "장거리 사격",
+        "machine": true
       },
       "description": {
         "en": "Arrows leave your <b>bow</b> <b>%k</b> faster: they fly farther and drop less.",
-        "text": ""
+        "text": "<b>활</b>에서 나가는 화살 속도가 <b>%k</b> 빨라져 더 멀리 날아가고 낙차가 줄어듭니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> arrow speed",
-        "text": ""
+        "text": "화살 속도 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:snowwalker": {
       "name": {
         "en": "Snowwalker",
-        "text": ""
+        "text": "설원 보행자",
+        "machine": true
       },
       "description": {
         "en": "Snow slows you down <b>%k</b> less.",
-        "text": ""
+        "text": "눈으로 인한 이동 속도 감소가 <b>%k</b> 줄어듭니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "감속 감소 <b>%k</b>",
+        "machine": true
       }
     },
     "node:glider_turn": {
       "name": {
         "en": "Aerobatics",
-        "text": ""
+        "text": "곡예 비행",
+        "machine": true
       },
       "description": {
         "en": "Your <b>glider</b> turns <b>%k</b> faster.",
-        "text": ""
+        "text": "<b>글라이더</b>의 회전 속도가 <b>%k</b> 빨라집니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> glider turn speed",
-        "text": ""
+        "text": "글라이더 회전 속도 <b>+%k</b>",
+        "machine": true
+      }
+    },
+    "buff:grabbing_hook:rooted": {
+      "name": {
+        "en": "Rooted",
+        "text": "속박",
+        "machine": true
+      },
+      "description": {
+        "en": "Rooted in place: cannot move.",
+        "text": "제자리에 속박되어 이동할 수 없습니다.",
+        "machine": true
+      }
+    },
+    "node:grabbing_hook": {
+      "name": {
+        "en": "Grabbing Hook",
+        "text": "붙잡기 갈고리",
+        "machine": true
+      },
+      "description": {
+        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
+        "text": "<b>접지 갈고리</b>가 비행 중인 적뿐만 아니라 <b>모든</b> 적을 더 빠르게 끌어당깁니다. 끌어당겨진 적은 <b>2</b>초 동안 제자리에 <b>속박</b>됩니다.\n\n<b>갈고리 돌진</b>이 이 스킬보다 우선 적용됩니다.",
+        "machine": true
+      }
+    },
+    "node:feather_fall": {
+      "name": {
+        "en": "Levitation",
+        "text": "공중 부양",
+        "machine": true
+      },
+      "description": {
+        "en": "Casting a <b>staff</b> spell while airborne slows down your fall briefly. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast.\n\n<b>Cost:</b> 10 Mana per second",
+        "text": "공중에서 <b>지팡이</b> 주문을 시전하면 잠시 동안 낙하 속도가 느려집니다. 주문을 시전할 때마다 몸이 살짝 떠오르며 낙하 피해가 초기화되고, 시전 중에도 계속 이동할 수 있습니다.\n\n<b>비용:</b> 초당 마나 10",
+        "machine": true
       }
     },
     "node:hook_dash": {
       "name": {
         "en": "Hook Dash",
-        "text": ""
+        "text": "갈고리 돌진",
+        "machine": true
       },
       "description": {
         "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
-        "text": ""
+        "text": "<b>거인 처치자 갈고리</b>가 대형 적뿐만 아니라 지상의 <b>모든</b> 적에게로 끌어당깁니다.",
+        "machine": true
+      }
+    },
+    "node:rapid_blink": {
+      "name": {
+        "en": "Rapid Blink",
+        "text": "신속한 점멸",
+        "machine": true
+      },
+      "description": {
+        "en": "You recover faster from <b>Blink</b>: you can move, jump, block and attack again <b>55%%</b> sooner, and chain Blinks faster while moving. Without enough Mana, Blink works as usual.\n\n<b>Cost:</b> 10 Mana per Blink\n\nRequires <b>Blink</b>.",
+        "text": "<b>점멸</b> 후 더 빠르게 회복하여 <b>55%%</b> 더 빨리 이동, 점프, 방어 및 공격을 할 수 있으며, 이동 중에 점멸을 더 빠르게 연속 사용할 수 있습니다. 마나가 부족하면 평소와 동일하게 점멸이 작동합니다.\n\n<b>비용:</b> 점멸당 마나 10\n\n<b>점멸</b>이 필요합니다.",
+        "machine": true
       }
     },
     "buff:flurry:tier1": {
       "name": {
         "en": "Flurry I",
-        "text": ""
+        "text": "질풍 I",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +1 Dexterity (+5%% bow and dagger damage).",
-        "text": ""
+        "text": "최근 단검 적중으로 민첩 +1(활과 단검 피해 +5%%).",
+        "machine": true
       }
     },
     "buff:flurry:tier2": {
       "name": {
         "en": "Flurry II",
-        "text": ""
+        "text": "질풍 II",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +2 Dexterity (+10%% bow and dagger damage).",
-        "text": ""
+        "text": "최근 단검 적중으로 민첩 +2(활과 단검 피해 +10%%).",
+        "machine": true
       }
     },
     "buff:flurry:tier3": {
       "name": {
         "en": "Flurry III",
-        "text": ""
+        "text": "질풍 III",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +3 Dexterity (+15%% bow and dagger damage).",
-        "text": ""
+        "text": "최근 단검 적중으로 민첩 +3(활과 단검 피해 +15%%).",
+        "machine": true
       }
     },
     "buff:flurry:tier4": {
       "name": {
         "en": "Flurry IV",
-        "text": ""
+        "text": "질풍 IV",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +4 Dexterity (+20%% bow and dagger damage).",
-        "text": ""
+        "text": "최근 단검 적중으로 민첩 +4(활과 단검 피해 +20%%).",
+        "machine": true
       }
     },
     "buff:flurry:tier5": {
       "name": {
         "en": "Flurry V",
-        "text": ""
+        "text": "질풍 V",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +5 Dexterity (+25%% bow and dagger damage).",
-        "text": ""
+        "text": "최근 단검 적중으로 민첩 +5(활과 단검 피해 +25%%).",
+        "machine": true
       }
     },
     "buff:flurry:tier6": {
       "name": {
         "en": "Flurry VI",
-        "text": ""
+        "text": "질풍 VI",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +6 Dexterity (+30%% bow and dagger damage).",
-        "text": ""
+        "text": "최근 단검 적중으로 민첩 +6(활과 단검 피해 +30%%).",
+        "machine": true
       }
     },
     "buff:flurry:tier7": {
       "name": {
         "en": "Flurry VII",
-        "text": ""
+        "text": "질풍 VII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +7 Dexterity (+35%% bow and dagger damage).",
-        "text": ""
+        "text": "최근 단검 적중으로 민첩 +7(활과 단검 피해 +35%%).",
+        "machine": true
       }
     },
     "buff:flurry:tier8": {
       "name": {
         "en": "Flurry VIII",
-        "text": ""
+        "text": "질풍 VIII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +8 Dexterity (+40%% bow and dagger damage).",
-        "text": ""
+        "text": "최근 단검 적중으로 민첩 +8(활과 단검 피해 +40%%).",
+        "machine": true
       }
     },
     "buff:flurry:tier9": {
       "name": {
         "en": "Flurry IX",
-        "text": ""
+        "text": "질풍 IX",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +9 Dexterity (+45%% bow and dagger damage).",
-        "text": ""
+        "text": "최근 단검 적중으로 민첩 +9(활과 단검 피해 +45%%).",
+        "machine": true
       }
     },
     "buff:flurry:tier10": {
       "name": {
         "en": "Flurry X",
-        "text": ""
+        "text": "질풍 X",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +10 Dexterity (+50%% bow and dagger damage).",
-        "text": ""
+        "text": "최근 단검 적중으로 민첩 +10(활과 단검 피해 +50%%).",
+        "machine": true
       }
     },
     "node:flurry": {
       "name": {
         "en": "Flurry",
-        "text": ""
+        "text": "질풍",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": ""
+        "text": "<b>단검</b>을 휘둘러 살아 있는 적을 맞힐 때마다 잠시 동안(레벨 3 기준 최대 <b>3초</b>) <b>민첩 +1</b>을 얻습니다. 각 중첩은 개별적으로 사라지며 최대 <b>민첩 +10</b>까지 쌓입니다.\n\n민첩은 포인트당 활과 단검 피해를 5%% 증가시킵니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1 second</b> per stack",
-        "text": ""
+        "text": "중첩당 <b>+1초</b>",
+        "machine": true
+      }
+    },
+    "node:sidestep": {
+      "name": {
+        "en": "Sidestep",
+        "text": "측면 스텝",
+        "machine": true
+      },
+      "description": {
+        "en": "Each <b>dodge</b> grants <b>1</b> stack of <b>Flurry</b>, which lasts as long as the stacks of your current Flurry level.\n\nRequires <b>Flurry</b>. Works with <b>Strategic Maneuver</b>, not with <b>Blink</b>.",
+        "text": "<b>회피</b>할 때마다 <b>질풍</b> 중첩을 <b>1</b>개 얻으며, 현재 질풍 레벨의 중첩과 동일한 시간 동안 유지됩니다.\n\n<b>질풍</b>이 필요합니다. <b>전략적 기동</b>과 함께 작동하며, <b>점멸</b>과는 작동하지 않습니다.",
+        "machine": true
       }
     },
     "buff:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "베고 썰기",
+        "machine": true
       },
       "description": {
         "en": "Your next melee attack deals 50%% more damage.",
-        "text": ""
+        "text": "다음 근접 공격의 피해량이 50%% 증가합니다.",
+        "machine": true
       }
     },
     "node:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "베고 썰기",
+        "machine": true
       },
       "description": {
         "en": "After a <b>Critical Strike</b> with a <b>Bow</b>, the damage of your next <b>melee</b> attack within 10 seconds is increased by <b>50%%</b>.",
-        "text": ""
+        "text": "<b>활</b>로 <b>크리티컬</b>을 적중시킨 후 10초 이내의 다음 <b>근접</b> 공격 피해량이 <b>50%%</b> 증가합니다.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier1": {
       "name": {
         "en": "Steady Aim I",
-        "text": ""
+        "text": "안정된 조준 I",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 20%% more damage.",
-        "text": ""
+        "text": "조준을 유지하여 다음 화살의 피해량이 20%% 증가합니다.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier2": {
       "name": {
         "en": "Steady Aim II",
-        "text": ""
+        "text": "안정된 조준 II",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 40%% more damage.",
-        "text": ""
+        "text": "조준을 유지하여 다음 화살의 피해량이 40%% 증가합니다.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier3": {
       "name": {
         "en": "Steady Aim III",
-        "text": ""
+        "text": "안정된 조준 III",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 60%% more damage.",
-        "text": ""
+        "text": "조준을 유지하여 다음 화살의 피해량이 60%% 증가합니다.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier4": {
       "name": {
         "en": "Steady Aim IV",
-        "text": ""
+        "text": "안정된 조준 IV",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 80%% more damage.",
-        "text": ""
+        "text": "조준을 유지하여 다음 화살의 피해량이 80%% 증가합니다.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier5": {
       "name": {
         "en": "Steady Aim V",
-        "text": ""
+        "text": "안정된 조준 V",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 100%% more damage.",
-        "text": ""
+        "text": "조준을 유지하여 다음 화살의 피해량이 100%% 증가합니다.",
+        "machine": true
       }
     },
     "node:steady_aim": {
       "name": {
         "en": "Steady Aim",
-        "text": ""
+        "text": "안정된 조준",
+        "machine": true
       },
       "description": {
         "en": "Holding your <b>Bow</b> at full draw increases the damage of your shot by <b>20%%</b>, and by another <b>20%%</b> for every second you hold your aim, up to <b>100%%</b>.",
-        "text": ""
+        "text": "<b>활</b>을 끝까지 당긴 상태로 유지하면 사격 피해량이 <b>20%%</b> 증가하며, 조준을 유지하는 매초마다 <b>20%%</b>씩 추가로 증가하여 최대 <b>100%%</b>까지 오릅니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier1": {
       "name": {
         "en": "Arcane Charge 1",
-        "text": ""
+        "text": "비전 충전 1",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 1%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 1%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier2": {
       "name": {
         "en": "Arcane Charge 2",
-        "text": ""
+        "text": "비전 충전 2",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 2%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 2%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier3": {
       "name": {
         "en": "Arcane Charge 3",
-        "text": ""
+        "text": "비전 충전 3",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 3%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 3%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier4": {
       "name": {
         "en": "Arcane Charge 4",
-        "text": ""
+        "text": "비전 충전 4",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 4%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 4%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier5": {
       "name": {
         "en": "Arcane Charge 5",
-        "text": ""
+        "text": "비전 충전 5",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 5%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 5%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier6": {
       "name": {
         "en": "Arcane Charge 6",
-        "text": ""
+        "text": "비전 충전 6",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 6%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 6%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier7": {
       "name": {
         "en": "Arcane Charge 7",
-        "text": ""
+        "text": "비전 충전 7",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 7%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 7%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier8": {
       "name": {
         "en": "Arcane Charge 8",
-        "text": ""
+        "text": "비전 충전 8",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 8%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 8%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier9": {
       "name": {
         "en": "Arcane Charge 9",
-        "text": ""
+        "text": "비전 충전 9",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 9%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 9%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier10": {
       "name": {
         "en": "Arcane Charge 10",
-        "text": ""
+        "text": "비전 충전 10",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 10%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 10%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier11": {
       "name": {
         "en": "Arcane Charge 11",
-        "text": ""
+        "text": "비전 충전 11",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 11%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 11%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier12": {
       "name": {
         "en": "Arcane Charge 12",
-        "text": ""
+        "text": "비전 충전 12",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 12%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 12%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier13": {
       "name": {
         "en": "Arcane Charge 13",
-        "text": ""
+        "text": "비전 충전 13",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 13%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 13%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier14": {
       "name": {
         "en": "Arcane Charge 14",
-        "text": ""
+        "text": "비전 충전 14",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 14%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 14%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier15": {
       "name": {
         "en": "Arcane Charge 15",
-        "text": ""
+        "text": "비전 충전 15",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 15%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 15%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier16": {
       "name": {
         "en": "Arcane Charge 16",
-        "text": ""
+        "text": "비전 충전 16",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 16%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 16%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier17": {
       "name": {
         "en": "Arcane Charge 17",
-        "text": ""
+        "text": "비전 충전 17",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 17%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 17%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier18": {
       "name": {
         "en": "Arcane Charge 18",
-        "text": ""
+        "text": "비전 충전 18",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 18%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 18%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier19": {
       "name": {
         "en": "Arcane Charge 19",
-        "text": ""
+        "text": "비전 충전 19",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 19%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 19%% 빨라집니다.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier20": {
       "name": {
         "en": "Arcane Charge 20",
-        "text": ""
+        "text": "비전 충전 20",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 20%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "비전 충전 레벨당 다음 지팡이 주문의 충전 속도가 20%% 빨라집니다.",
+        "machine": true
       }
     },
     "node:arcane_charge": {
       "name": {
         "en": "Arcane Charge",
-        "text": ""
+        "text": "비전 충전",
+        "machine": true
       },
       "description": {
         "en": "Each <b>melee</b> hit on an enemy reduces the <b>Charge Time</b> of your next <b>staff</b> spell by <b>%k</b>, stacking up to <b>20</b> times. The stacks last until a staff spell hits.",
-        "text": ""
+        "text": "적에게 <b>근접</b> 공격을 적중시킬 때마다 다음 <b>지팡이</b> 주문의 <b>충전 시간</b>이 <b>%k</b> 감소하며 최대 <b>20</b>회까지 중첩됩니다. 중첩은 지팡이 주문이 적중할 때까지 유지됩니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>-%k</b> Charge Time per stack",
-        "text": ""
+        "text": "중첩당 충전 시간 <b>-%k</b>",
+        "machine": true
       }
     },
     "node:combat_medicine": {
       "name": {
         "en": "Combat Medicine",
-        "text": ""
+        "text": "전투 의학",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Bandages</b> keep healing you in combat: being hit no longer interrupts them.",
-        "text": ""
+        "text": "전투 중에도 <b>붕대</b>가 계속 체력을 회복합니다. 피격당해도 중단되지 않습니다.",
+        "machine": true
       }
     },
     "node:death_from_above": {
       "name": {
         "en": "Crash Down: Impact",
-        "text": ""
+        "text": "분쇄 공격: 충격",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Crash Down</b> with a <b>two-handed weapon</b> or <b>daggers</b> hits enemies within 4 m instead of 2.4 m.",
-        "text": ""
+        "text": "<b>양손 무기</b> 또는 <b>단검</b>으로 사용하는 <b>분쇄 공격</b>의 적중 범위가 2.4 m에서 4 m로 늘어납니다.",
+        "machine": true
       }
     },
     "node:point_blank": {
       "name": {
         "en": "Point Blank",
-        "text": ""
+        "text": "영거리 사격",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies within <b>10 m</b>, but <b>-25%%</b> beyond <b>15 m</b>. Does nothing if you also have <b>Artillery</b>.",
-        "text": ""
+        "text": "<b>화살</b>이 <b>10 m</b> 이내의 적에게 주는 피해가 <b>+25%%</b> 증가하지만, <b>15 m</b>를 넘으면 <b>-25%%</b> 감소합니다. <b>포격</b>을 함께 보유한 경우 적용되지 않습니다.",
+        "machine": true
       }
     },
     "node:artillery": {
       "name": {
         "en": "Artillery",
-        "text": ""
+        "text": "포격",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies beyond <b>15 m</b>, but <b>-25%%</b> within <b>10 m</b>. Replaces <b>Point Blank</b> if you have both.",
-        "text": ""
+        "text": "<b>화살</b>이 <b>15 m</b> 너머의 적에게 주는 피해가 <b>+25%%</b> 증가하지만, <b>10 m</b> 이내에서는 <b>-25%%</b> 감소합니다. 둘 다 보유한 경우 <b>영거리 사격</b>을 대체합니다.",
+        "machine": true
       }
     },
     "buff:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "신속 사격",
+        "machine": true
       },
       "description": {
         "en": "After a dodge: your bow draws faster.",
-        "text": ""
+        "text": "회피 후: 활 시위를 더 빠르게 당깁니다.",
+        "machine": true
       }
     },
     "node:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "신속 사격",
+        "machine": true
       },
       "description": {
         "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": ""
+        "text": "<b>회피</b> 후 <b>3</b>초 동안 <b>활</b>을 당기는 속도가 <b>%k</b> 빨라집니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": ""
+        "text": "회피 후 활 당기기 속도 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:versatile_combatant": {
       "name": {
         "en": "Versatile Combatant",
-        "text": ""
+        "text": "다재다능한 전투원",
+        "machine": true
       },
       "description": {
         "en": "A hit with a <b>Sword</b>, <b>Axe</b> or <b>Mace</b> whose specialization you know primes the other two weapon types for <b>5</b> seconds. Your next hit with one of them triggers its specialization for sure:\n\n<b>Cleave</b> strikes the two closest enemies, <b>Maim</b> slows and makes the enemy bleed, <b>Sunder</b> breaks armor and crushes with any attack, no stun needed.",
-        "text": ""
+        "text": "전문화를 배운 <b>검</b>, <b>도끼</b> 또는 <b>둔기</b>로 적중하면 나머지 두 무기 유형이 <b>5</b>초 동안 준비 상태가 됩니다. 그중 하나로 다음 공격을 적중시키면 해당 전문화가 반드시 발동합니다.\n\n<b>가르기</b>는 가장 가까운 적 2명을 타격하고, <b>불구</b>는 적을 느리게 하고 출혈을 일으키며, <b>파쇄</b>는 기절 없이도 모든 공격으로 방어구를 부수고 분쇄합니다.",
+        "machine": true
       }
     },
     "buff:elemental_ice:encrusted": {
       "name": {
         "en": "Encrusted in Frost",
-        "text": ""
+        "text": "서리 껍질",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "이동 속도가 50퍼센트 감소했습니다.",
+        "machine": true
       }
     },
     "node:elemental_ice": {
       "name": {
         "en": "Cryomancy",
-        "text": ""
+        "text": "냉기 마법",
+        "machine": true
       },
       "description": {
         "en": "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\nWith the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.",
-        "text": ""
+        "text": "냉기 마법은 <b>영원한 얼음 화살</b>과 <b>얼음 볼트</b> 주문(및 그 얼어붙은 지면)이 8초 동안 <b>서리 껍질</b>을 적용하게 합니다. 적의 이동 속도가 <b>50%%</b> 느려지며, 얼음 볼트 자체의 감속 효과를 대체합니다. 영원한 얼음 화살의 <b>화살 폭발</b>은 적중한 모든 적에게 서리 껍질을 씌웁니다.\n\n해당 스킬을 보유하면 서리 껍질이 다른 원소 디버프와 결합합니다.\n\n<b>맹독</b>(독 마법): 10초 동안 <b>얼어붙은 독</b>이 됩니다. <b>70%%</b> 더 느려지고 받는 물리 피해가 <b>25%%</b> 증가하며 독이 <b>두 배 빠르게</b> 피해를 줍니다.\n\n<b>그을림</b>(화염 마법): <b>열충격</b>: 적이 <b>50%%</b> 느려지고 <b>3초</b> 후 서리 폭발이 일어나 <b>3 m</b> 내 모든 적에게 적중 피해의 <b>100%%</b>를 입히고 서리 껍질을 씌웁니다.\n\n<b>감전</b>(번개 마법): <b>정전기 보호막</b>을 얻어 다음에 받는 물리 또는 마법 피해를 입지 않습니다.",
+        "machine": true
       }
     },
     "buff:elemental_poison:vile": {
       "name": {
         "en": "Vile Poison",
-        "text": ""
+        "text": "맹독",
+        "machine": true
       },
       "description": {
         "en": "Poisoned: takes 15 percent more physical damage (not with Acid Bite's weakness: the highest applies).",
-        "text": ""
+        "text": "중독됨: 받는 물리 피해가 15퍼센트 증가합니다(산성 물린의 약화와 중첩되지 않으며 더 높은 쪽이 적용됩니다).",
+        "machine": true
       }
     },
     "buff:elemental_poison:frozen": {
       "name": {
         "en": "Frozen Poison",
-        "text": ""
+        "text": "얼어붙은 독",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 70 percent, takes 25 percent more physical damage, and poison damage every half second.",
-        "text": ""
+        "text": "이동 속도가 70퍼센트 감소하고 받는 물리 피해가 25퍼센트 증가하며 0.5초마다 독 피해를 입습니다.",
+        "machine": true
       }
     },
     "node:elemental_poison": {
       "name": {
         "en": "Venomancy",
-        "text": ""
+        "text": "독 마법",
+        "machine": true
       },
       "description": {
         "en": "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\nWith the matching skill, Vile Poison combines with the other elemental debuffs:\n\n<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of 50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "독 마법은 <b>독화살</b>과 <b>산성 물린</b> 주문(원뿔 범위와 산성 지대)이 8초 동안 <b>맹독</b>을 적용하게 합니다. 적은 받는 물리 피해가 <b>15%%</b> 증가하고 매초 적중 피해의 <b>12%%</b>를 독 피해로 입습니다. 독화살의 <b>화살 폭발</b>은 적중한 모든 적을 중독시킵니다. 산성 물린 자체의 약화와는 중첩되지 않으며 더 높은 쪽이 적용됩니다.\n\n해당 스킬을 보유하면 맹독이 다른 원소 디버프와 결합합니다.\n\n<b>그을림</b>(화염 마법): 적이 <b>폭발</b>하여 <b>3 m</b> 내 모든 적에게 적중 피해의 <b>50%%</b>를 입힙니다.\n\n<b>서리 껍질</b>(냉기 마법): 10초 동안 <b>얼어붙은 독</b>이 됩니다. (50%% 대신) <b>70%%</b> 더 느려지고 받는 물리 피해가 <b>25%%</b> 증가하며 독이 <b>두 배 빠르게</b> 피해를 줍니다.\n\n<b>감전</b>(번개 마법): 10초 동안 <b>정전기 독</b>이 됩니다. 매초 적중 피해의 <b>20%%</b>를 독 피해로 입히고 기력을 <b>4%%</b> 감소시키며, 플레이어의 공격이 적중할 때마다 <b>4 m</b> 내 모든 적에게 퍼집니다.",
+        "machine": true
       }
     },
     "buff:elemental_fire:scorched": {
       "name": {
         "en": "Scorched",
-        "text": ""
+        "text": "그을림",
+        "machine": true
       },
       "description": {
         "en": "Takes fire damage every second and leaves a trail of fire.",
-        "text": ""
+        "text": "매초 화염 피해를 입고 불꽃의 흔적을 남깁니다.",
+        "machine": true
       }
     },
     "buff:elemental_fire:fuse": {
       "name": {
         "en": "Thermal Shock",
-        "text": ""
+        "text": "열충격",
+        "machine": true
       },
       "description": {
         "en": "Fire and ice collide: explodes in 3 seconds, dealing the damage of the hit that lit it to everything around it.",
-        "text": ""
+        "text": "불과 얼음이 충돌합니다. 3초 후 폭발하여 이를 유발한 타격의 피해를 주변 모든 대상에게 입힙니다.",
+        "machine": true
       }
     },
     "buff:elemental_fire:trail_burn": {
       "name": {
         "en": "Burning Trail",
-        "text": ""
+        "text": "불타는 흔적",
+        "machine": true
       },
       "description": {
         "en": "Burning in a trail of fire.",
-        "text": ""
+        "text": "불꽃의 흔적 속에서 불타고 있습니다.",
+        "machine": true
       }
     },
     "node:elemental_fire": {
       "name": {
         "en": "Pyromancy",
-        "text": ""
+        "text": "화염 마법",
+        "machine": true
       },
       "description": {
         "en": "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\nWith the matching skill, Scorched combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "화염 마법은 <b>영원한 화염 화살</b>과 <b>화염 볼트</b>, <b>화염구</b> 주문이 8초 동안 <b>그을림</b>을 적용하게 합니다. 적은 매초 적중 피해의 <b>10%%</b>를 화염 피해로 입고, 불꽃은 <b>2.5 m</b> 내 적들에게 매초 <b>5%%</b>씩 퍼집니다. 영원한 화염 화살의 <b>화살 폭발</b>은 적중한 모든 적에게 그을림을 적용합니다.\n\n해당 스킬을 보유하면 그을림이 다른 원소 디버프와 결합합니다.\n\n<b>맹독</b>(독 마법): 적이 <b>폭발</b>하여 <b>3 m</b> 내 모든 적에게 적중 피해의 <b>50%%</b>를 입힙니다.\n\n<b>서리 껍질</b>(냉기 마법): <b>열충격</b>: 적이 <b>50%%</b> 느려지고 <b>3초</b> 후 서리 폭발이 일어나 <b>3 m</b> 내 모든 적에게 적중 피해의 <b>100%%</b>를 입히고 서리 껍질을 씌웁니다.\n\n<b>감전</b>(번개 마법): 적이 <b>이온화</b>되어 6초 동안 <b>3 m</b> 내 모든 적을 자신 쪽으로 끌어당깁니다.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:drain": {
       "name": {
         "en": "Electrified",
-        "text": ""
+        "text": "감전",
+        "machine": true
       },
       "description": {
         "en": "Loses stamina every second.",
-        "text": ""
+        "text": "매초 기력을 잃습니다.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static": {
       "name": {
         "en": "Static Poison",
-        "text": ""
+        "text": "정전기 독",
+        "machine": true
       },
       "description": {
         "en": "Takes poison damage and loses stamina every second; hitting it spreads it to enemies nearby.",
-        "text": ""
+        "text": "매초 독 피해를 입고 기력을 잃으며, 피격 시 주변 적에게 퍼집니다.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static_shell": {
       "name": {
         "en": "Static Shell",
-        "text": ""
+        "text": "정전기 보호막",
+        "machine": true
       },
       "description": {
         "en": "The next hit you take deals no physical or magical damage. Poison still gets through.",
-        "text": ""
+        "text": "다음에 받는 피격은 물리 및 마법 피해를 주지 않습니다. 독 피해는 여전히 들어옵니다.",
+        "machine": true
       }
     },
     "node:elemental_lightning": {
       "name": {
         "en": "Electromancy",
-        "text": ""
+        "text": "번개 마법",
+        "machine": true
       },
       "description": {
         "en": "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second (+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> from a Voltaic Arrow electrifies every enemy it hits.\n\nWith the matching skill, Electrified combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "번개 마법은 <b>영원한 전류 화살</b>과 <b>연쇄 번개</b> 주문이 8초 동안 <b>감전</b>을 적용하게 합니다. 적은 매초 최대 기력의 <b>3%%</b>를 잃고(민첩 및 지능당 +5%%), 기력이 바닥나면 <b>기절</b>합니다. 영원한 전류 화살의 <b>화살 폭발</b>은 적중한 모든 적을 감전시킵니다.\n\n해당 스킬을 보유하면 감전이 다른 원소 디버프와 결합합니다.\n\n<b>맹독</b>(독 마법): 10초 동안 <b>정전기 독</b>이 됩니다. 매초 적중 피해의 <b>20%%</b>를 독 피해로 입히고 기력을 <b>4%%</b> 감소시키며, 플레이어의 공격이 적중할 때마다 <b>4 m</b> 내 모든 적에게 퍼집니다.\n\n<b>서리 껍질</b>(냉기 마법): <b>정전기 보호막</b>을 얻어 다음에 받는 물리 또는 마법 피해를 입지 않습니다.\n\n<b>그을림</b>(화염 마법): 적이 <b>이온화</b>되어 6초 동안 <b>3 m</b> 내 모든 적을 자신 쪽으로 끌어당깁니다.",
+        "machine": true
       }
     },
     "node:flame_protect_me": {
       "name": {
         "en": "Flame, protect me",
-        "text": ""
+        "text": "화염이여, 나를 지켜주소서",
+        "machine": true
       },
       "description": {
         "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": ""
+        "text": "<b>정신</b> 1포인트당 물리 및 마법 방어력을 얻습니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> physical and magical armor per point of Spirit",
-        "text": ""
+        "text": "정신 1포인트당 물리 및 마법 방어력 <b>+1</b>",
+        "machine": true
       }
     },
     "node:sapper": {
       "name": {
         "en": "Sapper",
-        "text": ""
+        "text": "공병",
+        "machine": true
       },
       "description": {
         "en": "<b>Explosive powder balls</b> (all three tiers) deal <b>%k</b> more damage to terrain.",
-        "text": ""
+        "text": "<b>폭발성 화약 덩어리</b>(3단계 모두)가 지형에 주는 피해가 <b>%k</b> 증가합니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> terrain damage per level",
-        "text": ""
+        "text": "레벨당 지형 피해 <b>+%k</b>",
+        "machine": true
       }
     },
     "buff:bards_melody:tier1": {
       "name": {
         "en": "Melody: Heartseeker I",
-        "text": ""
+        "text": "선율: 심장 추적자 I",
+        "machine": true
       },
       "description": {
         "en": "+2%% Critical Chance.",
-        "text": ""
+        "text": "크리티컬 확률 +2%%.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier2": {
       "name": {
         "en": "Melody: Heartseeker II",
-        "text": ""
+        "text": "선율: 심장 추적자 II",
+        "machine": true
       },
       "description": {
         "en": "+4%% Critical Chance and +5%% Critical Damage.",
-        "text": ""
+        "text": "크리티컬 확률 +4%% 및 크리티컬 피해 +5%%.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier3": {
       "name": {
         "en": "Melody: Heartseeker III",
-        "text": ""
+        "text": "선율: 심장 추적자 III",
+        "machine": true
       },
       "description": {
         "en": "+6%% Critical Chance and +10%% Critical Damage.",
-        "text": ""
+        "text": "크리티컬 확률 +6%% 및 크리티컬 피해 +10%%.",
+        "machine": true
       }
     },
     "node:bards_melody": {
       "name": {
         "en": "Melody: Heartseeker",
-        "text": ""
+        "text": "선율: 심장 추적자",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument for <b>10 seconds</b> grants a <b>30 minute</b> critical strike bonus based on instrument quality:\nCommon: <b>+2%%</b> Critical Chance.\nRare: <b>+4%%</b> Critical Chance, <b>+5%%</b> Critical Damage.\nEpic: <b>+6%%</b> Critical Chance, <b>+10%%</b> Critical Damage.",
-        "text": ""
+        "text": "악기를 <b>10초</b> 동안 연주하면 악기 등급에 따라 <b>30분</b>간 크리티컬 보너스를 얻습니다.\n일반: 크리티컬 확률 <b>+2%%</b>.\n희귀: 크리티컬 확률 <b>+4%%</b>, 크리티컬 피해 <b>+5%%</b>.\n영웅: 크리티컬 확률 <b>+6%%</b>, 크리티컬 피해 <b>+10%%</b>.",
+        "machine": true
       }
     },
     "node:night_song": {
       "name": {
         "en": "Melody of the Sun",
-        "text": ""
+        "text": "태양의 선율",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument at <b>night</b> while <b>sheltered</b> and <b>warm</b> accelerates the passage of night just like sleeping in a bed.",
-        "text": ""
+        "text": "<b>밤</b>에 <b>지붕 아래</b>에서 <b>따뜻한</b> 상태로 악기를 연주하면 침대에서 자는 것처럼 밤이 빠르게 지나갑니다.",
+        "machine": true
       }
     },
     "node:wandweaving": {
       "name": {
         "en": "Wandweaving",
-        "text": ""
+        "text": "완드 위빙",
+        "machine": true
       },
       "description": {
         "en": "Your <b>wands</b> fire faster: the whole shot plays faster, casting motion included. <b>%k</b> more shots per second.",
-        "text": ""
+        "text": "<b>완드</b>의 발사 속도가 빨라져 시전 동작을 포함한 전체 사격이 빨라집니다. 초당 발사 횟수가 <b>%k</b> 증가합니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> wand fire rate",
-        "text": ""
+        "text": "완드 발사 속도 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:long_throw": {
       "name": {
         "en": "Heater",
-        "text": ""
+        "text": "강속구",
+        "machine": true
       },
       "description": {
         "en": "You throw <b>Explosive Powder Balls</b> of all tiers <b>%k</b> faster, so they fly farther.",
-        "text": ""
+        "text": "모든 단계의 <b>폭발성 화약 덩어리</b>를 <b>%k</b> 더 빠르게 던져 더 멀리 날아갑니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> explosive powder ball velocity",
-        "text": ""
+        "text": "폭발성 화약 덩어리 투척 속도 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:fancy_footwork": {
       "name": {
         "en": "Fancy Footwork",
-        "text": ""
+        "text": "화려한 발놀림",
+        "machine": true
       },
       "description": {
         "en": "You move <b>%k</b> faster while aiming, charging, or firing a <b>bow</b>, <b>staff</b>, or <b>wand</b>.",
-        "text": ""
+        "text": "<b>활</b>, <b>지팡이</b> 또는 <b>완드</b>로 조준, 충전 또는 발사하는 동안 이동 속도가 <b>%k</b> 빨라집니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed while aiming or firing ranged weapons",
-        "text": ""
+        "text": "원거리 무기 조준 또는 발사 중 이동 속도 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:drenched_dog": {
       "name": {
         "en": "Drenched Dog",
-        "text": ""
+        "text": "물에 빠진 개",
+        "machine": true
       },
       "description": {
         "en": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>5%%</b> instead of <b>10%%</b>.\n<b>Wet</b> lasts <b>3</b> minutes shorter.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%%</b> but increases <b>Fire Resistance</b> by <b>30%%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
-        "text": ""
+        "text": "<b>젖음</b>과 <b>흠뻑 젖음</b> 디버프의 효과를 약화시킵니다.\n\n기력과 기력 재생 감소량이 <b>10%%</b> 대신 <b>5%%</b>가 됩니다.\n<b>젖음</b>의 지속 시간이 <b>3</b>분 줄어듭니다.\n\n<b>젖음</b> \n<b>15</b>분간 기력과 기력 재생이 <b>30%%</b> 감소합니다. 남은 지속 시간 동안 온기가 감소합니다.\n\n<b>흠뻑 젖음</b> \n<b>30</b>초간 기력과 기력 재생이 <b>30%%</b> 감소합니다. 또한 <b>얼음 과 충격 저항</b>이 <b>30%%</b> 감소하지만 <b>화염 저항</b>이 <b>30%%</b> 증가합니다.\n<b>흠뻑 젖음</b>은 적에게 적용할 수 있습니다.\n<b>흠뻑 젖음</b> 지속 기간은 온기로 줄어들지 않으며 끝나면 <b>젖음</b> 디버프 상태로 전환됩니다.",
+        "machine": true
+      }
+    },
+    "node:breathing_technique": {
+      "name": {
+        "en": "Breathing Technique",
+        "text": "호흡법",
+        "machine": true
+      },
+      "description": {
+        "en": "Your Stamina Regeneration builds up to its full speed in <b>%k</b> less time.",
+        "text": "기력 재생이 최대 속도에 도달하는 데 걸리는 시간이 <b>%k</b> 단축됩니다.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>-%k</b> build-up time",
+        "text": "도달 시간 <b>-%k</b>",
+        "machine": true
       }
     },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
-        "text": ""
+        "text": "적을 밀어내고 기절시키는 마법 펀치입니다.\n\n필요한 마나가 남아 있는 한, 비무장 공격을 대체합니다.\n완드나 지팡이를 손에 든 상태에서 스킬 키를 누르면 던질 수 있으며, 적중 시 그 충격이 대상 반경 3 m 내 모든 적에게 퍼집니다.\n\n<b>비용:</b> 마나 %k",
+        "machine": true
       }
     },
     "vanilla:v_kick": {
       "description": {
         "en": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force, hurls it back and up into the air and fills its <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\nThis counts as a heavy attack.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "근접 무기를 장비한 상태에서 방어 중에 공격하면 발차기를 할 수 있습니다.\n\n발차기는 피해량이 적지만, 강력한 힘으로 대상을 뒤쪽 공중으로 날려 보내고 적의 <i>기절 막대</i>를 채웁니다.\n\n<i>기절 막대</i> 증가량은 민첩성에 따라 달라집니다.\n기절 시간은 적의 덩치에 따라 다릅니다.\n이 공격은 강공격으로 취급됩니다.\n\n<b>제압</b> \n방어하는 적을 공격하거나 적의 공격을 패리하면 <i>기절 막대</i>가 차올라 적을 <b>제압</b>할 수 있습니다.\n<b>제압된</b> 적에게는 무자비한 공격을 할 수 있습니다.",
+        "machine": true
       }
     },
     "buff:v_sneak_attack:ambush": {
       "name": {
         "en": "Ambush",
-        "text": ""
+        "text": "매복",
+        "machine": true
       },
       "description": {
         "en": "Entering combat: +100%% dagger damage and +50%% movement speed for 5 seconds.",
-        "text": ""
+        "text": "전투 진입 시: 5초 동안 단검 피해 +100%% 및 이동 속도 +50%%.",
+        "machine": true
       }
     },
     "vanilla:v_sneak_attack": {
       "description": {
         "en": "Perform a <b>Sneak Attack</b> by sneaking up to an unaware enemy and pressing <b>%k</b>.\n\n<b>Sneak Attack</b> deals <b>+900%%</b> increased damage.\n\nWhen you enter combat, your <b>dagger</b> damage is increased by <b>100%%</b> and your movement speed by <b>50%%</b> for <b>5</b> seconds, no more than once every <b>45</b> seconds.\n\nWands, Staves and Bows cannot perform Sneak Attacks.",
-        "text": ""
+        "text": "비경계 상태의 적에게 몰래 다가가 <b>%k</b>을 눌러 <b>기습</b>을 수행합니다.\n\n<b>기습</b>은 <b>+900%%</b>의 증가된 피해를 줍니다.\n\n전투에 진입하면 <b>5</b>초 동안 <b>단검</b> 피해가 <b>100%%</b>, 이동 속도가 <b>50%%</b> 증가합니다(<b>45</b>초마다 최대 1회 발동).\n\n완드, 지팡이, 활로는 기습을 수행할 수 없습니다.",
+        "machine": true
       }
     },
     "vanilla:v_power_parry": {
       "description": {
         "en": "Your parries fill the enemy's <i>Stun Bar</i> by <b>%k</b> more. The Parry value of your equipment stays the same.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "패리 시 적의 <i>기절 막대</i>를 <b>%k</b> 더 채웁니다. 장비의 패리 수치는 변하지 않습니다.\n\n<b>패리</b>\n모든 근접 무기, 와드 또는 방패로 막을 수 있습니다. 타이밍을 잘 맞춰 막으면 적의 공격을 <b>패리</b>하고 적의 <i>기절 막대</i>를 채웁니다.\n패리하려면 적이나 투사체가 <b>반짝일</b> 때까지 기다리세요.\n\n<b>제압</b> \n방어하는 적을 공격하거나 적의 공격을 패리하면 <i>기절 막대</i>가 차올라 적을 <b>제압</b>할 수 있습니다.\n<b>제압된</b> 적에게는 무자비한 공격을 할 수 있습니다.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
-        "text": ""
+        "text": "패리 및 레벨당 <i>기절 막대</i> 충전량 <b>%k</b> 증가",
+        "machine": true
+      }
+    },
+    "vanilla:v_ranger": {
+      "name": {
+        "en": "Wingfoot",
+        "text": "윙풋",
+        "machine": true
+      },
+      "description": {
+        "en": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+        "text": "민첩 및 인내력 속성이 <b>%k</b> 증가합니다.\n\n기본 기력 재생량이 <b>%k</b> 증가합니다."
+      },
+      "per_level": {
+        "en": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+        "text": "레벨당 <b>%k</b>의 민첩 및 인내력.\n레벨당 <b>%k</b>의 기력 재생."
+      }
+    },
+    "vanilla:v_fishermans_resolve": {
+      "description": {
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
+        "text": "낚시 인내력이 <b>%k</b> 증가합니다.\n\n낚인 물고기와의 장시간 전투를 가능하게 합니다.\n\n레벨당 물속에서 숨을 참을 수 있는 시간이 <b>5</b>초 증가합니다.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level",
+        "text": "레벨당 <b>%k</b>의 낚시 인내력 및 <b>5</b>초의 숨 참기 시간",
+        "machine": true
+      }
+    },
+    "vanilla:v_swiftshot_sustenance": {
+      "description": {
+        "en": "Defeating an enemy with a Bow or Dagger has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+        "text": "활이나 단검으로 적을 처치하면 <b>%k</b> 확률로 기력 구슬이 생성됩니다.\n\n구슬을 수집하면 각각의 자원마다 <b>10%%</b>를 회복합니다.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": "레벨당 <b>%k</b>의 확률"
+      }
+    },
+    "vanilla:v_echoing_explosives": {
+      "description": {
+        "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
+        "text": "<b>폭발 화살</b>에 적중한 모든 적은 <b>20%%</b> 확률로 좁은 반경에 <b>40%%</b> 피해의 2차 폭발을 일으킵니다.",
+        "machine": true
+      }
+    },
+    "vanilla:v_barbarians_path": {
+      "description": {
+        "en": "Damage with Two-Handed Axes, Clubs, Hammers and Greatswords is increased by <b>%k</b>.",
+        "text": "양손 도끼, 곤봉, 망치, 대검으로 입히는 피해가 <b>%k</b>만큼 증가합니다.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> damage per level",
+        "text": "레벨당 <b>%k</b>의 피해"
+      }
+    },
+    "vanilla:v_titan_edge": {
+      "description": {
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
+        "text": "양손 근접 무기를 들고 있는 동안 레벨 1 / 2 / 3 에서 치명타 확률이 <b>1 / 2 / 3%%</b>, 치명타 피해가 <b>5 / 10 / 15%%</b> 증가합니다.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level",
+        "text": "레벨당 치명타 확률 <b>1%%</b> 및 치명타 피해 <b>%k</b>",
+        "machine": true
       }
     }
   }

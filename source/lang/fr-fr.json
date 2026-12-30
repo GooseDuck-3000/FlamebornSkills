@@ -140,8 +140,8 @@
         "text": "Roi des rats"
       },
       "description": {
-        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
-        "text": "Chaque coup porté avec une arme de mêlée, un arc ou un objet de lancer a <b>(2 + %k)</b> de chances d’invoquer un <b>rat</b> qui combat à vos côtés pendant 15 secondes. Un seul rat à la fois ; <b>Malice des rats</b> permet d’en invoquer davantage."
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": "Chaque coup porté avec une arme de mêlée, un arc ou un objet de lancer a <b>(2 + %k)</b> de chances d’invoquer un <b>rat</b> qui combat à vos côtés pendant 20 secondes. Un seul rat à la fois ; <b>Malice des rats</b> permet d’en invoquer davantage."
       },
       "per_level": {
         "en": "<b>%k</b> chance per level",
@@ -188,8 +188,9 @@
         "text": "Compagnon loup"
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
-        "text": "Avec un <b>arc</b> en main, appuyez sur la <b>touche de compétence</b> (G par défaut), hors combat, pour invoquer un <b>loup</b> de votre niveau qui combat à vos côtés. Appuyez de nouveau hors combat pour rappeler votre loup auprès de vous. Vous ne pouvez avoir qu’un seul compagnon.\n\n<b>Temps de recharge :</b> 60 secondes après chaque invocation, partagé par tous les compagnons. Le loup disparaît lorsque vous quittez le monde."
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": "Avec un <b>arc</b> en main, appuyez sur la <b>touche de compétence</b> (G par défaut), hors combat, pour invoquer un <b>loup</b> de votre niveau qui combat à vos côtés. Appuyez de nouveau hors combat pour rappeler votre loup auprès de vous. Rappelez-le deux fois en moins de 5 secondes pour le renvoyer. Vous ne pouvez avoir qu’un seul compagnon.\n\n<b>Temps de recharge :</b> 60 secondes après chaque invocation, partagé par tous les compagnons. Le loup disparaît lorsque vous quittez le monde.",
+        "machine": true
       }
     },
     "node:mend_pet": {
@@ -208,8 +209,9 @@
         "text": "Compagnon sanglier"
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
-        "text": "Avec un <b>arc</b> en main, appuyez sur la <b>touche de compétence</b> (G par défaut), hors combat, pour invoquer un <b>sanglier</b> de votre niveau qui combat à vos côtés et attire les ennemis. Appuyez de nouveau hors combat pour rappeler votre sanglier auprès de vous. Vous ne pouvez avoir qu’un seul compagnon.\n\n<b>Temps de recharge :</b> 60 secondes après chaque invocation, partagé par tous les compagnons. Le sanglier disparaît lorsque vous quittez le monde."
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": "Avec un <b>arc</b> en main, appuyez sur la <b>touche de compétence</b> (G par défaut), hors combat, pour invoquer un <b>sanglier</b> de votre niveau qui combat à vos côtés et attire les ennemis. Appuyez de nouveau hors combat pour rappeler votre sanglier auprès de vous. Rappelez-le deux fois en moins de 5 secondes pour le renvoyer. Vous ne pouvez avoir qu’un seul compagnon.\n\n<b>Temps de recharge :</b> 60 secondes après chaque invocation, partagé par tous les compagnons. Le sanglier disparaît lorsque vous quittez le monde.",
+        "machine": true
       }
     },
     "node:tiger_companion": {
@@ -218,8 +220,9 @@
         "text": "Compagnon tigre"
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
-        "text": "Avec un <b>arc</b> en main, appuyez sur la <b>touche de compétence</b> (G par défaut), hors combat, pour invoquer un <b>tigre à dents de sabre</b> de votre niveau qui inflige de lourds dégâts tranchants et attire moins l’attention des ennemis que vous. Appuyez de nouveau hors combat pour rappeler votre compagnon auprès de vous. Vous ne pouvez avoir qu’un seul compagnon.\n\n<b>Temps de recharge :</b> 60 secondes après chaque invocation, partagé par tous les compagnons. Le tigre disparaît lorsque vous quittez le monde."
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": "Avec un <b>arc</b> en main, appuyez sur la <b>touche de compétence</b> (G par défaut), hors combat, pour invoquer un <b>tigre à dents de sabre</b> de votre niveau qui inflige de lourds dégâts tranchants et attire moins l’attention des ennemis que vous. Appuyez de nouveau hors combat pour rappeler votre compagnon auprès de vous. Rappelez-le deux fois en moins de 5 secondes pour le renvoyer. Vous ne pouvez avoir qu’un seul compagnon.\n\n<b>Temps de recharge :</b> 60 secondes après chaque invocation, partagé par tous les compagnons. Le tigre disparaît lorsque vous quittez le monde.",
+        "machine": true
       }
     },
     "node:full_belly": {
@@ -322,6 +325,81 @@
       "description": {
         "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
         "text": "Réussir une <b>parade</b> fait de votre prochaine <b>attaque ou sort</b> dans les 10 secondes un <b>coup critique</b> garanti (+100%% de chances de critique en mêlée, à distance et en magie)."
+      }
+    },
+    "node:spiked_shell": {
+      "name": {
+        "en": "Spiked Shell",
+        "text": "Carapace à pointes",
+        "machine": true
+      },
+      "description": {
+        "en": "Blocking an attack with a <b>Shield</b> deals <b>%k</b> of your <b>physical armor</b> as <b>blunt damage</b> to the attacker and makes it flinch.",
+        "text": "Bloquer une attaque avec un <b>Bouclier</b> inflige <b>%k</b> de votre <b>armure physique</b> en <b>dégâts contondants</b> à l'assaillant et le fait tressaillir.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of your physical armor as damage",
+        "text": "<b>+%k</b> de votre armure physique en dégâts",
+        "machine": true
+      }
+    },
+    "buff:thrown_traps:vulnerable": {
+      "name": {
+        "en": "Vulnerable",
+        "text": "Vulnérable",
+        "machine": true
+      },
+      "description": {
+        "en": "Hit by a Snap Trap: all physical and elemental resistances lowered by 15 percent.",
+        "text": "Touché par un Piège à ressort : toutes les résistances physiques et élémentaires sont réduites de 15 pour cent.",
+        "machine": true
+      }
+    },
+    "node:thrown_traps": {
+      "name": {
+        "en": "Thrown Traps",
+        "text": "Pièges lancés",
+        "machine": true
+      },
+      "description": {
+        "en": "You can craft <b>Throwing Snap Traps</b> at the Workbench: thrown where you aim, they snap shut on the first enemy, damage and stun it, and leave it <b>Vulnerable</b> for <b>15</b> seconds: all its physical and elemental resistances are lowered by <b>15%%</b>. Their damage grows with your level, <b>Strength</b> and <b>Dexterity</b>.",
+        "text": "Vous pouvez fabriquer des <b>Pièges à ressort à lancer</b> à l'Établi : lancés là où vous visez, ils se referment sur le premier ennemi, lui infligent des dégâts, l'étourdissent et le laissent <b>Vulnérable</b> pendant <b>15</b> secondes : toutes ses résistances physiques et élémentaires sont réduites de <b>15%%</b>. Leurs dégâts augmentent avec votre niveau, votre <b>Force</b> et votre <b>Dextérité</b>.",
+        "machine": true
+      }
+    },
+    "node:murder_of_crows": {
+      "name": {
+        "en": "Murder of Crows",
+        "text": "Nuée de corbeaux",
+        "machine": true
+      },
+      "description": {
+        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
+        "text": "Lorsque vous entrez en combat, un <b>Corbeau</b> par niveau de compétence fond sur l'ennemi et combat à vos côtés jusqu'à la fin du combat.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+1</b> crow",
+        "text": "<b>+1</b> corbeau",
+        "machine": true
+      }
+    },
+    "node:conjuration_totems": {
+      "name": {
+        "en": "Conjuration: Totems",
+        "text": "Conjuration : Totems",
+        "machine": true
+      },
+      "description": {
+        "en": "Your <b>Totems</b> deal <b>%k</b> more damage and last <b>(2 + %k)</b> seconds longer.",
+        "text": "Vos <b>Totems</b> infligent <b>%k</b> de dégâts supplémentaires et durent <b>(2 + %k)</b> secondes de plus.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+7%%</b> damage, <b>+1</b> second",
+        "text": "<b>+7%%</b> de dégâts, <b>+1</b> seconde",
+        "machine": true
       }
     },
     "buff:momentum:tier1": {
@@ -802,6 +880,42 @@
         "text": "<b>+%k</b> vitesse de rotation du planeur"
       }
     },
+    "buff:grabbing_hook:rooted": {
+      "name": {
+        "en": "Rooted",
+        "text": "Enraciné",
+        "machine": true
+      },
+      "description": {
+        "en": "Rooted in place: cannot move.",
+        "text": "Enraciné sur place : ne peut pas se déplacer.",
+        "machine": true
+      }
+    },
+    "node:grabbing_hook": {
+      "name": {
+        "en": "Grabbing Hook",
+        "text": "Grappin d'agrippement",
+        "machine": true
+      },
+      "description": {
+        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
+        "text": "Le <b>Grappin de mise à la terre</b> attire <b>tout</b> ennemi vers vous, pas seulement les ennemis volants, et plus rapidement. Les ennemis attirés sont <b>enracinés</b> sur place pendant <b>2</b> secondes.\n\n<b>Élan au grappin</b> a la priorité sur cette compétence.",
+        "machine": true
+      }
+    },
+    "node:feather_fall": {
+      "name": {
+        "en": "Levitation",
+        "text": "Lévitation",
+        "machine": true
+      },
+      "description": {
+        "en": "Casting a <b>staff</b> spell while airborne slows down your fall briefly. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast.\n\n<b>Cost:</b> 10 Mana per second",
+        "text": "Lancer un sort de <b>bâton</b> en l'air ralentit brièvement votre chute. Chaque sort vous soulève légèrement et réinitialise les dégâts de chute, et vous continuez à vous déplacer pendant l'incantation.\n\n<b>Coût :</b> 10 mana par seconde",
+        "machine": true
+      }
+    },
     "node:hook_dash": {
       "name": {
         "en": "Hook Dash",
@@ -810,6 +924,18 @@
       "description": {
         "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
         "text": "Le <b>Grappin tueur de géants</b> vous attire vers <b>tout</b> ennemi au sol, pas seulement les plus grands."
+      }
+    },
+    "node:rapid_blink": {
+      "name": {
+        "en": "Rapid Blink",
+        "text": "Flash rapide",
+        "machine": true
+      },
+      "description": {
+        "en": "You recover faster from <b>Blink</b>: you can move, jump, block and attack again <b>55%%</b> sooner, and chain Blinks faster while moving. Without enough Mana, Blink works as usual.\n\n<b>Cost:</b> 10 Mana per Blink\n\nRequires <b>Blink</b>.",
+        "text": "Vous récupérez plus vite après un <b>Flash</b> : vous pouvez bouger, sauter, bloquer et attaquer à nouveau <b>55%%</b> plus tôt, et enchaîner les Flashs plus rapidement en vous déplaçant. Sans assez de mana, Flash fonctionne normalement.\n\n<b>Coût :</b> 10 mana par Flash\n\nRequiert <b>Flash</b>.",
+        "machine": true
       }
     },
     "buff:flurry:tier1": {
@@ -924,6 +1050,18 @@
       "per_level": {
         "en": "<b>+1 second</b> per stack",
         "text": "<b>+1 seconde</b> par cumul"
+      }
+    },
+    "node:sidestep": {
+      "name": {
+        "en": "Sidestep",
+        "text": "Pas de côté",
+        "machine": true
+      },
+      "description": {
+        "en": "Each <b>dodge</b> grants <b>1</b> stack of <b>Flurry</b>, which lasts as long as the stacks of your current Flurry level.\n\nRequires <b>Flurry</b>. Works with <b>Strategic Maneuver</b>, not with <b>Blink</b>.",
+        "text": "Chaque <b>esquive</b> confère <b>1</b> cumul de <b>Rafale</b>, qui dure aussi longtemps que les cumuls de votre niveau actuel de Rafale.\n\nRequiert <b>Rafale</b>. Fonctionne avec <b>Manœuvre stratégique</b>, pas avec <b>Flash</b>.",
+        "machine": true
       }
     },
     "buff:dice_and_slice": {
@@ -1554,6 +1692,23 @@
         "text": "Atténue les effets négatifs <b>Mouillé</b> et <b>Trempé</b>.\n\nL’endurance et sa régénération sont réduites de <b>5%%</b> au lieu de <b>10%%</b>.\nL’effet <b>Mouillé</b> dure <b>3</b> minutes de moins.\n\n<b>Mouillé</b> \nRéduit l’endurance et sa régénération de <b>30%%</b> pendant <b>15</b> minutes. La chaleur réduit la durée restante.\n\n<b>Trempé</b> \nRéduit l’endurance et sa régénération de <b>30%%</b> pendant <b>30</b> secondes. Réduit aussi les <b>résistances à la glace et à la foudre</b> de <b>30%%</b>, mais augmente la <b>résistance au feu</b> de <b>30%%</b>.\n<b>Trempé</b> peut être appliqué aux ennemis.\nLa durée de <b>Trempé</b> ne peut être réduite par la chaleur et l’effet devient <b>Mouillé</b> à son expiration."
       }
     },
+    "node:breathing_technique": {
+      "name": {
+        "en": "Breathing Technique",
+        "text": "Technique de respiration",
+        "machine": true
+      },
+      "description": {
+        "en": "Your Stamina Regeneration builds up to its full speed in <b>%k</b> less time.",
+        "text": "Votre Régénération de l'endurance atteint sa vitesse maximale en <b>%k</b> de temps en moins.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>-%k</b> build-up time",
+        "text": "<b>-%k</b> temps de montée en puissance",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -1590,6 +1745,74 @@
       "per_level": {
         "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
         "text": "<b>%k</b> de remplissage supplémentaire de la <i>jauge d’étourdissement</i> par parade et niveau"
+      }
+    },
+    "vanilla:v_ranger": {
+      "name": {
+        "en": "Wingfoot",
+        "text": "Pied-ailé",
+        "machine": true
+      },
+      "description": {
+        "en": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+        "text": "Augmente vos attributs Dextérité et Résistance de <b>%k</b>.\n\nLa régénération de l'endurance de base augmente de <b>%k</b>."
+      },
+      "per_level": {
+        "en": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+        "text": "<b>%k</b> Dextérité et Résistance par niveau.\n<b>%k</b> régénération d’endurance par niveau."
+      }
+    },
+    "vanilla:v_fishermans_resolve": {
+      "description": {
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
+        "text": "Augmente votre endurance de pêche de <b>%k</b>.\n\nPermet des combats prolongés avec les poissons ferrés.\n\nVous pouvez retenir votre souffle sous l'eau pendant <b>5</b> secondes supplémentaires par niveau.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level",
+        "text": "<b>%k</b> endurance de pêche et <b>5</b> secondes de souffle par niveau",
+        "machine": true
+      }
+    },
+    "vanilla:v_swiftshot_sustenance": {
+      "description": {
+        "en": "Defeating an enemy with a Bow or Dagger has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+        "text": "Vaincre un ennemi avec un arc ou une dague a <b>%k</b> de chances de faire apparaître un Orbe d'endurance.\n\nRécupérer un Orbe restaure <b>10 %%</b> de la ressource correspondante.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": "<b>%k</b> chance par niveau"
+      }
+    },
+    "vanilla:v_echoing_explosives": {
+      "description": {
+        "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
+        "text": "Chaque ennemi touché par une <b>Flèche explosive</b> a <b>20 %%</b> de chances de déclencher une explosion secondaire infligeant <b>40 %%</b> de dégâts dans un petit rayon.",
+        "machine": true
+      }
+    },
+    "vanilla:v_barbarians_path": {
+      "description": {
+        "en": "Damage with Two-Handed Axes, Clubs, Hammers and Greatswords is increased by <b>%k</b>.",
+        "text": "Les dégâts avec des haches à deux mains, des massues, des marteaux et des grandes épées augmentent de <b>%k</b>.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> damage per level",
+        "text": "<b>%k</b> dégâts par niveau"
+      }
+    },
+    "vanilla:v_titan_edge": {
+      "description": {
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
+        "text": "Lorsque vous tenez une arme de mêlée à deux mains, vos chances de coup critique augmentent de <b>1 / 2 / 3%%</b> et vos dégâts de coup critique de <b>5 / 10 / 15%%</b> au niveau 1 / 2 / 3.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level",
+        "text": "<b>1 %%</b> de chances de coup critique et <b>%k</b> de dégâts de coup critique par niveau",
+        "machine": true
       }
     }
   }

@@ -1,5 +1,5 @@
 -- Aerobatics (slug glider_turn): the glider turns 10 % faster per level (3 levels).
--- Docs: docs/skills/glider-turn.md
+-- Docs: docs/flameborn-skills/skills/glider-turn.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 -- The DLL (native/src/glider_turn.cpp) scales the glider's turn rates for the owner as the game reads them. This module only
 -- reports the level (as a factor), the player's entity id and the log switch: one node read per second, a DLL call only when

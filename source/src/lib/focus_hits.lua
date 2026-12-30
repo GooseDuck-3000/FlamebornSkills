@@ -1,7 +1,7 @@
 -- Focus Gain node program: every hit of the node's owner that matches the node's filter
 -- adds focus (the attribute SpecialAbility) directly (not through item values: the game no longer honours them, and
 -- they are shared item data, wrong in multiplayer). Per player, no shared data, no
--- DLL. Case file: docs/skills/focus-gain.md.
+-- DLL. Case file: docs/flameborn-skills/skills/focus-gain.md.
 --
 -- Per frame: amount = per_level x node level (the level arrives through the node config 168593383 with scale_factor
 -- 1.0, as Rapid Recovery); then over this frame's hits (forEachHitEvent, Momentum / Maim): the owner's own hit, not
@@ -46,7 +46,7 @@ M.MASK_DAGGER     = "0020"   -- bit 13
 M.MASK_BOW        = "1000"   -- bit 4
 M.MASK_STAFF      = "2000"   -- bit 5 (no Specialization node: no gate)
 
--- forEachHitEvent with the slots read here (25 arguments; docs/skills/momentum.md has the table).
+-- forEachHitEvent with the slots read here (25 arguments; docs/flameborn-skills/skills/momentum.md has the table).
 -- with_dmg (Tools only): also read slot 13 damageTypeMask into $dmg; the weapon programs stay as verified.
 local function hit_event(with_dmg)
     local slots = { [0] = "$parried", [1] = "$blocked", [5] = "$immune", [11] = "$acat", [12] = "$wcat",

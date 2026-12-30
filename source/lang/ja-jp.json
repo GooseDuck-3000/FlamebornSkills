@@ -6,1587 +6,2128 @@
     "node:focus_all_weapons": {
       "name": {
         "en": "Focus Gain: Weapons",
-        "text": ""
+        "text": "集中獲得：武器",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with weapons. Wands are not affected.",
-        "text": ""
+        "text": "武器でのヒットごとの集中獲得量が<b>1</b>増加する。魔法の杖は対象外。",
+        "machine": true
       }
     },
     "node:focus_tools": {
       "name": {
         "en": "Focus Gain: Tools",
-        "text": ""
+        "text": "集中獲得：ツール",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": ""
+        "text": "伐採斧とつるはしでのヒットごとの集中獲得量が増加する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Focus per hit",
-        "text": ""
+        "text": "ヒットごとに集中<b>+1</b>",
+        "machine": true
       }
     },
     "node:focus_daggers": {
       "name": {
         "en": "Focus Gain: Daggers",
-        "text": ""
+        "text": "集中獲得：短剣",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with daggers.",
-        "text": ""
+        "text": "短剣でのヒットごとの集中獲得量が<b>1</b>増加する。",
+        "machine": true
       }
     },
     "node:focus_two_handed": {
       "name": {
         "en": "Focus Gain: Two-Handed",
-        "text": ""
+        "text": "集中獲得：両手武器",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with greatswords, greataxes and hammers.",
-        "text": ""
+        "text": "大剣、大斧、ハンマーでのヒットごとの集中獲得量が<b>1</b>増加する。",
+        "machine": true
       }
     },
     "buff:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "夜の帳",
+        "machine": true
       },
       "description": {
         "en": "Night: faster movement, enemies notice you less.",
-        "text": ""
+        "text": "夜間：移動速度が上昇し、敵に気付かれにくくなる。",
+        "machine": true
       }
     },
     "node:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "夜の帳",
+        "machine": true
       },
       "description": {
         "en": "At night, you move <b>%k</b> faster and enemies notice you <b>%k</b> less.",
-        "text": ""
+        "text": "夜間は移動速度が<b>%k</b>上昇し、敵からの視認度が<b>%k</b>低下する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed and <b>-%k</b> enemy attention at night per level",
-        "text": ""
+        "text": "レベルごとに夜間の移動速度<b>+%k</b>、敵からの視認度<b>-%k</b>",
+        "machine": true
       }
     },
     "node:venom_boss_bane": {
       "name": {
         "en": "Venom Bane",
-        "text": ""
+        "text": "猛毒の天敵",
+        "machine": true
       },
       "description": {
         "en": "Poison from the <b>Venomous Blades</b> Dagger perk deals <b>15%%</b> more damage to bosses.",
-        "text": ""
+        "text": "短剣パーク<b>猛毒の刃</b>による毒のボスへのダメージが<b>15%%</b>増加する。",
+        "machine": true
       }
     },
     "node:venom_plunge": {
       "name": {
         "en": "Crash Down: Talons",
-        "text": ""
+        "text": "クラッシュダウン：爪",
+        "machine": true
       },
       "description": {
         "en": "<b>Crash Down</b> with Daggers always poisons the enemies it hits when using Daggers with the <b>Venomous Blades</b> perk.",
-        "text": ""
+        "text": "<b>猛毒の刃</b>パークを持つ短剣で<b>クラッシュダウン</b>を行うと、ヒットした敵を必ず毒状態にする。",
+        "machine": true
       }
     },
     "buff:smithing": {
       "name": {
         "en": "Cooldown: Smithing",
-        "text": ""
+        "text": "クールダウン：鍛冶",
+        "machine": true
       },
       "description": {
         "en": "Your tools need time before you can repair again.",
-        "text": ""
+        "text": "再び修理できるようになるまで道具を休ませる必要がある。",
+        "machine": true
       }
     },
     "node:smithing": {
       "name": {
         "en": "Smithing",
-        "text": ""
+        "text": "鍛冶",
+        "machine": true
       },
       "description": {
         "en": "While sitting, press the <b>Skill key</b> (default G) to repair your equipment by <b>48%%</b>, like a repair kit.\n\n<b>Cooldown:</b> 10 minutes",
-        "text": ""
+        "text": "座っている間に<b>スキルキー</b>（デフォルトG）を押すと、修理キットと同様に装備を<b>48%%</b>修理する。\n\n<b>クールダウン：</b>10分",
+        "machine": true
       }
     },
     "buff:barbarian_shout": {
       "name": {
         "en": "Cooldown: Shout",
-        "text": ""
+        "text": "クールダウン：シャウト",
+        "machine": true
       },
       "description": {
         "en": "Your voice needs a moment before the next Shout.",
-        "text": ""
+        "text": "次のシャウトを放つには少し時間が必要だ。",
+        "machine": true
       }
     },
     "node:barbarian_shout": {
       "name": {
         "en": "Barbarian Shout",
-        "text": ""
+        "text": "バーバリアン・シャウト",
+        "machine": true
       },
       "description": {
         "en": "With a <b>Two-Handed</b> weapon, press the <b>Skill key</b> (default G) to unleash a <b>Shockwave</b>: it pushes back nearby enemies and fills their <i>Stun Bar</i>, scaling with your Strength and level.\n\n<b>Cooldown:</b> 20 seconds",
-        "text": ""
+        "text": "<b>両手</b>武器を装備中に<b>スキルキー</b>（デフォルトG）を押すと<b>衝撃波</b>を放ち、周囲の敵を押し返して<i>スタンメーター</i>を溜める。効果は筋力とレベルに応じて上昇する。\n\n<b>クールダウン：</b>20秒",
+        "machine": true
       }
     },
     "node:rat_king": {
       "name": {
         "en": "Rat King",
-        "text": ""
+        "text": "ラットキング",
+        "machine": true
       },
       "description": {
-        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
-        "text": ""
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": "近接武器、弓、または投てき武器で攻撃がヒットするたびに<b>(2 + %k)</b>の確率で<b>ネズミ</b>を1体召喚し、20秒間共に戦わせる。同時召喚は1体まで；<b>ネズミの悪戯</b>で上限が増える。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> chance per level",
-        "text": ""
+        "text": "レベルごとに確率<b>%k</b>",
+        "machine": true
       }
     },
     "node:rat_mischief": {
       "name": {
         "en": "Rat Mischief",
-        "text": ""
+        "text": "ネズミの悪戯",
+        "machine": true
       },
       "description": {
         "en": "<b>Rat King</b> can have <b>%k</b> more rats at a time.",
-        "text": ""
+        "text": "<b>ラットキング</b>で同時に召喚できるネズミが<b>%k</b>体増える。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> rat per level",
-        "text": ""
+        "text": "レベルごとにネズミ<b>%k</b>体",
+        "machine": true
       }
     },
     "buff:wolf_companion:mend_fx": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "ペット治療",
+        "machine": true
       },
       "description": {
         "en": "Your companion is being mended.",
-        "text": ""
+        "text": "仲間が治療を受けている。",
+        "machine": true
       }
     },
     "buff:wolf_companion:cooldown": {
       "name": {
         "en": "Cooldown: Companion",
-        "text": ""
+        "text": "クールダウン：仲間",
+        "machine": true
       },
       "description": {
         "en": "You can summon a companion again when this ends.",
-        "text": ""
+        "text": "この効果が終了すると再び仲間を召喚できる。",
+        "machine": true
       }
     },
     "node:wolf_companion": {
       "name": {
         "en": "Wolf Companion",
-        "text": ""
+        "text": "ウルフの仲間",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": "<b>弓</b>を手に持った状態で非戦闘時に<b>スキルキー</b>（デフォルトG）を押すと、自分と同じレベルの<b>オオカミ</b>を召喚して共に戦わせる。非戦闘時に再度押すとオオカミを自分の元へ呼び戻す。5秒以内に2回呼ぶと帰還させる。仲間は同時に1体しか持てない。\n\n<b>クールダウン：</b>召喚ごとに60秒（すべての仲間で共有）。ワールドを離れるとオオカミも去る。",
+        "machine": true
       }
     },
     "node:mend_pet": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "ペット治療",
+        "machine": true
       },
       "description": {
         "en": "When you use a <b>Bandage</b> on yourself, your <b>Companion</b> is mended too: it regains <b>4%%</b> of its health every second for 10 seconds, <b>+0.1%%</b> per level of yours (at most <b>8%%</b>). Its healing is not interrupted by hits.",
-        "text": ""
+        "text": "自分に<b>包帯</b>を使うと<b>仲間</b>も同時に治療され、10秒間毎秒最大HPの<b>4%%</b>を回復する（自身のレベルごとに<b>+0.1%%</b>、最大<b>8%%</b>）。仲間の回復は攻撃を受けても中断されない。",
+        "machine": true
       }
     },
     "node:boar_companion": {
       "name": {
         "en": "Boar Companion",
-        "text": ""
+        "text": "ボアの仲間",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": "<b>弓</b>を手に持った状態で非戦闘時に<b>スキルキー</b>（デフォルトG）を押すと、自分と同じレベルの<b>イノシシ</b>を召喚して共に戦わせ、敵の注意を引きつけさせる。非戦闘時に再度押すとイノシシを自分の元へ呼び戻す。5秒以内に2回呼ぶと帰還させる。仲間は同時に1体しか持てない。\n\n<b>クールダウン：</b>召喚ごとに60秒（すべての仲間で共有）。ワールドを離れるとイノシシも去る。",
+        "machine": true
       }
     },
     "node:tiger_companion": {
       "name": {
         "en": "Tiger Companion",
-        "text": ""
+        "text": "タイガーの仲間",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": "<b>弓</b>を手に持った状態で非戦闘時に<b>スキルキー</b>（デフォルトG）を押すと、自分と同じレベルの<b>サーベルタイガー</b>を召喚する。敵の注意を引きにくいまま高い斬撃ダメージを与える。非戦闘時に再度押すと仲間を自分の元へ呼び戻す。5秒以内に2回呼ぶと帰還させる。仲間は同時に1体しか持てない。\n\n<b>クールダウン：</b>召喚ごとに60秒（すべての仲間で共有）。ワールドを離れるとサーベルタイガーも去る。",
+        "machine": true
       }
     },
     "node:full_belly": {
       "name": {
         "en": "But what about second 'last meal'?",
-        "text": ""
+        "text": "二度目の「最後の食事」は？",
+        "machine": true
       },
       "description": {
         "en": "Requires <b>Last Meal</b>. Your Food buffs last their full duration again, and still persist through death.",
-        "text": ""
+        "text": "<b>最後の食事</b>が必要。食事バフが本来の持続時間まで戻るようになり、死亡後も維持される。",
+        "machine": true
       }
     },
     "buff:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "新鮮な空気",
+        "machine": true
       },
       "description": {
         "en": "Out of combat and out of the Shroud: Stamina recharges sooner and faster.",
-        "text": ""
+        "text": "非戦闘時かつシュラウド外：スタミナの回復開始が早まり、回復速度も上昇する。",
+        "machine": true
       }
     },
     "node:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "新鮮な空気",
+        "machine": true
       },
       "description": {
         "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": ""
+        "text": "非戦闘時かつ<b>シュラウド</b>の外にいる間、基本スタミナ回復速度が<b>%k</b>上昇し、レベルごとにスタミナ回復遅延が<b>-0.1秒</b>短縮される。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay",
-        "text": ""
+        "text": "基本スタミナ回復速度<b>%k</b>、スタミナ回復遅延<b>-0.1秒</b>",
+        "machine": true
       }
     },
     "node:spellblade": {
       "name": {
         "en": "Spellblade",
-        "text": ""
+        "text": "スペルブレイド",
+        "machine": true
       },
       "description": {
         "en": "Your <b>One-Handed</b> weapon damage is increased by <b>(2 + %k)</b> per point of <b>Intelligence</b>.",
-        "text": ""
+        "text": "<b>片手</b>武器のダメージが<b>知力</b>1ポイントにつき<b>(2 + %k)</b>増加する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> one-handed damage per point of Intelligence",
-        "text": ""
+        "text": "知力1ポイントにつき片手武器ダメージ<b>+%k</b>",
+        "machine": true
       }
     },
     "node:quick_roll": {
       "name": {
         "en": "Quick Roll",
-        "text": ""
+        "text": "クイックロール",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dodge</b> carries you further: for <b>0.5</b> seconds after you start a dodge, you move <b>%k</b> faster.\n\nWorks with <b>Strategic Maneuver</b>. Does not work with <b>Blink</b>.",
-        "text": ""
+        "text": "<b>回避</b>の移動距離が伸びる：回避開始後<b>0.5</b>秒間、移動速度が<b>%k</b>上昇する。\n\n<b>戦略的行動</b>と併用可能。<b>ブリンク</b>では機能しない。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed during a dodge",
-        "text": ""
+        "text": "回避中の移動速度<b>+%k</b>",
+        "machine": true
       }
     },
     "buff:consecrated_parry:burn": {
       "name": {
         "en": "Consecrated Flames",
-        "text": ""
+        "text": "聖別された炎",
+        "machine": true
       },
       "description": {
         "en": "Burning on consecrated ground.",
-        "text": ""
+        "text": "聖別された大地の上で燃えている。",
+        "machine": true
       }
     },
     "node:consecrated_parry": {
       "name": {
         "en": "Consecrated Ground",
-        "text": ""
+        "text": "聖別された大地",
+        "machine": true
       },
       "description": {
         "en": "Parrying with a <b>Shield</b> or <b>Ward</b> sets the ground beneath you ablaze. Enemies inside burn twice per second; the fire's strength follows your <b>Parry</b>.\n\n<b>Cooldown:</b> 10 seconds",
-        "text": ""
+        "text": "<b>盾</b>または<b>結界</b>でパリィすると足元の地面が炎上する。範囲内の敵は毎秒2回燃焼し、炎の威力は<b>パリィ</b>値に依存する。\n\n<b>クールダウン：</b>10秒",
+        "machine": true
       }
     },
     "buff:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "リポスト",
+        "machine": true
       },
       "description": {
         "en": "Your next attack or spell is a critical hit.",
-        "text": ""
+        "text": "次の攻撃または呪文が必ずクリティカルヒットになる。",
+        "machine": true
       }
     },
     "node:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "リポスト",
+        "machine": true
       },
       "description": {
         "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
-        "text": ""
+        "text": "<b>パリィ</b>を成功させると、10秒以内の次の<b>攻撃または呪文</b>が必ず<b>クリティカルヒット</b>になる（近接・遠距離・魔法のクリティカル率+100%%）。",
+        "machine": true
+      }
+    },
+    "node:spiked_shell": {
+      "name": {
+        "en": "Spiked Shell",
+        "text": "スパイクシェル",
+        "machine": true
+      },
+      "description": {
+        "en": "Blocking an attack with a <b>Shield</b> deals <b>%k</b> of your <b>physical armor</b> as <b>blunt damage</b> to the attacker and makes it flinch.",
+        "text": "<b>盾</b>で攻撃をブロックすると、自身の<b>物理アーマー</b>の<b>%k</b>を<b>打撃ダメージ</b>として攻撃者に与え、怯ませる。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of your physical armor as damage",
+        "text": "物理アーマーの<b>+%k</b>をダメージとして与える",
+        "machine": true
+      }
+    },
+    "buff:thrown_traps:vulnerable": {
+      "name": {
+        "en": "Vulnerable",
+        "text": "脆弱",
+        "machine": true
+      },
+      "description": {
+        "en": "Hit by a Snap Trap: all physical and elemental resistances lowered by 15 percent.",
+        "text": "スナップトラップに命中：すべての物理および属性耐性が15パーセント低下する。",
+        "machine": true
+      }
+    },
+    "node:thrown_traps": {
+      "name": {
+        "en": "Thrown Traps",
+        "text": "投擲トラップ",
+        "machine": true
+      },
+      "description": {
+        "en": "You can craft <b>Throwing Snap Traps</b> at the Workbench: thrown where you aim, they snap shut on the first enemy, damage and stun it, and leave it <b>Vulnerable</b> for <b>15</b> seconds: all its physical and elemental resistances are lowered by <b>15%%</b>. Their damage grows with your level, <b>Strength</b> and <b>Dexterity</b>.",
+        "text": "作業台で<b>投擲スナップトラップ</b>をクラフトできるようになる。狙った場所へ投げると最初に触れた敵を挟んで閉じ、ダメージとスタンを与えて<b>15</b>秒間<b>脆弱</b>状態にし、すべての物理および属性耐性を<b>15%%</b>低下させる。ダメージはレベル、<b>筋力</b>、<b>器用さ</b>に応じて増加する。",
+        "machine": true
+      }
+    },
+    "node:murder_of_crows": {
+      "name": {
+        "en": "Murder of Crows",
+        "text": "カラスの群れ",
+        "machine": true
+      },
+      "description": {
+        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
+        "text": "戦闘に入ると、スキルレベルごとに1羽の<b>カラス</b>が急降下し、戦闘終了まで共に戦う。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+1</b> crow",
+        "text": "カラス<b>+1</b>",
+        "machine": true
+      }
+    },
+    "node:conjuration_totems": {
+      "name": {
+        "en": "Conjuration: Totems",
+        "text": "召喚術：トーテム",
+        "machine": true
+      },
+      "description": {
+        "en": "Your <b>Totems</b> deal <b>%k</b> more damage and last <b>(2 + %k)</b> seconds longer.",
+        "text": "<b>トーテム</b>のダメージが<b>%k</b>増加し、持続時間が<b>(2 + %k)</b>秒延長される。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+7%%</b> damage, <b>+1</b> second",
+        "text": "ダメージ<b>+7%%</b>、持続時間<b>+1</b>秒",
+        "machine": true
       }
     },
     "buff:momentum:tier1": {
       "name": {
         "en": "Momentum I",
-        "text": ""
+        "text": "モメンタム I",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 2%% more damage, and your melee attacks are 3%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "連続ヒットによりダメージが2%%増加し、近接攻撃速度が3%%上昇する。ダメージを受けるとリセットされる。",
+        "machine": true
       }
     },
     "buff:momentum:tier2": {
       "name": {
         "en": "Momentum II",
-        "text": ""
+        "text": "モメンタム II",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 4%% more damage, and your melee attacks are 6%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "連続ヒットによりダメージが4%%増加し、近接攻撃速度が6%%上昇する。ダメージを受けるとリセットされる。",
+        "machine": true
       }
     },
     "buff:momentum:tier3": {
       "name": {
         "en": "Momentum III",
-        "text": ""
+        "text": "モメンタム III",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 6%% more damage, and your melee attacks are 9%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "連続ヒットによりダメージが6%%増加し、近接攻撃速度が9%%上昇する。ダメージを受けるとリセットされる。",
+        "machine": true
       }
     },
     "buff:momentum:tier4": {
       "name": {
         "en": "Momentum IV",
-        "text": ""
+        "text": "モメンタム IV",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 8%% more damage, and your melee attacks are 12%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "連続ヒットによりダメージが8%%増加し、近接攻撃速度が12%%上昇する。ダメージを受けるとリセットされる。",
+        "machine": true
       }
     },
     "buff:momentum:tier5": {
       "name": {
         "en": "Momentum V",
-        "text": ""
+        "text": "モメンタム V",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 10%% more damage, and your melee attacks are 15%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "連続ヒットによりダメージが10%%増加し、近接攻撃速度が15%%上昇する。ダメージを受けるとリセットされる。",
+        "machine": true
       }
     },
     "buff:momentum:tier6": {
       "name": {
         "en": "Momentum VI",
-        "text": ""
+        "text": "モメンタム VI",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 12%% more damage, and your melee attacks are 18%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "連続ヒットによりダメージが12%%増加し、近接攻撃速度が18%%上昇する。ダメージを受けるとリセットされる。",
+        "machine": true
       }
     },
     "buff:momentum:tier7": {
       "name": {
         "en": "Momentum VII",
-        "text": ""
+        "text": "モメンタム VII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 14%% more damage, and your melee attacks are 21%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "連続ヒットによりダメージが14%%増加し、近接攻撃速度が21%%上昇する。ダメージを受けるとリセットされる。",
+        "machine": true
       }
     },
     "buff:momentum:tier8": {
       "name": {
         "en": "Momentum VIII",
-        "text": ""
+        "text": "モメンタム VIII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 16%% more damage, and your melee attacks are 24%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "連続ヒットによりダメージが16%%増加し、近接攻撃速度が24%%上昇する。ダメージを受けるとリセットされる。",
+        "machine": true
       }
     },
     "buff:momentum:tier9": {
       "name": {
         "en": "Momentum IX",
-        "text": ""
+        "text": "モメンタム IX",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 18%% more damage, and your melee attacks are 27%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "連続ヒットによりダメージが18%%増加し、近接攻撃速度が27%%上昇する。ダメージを受けるとリセットされる。",
+        "machine": true
       }
     },
     "buff:momentum:tier10": {
       "name": {
         "en": "Momentum X",
-        "text": ""
+        "text": "モメンタム X",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 20%% more damage, and your melee attacks are 30%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "連続ヒットによりダメージが20%%増加し、近接攻撃速度が30%%上昇する。ダメージを受けるとリセットされる。",
+        "machine": true
       }
     },
     "node:momentum": {
       "name": {
         "en": "Momentum",
-        "text": ""
+        "text": "モメンタム",
+        "machine": true
       },
       "description": {
         "en": "Each consecutive <b>hit</b> increases your damage by <b>2%%</b> and your melee attack speed by <b>3%%</b>, up to <b>20%%</b> damage and <b>30%%</b> attack speed. Taking damage resets the bonus; it also fades 8 seconds after your last hit.",
-        "text": ""
+        "text": "連続して<b>攻撃をヒット</b>させるたびにダメージが<b>2%%</b>、近接攻撃速度が<b>3%%</b>上昇し、最大でダメージ<b>20%%</b>、攻撃速度<b>30%%</b>まで増加する。ダメージを受けるとボーナスはリセットされ、最後のヒットから8秒経過しても消滅する。",
+        "machine": true
       }
     },
     "node:cleave": {
       "name": {
         "en": "Cleave",
-        "text": ""
+        "text": "薙ぎ払い",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Sword</b> and <b>Greatsword</b> hits have a <b>15%%</b> chance to cleave the closest other enemy within <b>5 m</b> and a <b>10%%</b> chance to cleave the two closest: they take the same damage and stagger.",
-        "text": ""
+        "text": "<b>剣</b>と<b>大剣</b>の攻撃ヒット時、<b>15%%</b>の確率で<b>5 m</b>以内の最も近い別の敵1体に、<b>10%%</b>の確率で最も近い2体に薙ぎ払いが発生し、同じダメージとよろめきを与える。",
+        "machine": true
       }
     },
     "buff:maim:maimed": {
       "name": {
         "en": "Maimed",
-        "text": ""
+        "text": "重傷",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "移動速度が50パーセント低下している。",
+        "machine": true
       }
     },
     "buff:maim:rend": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "裂傷",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "出血：0.5秒ごとにダメージを受ける。",
+        "machine": true
       }
     },
     "buff:maim:rend2": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "裂傷",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "出血：0.5秒ごとにダメージを受ける。",
+        "machine": true
       }
     },
     "buff:maim:rend3": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "裂傷",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "出血：0.5秒ごとにダメージを受ける。",
+        "machine": true
       }
     },
     "node:maim": {
       "name": {
         "en": "Maim",
-        "text": ""
+        "text": "重傷",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Axe</b> and <b>Great Axe</b> hits have a <b>50%%</b> chance to <b>Maim</b> the enemy, reducing its movement speed by <b>50%%</b> for 8 seconds.\n\nHits have a <b>15%%</b> chance to <b>Rend</b> (<b>Critical hits</b> always): the enemy bleeds for the hit's damage again over 5 seconds. Stacks up to 3 times.",
-        "text": ""
+        "text": "<b>斧</b>と<b>大斧</b>の攻撃ヒット時、<b>50%%</b>の確率で敵を<b>重傷</b>にし、8秒間移動速度を<b>50%%</b>低下させる。\n\nまた<b>15%%</b>の確率で<b>裂傷</b>を付与し（<b>クリティカルヒット</b>時は確定）、5秒かけてそのヒットと同等の出血ダメージを与える。最大3回まで重複する。",
+        "machine": true
       }
     },
     "buff:sunder:sundered": {
       "name": {
         "en": "Sundered",
-        "text": ""
+        "text": "装甲破壊",
+        "machine": true
       },
       "description": {
         "en": "Armor broken: takes 25 percent more physical damage.",
-        "text": ""
+        "text": "装甲が破壊された：受ける物理ダメージが25パーセント増加する。",
+        "machine": true
       }
     },
     "buff:sunder:crushed": {
       "name": {
         "en": "Crushed",
-        "text": ""
+        "text": "粉砕",
+        "machine": true
       },
       "description": {
         "en": "Takes 35 percent more physical damage.",
-        "text": ""
+        "text": "受ける物理ダメージが35パーセント増加する。",
+        "machine": true
       }
     },
     "node:sunder": {
       "name": {
         "en": "Sunder",
-        "text": ""
+        "text": "サンダー",
+        "machine": true
       },
       "description": {
         "en": "<b>Heavy attacks</b> and <b>Crash Down</b> with <b>Maces</b> and <b>Hammers</b> break armor: the enemy takes <b>25%%</b> more physical damage for 6 seconds.\n\nHitting a <b>stunned</b> enemy makes it take <b>35%%</b> more physical damage for 5 seconds.\n\nYour hits deal <b>25%%</b> more stamina damage to <b>bosses</b>.",
-        "text": ""
+        "text": "<b>メイス</b>と<b>ハンマー</b>による<b>強攻撃</b>および<b>クラッシュダウン</b>は装甲を破壊し、敵が受ける物理ダメージを6秒間<b>25%%</b>増加させる。\n\n<b>スタン</b>状態の敵にヒットさせると、5秒間受ける物理ダメージが<b>35%%</b>増加する。\n\n<b>ボス</b>へのスタミナダメージが<b>25%%</b>増加する。",
+        "machine": true
       }
     },
     "node:lightly_fortified": {
       "name": {
         "en": "Lightly Fortified",
-        "text": ""
+        "text": "軽装強靭",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Heavy Attacks</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "敵の攻撃を受けても<b>強攻撃が中断されなくなる</b>。ダメージは通常通り受ける。\n\nボスの攻撃、長時間のスタン、吹き飛ばしに対しては無効。",
+        "machine": true
       }
     },
     "node:heavily_fortified": {
       "name": {
         "en": "Heavily Fortified",
-        "text": ""
+        "text": "重装強靭",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Light Attacks</b> or <b>Tool swings</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "敵の攻撃を受けても<b>弱攻撃</b>や<b>ツールの振り</b>が中断されなくなる。ダメージは通常通り受ける。\n\nボスの攻撃、長時間のスタン、吹き飛ばしに対しては無効。",
+        "machine": true
       }
     },
     "node:steady_footing": {
       "name": {
         "en": "Steady Footing",
-        "text": ""
+        "text": "不動の足場",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Dodges</b> or <b>drawing your Bow</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "敵の攻撃を受けても<b>回避</b>や<b>弓の引き絞り</b>が中断されなくなる。ダメージは通常通り受ける。\n\nボスの攻撃、長時間のスタン、吹き飛ばしに対しては無効。",
+        "machine": true
       }
     },
     "buff:second_wind:cooldown": {
       "name": {
         "en": "Cooldown: Second Wind",
-        "text": ""
+        "text": "クールダウン：セカンドウィンド",
+        "machine": true
       },
       "description": {
         "en": "Second Wind can trigger again when this ends.",
-        "text": ""
+        "text": "この効果が終了すると再びセカンドウィンドが発動可能になる。",
+        "machine": true
       }
     },
     "buff:second_wind:proc": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "セカンドウィンド",
+        "machine": true
       },
       "description": {
         "en": "You caught your second wind.",
-        "text": ""
+        "text": "気力を取り戻し、息を吹き返した。",
+        "machine": true
       }
     },
     "node:second_wind": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "セカンドウィンド",
+        "machine": true
       },
       "description": {
         "en": "When a hit drops you below <b>20%%</b> Health, you instantly spend your <b>Stamina</b> and <b>Mana</b> down to <b>20%%</b> and regain <b>3 Health</b> for each point spent.\n\n<b>Cooldown:</b> 3 minutes.",
-        "text": ""
+        "text": "攻撃を受けてHPが<b>20%%</b>未満になると、即座に<b>スタミナ</b>と<b>マナ</b>を<b>20%%</b>まで消費し、消費した1ポイントにつき<b>HPを3</b>回復する。\n\n<b>クールダウン：</b>3分。",
+        "machine": true
       }
     },
     "node:cornered_beast": {
       "name": {
         "en": "Cornered Beast",
-        "text": ""
+        "text": "窮鼠の反撃",
+        "machine": true
       },
       "description": {
         "en": "Deal <b>1%%</b> more melee damage per <b>2%%</b> Health missing.\n\nMaximum: <b>+40%%</b> damage, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "失ったHP<b>2%%</b>ごとに近接ダメージが<b>1%%</b>増加する。\n\n最大：<b>+40%%</b>ダメージ（最大HPの<b>20%%</b>で到達）。",
+        "machine": true
       }
     },
     "node:indomitable": {
       "name": {
         "en": "Indomitable",
-        "text": ""
+        "text": "不屈の闘志",
+        "machine": true
       },
       "description": {
         "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your melee attacks play faster.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "失ったHP<b>4%%</b>ごとに攻撃速度が<b>1%%</b>上昇し、近接攻撃のモーションが速くなる。\n\n最大：<b>+20%%</b>攻撃速度（最大HPの<b>20%%</b>で到達）。",
+        "machine": true
       }
     },
     "buff:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "自然治癒",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "体質に応じてHPが回復する。",
+        "machine": true
       }
     },
     "node:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "自然治癒",
+        "machine": true
       },
       "description": {
         "en": "You regenerate <b>1</b> Health every 2 seconds per <b>2</b> points of <b>Constitution</b> while injured.",
-        "text": ""
+        "text": "負傷中、<b>体質</b><b>2</b>ポイントにつき2秒ごとにHPを<b>1</b>回復する。",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr1": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "急速治癒",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "体質に応じてHPが回復する。",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr2": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "急速治癒",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "体質に応じてHPが回復する。",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr3": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "急速治癒",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "体質に応じてHPが回復する。",
+        "machine": true
       }
     },
     "node:rapid_recovery": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "急速治癒",
+        "machine": true
       },
       "description": {
         "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": ""
+        "text": "<b>自然治癒</b>の回復量が増加する：<b>体質</b><b>2</b>ポイントにつき2秒ごとに1ではなく<b>2</b> / <b>3</b> / <b>4</b> HP（レベル1 / 2 / 3）を回復する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Health per 2 points of Constitution",
-        "text": ""
+        "text": "体質2ポイントにつきHP<b>+1</b>",
+        "machine": true
       }
     },
     "node:dagger_lunge": {
       "name": {
         "en": "Dagger Lunge",
-        "text": ""
+        "text": "ダガーランジ",
+        "machine": true
       },
       "description": {
         "en": "Your <b>dagger heavy attack</b> lunges <b>three times</b> as far forward.",
-        "text": ""
+        "text": "<b>短剣の強攻撃</b>による前方への踏み込み距離が<b>3倍</b>になる。",
+        "machine": true
       }
     },
     "node:vs_scavenger": {
       "name": {
         "en": "Scavenger Bane",
-        "text": ""
+        "text": "スカベンジャーの天敵",
+        "machine": true
       },
       "description": {
         "en": "Damage against Scavengers is increased by <b>%k</b>.",
-        "text": ""
+        "text": "スカベンジャーに対するダメージが<b>%k</b>増加する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> damage against Scavengers",
-        "text": ""
+        "text": "スカベンジャーへのダメージ<b>+%k</b>",
+        "machine": true
       }
     },
     "node:arrow_burst_simple": {
       "name": {
         "en": "Splinter Shot",
-        "text": ""
+        "text": "スプリンターショット",
+        "machine": true
       },
       "description": {
         "en": "Hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> with a <b>simple arrow</b> (wood, flint, scrap, bone, metal, obsidian, moonstone or celestium) causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>通常の矢</b>（木、火打石、スクラップ、骨、金属、黒曜石、ムーンストーン、セレスティウム）で<b>弱点</b>を射抜くか<b>背後から</b>攻撃すると炸裂が発生し、弱点またはバックスタブのボーナスを含めたヒットダメージの<b>半分</b>を<b>4 m</b>以内のすべての敵に与える。",
+        "machine": true
       }
     },
     "node:arrow_burst": {
       "name": {
         "en": "Arrow Burst",
-        "text": ""
+        "text": "アローバースト",
+        "machine": true
       },
       "description": {
         "en": "<b>Splinter Shot</b> also works with <b>Fire</b>, <b>Ice</b>, <b>Lightning</b> and <b>Poison Arrows</b>: hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>スプリンターショット</b>が<b>炎の矢</b>、<b>氷の矢</b>、<b>雷の矢</b>、<b>毒矢</b>でも発動するようになる：<b>弱点</b>を射抜くか<b>背後から</b>攻撃すると炸裂が発生し、弱点またはバックスタブのボーナスを含めたヒットダメージの<b>半分</b>を<b>4 m</b>以内のすべての敵に与える。",
+        "machine": true
       }
     },
     "node:evasion_lunge": {
       "name": {
         "en": "Evasive Strike",
-        "text": ""
+        "text": "回避強襲",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Evasion Attack</b> with a <b>melee weapon</b> dashes further forward.",
-        "text": ""
+        "text": "<b>近接武器</b>での<b>回避攻撃</b>時、より遠くまで前方へ踏み込む。",
+        "machine": true
       }
     },
     "node:persistent_caster": {
       "name": {
         "en": "Concentration",
-        "text": ""
+        "text": "詠唱保持",
+        "machine": true
       },
       "description": {
         "en": "When you cancel a <b>staff</b> spell before it fires, you keep your casting progress for <b>5</b> seconds.",
-        "text": ""
+        "text": "<b>杖</b>の呪文を発射前にキャンセルしても、詠唱の進行度が<b>5</b>秒間保持される。",
+        "machine": true
       }
     },
     "node:echoing_throwables": {
       "name": {
         "en": "Pocket Bombs",
-        "text": ""
+        "text": "ポケットボム",
+        "machine": true
       },
       "description": {
         "en": "Every enemy hit by the blast of an <b>explosive powder ball</b> has a <b>%k</b> chance to trigger a secondary explosion in a small radius for <b>%k</b> damage.",
-        "text": ""
+        "text": "<b>火薬玉</b>の爆発を受けた敵ごとに<b>%k</b>の確率で小範囲に二次爆発を引き起こし、<b>%k</b>ダメージを与える。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> chance and <b>+%k</b> damage",
-        "text": ""
+        "text": "確率<b>+%k</b>、ダメージ<b>+%k</b>",
+        "machine": true
       }
     },
     "node:marshwalker": {
       "name": {
         "en": "Marshwalker",
-        "text": ""
+        "text": "沼地踏破",
+        "machine": true
       },
       "description": {
         "en": "Mud and tar slow you down <b>%k</b> less.",
-        "text": ""
+        "text": "泥やタールによる減速効果が<b>%k</b>軽減される。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "減速軽減<b>%k</b>",
+        "machine": true
       }
     },
     "node:far_shot": {
       "name": {
         "en": "Far Shot",
-        "text": ""
+        "text": "遠射",
+        "machine": true
       },
       "description": {
         "en": "Arrows leave your <b>bow</b> <b>%k</b> faster: they fly farther and drop less.",
-        "text": ""
+        "text": "<b>弓</b>から放たれる矢の速度が<b>%k</b>上昇し、より遠くまで落ちずに飛ぶようになる。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> arrow speed",
-        "text": ""
+        "text": "矢の速度<b>+%k</b>",
+        "machine": true
       }
     },
     "node:snowwalker": {
       "name": {
         "en": "Snowwalker",
-        "text": ""
+        "text": "雪原踏破",
+        "machine": true
       },
       "description": {
         "en": "Snow slows you down <b>%k</b> less.",
-        "text": ""
+        "text": "雪による減速効果が<b>%k</b>軽減される。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "減速軽減<b>%k</b>",
+        "machine": true
       }
     },
     "node:glider_turn": {
       "name": {
         "en": "Aerobatics",
-        "text": ""
+        "text": "曲技飛行",
+        "machine": true
       },
       "description": {
         "en": "Your <b>glider</b> turns <b>%k</b> faster.",
-        "text": ""
+        "text": "<b>グライダー</b>の旋回速度が<b>%k</b>上昇する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> glider turn speed",
-        "text": ""
+        "text": "グライダー旋回速度<b>+%k</b>",
+        "machine": true
+      }
+    },
+    "buff:grabbing_hook:rooted": {
+      "name": {
+        "en": "Rooted",
+        "text": "移動不可",
+        "machine": true
+      },
+      "description": {
+        "en": "Rooted in place: cannot move.",
+        "text": "その場に固定され、移動できない。",
+        "machine": true
+      }
+    },
+    "node:grabbing_hook": {
+      "name": {
+        "en": "Grabbing Hook",
+        "text": "グラビングフック",
+        "machine": true
+      },
+      "description": {
+        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
+        "text": "<b>グラウンドフック</b>が飛行中の敵だけでなく<b>あらゆる</b>敵をより速く手元に引き寄せるようになる。引き寄せられた敵は<b>2</b>秒間その場に<b>固定</b>される。\n\n<b>フックダッシュ</b>がこのスキルより優先される。",
+        "machine": true
+      }
+    },
+    "node:feather_fall": {
+      "name": {
+        "en": "Levitation",
+        "text": "浮遊",
+        "machine": true
+      },
+      "description": {
+        "en": "Casting a <b>staff</b> spell while airborne slows down your fall briefly. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast.\n\n<b>Cost:</b> 10 Mana per second",
+        "text": "空中で<b>杖</b>の呪文を唱えると、落下速度が一時的に遅くなる。呪文を唱えるたびにわずかに上昇して落下ダメージがリセットされ、詠唱中も移動し続けられる。\n\n<b>コスト：</b>毎秒10 MP",
+        "machine": true
       }
     },
     "node:hook_dash": {
       "name": {
         "en": "Hook Dash",
-        "text": ""
+        "text": "フックダッシュ",
+        "machine": true
       },
       "description": {
         "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
-        "text": ""
+        "text": "<b>巨人スレイヤーのフック</b>が大型の敵だけでなく、地上にいる<b>すべての</b>敵へ向かって引き寄せるようになる。",
+        "machine": true
+      }
+    },
+    "node:rapid_blink": {
+      "name": {
+        "en": "Rapid Blink",
+        "text": "ラピッドブリンク",
+        "machine": true
+      },
+      "description": {
+        "en": "You recover faster from <b>Blink</b>: you can move, jump, block and attack again <b>55%%</b> sooner, and chain Blinks faster while moving. Without enough Mana, Blink works as usual.\n\n<b>Cost:</b> 10 Mana per Blink\n\nRequires <b>Blink</b>.",
+        "text": "<b>ブリンク</b>後の硬直からより早く回復する：移動、ジャンプ、ブロック、攻撃が<b>55%%</b>早く行えるようになり、移動中の連続ブリンクも速くなる。MPが足りない場合は通常通りブリンクが発動する。\n\n<b>コスト：</b>ブリンク1回につき10 MP\n\n<b>ブリンク</b>が必要。",
+        "machine": true
       }
     },
     "buff:flurry:tier1": {
       "name": {
         "en": "Flurry I",
-        "text": ""
+        "text": "フラリー I",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +1 Dexterity (+5%% bow and dagger damage).",
-        "text": ""
+        "text": "直近の短剣ヒットにより器用さ+1（弓と短剣のダメージ+5%%）。",
+        "machine": true
       }
     },
     "buff:flurry:tier2": {
       "name": {
         "en": "Flurry II",
-        "text": ""
+        "text": "フラリー II",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +2 Dexterity (+10%% bow and dagger damage).",
-        "text": ""
+        "text": "直近の短剣ヒットにより器用さ+2（弓と短剣のダメージ+10%%）。",
+        "machine": true
       }
     },
     "buff:flurry:tier3": {
       "name": {
         "en": "Flurry III",
-        "text": ""
+        "text": "フラリー III",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +3 Dexterity (+15%% bow and dagger damage).",
-        "text": ""
+        "text": "直近の短剣ヒットにより器用さ+3（弓と短剣のダメージ+15%%）。",
+        "machine": true
       }
     },
     "buff:flurry:tier4": {
       "name": {
         "en": "Flurry IV",
-        "text": ""
+        "text": "フラリー IV",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +4 Dexterity (+20%% bow and dagger damage).",
-        "text": ""
+        "text": "直近の短剣ヒットにより器用さ+4（弓と短剣のダメージ+20%%）。",
+        "machine": true
       }
     },
     "buff:flurry:tier5": {
       "name": {
         "en": "Flurry V",
-        "text": ""
+        "text": "フラリー V",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +5 Dexterity (+25%% bow and dagger damage).",
-        "text": ""
+        "text": "直近の短剣ヒットにより器用さ+5（弓と短剣のダメージ+25%%）。",
+        "machine": true
       }
     },
     "buff:flurry:tier6": {
       "name": {
         "en": "Flurry VI",
-        "text": ""
+        "text": "フラリー VI",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +6 Dexterity (+30%% bow and dagger damage).",
-        "text": ""
+        "text": "直近の短剣ヒットにより器用さ+6（弓と短剣のダメージ+30%%）。",
+        "machine": true
       }
     },
     "buff:flurry:tier7": {
       "name": {
         "en": "Flurry VII",
-        "text": ""
+        "text": "フラリー VII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +7 Dexterity (+35%% bow and dagger damage).",
-        "text": ""
+        "text": "直近の短剣ヒットにより器用さ+7（弓と短剣のダメージ+35%%）。",
+        "machine": true
       }
     },
     "buff:flurry:tier8": {
       "name": {
         "en": "Flurry VIII",
-        "text": ""
+        "text": "フラリー VIII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +8 Dexterity (+40%% bow and dagger damage).",
-        "text": ""
+        "text": "直近の短剣ヒットにより器用さ+8（弓と短剣のダメージ+40%%）。",
+        "machine": true
       }
     },
     "buff:flurry:tier9": {
       "name": {
         "en": "Flurry IX",
-        "text": ""
+        "text": "フラリー IX",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +9 Dexterity (+45%% bow and dagger damage).",
-        "text": ""
+        "text": "直近の短剣ヒットにより器用さ+9（弓と短剣のダメージ+45%%）。",
+        "machine": true
       }
     },
     "buff:flurry:tier10": {
       "name": {
         "en": "Flurry X",
-        "text": ""
+        "text": "フラリー X",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +10 Dexterity (+50%% bow and dagger damage).",
-        "text": ""
+        "text": "直近の短剣ヒットにより器用さ+10（弓と短剣のダメージ+50%%）。",
+        "machine": true
       }
     },
     "node:flurry": {
       "name": {
         "en": "Flurry",
-        "text": ""
+        "text": "フラリー",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": ""
+        "text": "<b>短剣</b>で生存している敵に攻撃をヒットさせるたび、短時間（レベル3で最大<b>3秒間</b>）<b>器用さ+1</b>を獲得する。各スタックは個別に減衰し、最大<b>器用さ+10</b>まで重複する。\n\n器用さは1ポイントにつき弓と短剣のダメージを5%%増加させる。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1 second</b> per stack",
-        "text": ""
+        "text": "スタックごとに<b>+1秒</b>",
+        "machine": true
+      }
+    },
+    "node:sidestep": {
+      "name": {
+        "en": "Sidestep",
+        "text": "サイドステップ",
+        "machine": true
+      },
+      "description": {
+        "en": "Each <b>dodge</b> grants <b>1</b> stack of <b>Flurry</b>, which lasts as long as the stacks of your current Flurry level.\n\nRequires <b>Flurry</b>. Works with <b>Strategic Maneuver</b>, not with <b>Blink</b>.",
+        "text": "<b>回避</b>するたびに<b>フラリー</b>を<b>1</b>スタック獲得し、現在のフラリーレベルのスタックと同じ時間持続する。\n\n<b>フラリー</b>が必要。<b>戦略的行動</b>には適用されるが、<b>ブリンク</b>では発動しない。",
+        "machine": true
       }
     },
     "buff:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "ダイス＆スライス",
+        "machine": true
       },
       "description": {
         "en": "Your next melee attack deals 50%% more damage.",
-        "text": ""
+        "text": "次の近接攻撃のダメージが50%%増加する。",
+        "machine": true
       }
     },
     "node:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "ダイス＆スライス",
+        "machine": true
       },
       "description": {
         "en": "After a <b>Critical Strike</b> with a <b>Bow</b>, the damage of your next <b>melee</b> attack within 10 seconds is increased by <b>50%%</b>.",
-        "text": ""
+        "text": "<b>弓</b>で<b>クリティカルヒット</b>を出した後、10秒以内の次の<b>近接</b>攻撃のダメージが<b>50%%</b>増加する。",
+        "machine": true
       }
     },
     "buff:steady_aim:tier1": {
       "name": {
         "en": "Steady Aim I",
-        "text": ""
+        "text": "ステディエイム I",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 20%% more damage.",
-        "text": ""
+        "text": "照準の維持により次の矢のダメージが20%%増加する。",
+        "machine": true
       }
     },
     "buff:steady_aim:tier2": {
       "name": {
         "en": "Steady Aim II",
-        "text": ""
+        "text": "ステディエイム II",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 40%% more damage.",
-        "text": ""
+        "text": "照準の維持により次の矢のダメージが40%%増加する。",
+        "machine": true
       }
     },
     "buff:steady_aim:tier3": {
       "name": {
         "en": "Steady Aim III",
-        "text": ""
+        "text": "ステディエイム III",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 60%% more damage.",
-        "text": ""
+        "text": "照準の維持により次の矢のダメージが60%%増加する。",
+        "machine": true
       }
     },
     "buff:steady_aim:tier4": {
       "name": {
         "en": "Steady Aim IV",
-        "text": ""
+        "text": "ステディエイム IV",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 80%% more damage.",
-        "text": ""
+        "text": "照準の維持により次の矢のダメージが80%%増加する。",
+        "machine": true
       }
     },
     "buff:steady_aim:tier5": {
       "name": {
         "en": "Steady Aim V",
-        "text": ""
+        "text": "ステディエイム V",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 100%% more damage.",
-        "text": ""
+        "text": "照準の維持により次の矢のダメージが100%%増加する。",
+        "machine": true
       }
     },
     "node:steady_aim": {
       "name": {
         "en": "Steady Aim",
-        "text": ""
+        "text": "ステディエイム",
+        "machine": true
       },
       "description": {
         "en": "Holding your <b>Bow</b> at full draw increases the damage of your shot by <b>20%%</b>, and by another <b>20%%</b> for every second you hold your aim, up to <b>100%%</b>.",
-        "text": ""
+        "text": "<b>弓</b>を最大まで引き絞った状態を維持すると矢のダメージが<b>20%%</b>増加し、照準を維持する1秒ごとにさらに<b>20%%</b>ずつ増加する（最大<b>100%%</b>）。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier1": {
       "name": {
         "en": "Arcane Charge 1",
-        "text": ""
+        "text": "アーケインチャージ 1",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 1%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが1%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier2": {
       "name": {
         "en": "Arcane Charge 2",
-        "text": ""
+        "text": "アーケインチャージ 2",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 2%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが2%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier3": {
       "name": {
         "en": "Arcane Charge 3",
-        "text": ""
+        "text": "アーケインチャージ 3",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 3%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが3%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier4": {
       "name": {
         "en": "Arcane Charge 4",
-        "text": ""
+        "text": "アーケインチャージ 4",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 4%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが4%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier5": {
       "name": {
         "en": "Arcane Charge 5",
-        "text": ""
+        "text": "アーケインチャージ 5",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 5%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが5%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier6": {
       "name": {
         "en": "Arcane Charge 6",
-        "text": ""
+        "text": "アーケインチャージ 6",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 6%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが6%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier7": {
       "name": {
         "en": "Arcane Charge 7",
-        "text": ""
+        "text": "アーケインチャージ 7",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 7%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが7%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier8": {
       "name": {
         "en": "Arcane Charge 8",
-        "text": ""
+        "text": "アーケインチャージ 8",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 8%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが8%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier9": {
       "name": {
         "en": "Arcane Charge 9",
-        "text": ""
+        "text": "アーケインチャージ 9",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 9%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが9%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier10": {
       "name": {
         "en": "Arcane Charge 10",
-        "text": ""
+        "text": "アーケインチャージ 10",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 10%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが10%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier11": {
       "name": {
         "en": "Arcane Charge 11",
-        "text": ""
+        "text": "アーケインチャージ 11",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 11%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが11%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier12": {
       "name": {
         "en": "Arcane Charge 12",
-        "text": ""
+        "text": "アーケインチャージ 12",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 12%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが12%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier13": {
       "name": {
         "en": "Arcane Charge 13",
-        "text": ""
+        "text": "アーケインチャージ 13",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 13%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが13%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier14": {
       "name": {
         "en": "Arcane Charge 14",
-        "text": ""
+        "text": "アーケインチャージ 14",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 14%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが14%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier15": {
       "name": {
         "en": "Arcane Charge 15",
-        "text": ""
+        "text": "アーケインチャージ 15",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 15%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが15%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier16": {
       "name": {
         "en": "Arcane Charge 16",
-        "text": ""
+        "text": "アーケインチャージ 16",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 16%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが16%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier17": {
       "name": {
         "en": "Arcane Charge 17",
-        "text": ""
+        "text": "アーケインチャージ 17",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 17%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが17%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier18": {
       "name": {
         "en": "Arcane Charge 18",
-        "text": ""
+        "text": "アーケインチャージ 18",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 18%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが18%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier19": {
       "name": {
         "en": "Arcane Charge 19",
-        "text": ""
+        "text": "アーケインチャージ 19",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 19%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが19%%速くなる。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier20": {
       "name": {
         "en": "Arcane Charge 20",
-        "text": ""
+        "text": "アーケインチャージ 20",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 20%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "アーケインチャージのレベルごとに次の杖呪文のチャージが20%%速くなる。",
+        "machine": true
       }
     },
     "node:arcane_charge": {
       "name": {
         "en": "Arcane Charge",
-        "text": ""
+        "text": "アーケインチャージ",
+        "machine": true
       },
       "description": {
         "en": "Each <b>melee</b> hit on an enemy reduces the <b>Charge Time</b> of your next <b>staff</b> spell by <b>%k</b>, stacking up to <b>20</b> times. The stacks last until a staff spell hits.",
-        "text": ""
+        "text": "敵に<b>近接</b>攻撃をヒットさせるたびに次の<b>杖</b>呪文の<b>チャージ時間</b>が<b>%k</b>短縮される。最大<b>20</b>回まで重複し、杖呪文がヒットするまで持続する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>-%k</b> Charge Time per stack",
-        "text": ""
+        "text": "スタックごとにチャージ時間<b>-%k</b>",
+        "machine": true
       }
     },
     "node:combat_medicine": {
       "name": {
         "en": "Combat Medicine",
-        "text": ""
+        "text": "戦場医療",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Bandages</b> keep healing you in combat: being hit no longer interrupts them.",
-        "text": ""
+        "text": "戦闘中でも<b>包帯</b>による回復が継続する：攻撃を受けても中断されなくなる。",
+        "machine": true
       }
     },
     "node:death_from_above": {
       "name": {
         "en": "Crash Down: Impact",
-        "text": ""
+        "text": "クラッシュダウン：衝撃",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Crash Down</b> with a <b>two-handed weapon</b> or <b>daggers</b> hits enemies within 4 m instead of 2.4 m.",
-        "text": ""
+        "text": "<b>両手武器</b>または<b>短剣</b>での<b>クラッシュダウン</b>の攻撃範囲が2.4 mから4 mに広がる。",
+        "machine": true
       }
     },
     "node:point_blank": {
       "name": {
         "en": "Point Blank",
-        "text": ""
+        "text": "ゼロ距離射撃",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies within <b>10 m</b>, but <b>-25%%</b> beyond <b>15 m</b>. Does nothing if you also have <b>Artillery</b>.",
-        "text": ""
+        "text": "<b>10 m</b>以内の敵への<b>矢</b>のダメージが<b>+25%%</b>増加するが、<b>15 m</b>を超えると<b>-25%%</b>になる。<b>砲撃</b>も習得している場合は無効。",
+        "machine": true
       }
     },
     "node:artillery": {
       "name": {
         "en": "Artillery",
-        "text": ""
+        "text": "砲撃",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies beyond <b>15 m</b>, but <b>-25%%</b> within <b>10 m</b>. Replaces <b>Point Blank</b> if you have both.",
-        "text": ""
+        "text": "<b>15 m</b>を超える距離の敵への<b>矢</b>のダメージが<b>+25%%</b>増加するが、<b>10 m</b>以内では<b>-25%%</b>になる。両方習得している場合は<b>ゼロ距離射撃</b>に置き換わる。",
+        "machine": true
       }
     },
     "buff:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "クイックドロー",
+        "machine": true
       },
       "description": {
         "en": "After a dodge: your bow draws faster.",
-        "text": ""
+        "text": "回避後：弓を引き絞る速度が上昇する。",
+        "machine": true
       }
     },
     "node:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "クイックドロー",
+        "machine": true
       },
       "description": {
         "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": ""
+        "text": "<b>回避</b>後の<b>3</b>秒間、<b>弓</b>を引き絞る速度が<b>%k</b>上昇する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": ""
+        "text": "回避後の弓引き絞り速度<b>+%k</b>",
+        "machine": true
       }
     },
     "node:versatile_combatant": {
       "name": {
         "en": "Versatile Combatant",
-        "text": ""
+        "text": "万能の戦士",
+        "machine": true
       },
       "description": {
         "en": "A hit with a <b>Sword</b>, <b>Axe</b> or <b>Mace</b> whose specialization you know primes the other two weapon types for <b>5</b> seconds. Your next hit with one of them triggers its specialization for sure:\n\n<b>Cleave</b> strikes the two closest enemies, <b>Maim</b> slows and makes the enemy bleed, <b>Sunder</b> breaks armor and crushes with any attack, no stun needed.",
-        "text": ""
+        "text": "専門スキルを習得済みの<b>剣</b>、<b>斧</b>、または<b>メイス</b>で攻撃をヒットさせると、他の2種類の武器タイプが<b>5</b>秒間プライム状態になる。次にいずれかで攻撃をヒットさせると、その専門スキルが確定で発動する：\n\n<b>薙ぎ払い</b>は最も近い2体の敵を攻撃し、<b>重傷</b>は敵を減速させて出血させ、<b>サンダー</b>はどの攻撃でもスタン不要で装甲を破壊して粉砕する。",
+        "machine": true
       }
     },
     "buff:elemental_ice:encrusted": {
       "name": {
         "en": "Encrusted in Frost",
-        "text": ""
+        "text": "氷結の殻",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "移動速度が50パーセント低下している。",
+        "machine": true
       }
     },
     "node:elemental_ice": {
       "name": {
         "en": "Cryomancy",
-        "text": ""
+        "text": "氷術",
+        "machine": true
       },
       "description": {
         "en": "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\nWith the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.",
-        "text": ""
+        "text": "氷術により<b>エターナルアイスアロー</b>および<b>アイスボルト</b>呪文（とその氷結地面）が8秒間<b>氷結の殻</b>を付与するようになる：敵の移動速度が<b>50%%</b>低下する。これはアイスボルト自身の減速効果に置き換わる。エターナルアイスアローによる<b>アローバースト</b>はヒットしたすべての敵を氷結の殻で覆う。\n\n対応するスキルを習得していると、氷結の殻は他の属性デバフと組み合わさる：\n\n<b>猛毒</b>（毒術）：10秒間<b>凍結毒</b>になる：減速<b>70%%</b>、被物理ダメージ<b>25%%</b>増加、毒のダメージ発生速度が<b>2倍</b>。\n\n<b>焦熱</b>（炎術）：<b>熱衝撃</b>：敵の移動速度が<b>50%%</b>低下し、<b>3秒</b>後に氷の爆発が<b>3 m</b>以内のすべての敵にヒットダメージの<b>100%%</b>を与え、氷結の殻を付与する。\n\n<b>感電</b>（雷術）：自身が<b>静電気の殻</b>を獲得し、次に受ける物理または魔法ダメージを無効化する。",
+        "machine": true
       }
     },
     "buff:elemental_poison:vile": {
       "name": {
         "en": "Vile Poison",
-        "text": ""
+        "text": "猛毒",
+        "machine": true
       },
       "description": {
         "en": "Poisoned: takes 15 percent more physical damage (not with Acid Bite's weakness: the highest applies).",
-        "text": ""
+        "text": "毒状態：受ける物理ダメージが15パーセント増加する（アシッド・バイトの弱体化とは重複せず、高い方が適用される）。",
+        "machine": true
       }
     },
     "buff:elemental_poison:frozen": {
       "name": {
         "en": "Frozen Poison",
-        "text": ""
+        "text": "凍結毒",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 70 percent, takes 25 percent more physical damage, and poison damage every half second.",
-        "text": ""
+        "text": "移動速度が70パーセント低下し、受ける物理ダメージが25パーセント増加し、0.5秒ごとに毒ダメージを受ける。",
+        "machine": true
       }
     },
     "node:elemental_poison": {
       "name": {
         "en": "Venomancy",
-        "text": ""
+        "text": "毒術",
+        "machine": true
       },
       "description": {
         "en": "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\nWith the matching skill, Vile Poison combines with the other elemental debuffs:\n\n<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of 50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "毒術により<b>毒矢</b>および<b>アシッド・バイト</b>呪文（円錐範囲と酸の地面）が8秒間<b>猛毒</b>を付与するようになる：敵が受ける物理ダメージが<b>15%%</b>増加し、毎秒ヒットダメージの<b>12%%</b>を毒として受ける。毒矢による<b>アローバースト</b>はヒットしたすべての敵を毒状態にする。アシッド・バイト自身の弱体化とは重複せず、高い方が適用される。\n\n対応するスキルを習得していると、猛毒は他の属性デバフと組み合わさる：\n\n<b>焦熱</b>（炎術）：敵が<b>爆発</b>し、<b>3 m</b>以内のすべての敵にヒットダメージの<b>50%%</b>を与える。\n\n<b>氷結の殻</b>（氷術）：10秒間<b>凍結毒</b>になる：減速<b>70%%</b>（50%%の代わり）、被物理ダメージ<b>25%%</b>増加、毒のダメージ発生速度が<b>2倍</b>。\n\n<b>感電</b>（雷術）：10秒間<b>静電毒</b>になる：毎秒ヒットダメージの<b>20%%</b>の毒ダメージと<b>4%%</b>のスタミナ減少を与え、攻撃がヒットするたびに<b>4 m</b>以内のすべての敵へ拡散する。",
+        "machine": true
       }
     },
     "buff:elemental_fire:scorched": {
       "name": {
         "en": "Scorched",
-        "text": ""
+        "text": "焦熱",
+        "machine": true
       },
       "description": {
         "en": "Takes fire damage every second and leaves a trail of fire.",
-        "text": ""
+        "text": "毎秒炎ダメージを受け、炎の軌跡を残す。",
+        "machine": true
       }
     },
     "buff:elemental_fire:fuse": {
       "name": {
         "en": "Thermal Shock",
-        "text": ""
+        "text": "熱衝撃",
+        "machine": true
       },
       "description": {
         "en": "Fire and ice collide: explodes in 3 seconds, dealing the damage of the hit that lit it to everything around it.",
-        "text": ""
+        "text": "炎と氷が衝突：3秒後に爆発し、点火した攻撃のダメージを周囲のすべてに与える。",
+        "machine": true
       }
     },
     "buff:elemental_fire:trail_burn": {
       "name": {
         "en": "Burning Trail",
-        "text": ""
+        "text": "燃える軌跡",
+        "machine": true
       },
       "description": {
         "en": "Burning in a trail of fire.",
-        "text": ""
+        "text": "炎の軌跡の中で燃えている。",
+        "machine": true
       }
     },
     "node:elemental_fire": {
       "name": {
         "en": "Pyromancy",
-        "text": ""
+        "text": "炎術",
+        "machine": true
       },
       "description": {
         "en": "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\nWith the matching skill, Scorched combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "炎術により<b>エターナルファイアアロー</b>、<b>ファイアボルト</b>、<b>ファイヤーボール</b>呪文が8秒間<b>焦熱</b>を付与するようになる：敵は毎秒ヒットダメージの<b>10%%</b>を炎として受け、炎は<b>2.5 m</b>以内の敵に毎秒<b>5%%</b>拡散する。エターナルファイアアローによる<b>アローバースト</b>はヒットしたすべての敵を焦熱にする。\n\n対応するスキルを習得していると、焦熱は他の属性デバフと組み合わさる：\n\n<b>猛毒</b>（毒術）：敵が<b>爆発</b>し、<b>3 m</b>以内のすべての敵にヒットダメージの<b>50%%</b>を与える。\n\n<b>氷結の殻</b>（氷術）：<b>熱衝撃</b>：敵の移動速度が<b>50%%</b>低下し、<b>3秒</b>後に氷の爆発が<b>3 m</b>以内のすべての敵にヒットダメージの<b>100%%</b>を与え、氷結の殻を付与する。\n\n<b>感電</b>（雷術）：敵が<b>イオン化</b>し、6秒間<b>3 m</b>以内のすべての敵を引き寄せる。",
+        "machine": true
       }
     },
     "buff:elemental_lightning:drain": {
       "name": {
         "en": "Electrified",
-        "text": ""
+        "text": "感電",
+        "machine": true
       },
       "description": {
         "en": "Loses stamina every second.",
-        "text": ""
+        "text": "毎秒スタミナを失う。",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static": {
       "name": {
         "en": "Static Poison",
-        "text": ""
+        "text": "静電毒",
+        "machine": true
       },
       "description": {
         "en": "Takes poison damage and loses stamina every second; hitting it spreads it to enemies nearby.",
-        "text": ""
+        "text": "毎秒毒ダメージを受けてスタミナを失い、攻撃されると周囲の敵に拡散する。",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static_shell": {
       "name": {
         "en": "Static Shell",
-        "text": ""
+        "text": "静電気の殻",
+        "machine": true
       },
       "description": {
         "en": "The next hit you take deals no physical or magical damage. Poison still gets through.",
-        "text": ""
+        "text": "次に受ける攻撃は物理および魔法ダメージを与えない。毒は貫通する。",
+        "machine": true
       }
     },
     "node:elemental_lightning": {
       "name": {
         "en": "Electromancy",
-        "text": ""
+        "text": "雷術",
+        "machine": true
       },
       "description": {
         "en": "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second (+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> from a Voltaic Arrow electrifies every enemy it hits.\n\nWith the matching skill, Electrified combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "雷術により<b>エターナルボルタアロー</b>および<b>チェーン・ライトニング</b>呪文が8秒間<b>感電</b>を付与するようになる：敵は毎秒最大スタミナの<b>3%%</b>を失い（器用さと知力1につき+5%%）、スタミナが尽きると<b>スタン</b>する。エターナルボルタアローによる<b>アローバースト</b>はヒットしたすべての敵を感電させる。\n\n対応するスキルを習得していると、感電は他の属性デバフと組み合わさる：\n\n<b>猛毒</b>（毒術）：10秒間<b>静電毒</b>になる：毎秒ヒットダメージの<b>20%%</b>の毒ダメージと<b>4%%</b>のスタミナ減少を与え、攻撃がヒットするたびに<b>4 m</b>以内のすべての敵へ拡散する。\n\n<b>氷結の殻</b>（氷術）：自身が<b>静電気の殻</b>を獲得し、次に受ける物理または魔法ダメージを無効化する。\n\n<b>焦熱</b>（炎術）：敵が<b>イオン化</b>し、6秒間<b>3 m</b>以内のすべての敵を引き寄せる。",
+        "machine": true
       }
     },
     "node:flame_protect_me": {
       "name": {
         "en": "Flame, protect me",
-        "text": ""
+        "text": "炎よ、我を守りたまえ",
+        "machine": true
       },
       "description": {
         "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": ""
+        "text": "<b>気力</b>1ポイントごとに物理防御と魔法防御を獲得する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> physical and magical armor per point of Spirit",
-        "text": ""
+        "text": "気力1ポイントごとに物理・魔法防御<b>+1</b>",
+        "machine": true
       }
     },
     "node:sapper": {
       "name": {
         "en": "Sapper",
-        "text": ""
+        "text": "工兵",
+        "machine": true
       },
       "description": {
         "en": "<b>Explosive powder balls</b> (all three tiers) deal <b>%k</b> more damage to terrain.",
-        "text": ""
+        "text": "<b>火薬玉</b>（全3段階）による地形へのダメージが<b>%k</b>増加する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> terrain damage per level",
-        "text": ""
+        "text": "レベルごとに地形ダメージ<b>+%k</b>",
+        "machine": true
       }
     },
     "buff:bards_melody:tier1": {
       "name": {
         "en": "Melody: Heartseeker I",
-        "text": ""
+        "text": "旋律：ハートシーカー I",
+        "machine": true
       },
       "description": {
         "en": "+2%% Critical Chance.",
-        "text": ""
+        "text": "クリティカル率+2%%。",
+        "machine": true
       }
     },
     "buff:bards_melody:tier2": {
       "name": {
         "en": "Melody: Heartseeker II",
-        "text": ""
+        "text": "旋律：ハートシーカー II",
+        "machine": true
       },
       "description": {
         "en": "+4%% Critical Chance and +5%% Critical Damage.",
-        "text": ""
+        "text": "クリティカル率+4%%、クリティカルダメージ+5%%。",
+        "machine": true
       }
     },
     "buff:bards_melody:tier3": {
       "name": {
         "en": "Melody: Heartseeker III",
-        "text": ""
+        "text": "旋律：ハートシーカー III",
+        "machine": true
       },
       "description": {
         "en": "+6%% Critical Chance and +10%% Critical Damage.",
-        "text": ""
+        "text": "クリティカル率+6%%、クリティカルダメージ+10%%。",
+        "machine": true
       }
     },
     "node:bards_melody": {
       "name": {
         "en": "Melody: Heartseeker",
-        "text": ""
+        "text": "旋律：ハートシーカー",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument for <b>10 seconds</b> grants a <b>30 minute</b> critical strike bonus based on instrument quality:\nCommon: <b>+2%%</b> Critical Chance.\nRare: <b>+4%%</b> Critical Chance, <b>+5%%</b> Critical Damage.\nEpic: <b>+6%%</b> Critical Chance, <b>+10%%</b> Critical Damage.",
-        "text": ""
+        "text": "楽器を<b>10秒間</b>演奏すると、楽器の品質に応じたクリティカルボーナスを<b>30分間</b>獲得する：\nコモン：クリティカル率<b>+2%%</b>。\nレア：クリティカル率<b>+4%%</b>、クリティカルダメージ<b>+5%%</b>。\nエピック：クリティカル率<b>+6%%</b>、クリティカルダメージ<b>+10%%</b>。",
+        "machine": true
       }
     },
     "node:night_song": {
       "name": {
         "en": "Melody of the Sun",
-        "text": ""
+        "text": "太陽の旋律",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument at <b>night</b> while <b>sheltered</b> and <b>warm</b> accelerates the passage of night just like sleeping in a bed.",
-        "text": ""
+        "text": "<b>夜間</b>に<b>屋内</b>で<b>暖</b>を取りながら楽器を演奏すると、ベッドで眠るときと同じように夜の経過が早まる。",
+        "machine": true
       }
     },
     "node:wandweaving": {
       "name": {
         "en": "Wandweaving",
-        "text": ""
+        "text": "ワンドウィービング",
+        "machine": true
       },
       "description": {
         "en": "Your <b>wands</b> fire faster: the whole shot plays faster, casting motion included. <b>%k</b> more shots per second.",
-        "text": ""
+        "text": "<b>魔法の杖</b>の発射速度が上昇し、詠唱モーションを含めた攻撃全体が速くなる。1秒あたりの発射回数が<b>%k</b>増加する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> wand fire rate",
-        "text": ""
+        "text": "魔法の杖の発射速度<b>+%k</b>",
+        "machine": true
       }
     },
     "node:long_throw": {
       "name": {
         "en": "Heater",
-        "text": ""
+        "text": "強肩",
+        "machine": true
       },
       "description": {
         "en": "You throw <b>Explosive Powder Balls</b> of all tiers <b>%k</b> faster, so they fly farther.",
-        "text": ""
+        "text": "すべての段階の<b>火薬玉</b>を<b>%k</b>速く投げられるようになり、より遠くまで飛ぶ。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> explosive powder ball velocity",
-        "text": ""
+        "text": "火薬玉の投てき速度<b>+%k</b>",
+        "machine": true
       }
     },
     "node:fancy_footwork": {
       "name": {
         "en": "Fancy Footwork",
-        "text": ""
+        "text": "軽快なフットワーク",
+        "machine": true
       },
       "description": {
         "en": "You move <b>%k</b> faster while aiming, charging, or firing a <b>bow</b>, <b>staff</b>, or <b>wand</b>.",
-        "text": ""
+        "text": "<b>弓</b>、<b>杖</b>、または<b>魔法の杖</b>で狙い、チャージ、または発射している間の移動速度が<b>%k</b>上昇する。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed while aiming or firing ranged weapons",
-        "text": ""
+        "text": "遠距離武器の照準・発射中の移動速度<b>+%k</b>",
+        "machine": true
       }
     },
     "node:drenched_dog": {
       "name": {
         "en": "Drenched Dog",
-        "text": ""
+        "text": "ずぶ濡れの犬",
+        "machine": true
       },
       "description": {
         "en": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>5%%</b> instead of <b>10%%</b>.\n<b>Wet</b> lasts <b>3</b> minutes shorter.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%%</b> but increases <b>Fire Resistance</b> by <b>30%%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
-        "text": ""
+        "text": "<b>濡れ</b>と<b>びしょ濡れ</b>のデバフ効果を弱める。\n\nスタミナとスタミナ回復速度の減少が<b>10%%</b>ではなく<b>5%%</b>になる。\n<b>濡れ</b>の持続時間が<b>3</b>分短くなる。\n\n<b>濡れ</b> \nスタミナとスタミナ回復速度を、<b>15</b>分間<b>30%%</b>減少させる。「暖」により、残りの持続時間を短縮できる。\n\n<b>びしょ濡れ</b> \nスタミナとスタミナ回復速度を、<b>30</b>秒間<b>30%%</b>減少させる。さらに<b>氷および衝撃耐性</b>を<b>30%%</b>減少させるが、<b>炎耐性</b>を<b>30%%</b>増加させる。\n<b>びしょ濡れ</b>は敵に付与することができる。\n<b>びしょ濡れ</b>の持続時間は、暖による短縮はできず、持続時間が終了すると、<b>濡れ</b>のデバフに変化する。",
+        "machine": true
+      }
+    },
+    "node:breathing_technique": {
+      "name": {
+        "en": "Breathing Technique",
+        "text": "呼吸法",
+        "machine": true
+      },
+      "description": {
+        "en": "Your Stamina Regeneration builds up to its full speed in <b>%k</b> less time.",
+        "text": "スタミナ再生が最大速度に達するまでの時間が<b>%k</b>短縮される。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>-%k</b> build-up time",
+        "text": "最大速度までの時間<b>-%k</b>",
+        "machine": true
       }
     },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
-        "text": ""
+        "text": "敵を押し返し、スタンさせる魔法のパンチ。\n\n使用可能なマナがある限り、非武装攻撃の代わりとなる。\n魔法の杖または杖を手に持っているとき、スキルキーを押すと遠距離へ放つ：そのパンチが命中すると、衝撃がターゲットから3 m以内のすべての敵に波及する。\n\n<b>コスト：</b>%kマナ",
+        "machine": true
       }
     },
     "vanilla:v_kick": {
       "description": {
         "en": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force, hurls it back and up into the air and fills its <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\nThis counts as a heavy attack.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "近接武器を装備中にブロックしながら攻撃すると、蹴りを繰り出す。\n\n蹴りはダメージが低いが、凄まじい力で目標を後方かつ宙へ吹き飛ばし、敵の<i>スタンメーター</i>を溜める。\n\n<i>スタンメーター</i>の増加率は器用さに応じて上昇する。\nスタン時間は敵の大きさによって異なる。\nこれは強攻撃として扱われる。\n\n<b>オーバーパワー</b> \nブロックしている敵を攻撃したり、敵の攻撃をパリィすると<i>スタンメーター</i>が溜まり、満タンになると敵は<b>オーバーパワー状態</b>になる。\n<b>オーバーパワー状態</b>の敵には不意打ちを仕掛けることができる。",
+        "machine": true
       }
     },
     "buff:v_sneak_attack:ambush": {
       "name": {
         "en": "Ambush",
-        "text": ""
+        "text": "アンブッシュ",
+        "machine": true
       },
       "description": {
         "en": "Entering combat: +100%% dagger damage and +50%% movement speed for 5 seconds.",
-        "text": ""
+        "text": "戦闘開始時：5秒間、短剣ダメージ+100%%、移動速度+50%%。",
+        "machine": true
       }
     },
     "vanilla:v_sneak_attack": {
       "description": {
         "en": "Perform a <b>Sneak Attack</b> by sneaking up to an unaware enemy and pressing <b>%k</b>.\n\n<b>Sneak Attack</b> deals <b>+900%%</b> increased damage.\n\nWhen you enter combat, your <b>dagger</b> damage is increased by <b>100%%</b> and your movement speed by <b>50%%</b> for <b>5</b> seconds, no more than once every <b>45</b> seconds.\n\nWands, Staves and Bows cannot perform Sneak Attacks.",
-        "text": ""
+        "text": "気付かれていない敵に忍び寄って<b>%k</b>を押すことによって<b>奇襲</b>を実行する。\n\n<b>奇襲</b>はダメージが<b>+900%%</b>増加する。\n\n戦闘に入ると、<b>5</b>秒間<b>短剣</b>のダメージが<b>100%%</b>、移動速度が<b>50%%</b>増加する（<b>45</b>秒ごとに1回まで）。\n\n魔法の杖、杖、弓で奇襲を行うことはできない。",
+        "machine": true
       }
     },
     "vanilla:v_power_parry": {
       "description": {
         "en": "Your parries fill the enemy's <i>Stun Bar</i> by <b>%k</b> more. The Parry value of your equipment stays the same.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "パリィで溜まる敵の<i>スタンメーター</i>が<b>%k</b>増加する。装備のパリィ値は変わらない。\n\n<b>パリィ</b>\n近接武器、結界、盾を装備しているとブロックできる。タイミングよくブロックすれば<b>パリィ</b>となり、敵の<i>スタンメーター</i>を貯める事ができる。\nパリィを行う時は、敵や投射物に<b>光</b>が見えるのを待とう。\n\n<b>オーバーパワー</b> \nブロックしている敵を攻撃したり、敵の攻撃をパリィすると<i>スタンメーター</i>が溜まり、満タンになると敵は<b>オーバーパワー状態</b>になる。\n<b>オーバーパワー状態</b>の敵には不意打ちを仕掛けることができる。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
-        "text": ""
+        "text": "パリィ・レベルごとに<i>スタンメーター</i>蓄積量<b>%k</b>増加",
+        "machine": true
+      }
+    },
+    "vanilla:v_ranger": {
+      "name": {
+        "en": "Wingfoot",
+        "text": "ウィングフット",
+        "machine": true
+      },
+      "description": {
+        "en": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+        "text": "器用さと忍耐の特性が<b>%k</b>増加する。\n\nスタミナの基本回復量が<b>%k</b>増加する。"
+      },
+      "per_level": {
+        "en": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+        "text": "レベルごとに<b>%k</b> 器用さと忍耐。\nレベルごとに<b>%k</b>のスタミナ回復。"
+      }
+    },
+    "vanilla:v_fishermans_resolve": {
+      "description": {
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
+        "text": "釣りの持久力が<b>%k</b>増加する。\n\nフックにかかった魚との長時間のバトルが可能となる。\n\nレベルごとに水中で息を止められる時間が<b>5</b>秒延長される。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level",
+        "text": "レベルごとに<b>%k</b>釣り持久力と<b>5</b>秒の息止め時間",
+        "machine": true
+      }
+    },
+    "vanilla:v_swiftshot_sustenance": {
+      "description": {
+        "en": "Defeating an enemy with a Bow or Dagger has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+        "text": "弓または短剣で敵を倒すと、<b>%k</b>の確率でスタミナオーブが出現する。\n\nオーブを集めることで、各資源が<b>10%%</b>回復する。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": "レベルごとに<b>%k</b>の確率"
+      }
+    },
+    "vanilla:v_echoing_explosives": {
+      "description": {
+        "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
+        "text": "<b>爆発矢</b>が命中したすべての敵は、<b>20%%</b>の確率で狭い範囲に<b>40%%</b>ダメージの二次爆発を発生させる。",
+        "machine": true
+      }
+    },
+    "vanilla:v_barbarians_path": {
+      "description": {
+        "en": "Damage with Two-Handed Axes, Clubs, Hammers and Greatswords is increased by <b>%k</b>.",
+        "text": "両手の斧、こん棒、ハンマー、大剣のダメージが<b>%k</b>増加する。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> damage per level",
+        "text": "レベルごとに<b>%k</b>ダメージ"
+      }
+    },
+    "vanilla:v_titan_edge": {
+      "description": {
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
+        "text": "両手近接武器を装備している間、レベル 1 / 2 / 3 ごとにクリティカル率が <b>1 / 2 / 3%%</b>、クリティカルダメージが <b>5 / 10 / 15%%</b> 増加する。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level",
+        "text": "レベルごとにクリティカル率<b>1%%</b>、クリティカルダメージ<b>%k</b>",
+        "machine": true
       }
     }
   }

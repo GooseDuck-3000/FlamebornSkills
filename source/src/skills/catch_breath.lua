@@ -2,7 +2,7 @@
 -- While out of combat and out of the Shroud: +15 % Base Stamina Regeneration per level, and the stamina recharge starts
 -- 0.1 s sooner per level (vanilla 0.5 s; 0.4 / 0.3 / 0.2 s). 3 levels. VERIFIED.
 --
--- How (built like Veil of Night, docs/skills/veil-of-night.md):
+-- How (built like Veil of Night, docs/flameborn-skills/skills/veil-of-night.md):
 --   * node: a clone of Rebound (2166505620, "Base Stamina Regeneration is increased by %k"), which already targets
 --     StaminaRechargeMod (8eb2eaec…, player value 1) with a level-scaled value (168593383). Its vanilla program
 --     (9781b46d) applies the change unconditionally, so the node gets our own program instead.
@@ -14,7 +14,7 @@
 --     equipment program 4b3320a6 writes it. The level is read from the size of the regeneration value.
 --   * buff "Fresh Air": indicator only (Nemesis's program with its values at 0, as Veil of Night's).
 -- The slug never changes: the node id is derived from it.
--- Docs: docs/skills/fresh-air.md
+-- Docs: docs/flameborn-skills/skills/fresh-air.md
 local REBOUND = 2166505620
 local NEMESIS_NODE = 2346031477
 local FLOAT_CONFIG_BUFF = 2886977219   -- a vanilla buff whose first simple config is a FloatImpactConfig

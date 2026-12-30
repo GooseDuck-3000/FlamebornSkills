@@ -3,7 +3,7 @@
 -- Arrow Burst triggered by an eternal ice arrow carries it to every enemy the burst hits (the struck one included). With
 -- this node owned it replaces the Ice Bolt's vanilla slow, also on the bolt's frozen ground (so the two never stack).
 -- Two elements' debuffs on one enemy mix (lib/elemental_effects.lua).
--- Docs: docs/skills/elemental-effects.md
+-- Docs: docs/flameborn-skills/skills/elemental-effects.md
 -- All data, no DLL or Lua at runtime:
 --   * node: a clone of Echoing Explosives (530860338) used as a flag (as Arrow Burst); id_guid so the programs can check it.
 --   * the checks and the applyBuff sit in the programs at the hit (lib/elemental_effects.lua M.code): the ice arrows' own copy
@@ -146,7 +146,7 @@ return {
                 },
             },
             {
-                -- the frozen ground applies Encrusted in Frost too (no stacking with the vanilla slow; docs/skills/elemental-effects.md,
+                -- the frozen ground applies Encrusted in Frost too (no stacking with the vanilla slow; docs/flameborn-skills/skills/elemental-effects.md,
                 -- Design). Every Ice Bolt explosion spawns its frozen ground (config 4138173901: Zone_Player_Spell_IceBolt_1..7,
                 -- program 36a8c144), which puts the vanilla slow (DebuffType, config 2168808984: 00cbbe56 / b5bacef9, the
                 -- explosion's own) on every enemy standing in it, 10-14 s. Owned: the ground runs the ice element code on each

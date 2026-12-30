@@ -1,7 +1,7 @@
 -- Class labels, placed from the editor's layout.
 -- The skill tree's class labels ("Survivor", "Beastmaster", ...) are data: keen::FbUiBundle -> menu.skilltree.classHints,
 -- one keen.UiSkillTreeClassHint per label (docs/mechanics/skill-tree.md "Class labels"). The Better Skills editor drags them
--- and its Export writes `class_hints` into tuning/vanilla.lua (shared by both layouts; docs/editor.md "Dumps and class labels"):
+-- and its Export writes `class_hints` into tuning/vanilla.lua (shared by both layouts; docs/flameborn-skills/editor.md "Dumps and class labels"):
 --   class_hints = { { index = 1, label = "<label GUID>", text = "Survivor", direction = 225, distance = 1800 }, ... }
 -- index: the game's array position (1-based, as the dumper counts); label: the label's LocaTag GUID, checked so a game
 -- update that reorders the array cannot move the wrong label; text: for the reader only. Only direction (whole degrees, an

@@ -1,6 +1,6 @@
 -- Steady Aim: the held-aim timer. The node program (skills/steady_aim.lua)
 -- turns the tier buff into the bow damage bonus; this module decides the tier.
--- Docs: docs/skills/steady-aim.md
+-- Docs: docs/flameborn-skills/skills/steady-aim.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): ownership
 -- once a second; the held item and one read_fields per update only while owned; a DLL call only while a tier is earned.
 --

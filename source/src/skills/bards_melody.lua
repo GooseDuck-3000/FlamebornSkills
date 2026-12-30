@@ -5,7 +5,7 @@
 --   Rare:   +4% Crit Chance, +5% Crit Damage
 --   Epic:   +6% Crit Chance, +10% Crit Damage
 -- The slug never changes: the node id is derived from it.
--- Docs: docs/skills/bard-skills.md
+-- Docs: docs/flameborn-skills/skills/bard-skills.md
 --
 -- Built to the performance best practice (`docs/mechanics/core-architecture.md#performance-design`, 2026-11-24):
 --   * 3 tiered buffs (tier1 / tier2 / tier3), each running its own Impact program that applies CritChance_Adder and

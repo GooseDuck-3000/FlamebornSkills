@@ -1,5 +1,5 @@
 -- Wandweaving (slug wandweaving): the wand fires 8 % faster per level (3 levels, +24 % at level 3).
--- Docs: docs/skills/wandweaving.md
+-- Docs: docs/flameborn-skills/skills/wandweaving.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 -- The DLL (native/src/persistent_caster.cpp, wand_write) shortens the wand's Fire state at each state change of the
 -- player's wand, per frame. This module only reports the level (as a fire scale), the player's entity id and the log

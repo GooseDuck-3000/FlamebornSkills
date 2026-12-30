@@ -8,7 +8,7 @@
 --     server_nighttime_skip; when enabled, counts PlayingInstrument (10) + Sheltered (8) + Warm (16) as sleeping for
 --     the night speed-up only (never modifies Actor state flags).
 -- The slug keeps the working name "Night Song": the node id is derived from it, so it never changes.
--- Docs: docs/skills/bard-skills.md
+-- Docs: docs/flameborn-skills/skills/bard-skills.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local VENOM_MASTERY = 2561298721   -- flag node (no vanilla program)
 
@@ -19,7 +19,7 @@ return {
         type = "ActiveSkill",
         clone_of = VENOM_MASTERY, clone_expect = "Venom Mastery",
         icon_files = {
-            -- docs/icons/icon-r05-c03.md: 110x110 centered extra-fuzzy INT-blue / inactive gray pair (v3, >=5 px padding)
+            -- docs/flameborn-skills/icons/icon-r05-c03.md: 110x110 centered extra-fuzzy INT-blue / inactive gray pair (v3, >=5 px padding)
             active = { file = "assets/icons/icon_r05_c03_blue_110_v3.png", width = 110, height = 110 },
             inactive = { file = "assets/icons/icon_r05_c03_gray_110_v3.png", width = 110, height = 110 },
         },

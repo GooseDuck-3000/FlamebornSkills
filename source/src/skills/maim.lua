@@ -3,7 +3,7 @@
 --   * always on a crit, 15 % on other hits: "Rend", a bleed that deals the hit's damage again over 5 s, one tenth every
 --     0.5 s, as Explosion damage. Up to 3 bleeds at once, each with its own damage; with all three on, a new Rend replaces
 --     the third.
--- VERIFIED (slow, bleed, stacks). Docs: docs/skills/maim.md
+-- VERIFIED (slow, bleed, stacks). Docs: docs/flameborn-skills/skills/maim.md
 --
 -- All data, no DLL or Lua at runtime:
 --   * node program, every frame over the hit events: the player's hit, not parried/blocked/immune, weapon category type
@@ -44,7 +44,7 @@ local REND_LIFETIME_NS = 5250000000    -- ticks at 0.5..5 s; the extra quarter s
 -- the vanilla tick's total over half the time: twice the tick rate
 local REND_WAIT_HEX = "0065cd1d00000000"   -- Time 0.5 s (500000000 ns) for the tick wait; vanilla 00ca9a3b00000000 = 1 s
 
--- forEachHitEvent with the slots we read (25 arguments; docs/skills/momentum.md has the table).
+-- forEachHitEvent with the slots we read (25 arguments; docs/flameborn-skills/skills/momentum.md has the table).
 local function hit_event()
     local slots = { [0] = "$parried", [1] = "$blocked", [4] = "$crit", [5] = "$immune", [12] = "$wcat", [13] = "$dtype", [14] = "$hroot",
         [16] = "$troot", [21] = "$health", [23] = "$hidx", [24] = "$htick" }

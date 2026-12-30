@@ -99,6 +99,14 @@
         }
       ]
     },
+    "flameborn-skills/AnimStateBegin": {
+      "find": [
+        {
+          "pattern": "8B 8B 10 04 00 00 45 33 C0 48 8B 45 ?? 33 D2 89 48 08 48 8D 4C 24 ?? E8",
+          "offset": 15
+        }
+      ]
+    },
     "flameborn-skills/TreeBadgeCheck": {
       "find": [
         {

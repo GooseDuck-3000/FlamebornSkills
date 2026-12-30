@@ -1,6 +1,6 @@
 -- PREGAME helper: Point Blank (skills/point_blank.lua) and Artillery (skills/artillery.lua)
 -- scale an arrow hit's damage by distance, and the splinters of its burst too.
--- Docs: docs/skills/point-blank-artillery.md
+-- Docs: docs/flameborn-skills/skills/point-blank-artillery.md
 --
 -- The distance: from the shooter's position (feet) when the hit happens to the hit point (3D); the same as the DLL damage log's `dist`.
 -- The splinters carry the factor too: the burst cannot see the arrow's launch point, but it can read the shooter, so arrow and burst both measure from the shooter;

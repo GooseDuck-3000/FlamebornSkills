@@ -6,7 +6,7 @@
 -- core DLL (native/src/last_meal.cpp) replaces that multiplier: no * 0.5 when the player also owns this node (server:
 -- the player the buff is for; tooltip: the local player's skill UI). This node is only the flag (a clone of Last Meal
 -- itself: no program, no config). The DLL logs "Full Belly ready".
--- Docs: docs/skills/full-belly.md
+-- Docs: docs/flameborn-skills/skills/full-belly.md
 local LAST_MEAL = 2998370207
 return {
     slug = "full_belly",   -- NEVER change: the DLL derives the node id from it (fnv1a32("bs:node:full_belly"))

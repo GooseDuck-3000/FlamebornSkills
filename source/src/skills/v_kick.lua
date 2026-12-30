@@ -1,9 +1,9 @@
 -- Kick rework (VANILLA skill changed): Kick pushes hard (double push-back) and launches grounded enemies, with Begone!'s
 -- glow, trail and Force burst. Free (no Mana); Kick's Dexterity stun scaling and its animation kept. VERIFIED.
--- Docs: docs/skills/v-kick.md
+-- Docs: docs/flameborn-skills/skills/v-kick.md
 --
 -- Built from vanilla data (dumper, OBSERVED), all pieces taken over from the earlier Begone! rework (VERIFIED
--- there; docs/skills/v-begone.md History):
+-- there; docs/flameborn-skills/skills/v-begone.md History):
 --   * kick: copy of the Kick ca276aa2 (animation ed8ab6ea, sound, root motion, camera shake kept). Its SpawnImpact runs
 --     our hit (below) instead of 7874874d; its reaction config (2178607591: vanilla Light) takes the greatsword Uppercut's
 --     ThrowIntoAir_OnlyWhenGrounded; the Uppercut's SetStateEvent (HeavyAttack, StateFlag 29) comes in at 0 s (the launch

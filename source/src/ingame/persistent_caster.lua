@@ -1,5 +1,5 @@
 -- Concentration (slug persistent_caster): a staff cast that is cancelled before the
--- shot keeps its progress for 5 s. docs/skills/persistent-caster.md; the game's state machine:
+-- shot keeps its progress for 5 s. docs/flameborn-skills/skills/persistent-caster.md; the game's state machine:
 -- docs/mechanics/attack-speed-and-animation.md (Ranged charge and fire).
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 -- The DLL (native/src/persistent_caster.cpp) does the work at the state change itself, every frame (a Lua

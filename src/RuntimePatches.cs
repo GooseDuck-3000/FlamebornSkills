@@ -1,6 +1,6 @@
 // Our changed copies of vanilla resources, rebuilt from the player's (or the server's) own game when the mod loads and
 // served through Kiln.Assets as new resources, so the mod ships no game data and needs no cook step (the route Kiln's
-// support bot recommended for servers, docs/kiln-port.md "Run-time patches"). Two kinds:
+// support bot recommended for servers, docs/flameborn-skills/kiln-port.md "Run-time patches"). Two kinds:
 //   * patched copies of vanilla Impact programs (tools/patches.py): Kiln's abilities service inserts each into every
 //     server world, and data-pack rules may point buffs, perks and templates at it (content/*.json);
 //   * sequence copies that add an event (tools/sequences.py; Dagger Lunge: the dagger dodge's forward root-motion scale in
@@ -15,7 +15,7 @@
 // are ours. Replaying it gives exactly the copy the build made and checked. A source that differs (a game update) turns
 // that copy off with one log line, the rest go on.
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): load time only, nothing per tick.
-// Docs: docs/kiln-port.md "Run-time patches"; docs/skills/dagger-lunge.md
+// Docs: docs/flameborn-skills/kiln-port.md "Run-time patches"; docs/flameborn-skills/skills/dagger-lunge.md
 namespace FlamebornSkills;
 
 using System.Reflection;

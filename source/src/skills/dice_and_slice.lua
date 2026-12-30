@@ -5,7 +5,7 @@
 -- Vanilla (dumper): the node program b1dc7f2f watches dagger crits (HasWeaponCategory Daggers) and applies
 -- buff dc69c8b2 (10 s, "Buff" slot); the buff's program 55733f88 adds the node's 0.5 to WeaponCategoryDamageMod_Bow
 -- (ApplyDamageChange) and watches the next bow hit. Ours does it all in the node program, as Momentum / Riposte
--- (docs/skills/dice-and-slice.md), per frame over forEachHitEvent:
+-- (docs/flameborn-skills/skills/dice-and-slice.md), per frame over forEachHitEvent:
 --   * a crit (slot 4) by the player (rootEntity = root) with a bow (WeaponCategoryType bit 4, mask 0x0010) -> the
 --     visible buff (a copy of the vanilla one, icon kept, indicator program) for 10 s, and once: +0.5 (Add) on the five
 --     melee WeaponCategoryDamageMod_* (Single, TwoHand, GreatSword, Dagger, Unarmed; Spellblade's / Momentum's route);
@@ -36,7 +36,7 @@ local MELEE_MODS = {
 local BONUS = "0000003f"        -- 0.5f (little endian), the vanilla node's value
 local BOW_MASK = "1000"         -- WeaponCategoryTypeMask 0x0010: RangedBow (bit 4), raw bytes
 -- 0x2F8F: OneHandAxe 0, OneHandClub 1, OneHandSword 2, OneHandWeapon 3, TwoHandAxe 7, TwoHandClub 8, TwoHandHammer 9,
--- GreatSword 10, UnarmedFists 11, Dagger 13 (keen::WeaponCategoryType, docs/skills/flurry.md)
+-- GreatSword 10, UnarmedFists 11, Dagger 13 (keen::WeaponCategoryType, docs/flameborn-skills/skills/flurry.md)
 local MELEE_MASK = "8f2f"
 local ENEMY_MASK = "7ce6"       -- Faction_AllEnemies, raw bytes as in vanilla 4abf7534
 local LIFETIME_NS = 10 * 1000000000   -- the vanilla node's 10 s

@@ -1,5 +1,5 @@
 -- PREGAME helper: the burst Splinter Shot (skills/arrow_burst_simple.lua) and Arrow Burst (skills/arrow_burst.lua) share.
--- Docs: docs/skills/arrow-burst.md
+-- Docs: docs/flameborn-skills/skills/arrow-burst.md
 --
 -- 1. M.code / M.vars: the trigger code inserted into the arrow programs. After a landed hit, the node owned
 --    (IsSkillUnlocked(node, root)) ->
@@ -11,7 +11,7 @@
 --      normalized; |f - d| <= 2 sin 40 deg (1.2856) <=> angle <= 80 deg -> the backstab burst. `attacker` must be the entity
 --      the program passes to applyDamage as attacker (the shooter's root, or GetParent in the poison program), so the burst
 --      follows the game's backstab flag (VERIFIED 3 of 3 / 0 of 7). canBeBackstabbed is not readable here.
--- 2. M.patches / M.templates: the burst grid (docs/skills/arrow-burst.md, "levers").
+-- 2. M.patches / M.templates: the burst grid (docs/flameborn-skills/skills/arrow-burst.md, "levers").
 --    One row per element ("plain" and the element rows of lib/elemental_effects.lua, which apply their debuff when the
 --    shooter owns the element's node),
 --    one column per tier. Each cell is a template copy of the vanilla echo a1954727 (4 m sphere, no visual) running its own

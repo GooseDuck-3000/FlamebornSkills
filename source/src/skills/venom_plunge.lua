@@ -22,7 +22,7 @@
 --   if IsSkillUnlocked(this node, attacker) and hasBuff(primed, attacker): applyBuff exactly as the Venomous
 --   Blades branch does (BuffType $#20, target $#2, damage $#22), then next hit (L89).
 -- The perks are retargeted to the copy. Without the poison perk on the dagger nothing runs (like vanilla).
--- Docs: docs/skills/poisoned-talons.md
+-- Docs: docs/flameborn-skills/skills/poisoned-talons.md
 local VENOMOUS_BLADES = 1985702775
 local NEMESIS_NODE = 2346031477
 local FLOAT_CONFIG_BUFF = 2886977219

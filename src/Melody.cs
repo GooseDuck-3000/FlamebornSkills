@@ -7,7 +7,7 @@
 // id). Counted in reads, 4 a second, from the first read that sees the play: up to one read late, never early.
 // Server and host only; reads only for players who own the node.
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
-// Docs: docs/skills/bard-skills.md; docs/kiln-port.md "Batch 9"
+// Docs: docs/flameborn-skills/skills/bard-skills.md; docs/flameborn-skills/kiln-port.md "Batch 9"
 namespace FlamebornSkills;
 
 using Kiln;

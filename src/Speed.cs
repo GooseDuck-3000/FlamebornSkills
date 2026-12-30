@@ -6,13 +6,15 @@
 //       Indomitable (slug indomitable): +1 % per 4 % of Health missing, counted up to 80 % missing (the full +20 % at
 //         20 % Health, no more below); Health read 4 times a second, for players who own it only.
 //   * Wand = 1 + 8 % per Wandweaving level (slug wandweaving, 3 levels): shots per second, as the core's ingame/wandweaving.lua.
+//   * two-handed weapon classes = 1.12 / 1.10 with Heavy Hitter (vanilla node, skills/v_heavy_hitter.lua): the game's own
+//     earlier follow-ups give about 10 %, this the rest to 12 %. A class value multiplies the Melee one.
 // Kiln scales the whole action (its clock: swings, hand-overs, recovery; for the wand the whole shot), where the core's
 // DLL started only the next combo swing sooner and cut only the wand's Fire hold: the rates match, the animations run
-// faster (docs/kiln-port.md "Batch 4"). Kiln's Melee kind is only melee actions, so no held-weapon check is needed.
+// faster (docs/flameborn-skills/kiln-port.md "Batch 4"). Kiln's Melee kind is only melee actions, so no held-weapon check is needed.
 // A value is sent only when it changes (in permille); 1.0 is cleared, so a player without a bonus costs Kiln nothing.
 // Server and host only (ActionSpeed.Set throws on a joined client; the owner cache is empty there).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
-// Docs: docs/kiln-port.md "Batch 4"
+// Docs: docs/flameborn-skills/kiln-port.md "Batch 4"
 namespace FlamebornSkills;
 
 using Kiln;
@@ -24,6 +26,8 @@ internal static class Speed
     private const int IndomitableCap = 80;       // missing Health counted up to 80 %
     private const double IndomitablePerStep = 0.01;
     private const double WandPerLevel = 0.08;
+    private const uint HeavyHitter = 3377542145;   // vanilla node
+    private const double HeavyHitterFactor = 1.12 / 1.10;
     private const int HealthEvery = 15;          // steps (60 a second): 4 reads a second
 
     private static readonly uint[] Tiers =
@@ -35,12 +39,14 @@ internal static class Speed
     private static readonly Dictionary<EntityId, HashSet<int>> TiersHeld = new();
     private static readonly Dictionary<EntityId, int> MissingPct = new();
     private static readonly Dictionary<(EntityId, ActionKind), int> Sent = new();   // permille
+    private static readonly HashSet<EntityId> HeavyHitters = new();                 // class values set
 
     public static void Load()
     {
         OwnedNodes.Watch(NodeIds.Momentum);
         OwnedNodes.Watch(NodeIds.Indomitable);
         OwnedNodes.Watch(NodeIds.Wandweaving);
+        OwnedNodes.Watch(HeavyHitter);
         OwnedNodes.Changed += OnOwnedChanged;
     }
 
@@ -112,6 +118,23 @@ internal static class Speed
         UpdateMelee(player);
         var wand = OwnedNodes.Level(player, NodeIds.Wandweaving);
         Send(player, ActionKind.Wand, 1 + WandPerLevel * wand);
+        SendHeavyHitter(player, OwnedNodes.Level(player, HeavyHitter) > 0);
+    }
+
+    private static void SendHeavyHitter(EntityId player, bool on)
+    {
+        if (HeavyHitters.Contains(player) == on) return;
+        try
+        {
+            foreach (var name in TwoHander.Categories)
+            {
+                if (on) ActionSpeed.SetCategory(player, new WeaponCategory(name), HeavyHitterFactor);
+                else ActionSpeed.ClearCategory(player, new WeaponCategory(name));
+            }
+            if (on) HeavyHitters.Add(player); else HeavyHitters.Remove(player);
+        }
+        catch (InvalidOperationException) { }   // a joined client: the server decides
+        catch (ArgumentException) { }           // no longer a player (left meanwhile)
     }
 
     private static void UpdateMelee(EntityId player)
@@ -144,6 +167,7 @@ internal static class Speed
     {
         TiersHeld.Remove(player);
         MissingPct.Remove(player);
+        HeavyHitters.Remove(player);
         Sent.Remove((player, ActionKind.Melee));
         Sent.Remove((player, ActionKind.Wand));
     }

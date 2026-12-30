@@ -8,7 +8,7 @@
 -- Fire + Poison explodes ("blast": 50 % of the forming hit's dealt damage as fire to every enemy within 3 m); Fire + Ice
 -- puts Thermal Shock on the enemy ("fuse": 50 % slow and body flames for 3 s, then a frost explosion with 100 % of the
 -- forming hit's dealt damage to every enemy within 3 m, which also applies Encrusted in Frost).
--- Docs: docs/skills/elemental-effects.md
+-- Docs: docs/flameborn-skills/skills/elemental-effects.md
 -- All data, no DLL or Lua at runtime:
 --   * node: a clone of Echoing Explosives (530860338) used as a flag; id_guid so the programs can check it. It hosts the Better
 --     Skills hit watcher's buff and program (lib/hit_watcher.lua M.HOST).
@@ -848,7 +848,7 @@ return {
                     { component = "keen::ecs::ImpactConfiguration", path = "configValues.simple[3].value.value",
                         expect = "f2f3d3c3-7f05-4a28-bec2-7d4a816814f8", value = ZERO_GUID, optional = true },
                 } },
-            -- Thermal Shock's look is the frost blast alone (fire-half looks were tried: docs/skills/elemental-effects.md).
+            -- Thermal Shock's look is the frost blast alone (fire-half looks were tried: docs/flameborn-skills/skills/elemental-effects.md).
         },
         extra_buffs = {
             -- the element blocker (lib/elemental_effects.lua M.BLOCK; GUID "elemental_fire:mix_block:buff"),

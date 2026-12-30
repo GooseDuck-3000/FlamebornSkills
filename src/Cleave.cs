@@ -17,7 +17,7 @@
 // Server and host only (combat events run there).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): the owner table
 // is rebuilt on ownership changes; a hit of anyone else costs one table lookup.
-// Docs: docs/skills/cleave.md, docs/skills/versatile-combatant.md; docs/kiln-port.md "Batch 9"
+// Docs: docs/flameborn-skills/skills/cleave.md, docs/flameborn-skills/skills/versatile-combatant.md; docs/flameborn-skills/kiln-port.md "Batch 9"
 namespace FlamebornSkills;
 
 using System.Collections.Concurrent;
@@ -142,7 +142,7 @@ internal static class Cleave
         _owners = next;
     }
 
-    private static bool Hostile(EntityId enemy)
+    internal static bool Hostile(EntityId enemy)
     {
         try
         {

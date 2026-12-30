@@ -1,9 +1,10 @@
 -- EDITOR-OWNED (Better Skills editor: Ship view). The shipped tree: where each of our skills sits and what it links to,
 -- and the vanilla nodes' moves, links and unlinks. Plain data only. Built when "Load test skills" is off (build/compile.lua); a skill with no move here is not placed
--- and not built. A link naming an unplaced skill waits until both ends are placed. docs/editor.md#layers. Exported 2026-12-18 12:01, game 1326332.
+-- and not built. A link naming an unplaced skill waits until both ends are placed. docs/flameborn-skills/editor.md#layers. Exported 2026-12-30 03:48, game 1326332.
 return {
   ops = {
     { op = "move", node = 1003933989, x = 5567.666, y = 2797.087, expect = { x = 5620.716, y = 2868.555 } },   -- Shell Shock
+    { op = "move", node = 1012172970, x = 6004.103, y = 4536.998, expect = { x = 5909.655, y = 4511.964 } },   -- Wizard
     { op = "move", node = 1075009690, x = 3437.431, y = 1900.464, expect = { x = 3438.025, y = 1905.043 } },   -- Endurance of the Flame
     { op = "move", node = 1087433670, x = 4562.558, y = 1902.866, expect = { x = 4000.028, y = 2814.994 } },   -- Eagle Eye
     { op = "move", node = 1090908724, x = 5880.357, y = 2910.847, expect = { x = 5881.434, y = 2916.1 } },   -- Vile Concoction
@@ -13,29 +14,33 @@ return {
     { op = "move", node = 1262972838, x = 5886.278, y = 2113.722, expect = { x = 5817, y = 2182.125 } },   -- Graceful Stride
     { op = "move", node = 1365862896, x = 3493.126, y = 2607.376, expect = { x = 3407.944, y = 2972.992 } },   -- Survival Instinct
     { op = "move", node = 1393481644, x = 3560.709, y = 2793.059, expect = { x = 3745.678, y = 3049.734 } },   -- Mithridatist
-    { op = "move", node = 142828059, x = 2393.171, y = 2393.171, expect = { x = 2463.395, y = 2458.586 } },   -- Dessert Stomach
-    { op = "move", node = 1444116688, x = 3776.966, y = 2735.113, expect = { x = 2602.451, y = 2603.966 } },   -- Dexterity
+    { op = "move", node = 142828059, x = 2323.308, y = 2323.308, expect = { x = 2463.395, y = 2458.586 } },   -- Dessert Stomach
+    { op = "move", node = 1444116688, x = 2463.395, y = 2458.586, expect = { x = 2602.451, y = 2603.966 } },   -- Dexterity
     { op = "move", node = 1587016302, x = 4684.311, y = 2685.45, expect = { x = 4705.163, y = 2787.05 } },   -- Cutthroat
     { op = "move", node = 1587746322, x = 5270.148, y = 5513.704, expect = { x = 5281.716, y = 5529.102 } },   -- Spirit
     { op = "move", node = 168513822, x = 2377.131, y = 4940.858, expect = { x = 2119.682, y = 5087.104 } },   -- Shockwave
     { op = "move", node = 1707727214, x = 5882.393, y = 5086.8, expect = { x = 5798.507, y = 5263.37 } },   -- Spirit
     { op = "move", node = 174576457, x = 5714.128, y = 3539.108, expect = { x = 5333.804, y = 3642.186 } },   -- Sleight of Hand
-    { op = "move", node = 1769595312, x = 3244.241, y = 2172.502, expect = { x = 3258.677, y = 1963.108 } },   -- Calm Spirit
-    { op = "move", node = 1770341796, x = 3206.95, y = 2296.774, expect = { x = 2997.78, y = 1854.426 } },   -- Beast Master
+    { op = "move", node = 1769595312, x = 3243.818, y = 2174.414, expect = { x = 3258.677, y = 1963.108 } },   -- Calm Spirit
+    { op = "move", node = 1770341796, x = 3206.661, y = 2298.679, expect = { x = 2997.78, y = 1854.426 } },   -- Beast Master
     { op = "move", node = 1781808122, x = 5402.187, y = 4729.932, expect = { x = 5358.62, y = 4787.466 } },   -- Advanced Necromancy
+    { op = "move", node = 1813568515, x = 5880.407, y = 4876.848, expect = { x = 5791.212, y = 4834.307 } },   -- Radiant Aura
+    { op = "move", node = 1899983678, x = 2543.46, y = 2263.499, expect = { x = 2606.954, y = 2339.197 } },   -- Sweet Tooth
     { op = "move", node = 190967951, x = 2323.308, y = 5676.692, expect = { x = 2311.84, y = 5689.723 } },   -- Strength
     { op = "move", node = 1966155335, x = 5606.829, y = 5606.829, expect = { x = 5525.034, y = 5531.531 } },   -- Divine Surge
-    { op = "move", node = 1980671994, x = 5329.738, y = 5027.585, expect = { x = 5211.774, y = 5015.846 } },   -- Life Essences
     { op = "move", node = 202635800, x = 2322.995, y = 3421.592, expect = { x = 2199.128, y = 3517.428 } },   -- Crash Down: Force
     { op = "move", node = 2091926037, x = 2138.86, y = 3754.976, expect = { x = 2258.529, y = 3661.241 } },   -- Vigorous Deflection
     { op = "move", node = 2150218293, x = 5673.209, y = 3853.613, expect = { x = 5565.809, y = 3790.125 } },   -- Quick Charge
     { op = "move", node = 2166505620, x = 2710.41, y = 2919.658, expect = { x = 2886.645, y = 2884.622 } },   -- Rebound
+    { op = "move", node = 2200866113, x = 5771.633, y = 4154.998, expect = { x = 5772.296, y = 4159.082 } },   -- Ice Resistance
     { op = "move", node = 2203998011, x = 1834.671, y = 3810.558, expect = { x = 2035.077, y = 3800.92 } },   -- Blood Warrior
     { op = "move", node = 2233896186, x = 3386.288, y = 1709.597, expect = { x = 3385.224, y = 1704.699 } },   -- Dexterity
+    { op = "move", node = 2238298807, x = 5622.369, y = 4434.712, expect = { x = 5716.577, y = 4460.215 } },   -- Intelligence
     { op = "move", node = 2276004814, x = 3168.727, y = 1989.901, expect = { x = 3624.052, y = 1860.788 } },   -- Vukah Language
     { op = "move", node = 232558175, x = 3745.678, y = 3049.734, expect = { x = 3793.354, y = 2834.14 } },   -- Snake Eater
     { op = "move", node = 2346031477, x = 3177.591, y = 6145.618, expect = { x = 3213.361, y = 6050.775 } },   -- Nemesis
     { op = "move", node = 2357176191, x = 5522.235, y = 3290.17, expect = { x = 5456.277, y = 3391.711 } },   -- Blast and Cast
+    { op = "move", node = 2360135054, x = 4793.371, y = 5133.051, expect = { x = 4760.674, y = 5155.942 } },   -- Emergency Blink
     { op = "move", node = 2402369183, x = 2547.377, y = 4841.007, expect = { x = 2289.959, y = 4987.306 } },   -- Breach
     { op = "move", node = 2460851263, x = 5467.105, y = 5467.105, expect = { x = 5714.128, y = 3539.108 } },   -- Arcane Concentration
     { op = "move", node = 2489448655, x = 2248.618, y = 4308.816, expect = { x = 2207.656, y = 4317.019 } },   -- Titan Edge
@@ -47,22 +52,26 @@ return {
     { op = "move", node = 2751446638, x = 2443.216, y = 4274.503, expect = { x = 2282.889, y = 4627.015 } },   -- Brute
     { op = "move", node = 2757603307, x = 5195.814, y = 1838.803, expect = { x = 5042.084, y = 1763.453 } },   -- Shrapnel Blast
     { op = "move", node = 2805707774, x = 3819.169, y = 6066.905, expect = { x = 3827.2, y = 5968.646 } },   -- Constitution
-    { op = "move", node = 2877196577, x = 5499.887, y = 4955.534, expect = { x = 5366.13, y = 5141.58 } },   -- Healing Revive
+    { op = "move", node = 2877196577, x = 5456.78, y = 5020.048, expect = { x = 5366.13, y = 5141.58 } },   -- Healing Revive
     { op = "move", node = 2903868533, x = 2882.206, y = 5117.794, expect = { x = 2956.03, y = 5042.815 } },   -- One-Handed Specialization
-    { op = "move", node = 2932169734, x = 2253.446, y = 2253.446, expect = { x = 2324.12, y = 2326.985 } },   -- Endurance
+    { op = "move", node = 291846185, x = 3093.29, y = 2705.084, expect = { x = 4187.634, y = 3948.293 } },   -- Inner Fires
+    { op = "move", node = 2932169734, x = 2183.583, y = 2183.583, expect = { x = 2324.12, y = 2326.985 } },   -- Endurance
     { op = "move", node = 293824207, x = 4775.553, y = 2510.177, expect = { x = 4590.739, y = 2975.19 } },   -- Silent Stride
+    { op = "move", node = 2968145550, x = 5190.056, y = 2300.423, expect = { x = 5136.578, y = 2387.812 } },   -- Slice And Dice
+    { op = "move", node = 2998370207, x = 2415.71, y = 2114.004, expect = { x = 2479.259, y = 2189.655 } },   -- Last Meal
     { op = "move", node = 3005573120, x = 4256.164, y = 3046.739, expect = { x = 4937.911, y = 2375.835 } },   -- Fatal Precision
     { op = "move", node = 3040026531, x = 4416.699, y = 1595.914, expect = { x = 4581.69, y = 1633.062 } },   -- Multi Shot Trigger
     { op = "move", node = 3060709718, x = 4043.778, y = 1523.797, expect = { x = 4215.052, y = 1535.339 } },   -- Multi Shot Spread
     { op = "move", node = 3092706612, x = 5323.204, y = 5724.433, expect = { x = 5245.883, y = 5779.591 } },   -- Shared Misery
     { op = "move", node = 3126571237, x = 3708.341, y = 2345.917, expect = { x = 4100.359, y = 3621.389 } },   -- Fisherman’s Resolve
-    { op = "move", node = 3147036259, x = 2545.424, y = 3160.2, expect = { x = 2057.839, y = 2649.026 } },   -- Strategic Maneuver
+    { op = "move", node = 3147036259, x = 2630.987, y = 3209.6, expect = { x = 2057.839, y = 2649.026 } },   -- Strategic Maneuver
     { op = "move", node = 3166359215, x = 2793.059, y = 4439.291, expect = { x = 2701.183, y = 4471.707 } },   -- Strength
     { op = "move", node = 3170981638, x = 2030.049, y = 3081.397, expect = { x = 2201.466, y = 3183.9 } },   -- Upwards Slash Attack
     { op = "move", node = 3178698450, x = 5443.495, y = 2118.801, expect = { x = 5599.228, y = 2249.922 } },   -- Expose Weakness
     { op = "move", node = 3179300754, x = 4198.053, y = 1736.247, expect = { x = 4354.056, y = 1757.948 } },   -- Multi Shot
     { op = "move", node = 3242233909, x = 5780.509, y = 5246.726, expect = { x = 5183.561, y = 3998.234 } },   -- Counterstrike
     { op = "move", node = 3304713733, x = 1511.343, y = 3330.549, expect = { x = 1703.095, y = 3382.131 } },   -- Splash Dash
+    { op = "move", node = 3316523540, x = 5763.991, y = 4642.04, expect = { x = 5671.288, y = 4607.714 } },   -- Fire Resistance
     { op = "move", node = 3337133885, x = 2716.55, y = 4741, expect = { x = 2459.074, y = 4887.193 } },   -- Bash
     { op = "move", node = 3390913916, x = 3742.653, y = 2540.515, expect = { x = 3725.198, y = 2445.01 } },   -- Bounty Bonanza
     { op = "move", node = 3408597457, x = 4081.882, y = 2124.587, expect = { x = 3987.803, y = 2077.505 } },   -- Bee Sting
@@ -72,7 +81,7 @@ return {
     { op = "move", node = 3519088837, x = 2735.113, y = 4223.034, expect = { x = 2640.046, y = 4240.769 } },   -- Strength
     { op = "move", node = 3532424874, x = 4434.712, y = 2377.631, expect = { x = 4409.58, y = 2472.575 } },   -- Puncture
     { op = "move", node = 3651771067, x = 4950.522, y = 1933.503, expect = { x = 4804.12, y = 1874.998 } },   -- Dexterity
-    { op = "move", node = 3655395818, x = 5438.019, y = 5206.641, expect = { x = 4278.703, y = 4278.215 } },   -- Saviour
+    { op = "move", node = 3655395818, x = 5513.704, y = 5270.148, expect = { x = 4278.703, y = 4278.215 } },   -- Saviour
     { op = "move", node = 3763211473, x = 6650.812, y = 4201.526, expect = { x = 4562.368, y = 6099.475 } },   -- Exalted
     { op = "move", node = 3781823445, x = 2479.577, y = 4711.325, expect = { x = 2210.394, y = 4834.647 } },   -- Constitution
     { op = "move", node = 3804983481, x = 2377.631, y = 4434.712, expect = { x = 2422.857, y = 4420.925 } },   -- Relentless
@@ -87,13 +96,14 @@ return {
     { op = "move", node = 4239066035, x = 3123.152, y = 5880.407, expect = { x = 3163.991, y = 5788.35 } },   -- Strength
     { op = "move", node = 4259351834, x = 5253.605, y = 4584.566, expect = { x = 5231.474, y = 4628.359 } },   -- Dark Arts
     { op = "move", node = 4272552236, x = 2250.131, y = 5114.789, expect = { x = 1959.816, y = 4746.776 } },   -- Barbarian
-    { op = "move", node = 504202023, x = 5213.983, y = 4850.04, expect = { x = 5525.564, y = 4408.569 } },   -- Totem Mastery
+    { op = "move", node = 504202023, x = 5018.983, y = 4781.893, expect = { x = 5525.564, y = 4408.569 } },   -- Totem Mastery
     { op = "move", node = 521283386, x = 4000, y = 2616.8, expect = { x = 4562.558, y = 1902.866 } },   -- Ranger
     { op = "move", node = 530860338, x = 4842.497, y = 1710.541, expect = { x = 4681.094, y = 1660.122 } },   -- Echoing Explosives
     { op = "move", node = 601427122, x = 2265.693, y = 3281.627, expect = { x = 2322.995, y = 3421.592 } },   -- Constitution
     { op = "move", node = 610475778, x = 5646.05, y = 5263.058, expect = { x = 5518.26, y = 5263.965 } },   -- Intelligence
     { op = "move", node = 660703408, x = 3308.4, y = 5197.886, expect = { x = 3539.954, y = 5715.213 } },   -- Constitution
     { op = "move", node = 677895850, x = 4257.92, y = 5959.095, expect = { x = 5360.98, y = 3762.989 } },   -- Spirit
+    { op = "move", node = 712870937, x = 5945.98, y = 4343.129, expect = { x = 5942.174, y = 4341.787 } },   -- Frost
     { op = "move", node = 728443669, x = 3456.986, y = 6028.526, expect = { x = 3482.718, y = 5930.482 } },   -- Thick Skin
     { op = "move", node = 770186136, x = 5599.228, y = 2249.922, expect = { x = 5294.929, y = 2333.663 } },   -- Dagger Mastery
     { op = "move", node = 856922754, x = 4866.794, y = 2334.903, expect = { x = 4256.164, y = 3046.739 } },   -- Marksman
@@ -105,14 +115,16 @@ return {
     { op = "move", node = "barbarian_shout", x = 2050.326, y = 4709.623 },
     { op = "move", node = "bards_melody", x = 5383.2, y = 4000 },
     { op = "move", node = "boar_companion", x = 3121.419, y = 1586.118 },
+    { op = "move", node = "breathing_technique", x = 1957.484, y = 3256.585 },
     { op = "move", node = "catch_breath", x = 2602.451, y = 2603.966 },
     { op = "move", node = "cleave", x = 2334.926, y = 5397.163 },
     { op = "move", node = "combat_medicine", x = 5047.932, y = 5047.932 },
+    { op = "move", node = "conjuration_totems", x = 5213.983, y = 4850.04 },
     { op = "move", node = "consecrated_parry", x = 3499.885, y = 5871.861 },
     { op = "move", node = "cornered_beast", x = 2326.791, y = 4146.387 },
     { op = "move", node = "dagger_lunge", x = 5397.163, y = 2334.926 },
     { op = "move", node = "death_from_above", x = 2258.529, y = 3661.241 },
-    { op = "move", node = "dice_and_slice", x = 5076.718, y = 2462.288 },
+    { op = "move", node = "dice_and_slice", x = 5133.387, y = 2381.356 },
     { op = "move", node = "drenched_dog", x = 2663.931, y = 3642.001 },
     { op = "move", node = "echoing_throwables", x = 5861.441, y = 2696.605 },
     { op = "move", node = "elemental_fire", x = 5186.631, y = 3508.481 },
@@ -122,41 +134,48 @@ return {
     { op = "move", node = "evasion_lunge", x = 3918.999, y = 5377.948 },
     { op = "move", node = "fancy_footwork", x = 4663.402, y = 2849.833 },
     { op = "move", node = "far_shot", x = 4639.283, y = 1614.163 },
-    { op = "move", node = "flame_protect_me", x = 5537.712, y = 5076.718 },
+    { op = "move", node = "feather_fall", x = 5813.236, y = 4485.855 },
+    { op = "move", node = "flame_protect_me", x = 5366.13, y = 5141.58 },
     { op = "move", node = "flurry", x = 5143.133, y = 2637.667 },
     { op = "move", node = "focus_all_weapons", x = 3021.93, y = 4978.07 },
     { op = "move", node = "focus_daggers", x = 5362.333, y = 2856.867 },
     { op = "move", node = "focus_tools", x = 4100.359, y = 3621.389 },
     { op = "move", node = "focus_two_handed", x = 2232.921, y = 4473.752 },
-    { op = "move", node = "full_belly", x = 2696.605, y = 2138.559 },
-    { op = "move", node = "glider_turn", x = 5197.886, y = 3308.4 },
+    { op = "move", node = "full_belly", x = 2639.935, y = 2057.626 },
+    { op = "move", node = "glider_turn", x = 5166.579, y = 3256.807 },
+    { op = "move", node = "grabbing_hook", x = 4187.634, y = 3948.293 },
     { op = "move", node = "heavily_fortified", x = 2328.851, y = 4608.249 },
     { op = "move", node = "hook_dash", x = 4278.703, y = 4278.215 },
     { op = "move", node = "indomitable", x = 2124.587, y = 4081.882 },
     { op = "move", node = "lightly_fortified", x = 3667.573, y = 5240.635 },
     { op = "move", node = "long_throw", x = 5581.302, y = 2989.471 },
     { op = "move", node = "maim", x = 2602.837, y = 5665.074 },
-    { op = "move", node = "marshwalker", x = 3218.107, y = 2981.017 },
+    { op = "move", node = "marshwalker", x = 3278.252, y = 3059.4 },
     { op = "move", node = "mend_pet", x = 3284.003, y = 1327.863 },
     { op = "move", node = "momentum", x = 3539.716, y = 5717.802 },
+    { op = "move", node = "murder_of_crows", x = 3827.78, y = 2031.519 },
     { op = "move", node = "night_song", x = 5183.561, y = 3998.234 },
-    { op = "move", node = "persistent_caster", x = 5525.564, y = 4408.569 },
+    { op = "move", node = "persistent_caster", x = 5431.502, y = 4383.57 },
     { op = "move", node = "point_blank", x = 4713.034, y = 1738.546 },
     { op = "move", node = "quick_roll", x = 4590.739, y = 2975.19 },
     { op = "move", node = "quickdraw", x = 4555.99, y = 1492.091 },
+    { op = "move", node = "rapid_blink", x = 4849.363, y = 5333.233 },
     { op = "move", node = "rapid_recovery", x = 1859.422, y = 3622.558 },
     { op = "move", node = "rat_king", x = 3639.715, y = 1956.721 },
-    { op = "move", node = "rat_mischief", x = 3714.854, y = 1843.567 },
+    { op = "move", node = "rat_mischief", x = 3810.558, y = 1834.671 },
     { op = "move", node = "recovery", x = 1703.095, y = 3382.131 },
     { op = "move", node = "riposte", x = 2885.211, y = 5749.869 },
     { op = "move", node = "sapper", x = 6051.344, y = 2811.807 },
     { op = "move", node = "second_wind", x = 2091.331, y = 3488.574 },
+    { op = "move", node = "sidestep", x = 5020.048, y = 2543.22 },
     { op = "move", node = "smithing", x = 2812.343, y = 2812.343 },
-    { op = "move", node = "snowwalker", x = 2981.017, y = 3218.107 },
+    { op = "move", node = "snowwalker", x = 3059.4, y = 3278.252 },
     { op = "move", node = "spellblade", x = 4281.066, y = 5566.286 },
+    { op = "move", node = "spiked_shell", x = 3324.168, y = 5856.833 },
     { op = "move", node = "steady_aim", x = 4772.454, y = 1550.092 },
     { op = "move", node = "steady_footing", x = 4000.028, y = 2814.994 },
     { op = "move", node = "sunder", x = 2463.033, y = 5536.967 },
+    { op = "move", node = "thrown_traps", x = 3776.966, y = 2735.113 },
     { op = "move", node = "tiger_companion", x = 3553.933, y = 1470.226 },
     { op = "move", node = "veil_of_night", x = 3290.936, y = 2048.415 },
     { op = "move", node = "venom_boss_bane", x = 5881.199, y = 2556.505 },
@@ -274,10 +293,8 @@ return {
     { op = "unlink", a = 2751446638, b = 3781823445 },   -- Brute - Constitution
     { op = "link", a = 2751446638, b = 3519088837 },   -- Brute - Strength
     { op = "link", a = 2751446638, b = 2489448655 },   -- Brute - Titan Edge
-    { op = "unlink", a = 1444116688, b = 142828059 },   -- Dexterity - Dessert Stomach
     { op = "unlink", a = 1444116688, b = 2166505620 },   -- Dexterity - Rebound
     { op = "unlink", a = 1444116688, b = 1779930900 },   -- Dexterity - Good Metabolism
-    { op = "link", a = 1444116688, b = 2555735449 },   -- Dexterity - Endurance
     { op = "link", a = 1669339746, b = 232558175 },   -- Endurance - Snake Eater
     { op = "link", a = "arrow_burst", b = "arrow_burst_simple" },
     { op = "link", a = "full_belly", b = 2998370207 },   -- Last Meal
@@ -379,7 +396,6 @@ return {
     { op = "link", a = "catch_breath", b = "smithing" },
     { op = "link", a = "catch_breath", b = 2166505620 },   -- Rebound
     { op = "link", a = "catch_breath", b = 1779930900 },   -- Good Metabolism
-    { op = "link", a = "catch_breath", b = 142828059 },   -- Dessert Stomach
     { op = "link", a = 2233896186, b = "wolf_companion" },   -- Dexterity
     { op = "link", a = 2233896186, b = "boar_companion" },   -- Dexterity
     { op = "link", a = "boar_companion", b = "mend_pet" },
@@ -428,5 +444,30 @@ return {
     { op = "set_class", node = "focus_tools", value = "Neutral" },
     { op = "link", a = "quick_roll", b = "fancy_footwork" },
     { op = "link", a = 3904289011, b = 3141319256 },   -- Strength - Slasher
+    { op = "link", a = "recovery", b = "breathing_technique" },
+    { op = "unlink", a = 291846185, b = 2778233134 },   -- Inner Fires - Well Rested
+    { op = "unlink", a = 291846185, b = 1148578013 },   -- Inner Fires - Airborne Architect
+    { op = "link", a = 3206142296, b = "grabbing_hook" },   -- Grounding Hook
+    { op = "link", a = 3243069428, b = "rapid_blink" },   -- Blink
+    { op = "link", a = 728443669, b = "spiked_shell" },   -- Thick Skin
+    { op = "set_class", node = "murder_of_crows", value = "Ranger" },
+    { op = "set_class", node = "mend_pet", value = "Ranger" },
+    { op = "set_class", node = "tiger_companion", value = "Ranger" },
+    { op = "set_class", node = "wolf_companion", value = "Ranger" },
+    { op = "set_class", node = "boar_companion", value = "Ranger" },
+    { op = "link", a = "rat_king", b = "murder_of_crows" },
+    { op = "link", a = "thrown_traps", b = 2555735449 },   -- Endurance
+    { op = "link", a = "catch_breath", b = 1444116688 },   -- Dexterity
+    { op = "link", a = 1779930900, b = 291846185 },   -- Good Metabolism - Inner Fires
+    { op = "set_class", node = "steady_footing", value = "Ranger" },
+    { op = "set_class", node = "fancy_footwork", value = "Ranger" },
+    { op = "set_class", node = "focus_daggers", value = "Ranger" },
+    { op = "set_class", node = "smithing", value = "Ranger" },
+    { op = "link", a = "flurry", b = "sidestep" },
+    { op = "set_class", node = "venom_boss_bane", value = "Ranger" },
+    { op = "link", a = 504202023, b = "conjuration_totems" },   -- Totem Mastery
+    { op = "unlink", a = 2238298807, b = 1012172970 },   -- Intelligence - Wizard
+    { op = "link", a = 2238298807, b = "feather_fall" },   -- Intelligence
+    { op = "link", a = "feather_fall", b = 1012172970 },   -- Wizard
   },
 }

@@ -1,8 +1,8 @@
 -- Crash Down: Impact (Warrior node; slug death_from_above)
 -- Crash Down with a two-handed weapon or daggers hits in a 4 m blast instead of 2.4 m. One node, one level: no level gate
--- exists in item entries or windows (docs/skills/death-from-above.md).
+-- exists in item entries or windows (docs/flameborn-skills/skills/death-from-above.md).
 --
--- How (as Evasion Lunge, docs/skills/evasion-lunge.md), per Crash Down sequence: a copy whose three SpawnImpacts (the blast, hit
+-- How (as Evasion Lunge, docs/flameborn-skills/skills/evasion-lunge.md), per Crash Down sequence: a copy whose three SpawnImpacts (the blast, hit
 -- program 83b65cf4; Crash Down: Force's gates inside stay as they are) get a 4 m sphere collider (build/sequences.lua
 -- `sphere_radius` + `jolt_hash`; docs/mechanics/area-hits.md#facts, "Crash Down's blast"). Three paths lead into Crash Down, all twinned:
 --   * the airborne jump-attack Ability_* ItemInfo selected by WeaponCategoryType in sub_1402C7C80 (

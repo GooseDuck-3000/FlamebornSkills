@@ -5,7 +5,7 @@
 -- 1 + 0.08 x level per owner, server and host only, sent when the level changes. Kiln scales the action's own clock, so
 -- the animation runs faster with the rate.
 -- A wand shot = AimAndCharge 0.250 s + Fire 0.416 s = 0.666 s (ASSUMED values).
--- Docs: docs/skills/wandweaving.md
+-- Docs: docs/flameborn-skills/skills/wandweaving.md
 return {
     slug = "wandweaving",
     node = {

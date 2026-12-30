@@ -1,9 +1,9 @@
 -- Smithing (Neutral node, big node with its own icon)
 -- While sitting, the Skill key repairs your equipment like a repair kit; cooldown 10 minutes. The node is a flag; the
 -- work is done at runtime by ingame/smithing.lua and the native DLL.
--- Docs: docs/skills/smithing.md
+-- Docs: docs/flameborn-skills/skills/smithing.md
 --
--- Data routes that do NOT work (research and tests; details in build/sequences.lua and docs/skills/smithing.md):
+-- Data routes that do NOT work (research and tests; details in build/sequences.lua and docs/flameborn-skills/skills/smithing.md):
 --   * repair kit = ActorSequenceResource e46613ca (six RepairAllItems 8 %); sitting = b5e65ebc Interaction_Sit with
 --     SetActionOportunity events (triggeredBy Block / Primary) and a sit loop.
 --   * Adding events to the sit sequence (RepairAllItems at 1 s; opportunities on Heavy, Secondary, Jump, Evade,

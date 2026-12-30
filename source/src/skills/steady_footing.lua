@@ -4,7 +4,7 @@
 -- Heavily Fortified covers them. Hits of reaction VeryLight..Heavy no longer interrupt; their flinch overlay, push-back
 -- and damage stay. Boss hits, long/trap stuns and throws still interrupt.
 -- How: the Kiln part (native/kiln/stagger.cpp) + ingame/fortify.lua; this node is a flag (its own program idles).
--- Docs: docs/skills/fortified.md, docs/mechanics/hits-and-reactions.md
+-- Docs: docs/flameborn-skills/skills/fortified.md, docs/mechanics/hits-and-reactions.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local REBOUND = 2166505620
 local PROGRAM_STRUCT = "9781b46d-d823-4d49-a488-1f9eb99623db"

@@ -6,1587 +6,2128 @@
     "node:focus_all_weapons": {
       "name": {
         "en": "Focus Gain: Weapons",
-        "text": ""
+        "text": "Ganho de Foco: Armas",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with weapons. Wands are not affected.",
-        "text": ""
+        "text": "Aumenta o Foco ganho por acerto em <b>1</b> com armas. Varinhas não são afetadas.",
+        "machine": true
       }
     },
     "node:focus_tools": {
       "name": {
         "en": "Focus Gain: Tools",
-        "text": ""
+        "text": "Ganho de Foco: Ferramentas",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": ""
+        "text": "Aumenta o Foco ganho por acerto com machados de lenharia e picaretas.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Focus per hit",
-        "text": ""
+        "text": "<b>+1</b> de Foco por acerto",
+        "machine": true
       }
     },
     "node:focus_daggers": {
       "name": {
         "en": "Focus Gain: Daggers",
-        "text": ""
+        "text": "Ganho de Foco: Adagas",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with daggers.",
-        "text": ""
+        "text": "Aumenta o Foco ganho por acerto em <b>1</b> com adagas.",
+        "machine": true
       }
     },
     "node:focus_two_handed": {
       "name": {
         "en": "Focus Gain: Two-Handed",
-        "text": ""
+        "text": "Ganho de Foco: Duas Mãos",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with greatswords, greataxes and hammers.",
-        "text": ""
+        "text": "Aumenta o Foco ganho por acerto em <b>1</b> com espadas grandes, machados grandes e martelos.",
+        "machine": true
       }
     },
     "buff:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "Véu da Noite",
+        "machine": true
       },
       "description": {
         "en": "Night: faster movement, enemies notice you less.",
-        "text": ""
+        "text": "Noite: movimento mais rápido, os inimigos notam você menos.",
+        "machine": true
       }
     },
     "node:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "Véu da Noite",
+        "machine": true
       },
       "description": {
         "en": "At night, you move <b>%k</b> faster and enemies notice you <b>%k</b> less.",
-        "text": ""
+        "text": "À noite, você se move <b>%k</b> mais rápido e os inimigos notam você <b>%k</b> menos.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed and <b>-%k</b> enemy attention at night per level",
-        "text": ""
+        "text": "<b>+%k</b> de velocidade de movimento e <b>-%k</b> de atenção inimiga à noite por nível",
+        "machine": true
       }
     },
     "node:venom_boss_bane": {
       "name": {
         "en": "Venom Bane",
-        "text": ""
+        "text": "Flagelo Peçonhento",
+        "machine": true
       },
       "description": {
         "en": "Poison from the <b>Venomous Blades</b> Dagger perk deals <b>15%%</b> more damage to bosses.",
-        "text": ""
+        "text": "O veneno da vantagem de adagas <b>Lâminas Peçonhentas</b> causa <b>15%%</b> mais dano a chefes.",
+        "machine": true
       }
     },
     "node:venom_plunge": {
       "name": {
         "en": "Crash Down: Talons",
-        "text": ""
+        "text": "Colapso: Garras",
+        "machine": true
       },
       "description": {
         "en": "<b>Crash Down</b> with Daggers always poisons the enemies it hits when using Daggers with the <b>Venomous Blades</b> perk.",
-        "text": ""
+        "text": "<b>Colapso</b> com Adagas sempre envenena os inimigos atingidos ao usar Adagas com a vantagem <b>Lâminas Peçonhentas</b>.",
+        "machine": true
       }
     },
     "buff:smithing": {
       "name": {
         "en": "Cooldown: Smithing",
-        "text": ""
+        "text": "Recarga: Ferraria",
+        "machine": true
       },
       "description": {
         "en": "Your tools need time before you can repair again.",
-        "text": ""
+        "text": "Suas ferramentas precisam de um tempo antes que você possa reparar novamente.",
+        "machine": true
       }
     },
     "node:smithing": {
       "name": {
         "en": "Smithing",
-        "text": ""
+        "text": "Ferraria",
+        "machine": true
       },
       "description": {
         "en": "While sitting, press the <b>Skill key</b> (default G) to repair your equipment by <b>48%%</b>, like a repair kit.\n\n<b>Cooldown:</b> 10 minutes",
-        "text": ""
+        "text": "Enquanto estiver sentado, pressione a <b>tecla de habilidade</b> (padrão G) para reparar seu equipamento em <b>48%%</b>, como um kit de reparos.\n\n<b>Tempo de recarga:</b> 10 minutos",
+        "machine": true
       }
     },
     "buff:barbarian_shout": {
       "name": {
         "en": "Cooldown: Shout",
-        "text": ""
+        "text": "Recarga: Grito",
+        "machine": true
       },
       "description": {
         "en": "Your voice needs a moment before the next Shout.",
-        "text": ""
+        "text": "Sua voz precisa de um momento antes do próximo Grito.",
+        "machine": true
       }
     },
     "node:barbarian_shout": {
       "name": {
         "en": "Barbarian Shout",
-        "text": ""
+        "text": "Grito Bárbaro",
+        "machine": true
       },
       "description": {
         "en": "With a <b>Two-Handed</b> weapon, press the <b>Skill key</b> (default G) to unleash a <b>Shockwave</b>: it pushes back nearby enemies and fills their <i>Stun Bar</i>, scaling with your Strength and level.\n\n<b>Cooldown:</b> 20 seconds",
-        "text": ""
+        "text": "Com uma arma de <b>Duas Mãos</b>, pressione a <b>tecla de habilidade</b> (padrão G) para liberar uma <b>Onda de Choque</b>: ela empurra os inimigos próximos e enche a <i>Barra de Atordoamento</i> deles, escalando com sua Força e seu nível.\n\n<b>Tempo de recarga:</b> 20 segundos",
+        "machine": true
       }
     },
     "node:rat_king": {
       "name": {
         "en": "Rat King",
-        "text": ""
+        "text": "Rei dos Ratos",
+        "machine": true
       },
       "description": {
-        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
-        "text": ""
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": "Cada acerto com uma arma corpo a corpo, um arco ou um arremessável tem <b>(2 + %k)</b> de chance de invocar um <b>Rato</b> que luta por você por 20 segundos. Um rato por vez; <b>Travessura dos Ratos</b> permite mais.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> chance per level",
-        "text": ""
+        "text": "<b>%k</b> de chance por nível",
+        "machine": true
       }
     },
     "node:rat_mischief": {
       "name": {
         "en": "Rat Mischief",
-        "text": ""
+        "text": "Travessura dos Ratos",
+        "machine": true
       },
       "description": {
         "en": "<b>Rat King</b> can have <b>%k</b> more rats at a time.",
-        "text": ""
+        "text": "<b>Rei dos Ratos</b> pode ter <b>%k</b> ratos a mais por vez.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> rat per level",
-        "text": ""
+        "text": "<b>%k</b> rato por nível",
+        "machine": true
       }
     },
     "buff:wolf_companion:mend_fx": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "Curar Companheiro",
+        "machine": true
       },
       "description": {
         "en": "Your companion is being mended.",
-        "text": ""
+        "text": "Seu companheiro está sendo curado.",
+        "machine": true
       }
     },
     "buff:wolf_companion:cooldown": {
       "name": {
         "en": "Cooldown: Companion",
-        "text": ""
+        "text": "Recarga: Companheiro",
+        "machine": true
       },
       "description": {
         "en": "You can summon a companion again when this ends.",
-        "text": ""
+        "text": "Você poderá invocar um companheiro novamente quando isto terminar.",
+        "machine": true
       }
     },
     "node:wolf_companion": {
       "name": {
         "en": "Wolf Companion",
-        "text": ""
+        "text": "Companheiro Lobo",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": "Com um <b>Arco</b> em mãos, pressione a <b>tecla de habilidade</b> (padrão G) fora de combate para invocar um <b>Lobo</b> do seu nível que luta ao seu lado. Pressione novamente fora de combate para chamá-lo até você. Chame-o duas vezes em 5 segundos para dispensá-lo. Você só pode ter um companheiro.\n\n<b>Tempo de recarga:</b> 60 segundos após cada invocação, compartilhado entre todos os companheiros. O lobo parte quando você sai do mundo.",
+        "machine": true
       }
     },
     "node:mend_pet": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "Curar Companheiro",
+        "machine": true
       },
       "description": {
         "en": "When you use a <b>Bandage</b> on yourself, your <b>Companion</b> is mended too: it regains <b>4%%</b> of its health every second for 10 seconds, <b>+0.1%%</b> per level of yours (at most <b>8%%</b>). Its healing is not interrupted by hits.",
-        "text": ""
+        "text": "Quando você usa uma <b>Bandagem</b> em si mesmo, seu <b>Companheiro</b> também é curado: ele recupera <b>4%%</b> da saúde a cada segundo por 10 segundos, <b>+0.1%%</b> por nível seu (no máximo <b>8%%</b>). A cura dele não é interrompida por golpes.",
+        "machine": true
       }
     },
     "node:boar_companion": {
       "name": {
         "en": "Boar Companion",
-        "text": ""
+        "text": "Companheiro Javali",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": "Com um <b>Arco</b> em mãos, pressione a <b>tecla de habilidade</b> (padrão G) fora de combate para invocar um <b>Javali</b> do seu nível que luta ao seu lado e atrai os inimigos para si. Pressione novamente fora de combate para chamá-lo até você. Chame-o duas vezes em 5 segundos para dispensá-lo. Você só pode ter um companheiro.\n\n<b>Tempo de recarga:</b> 60 segundos após cada invocação, compartilhado entre todos os companheiros. O javali parte quando você sai do mundo.",
+        "machine": true
       }
     },
     "node:tiger_companion": {
       "name": {
         "en": "Tiger Companion",
-        "text": ""
+        "text": "Companheiro Tigre",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": "Com um <b>Arco</b> em mãos, pressione a <b>tecla de habilidade</b> (padrão G) fora de combate para invocar um <b>Dente-de-sabre</b> do seu nível que causa alto dano cortante enquanto atrai menos atenção inimiga que você. Pressione novamente fora de combate para chamar seu companheiro até você. Chame-o duas vezes em 5 segundos para dispensá-lo. Você só pode ter um companheiro.\n\n<b>Tempo de recarga:</b> 60 segundos após cada invocação, compartilhado entre todos os companheiros. O dente-de-sabre parte quando você sai do mundo.",
+        "machine": true
       }
     },
     "node:full_belly": {
       "name": {
         "en": "But what about second 'last meal'?",
-        "text": ""
+        "text": "Mas e quanto à segunda 'Última Refeição'?",
+        "machine": true
       },
       "description": {
         "en": "Requires <b>Last Meal</b>. Your Food buffs last their full duration again, and still persist through death.",
-        "text": ""
+        "text": "Requer <b>Última Refeição</b>. Seus bônus de comida voltam a durar a duração completa e continuam persistindo após a morte.",
+        "machine": true
       }
     },
     "buff:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "Ar Fresco",
+        "machine": true
       },
       "description": {
         "en": "Out of combat and out of the Shroud: Stamina recharges sooner and faster.",
-        "text": ""
+        "text": "Fora de combate e fora da Mortalha: o Vigor se regenera mais cedo e mais rápido.",
+        "machine": true
       }
     },
     "node:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "Ar Fresco",
+        "machine": true
       },
       "description": {
         "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": ""
+        "text": "Enquanto estiver fora de combate e fora da <b>Mortalha</b>, sua Regeneração de Vigor Base aumenta em <b>%k</b> e você recebe <b>-0.1 s</b> de atraso na recarga de vigor por nível.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay",
-        "text": ""
+        "text": "<b>%k</b> de Regeneração de Vigor Base, <b>-0.1 s</b> de atraso na recarga de vigor",
+        "machine": true
       }
     },
     "node:spellblade": {
       "name": {
         "en": "Spellblade",
-        "text": ""
+        "text": "Lâmina Arcana",
+        "machine": true
       },
       "description": {
         "en": "Your <b>One-Handed</b> weapon damage is increased by <b>(2 + %k)</b> per point of <b>Intelligence</b>.",
-        "text": ""
+        "text": "O dano da sua arma de <b>Uma Mão</b> aumenta em <b>(2 + %k)</b> por ponto de <b>Inteligência</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> one-handed damage per point of Intelligence",
-        "text": ""
+        "text": "<b>+%k</b> de dano de uma mão por ponto de Inteligência",
+        "machine": true
       }
     },
     "node:quick_roll": {
       "name": {
         "en": "Quick Roll",
-        "text": ""
+        "text": "Rolamento Rápido",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dodge</b> carries you further: for <b>0.5</b> seconds after you start a dodge, you move <b>%k</b> faster.\n\nWorks with <b>Strategic Maneuver</b>. Does not work with <b>Blink</b>.",
-        "text": ""
+        "text": "Cada <b>esquiva</b> leva você mais longe: por <b>0.5</b> segundo após iniciar uma esquiva, você se move <b>%k</b> mais rápido.\n\nFunciona com <b>Manobra Estratégica</b>. Não funciona com <b>Lampejo</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed during a dodge",
-        "text": ""
+        "text": "<b>+%k</b> de velocidade de movimento durante uma esquiva",
+        "machine": true
       }
     },
     "buff:consecrated_parry:burn": {
       "name": {
         "en": "Consecrated Flames",
-        "text": ""
+        "text": "Chamas Consagradas",
+        "machine": true
       },
       "description": {
         "en": "Burning on consecrated ground.",
-        "text": ""
+        "text": "Queimando em solo consagrado.",
+        "machine": true
       }
     },
     "node:consecrated_parry": {
       "name": {
         "en": "Consecrated Ground",
-        "text": ""
+        "text": "Solo Consagrado",
+        "machine": true
       },
       "description": {
         "en": "Parrying with a <b>Shield</b> or <b>Ward</b> sets the ground beneath you ablaze. Enemies inside burn twice per second; the fire's strength follows your <b>Parry</b>.\n\n<b>Cooldown:</b> 10 seconds",
-        "text": ""
+        "text": "Aparar com um <b>Escudo</b> ou <b>Protetor</b> incendeia o chão sob seus pés. Os inimigos dentro queimam duas vezes por segundo; a força do fogo acompanha sua <b>Aparada</b>.\n\n<b>Tempo de recarga:</b> 10 segundos",
+        "machine": true
       }
     },
     "buff:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "Contragolpe",
+        "machine": true
       },
       "description": {
         "en": "Your next attack or spell is a critical hit.",
-        "text": ""
+        "text": "Seu próximo ataque ou feitiço será um acerto crítico.",
+        "machine": true
       }
     },
     "node:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "Contragolpe",
+        "machine": true
       },
       "description": {
         "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
-        "text": ""
+        "text": "Acertar uma <b>Aparada</b> torna seu próximo <b>ataque ou feitiço</b> em até 10 segundos um <b>acerto crítico</b> garantido (+100%% de chance de crítico para corpo a corpo, à distância e magia).",
+        "machine": true
+      }
+    },
+    "node:spiked_shell": {
+      "name": {
+        "en": "Spiked Shell",
+        "text": "Carapaça Espinhosa",
+        "machine": true
+      },
+      "description": {
+        "en": "Blocking an attack with a <b>Shield</b> deals <b>%k</b> of your <b>physical armor</b> as <b>blunt damage</b> to the attacker and makes it flinch.",
+        "text": "Bloquear um ataque com um <b>Escudo</b> causa <b>%k</b> da sua <b>armadura física</b> como <b>dano de impacto</b> ao atacante e o faz recuar.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of your physical armor as damage",
+        "text": "<b>+%k</b> da sua armadura física como dano",
+        "machine": true
+      }
+    },
+    "buff:thrown_traps:vulnerable": {
+      "name": {
+        "en": "Vulnerable",
+        "text": "Vulnerável",
+        "machine": true
+      },
+      "description": {
+        "en": "Hit by a Snap Trap: all physical and elemental resistances lowered by 15 percent.",
+        "text": "Acertado por uma Armadilha de Estalo: todas as resistências físicas e elementais reduzidas em 15 por cento.",
+        "machine": true
+      }
+    },
+    "node:thrown_traps": {
+      "name": {
+        "en": "Thrown Traps",
+        "text": "Armadilhas Arremessáveis",
+        "machine": true
+      },
+      "description": {
+        "en": "You can craft <b>Throwing Snap Traps</b> at the Workbench: thrown where you aim, they snap shut on the first enemy, damage and stun it, and leave it <b>Vulnerable</b> for <b>15</b> seconds: all its physical and elemental resistances are lowered by <b>15%%</b>. Their damage grows with your level, <b>Strength</b> and <b>Dexterity</b>.",
+        "text": "Você pode fabricar <b>Armadilhas de Estalo Arremessáveis</b> na Bancada: arremessadas para onde você mira, elas se fecham no primeiro inimigo, causam dano, o atordoam e o deixam <b>Vulnerável</b> por <b>15</b> segundos: todas as suas resistências físicas e elementais são reduzidas em <b>15%%</b>. O dano delas aumenta com o seu nível, <b>Força</b> e <b>Destreza</b>.",
+        "machine": true
+      }
+    },
+    "node:murder_of_crows": {
+      "name": {
+        "en": "Murder of Crows",
+        "text": "Bando de Corvos",
+        "machine": true
+      },
+      "description": {
+        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
+        "text": "Ao entrar em combate, um <b>Corvo</b> por nível de habilidade mergulha e luta por você até o fim do combate.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+1</b> crow",
+        "text": "<b>+1</b> corvo",
+        "machine": true
+      }
+    },
+    "node:conjuration_totems": {
+      "name": {
+        "en": "Conjuration: Totems",
+        "text": "Conjuração: Totens",
+        "machine": true
+      },
+      "description": {
+        "en": "Your <b>Totems</b> deal <b>%k</b> more damage and last <b>(2 + %k)</b> seconds longer.",
+        "text": "Seus <b>Totens</b> causam <b>%k</b> a mais de dano e duram <b>(2 + %k)</b> segundos a mais.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+7%%</b> damage, <b>+1</b> second",
+        "text": "<b>+7%%</b> de dano, <b>+1</b> segundo",
+        "machine": true
       }
     },
     "buff:momentum:tier1": {
       "name": {
         "en": "Momentum I",
-        "text": ""
+        "text": "Ímpeto I",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 2%% more damage, and your melee attacks are 3%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Seus acertos consecutivos causam 2%% mais dano e seus ataques corpo a corpo são 3%% mais rápidos. Sofrer dano reinicia o efeito.",
+        "machine": true
       }
     },
     "buff:momentum:tier2": {
       "name": {
         "en": "Momentum II",
-        "text": ""
+        "text": "Ímpeto II",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 4%% more damage, and your melee attacks are 6%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Seus acertos consecutivos causam 4%% mais dano e seus ataques corpo a corpo são 6%% mais rápidos. Sofrer dano reinicia o efeito.",
+        "machine": true
       }
     },
     "buff:momentum:tier3": {
       "name": {
         "en": "Momentum III",
-        "text": ""
+        "text": "Ímpeto III",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 6%% more damage, and your melee attacks are 9%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Seus acertos consecutivos causam 6%% mais dano e seus ataques corpo a corpo são 9%% mais rápidos. Sofrer dano reinicia o efeito.",
+        "machine": true
       }
     },
     "buff:momentum:tier4": {
       "name": {
         "en": "Momentum IV",
-        "text": ""
+        "text": "Ímpeto IV",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 8%% more damage, and your melee attacks are 12%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Seus acertos consecutivos causam 8%% mais dano e seus ataques corpo a corpo são 12%% mais rápidos. Sofrer dano reinicia o efeito.",
+        "machine": true
       }
     },
     "buff:momentum:tier5": {
       "name": {
         "en": "Momentum V",
-        "text": ""
+        "text": "Ímpeto V",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 10%% more damage, and your melee attacks are 15%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Seus acertos consecutivos causam 10%% mais dano e seus ataques corpo a corpo são 15%% mais rápidos. Sofrer dano reinicia o efeito.",
+        "machine": true
       }
     },
     "buff:momentum:tier6": {
       "name": {
         "en": "Momentum VI",
-        "text": ""
+        "text": "Ímpeto VI",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 12%% more damage, and your melee attacks are 18%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Seus acertos consecutivos causam 12%% mais dano e seus ataques corpo a corpo são 18%% mais rápidos. Sofrer dano reinicia o efeito.",
+        "machine": true
       }
     },
     "buff:momentum:tier7": {
       "name": {
         "en": "Momentum VII",
-        "text": ""
+        "text": "Ímpeto VII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 14%% more damage, and your melee attacks are 21%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Seus acertos consecutivos causam 14%% mais dano e seus ataques corpo a corpo são 21%% mais rápidos. Sofrer dano reinicia o efeito.",
+        "machine": true
       }
     },
     "buff:momentum:tier8": {
       "name": {
         "en": "Momentum VIII",
-        "text": ""
+        "text": "Ímpeto VIII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 16%% more damage, and your melee attacks are 24%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Seus acertos consecutivos causam 16%% mais dano e seus ataques corpo a corpo são 24%% mais rápidos. Sofrer dano reinicia o efeito.",
+        "machine": true
       }
     },
     "buff:momentum:tier9": {
       "name": {
         "en": "Momentum IX",
-        "text": ""
+        "text": "Ímpeto IX",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 18%% more damage, and your melee attacks are 27%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Seus acertos consecutivos causam 18%% mais dano e seus ataques corpo a corpo são 27%% mais rápidos. Sofrer dano reinicia o efeito.",
+        "machine": true
       }
     },
     "buff:momentum:tier10": {
       "name": {
         "en": "Momentum X",
-        "text": ""
+        "text": "Ímpeto X",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 20%% more damage, and your melee attacks are 30%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Seus acertos consecutivos causam 20%% mais dano e seus ataques corpo a corpo são 30%% mais rápidos. Sofrer dano reinicia o efeito.",
+        "machine": true
       }
     },
     "node:momentum": {
       "name": {
         "en": "Momentum",
-        "text": ""
+        "text": "Ímpeto",
+        "machine": true
       },
       "description": {
         "en": "Each consecutive <b>hit</b> increases your damage by <b>2%%</b> and your melee attack speed by <b>3%%</b>, up to <b>20%%</b> damage and <b>30%%</b> attack speed. Taking damage resets the bonus; it also fades 8 seconds after your last hit.",
-        "text": ""
+        "text": "Cada <b>acerto</b> consecutivo aumenta seu dano em <b>2%%</b> e sua velocidade de ataque corpo a corpo em <b>3%%</b>, até <b>20%%</b> de dano e <b>30%%</b> de velocidade de ataque. Sofrer dano reinicia o bônus; ele também desaparece 8 segundos após seu último acerto.",
+        "machine": true
       }
     },
     "node:cleave": {
       "name": {
         "en": "Cleave",
-        "text": ""
+        "text": "Clivar",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Sword</b> and <b>Greatsword</b> hits have a <b>15%%</b> chance to cleave the closest other enemy within <b>5 m</b> and a <b>10%%</b> chance to cleave the two closest: they take the same damage and stagger.",
-        "text": ""
+        "text": "Seus acertos com <b>Espada</b> e <b>Espada Grande</b> têm <b>15%%</b> de chance de clivar o outro inimigo mais próximo em até <b>5 m</b> e <b>10%%</b> de chance de clivar os dois mais próximos: eles sofrem o mesmo dano e cambaleiam.",
+        "machine": true
       }
     },
     "buff:maim:maimed": {
       "name": {
         "en": "Maimed",
-        "text": ""
+        "text": "Mutilado",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "Velocidade de movimento reduzida em 50 por cento.",
+        "machine": true
       }
     },
     "buff:maim:rend": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Dilacerar",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Sangramento: sofre dano a cada meio segundo.",
+        "machine": true
       }
     },
     "buff:maim:rend2": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Dilacerar",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Sangramento: sofre dano a cada meio segundo.",
+        "machine": true
       }
     },
     "buff:maim:rend3": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Dilacerar",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Sangramento: sofre dano a cada meio segundo.",
+        "machine": true
       }
     },
     "node:maim": {
       "name": {
         "en": "Maim",
-        "text": ""
+        "text": "Mutilar",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Axe</b> and <b>Great Axe</b> hits have a <b>50%%</b> chance to <b>Maim</b> the enemy, reducing its movement speed by <b>50%%</b> for 8 seconds.\n\nHits have a <b>15%%</b> chance to <b>Rend</b> (<b>Critical hits</b> always): the enemy bleeds for the hit's damage again over 5 seconds. Stacks up to 3 times.",
-        "text": ""
+        "text": "Seus acertos com <b>Machado</b> e <b>Machado Grande</b> têm <b>50%%</b> de chance de <b>Mutilar</b> o inimigo, reduzindo a velocidade de movimento dele em <b>50%%</b> por 8 segundos.\n\nOs acertos têm <b>15%%</b> de chance de causar <b>Dilacerar</b> (<b>acertos críticos</b> sempre): o inimigo sangra pelo dano do acerto novamente ao longo de 5 segundos. Acumula até 3 vezes.",
+        "machine": true
       }
     },
     "buff:sunder:sundered": {
       "name": {
         "en": "Sundered",
-        "text": ""
+        "text": "Armadura Quebrada",
+        "machine": true
       },
       "description": {
         "en": "Armor broken: takes 25 percent more physical damage.",
-        "text": ""
+        "text": "Armadura quebrada: sofre 25 por cento mais dano físico.",
+        "machine": true
       }
     },
     "buff:sunder:crushed": {
       "name": {
         "en": "Crushed",
-        "text": ""
+        "text": "Esmagado",
+        "machine": true
       },
       "description": {
         "en": "Takes 35 percent more physical damage.",
-        "text": ""
+        "text": "Sofre 35 por cento mais dano físico.",
+        "machine": true
       }
     },
     "node:sunder": {
       "name": {
         "en": "Sunder",
-        "text": ""
+        "text": "Fender",
+        "machine": true
       },
       "description": {
         "en": "<b>Heavy attacks</b> and <b>Crash Down</b> with <b>Maces</b> and <b>Hammers</b> break armor: the enemy takes <b>25%%</b> more physical damage for 6 seconds.\n\nHitting a <b>stunned</b> enemy makes it take <b>35%%</b> more physical damage for 5 seconds.\n\nYour hits deal <b>25%%</b> more stamina damage to <b>bosses</b>.",
-        "text": ""
+        "text": "<b>Ataques pesados</b> e <b>Colapso</b> com <b>Maças</b> e <b>Martelos</b> quebram a armadura: o inimigo sofre <b>25%%</b> mais dano físico por 6 segundos.\n\nAcertar um inimigo <b>atordoado</b> faz com que ele sofra <b>35%%</b> mais dano físico por 5 segundos.\n\nSeus acertos causam <b>25%%</b> mais dano de vigor a <b>chefes</b>.",
+        "machine": true
       }
     },
     "node:lightly_fortified": {
       "name": {
         "en": "Lightly Fortified",
-        "text": ""
+        "text": "Levemente Fortificado",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Heavy Attacks</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Golpes inimigos não <b>interrompem mais seus Ataques Pesados</b>. Você ainda sofre o dano.\n\nNão protege contra ataques de chefes, atordoamentos longos ou arremessos.",
+        "machine": true
       }
     },
     "node:heavily_fortified": {
       "name": {
         "en": "Heavily Fortified",
-        "text": ""
+        "text": "Fortemente Fortificado",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Light Attacks</b> or <b>Tool swings</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Golpes inimigos não <b>interrompem mais seus Ataques Leves</b> nem seus <b>golpes com ferramentas</b>. Você ainda sofre o dano.\n\nNão protege contra ataques de chefes, atordoamentos longos ou arremessos.",
+        "machine": true
       }
     },
     "node:steady_footing": {
       "name": {
         "en": "Steady Footing",
-        "text": ""
+        "text": "Passo Firme",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Dodges</b> or <b>drawing your Bow</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Golpes inimigos não <b>interrompem mais suas Esquivas</b> nem ao <b>puxar seu Arco</b>. Você ainda sofre o dano.\n\nNão protege contra ataques de chefes, atordoamentos longos ou arremessos.",
+        "machine": true
       }
     },
     "buff:second_wind:cooldown": {
       "name": {
         "en": "Cooldown: Second Wind",
-        "text": ""
+        "text": "Recarga: Segundo Fôlego",
+        "machine": true
       },
       "description": {
         "en": "Second Wind can trigger again when this ends.",
-        "text": ""
+        "text": "Segundo Fôlego poderá ativar novamente quando isto terminar.",
+        "machine": true
       }
     },
     "buff:second_wind:proc": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "Segundo Fôlego",
+        "machine": true
       },
       "description": {
         "en": "You caught your second wind.",
-        "text": ""
+        "text": "Você recuperou seu segundo fôlego.",
+        "machine": true
       }
     },
     "node:second_wind": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "Segundo Fôlego",
+        "machine": true
       },
       "description": {
         "en": "When a hit drops you below <b>20%%</b> Health, you instantly spend your <b>Stamina</b> and <b>Mana</b> down to <b>20%%</b> and regain <b>3 Health</b> for each point spent.\n\n<b>Cooldown:</b> 3 minutes.",
-        "text": ""
+        "text": "Quando um golpe deixar você abaixo de <b>20%%</b> de Saúde, você gasta instantaneamente seu <b>Vigor</b> e seu <b>Mana</b> até <b>20%%</b> e recupera <b>3 de Saúde</b> para cada ponto gasto.\n\n<b>Tempo de recarga:</b> 3 minutos.",
+        "machine": true
       }
     },
     "node:cornered_beast": {
       "name": {
         "en": "Cornered Beast",
-        "text": ""
+        "text": "Fera Encurralada",
+        "machine": true
       },
       "description": {
         "en": "Deal <b>1%%</b> more melee damage per <b>2%%</b> Health missing.\n\nMaximum: <b>+40%%</b> damage, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "Cause <b>1%%</b> mais dano corpo a corpo para cada <b>2%%</b> de Saúde faltando.\n\nMáximo: <b>+40%%</b> de dano, atingido com <b>20%%</b> da sua Saúde máxima.",
+        "machine": true
       }
     },
     "node:indomitable": {
       "name": {
         "en": "Indomitable",
-        "text": ""
+        "text": "Indomável",
+        "machine": true
       },
       "description": {
         "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your melee attacks play faster.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "Ataque <b>1%%</b> mais rápido para cada <b>4%%</b> de Saúde faltando: seus ataques corpo a corpo ficam mais rápidos.\n\nMáximo: <b>+20%%</b> de velocidade de ataque, atingido com <b>20%%</b> da sua Saúde máxima.",
+        "machine": true
       }
     },
     "buff:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "Recuperação",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Você regenera Saúde com base na sua Constituição.",
+        "machine": true
       }
     },
     "node:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "Recuperação",
+        "machine": true
       },
       "description": {
         "en": "You regenerate <b>1</b> Health every 2 seconds per <b>2</b> points of <b>Constitution</b> while injured.",
-        "text": ""
+        "text": "Você regenera <b>1</b> de Saúde a cada 2 segundos por cada <b>2</b> pontos de <b>Constituição</b> enquanto estiver ferido.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr1": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Recuperação Rápida",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Você regenera Saúde com base na sua Constituição.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr2": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Recuperação Rápida",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Você regenera Saúde com base na sua Constituição.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr3": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Recuperação Rápida",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Você regenera Saúde com base na sua Constituição.",
+        "machine": true
       }
     },
     "node:rapid_recovery": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Recuperação Rápida",
+        "machine": true
       },
       "description": {
         "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": ""
+        "text": "<b>Recuperação</b> cura mais: a cada 2 segundos você recupera <b>2</b> / <b>3</b> / <b>4</b> de Saúde (nível 1 / 2 / 3) em vez de 1 para cada <b>2</b> pontos de <b>Constituição</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Health per 2 points of Constitution",
-        "text": ""
+        "text": "<b>+1</b> de Saúde a cada 2 pontos de Constituição",
+        "machine": true
       }
     },
     "node:dagger_lunge": {
       "name": {
         "en": "Dagger Lunge",
-        "text": ""
+        "text": "Investida de Adagas",
+        "machine": true
       },
       "description": {
         "en": "Your <b>dagger heavy attack</b> lunges <b>three times</b> as far forward.",
-        "text": ""
+        "text": "Seu <b>ataque pesado com adagas</b> avança <b>três vezes</b> mais longe para a frente.",
+        "machine": true
       }
     },
     "node:vs_scavenger": {
       "name": {
         "en": "Scavenger Bane",
-        "text": ""
+        "text": "Flagelo dos Sanguinários",
+        "machine": true
       },
       "description": {
         "en": "Damage against Scavengers is increased by <b>%k</b>.",
-        "text": ""
+        "text": "O dano contra Sanguinários aumenta em <b>%k</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> damage against Scavengers",
-        "text": ""
+        "text": "<b>+%k</b> de dano contra Sanguinários",
+        "machine": true
       }
     },
     "node:arrow_burst_simple": {
       "name": {
         "en": "Splinter Shot",
-        "text": ""
+        "text": "Tiro Estilhaçado",
+        "machine": true
       },
       "description": {
         "en": "Hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> with a <b>simple arrow</b> (wood, flint, scrap, bone, metal, obsidian, moonstone or celestium) causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "Acertar um <b>ponto fraco</b> ou atirar em um inimigo <b>pelas costas</b> com uma <b>flecha simples</b> (madeira, sílex, sucata, osso, metal, obsidiana, pedra da lua ou celéstio) causa uma explosão que aplica <b>metade</b> do dano do acerto, com seu bônus de ponto fraco ou golpe pelas costas, a cada inimigo em até <b>4 m</b>.",
+        "machine": true
       }
     },
     "node:arrow_burst": {
       "name": {
         "en": "Arrow Burst",
-        "text": ""
+        "text": "Explosão de Flecha",
+        "machine": true
       },
       "description": {
         "en": "<b>Splinter Shot</b> also works with <b>Fire</b>, <b>Ice</b>, <b>Lightning</b> and <b>Poison Arrows</b>: hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>Tiro Estilhaçado</b> também funciona com <b>Flechas de Fogo</b>, <b>Gelo</b>, <b>Relâmpago</b> e <b>Veneno</b>: acertar um <b>ponto fraco</b> ou atirar em um inimigo <b>pelas costas</b> causa uma explosão que aplica <b>metade</b> do dano do acerto, com seu bônus de ponto fraco ou golpe pelas costas, a cada inimigo em até <b>4 m</b>.",
+        "machine": true
       }
     },
     "node:evasion_lunge": {
       "name": {
         "en": "Evasive Strike",
-        "text": ""
+        "text": "Golpe Evasivo",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Evasion Attack</b> with a <b>melee weapon</b> dashes further forward.",
-        "text": ""
+        "text": "Seu <b>Ataque Evasivo</b> com uma <b>arma corpo a corpo</b> avança mais longe para a frente.",
+        "machine": true
       }
     },
     "node:persistent_caster": {
       "name": {
         "en": "Concentration",
-        "text": ""
+        "text": "Concentração Arcana",
+        "machine": true
       },
       "description": {
         "en": "When you cancel a <b>staff</b> spell before it fires, you keep your casting progress for <b>5</b> seconds.",
-        "text": ""
+        "text": "Quando você cancela um feitiço de <b>cajado</b> antes que ele seja disparado, você mantém seu progresso de conjuração por <b>5</b> segundos.",
+        "machine": true
       }
     },
     "node:echoing_throwables": {
       "name": {
         "en": "Pocket Bombs",
-        "text": ""
+        "text": "Bombas de Bolso",
+        "machine": true
       },
       "description": {
         "en": "Every enemy hit by the blast of an <b>explosive powder ball</b> has a <b>%k</b> chance to trigger a secondary explosion in a small radius for <b>%k</b> damage.",
-        "text": ""
+        "text": "Cada inimigo atingido pela explosão de uma <b>Bola de Pó Explosivo</b> tem <b>%k</b> de chance de desencadear uma explosão secundária em um pequeno raio causando <b>%k</b> de dano.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> chance and <b>+%k</b> damage",
-        "text": ""
+        "text": "<b>+%k</b> de chance e <b>+%k</b> de dano",
+        "machine": true
       }
     },
     "node:marshwalker": {
       "name": {
         "en": "Marshwalker",
-        "text": ""
+        "text": "Andarilho do Pântano",
+        "machine": true
       },
       "description": {
         "en": "Mud and tar slow you down <b>%k</b> less.",
-        "text": ""
+        "text": "Lama e piche desaceleram você <b>%k</b> menos.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "<b>%k</b> menos de lentidão",
+        "machine": true
       }
     },
     "node:far_shot": {
       "name": {
         "en": "Far Shot",
-        "text": ""
+        "text": "Tiro Distante",
+        "machine": true
       },
       "description": {
         "en": "Arrows leave your <b>bow</b> <b>%k</b> faster: they fly farther and drop less.",
-        "text": ""
+        "text": "As flechas saem do seu <b>arco</b> <b>%k</b> mais rápido: elas voam mais longe e caem menos.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> arrow speed",
-        "text": ""
+        "text": "<b>+%k</b> de velocidade das flechas",
+        "machine": true
       }
     },
     "node:snowwalker": {
       "name": {
         "en": "Snowwalker",
-        "text": ""
+        "text": "Andarilho da Neve",
+        "machine": true
       },
       "description": {
         "en": "Snow slows you down <b>%k</b> less.",
-        "text": ""
+        "text": "A neve desacelera você <b>%k</b> menos.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "<b>%k</b> menos de lentidão",
+        "machine": true
       }
     },
     "node:glider_turn": {
       "name": {
         "en": "Aerobatics",
-        "text": ""
+        "text": "Acrobacias",
+        "machine": true
       },
       "description": {
         "en": "Your <b>glider</b> turns <b>%k</b> faster.",
-        "text": ""
+        "text": "Seu <b>planador</b> vira <b>%k</b> mais rápido.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> glider turn speed",
-        "text": ""
+        "text": "<b>+%k</b> de velocidade de curva do planador",
+        "machine": true
+      }
+    },
+    "buff:grabbing_hook:rooted": {
+      "name": {
+        "en": "Rooted",
+        "text": "Enraizado",
+        "machine": true
+      },
+      "description": {
+        "en": "Rooted in place: cannot move.",
+        "text": "Enraizado no lugar: não pode se mover.",
+        "machine": true
+      }
+    },
+    "node:grabbing_hook": {
+      "name": {
+        "en": "Grabbing Hook",
+        "text": "Gancho de Agarrar",
+        "machine": true
+      },
+      "description": {
+        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
+        "text": "<b>Arpéu de Aterrissagem</b> puxa <b>qualquer</b> inimigo na sua direção, não apenas os voadores, e mais rápido. Inimigos puxados ficam <b>enraizados</b> no lugar por <b>2</b> segundos.\n\n<b>Avanço com Gancho</b> tem prioridade sobre esta habilidade.",
+        "machine": true
+      }
+    },
+    "node:feather_fall": {
+      "name": {
+        "en": "Levitation",
+        "text": "Levitação",
+        "machine": true
+      },
+      "description": {
+        "en": "Casting a <b>staff</b> spell while airborne slows down your fall briefly. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast.\n\n<b>Cost:</b> 10 Mana per second",
+        "text": "Lançar um feitiço de <b>cajado</b> no ar desacelera brevemente a sua queda. Cada feitiço eleva você ligeiramente e reinicia o dano de queda, e você continua se movendo enquanto conjura.\n\n<b>Custo:</b> 10 de Mana por segundo",
+        "machine": true
       }
     },
     "node:hook_dash": {
       "name": {
         "en": "Hook Dash",
-        "text": ""
+        "text": "Avanço com Gancho",
+        "machine": true
       },
       "description": {
         "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
-        "text": ""
+        "text": "<b>Gancho Matador de Gigantes</b> puxa você em direção a <b>qualquer</b> inimigo terrestre, não apenas os grandes.",
+        "machine": true
+      }
+    },
+    "node:rapid_blink": {
+      "name": {
+        "en": "Rapid Blink",
+        "text": "Lampejo Rápido",
+        "machine": true
+      },
+      "description": {
+        "en": "You recover faster from <b>Blink</b>: you can move, jump, block and attack again <b>55%%</b> sooner, and chain Blinks faster while moving. Without enough Mana, Blink works as usual.\n\n<b>Cost:</b> 10 Mana per Blink\n\nRequires <b>Blink</b>.",
+        "text": "Você se recupera mais rápido do <b>Lampejo</b>: pode se mover, pular, bloquear e atacar novamente <b>55%%</b> mais cedo, e encadear Lampejos mais rápido enquanto se move. Sem Mana suficiente, o Lampejo funciona normalmente.\n\n<b>Custo:</b> 10 de Mana por Lampejo\n\nRequer <b>Lampejo</b>.",
+        "machine": true
       }
     },
     "buff:flurry:tier1": {
       "name": {
         "en": "Flurry I",
-        "text": ""
+        "text": "Rajada I",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +1 Dexterity (+5%% bow and dagger damage).",
-        "text": ""
+        "text": "Seus acertos recentes com adagas concedem +1 de Destreza (+5%% de dano com arco e adagas).",
+        "machine": true
       }
     },
     "buff:flurry:tier2": {
       "name": {
         "en": "Flurry II",
-        "text": ""
+        "text": "Rajada II",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +2 Dexterity (+10%% bow and dagger damage).",
-        "text": ""
+        "text": "Seus acertos recentes com adagas concedem +2 de Destreza (+10%% de dano com arco e adagas).",
+        "machine": true
       }
     },
     "buff:flurry:tier3": {
       "name": {
         "en": "Flurry III",
-        "text": ""
+        "text": "Rajada III",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +3 Dexterity (+15%% bow and dagger damage).",
-        "text": ""
+        "text": "Seus acertos recentes com adagas concedem +3 de Destreza (+15%% de dano com arco e adagas).",
+        "machine": true
       }
     },
     "buff:flurry:tier4": {
       "name": {
         "en": "Flurry IV",
-        "text": ""
+        "text": "Rajada IV",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +4 Dexterity (+20%% bow and dagger damage).",
-        "text": ""
+        "text": "Seus acertos recentes com adagas concedem +4 de Destreza (+20%% de dano com arco e adagas).",
+        "machine": true
       }
     },
     "buff:flurry:tier5": {
       "name": {
         "en": "Flurry V",
-        "text": ""
+        "text": "Rajada V",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +5 Dexterity (+25%% bow and dagger damage).",
-        "text": ""
+        "text": "Seus acertos recentes com adagas concedem +5 de Destreza (+25%% de dano com arco e adagas).",
+        "machine": true
       }
     },
     "buff:flurry:tier6": {
       "name": {
         "en": "Flurry VI",
-        "text": ""
+        "text": "Rajada VI",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +6 Dexterity (+30%% bow and dagger damage).",
-        "text": ""
+        "text": "Seus acertos recentes com adagas concedem +6 de Destreza (+30%% de dano com arco e adagas).",
+        "machine": true
       }
     },
     "buff:flurry:tier7": {
       "name": {
         "en": "Flurry VII",
-        "text": ""
+        "text": "Rajada VII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +7 Dexterity (+35%% bow and dagger damage).",
-        "text": ""
+        "text": "Seus acertos recentes com adagas concedem +7 de Destreza (+35%% de dano com arco e adagas).",
+        "machine": true
       }
     },
     "buff:flurry:tier8": {
       "name": {
         "en": "Flurry VIII",
-        "text": ""
+        "text": "Rajada VIII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +8 Dexterity (+40%% bow and dagger damage).",
-        "text": ""
+        "text": "Seus acertos recentes com adagas concedem +8 de Destreza (+40%% de dano com arco e adagas).",
+        "machine": true
       }
     },
     "buff:flurry:tier9": {
       "name": {
         "en": "Flurry IX",
-        "text": ""
+        "text": "Rajada IX",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +9 Dexterity (+45%% bow and dagger damage).",
-        "text": ""
+        "text": "Seus acertos recentes com adagas concedem +9 de Destreza (+45%% de dano com arco e adagas).",
+        "machine": true
       }
     },
     "buff:flurry:tier10": {
       "name": {
         "en": "Flurry X",
-        "text": ""
+        "text": "Rajada X",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +10 Dexterity (+50%% bow and dagger damage).",
-        "text": ""
+        "text": "Seus acertos recentes com adagas concedem +10 de Destreza (+50%% de dano com arco e adagas).",
+        "machine": true
       }
     },
     "node:flurry": {
       "name": {
         "en": "Flurry",
-        "text": ""
+        "text": "Rajada",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": ""
+        "text": "Cada golpe de <b>adaga</b> que acerta um inimigo vivo concede <b>+1 de Destreza</b> por um curto período, até <b>3 segundos</b> no nível 3. Cada acúmulo desaparece por conta própria, até <b>+10 de Destreza</b>.\n\nA Destreza aumenta o dano de arco e adagas em 5%% por ponto.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1 second</b> per stack",
-        "text": ""
+        "text": "<b>+1 segundo</b> por acúmulo",
+        "machine": true
+      }
+    },
+    "node:sidestep": {
+      "name": {
+        "en": "Sidestep",
+        "text": "Passo Lateral",
+        "machine": true
+      },
+      "description": {
+        "en": "Each <b>dodge</b> grants <b>1</b> stack of <b>Flurry</b>, which lasts as long as the stacks of your current Flurry level.\n\nRequires <b>Flurry</b>. Works with <b>Strategic Maneuver</b>, not with <b>Blink</b>.",
+        "text": "Cada <b>esquiva</b> concede <b>1</b> acúmulo de <b>Rajada</b>, que dura o mesmo tempo que os acúmulos do seu nível atual de Rajada.\n\nRequer <b>Rajada</b>. Funciona com <b>Manobra Estratégica</b>, não com <b>Lampejo</b>.",
+        "machine": true
       }
     },
     "buff:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "Cortar e Fatiar",
+        "machine": true
       },
       "description": {
         "en": "Your next melee attack deals 50%% more damage.",
-        "text": ""
+        "text": "Seu próximo ataque corpo a corpo causa 50%% mais dano.",
+        "machine": true
       }
     },
     "node:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "Cortar e Fatiar",
+        "machine": true
       },
       "description": {
         "en": "After a <b>Critical Strike</b> with a <b>Bow</b>, the damage of your next <b>melee</b> attack within 10 seconds is increased by <b>50%%</b>.",
-        "text": ""
+        "text": "Após um <b>Acerto Crítico</b> com um <b>Arco</b>, o dano do seu próximo ataque <b>corpo a corpo</b> em até 10 segundos aumenta em <b>50%%</b>.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier1": {
       "name": {
         "en": "Steady Aim I",
-        "text": ""
+        "text": "Mira Firme I",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 20%% more damage.",
-        "text": ""
+        "text": "Manter a mira faz com que sua próxima flecha cause 20%% mais dano.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier2": {
       "name": {
         "en": "Steady Aim II",
-        "text": ""
+        "text": "Mira Firme II",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 40%% more damage.",
-        "text": ""
+        "text": "Manter a mira faz com que sua próxima flecha cause 40%% mais dano.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier3": {
       "name": {
         "en": "Steady Aim III",
-        "text": ""
+        "text": "Mira Firme III",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 60%% more damage.",
-        "text": ""
+        "text": "Manter a mira faz com que sua próxima flecha cause 60%% mais dano.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier4": {
       "name": {
         "en": "Steady Aim IV",
-        "text": ""
+        "text": "Mira Firme IV",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 80%% more damage.",
-        "text": ""
+        "text": "Manter a mira faz com que sua próxima flecha cause 80%% mais dano.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier5": {
       "name": {
         "en": "Steady Aim V",
-        "text": ""
+        "text": "Mira Firme V",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 100%% more damage.",
-        "text": ""
+        "text": "Manter a mira faz com que sua próxima flecha cause 100%% mais dano.",
+        "machine": true
       }
     },
     "node:steady_aim": {
       "name": {
         "en": "Steady Aim",
-        "text": ""
+        "text": "Mira Firme",
+        "machine": true
       },
       "description": {
         "en": "Holding your <b>Bow</b> at full draw increases the damage of your shot by <b>20%%</b>, and by another <b>20%%</b> for every second you hold your aim, up to <b>100%%</b>.",
-        "text": ""
+        "text": "Manter seu <b>Arco</b> totalmente puxado aumenta o dano do seu disparo em <b>20%%</b>, e em mais <b>20%%</b> para cada segundo em que você mantiver a mira, até <b>100%%</b>.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier1": {
       "name": {
         "en": "Arcane Charge 1",
-        "text": ""
+        "text": "Carga Arcana 1",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 1%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 1%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier2": {
       "name": {
         "en": "Arcane Charge 2",
-        "text": ""
+        "text": "Carga Arcana 2",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 2%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 2%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier3": {
       "name": {
         "en": "Arcane Charge 3",
-        "text": ""
+        "text": "Carga Arcana 3",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 3%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 3%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier4": {
       "name": {
         "en": "Arcane Charge 4",
-        "text": ""
+        "text": "Carga Arcana 4",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 4%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 4%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier5": {
       "name": {
         "en": "Arcane Charge 5",
-        "text": ""
+        "text": "Carga Arcana 5",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 5%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 5%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier6": {
       "name": {
         "en": "Arcane Charge 6",
-        "text": ""
+        "text": "Carga Arcana 6",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 6%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 6%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier7": {
       "name": {
         "en": "Arcane Charge 7",
-        "text": ""
+        "text": "Carga Arcana 7",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 7%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 7%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier8": {
       "name": {
         "en": "Arcane Charge 8",
-        "text": ""
+        "text": "Carga Arcana 8",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 8%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 8%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier9": {
       "name": {
         "en": "Arcane Charge 9",
-        "text": ""
+        "text": "Carga Arcana 9",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 9%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 9%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier10": {
       "name": {
         "en": "Arcane Charge 10",
-        "text": ""
+        "text": "Carga Arcana 10",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 10%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 10%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier11": {
       "name": {
         "en": "Arcane Charge 11",
-        "text": ""
+        "text": "Carga Arcana 11",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 11%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 11%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier12": {
       "name": {
         "en": "Arcane Charge 12",
-        "text": ""
+        "text": "Carga Arcana 12",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 12%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 12%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier13": {
       "name": {
         "en": "Arcane Charge 13",
-        "text": ""
+        "text": "Carga Arcana 13",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 13%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 13%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier14": {
       "name": {
         "en": "Arcane Charge 14",
-        "text": ""
+        "text": "Carga Arcana 14",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 14%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 14%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier15": {
       "name": {
         "en": "Arcane Charge 15",
-        "text": ""
+        "text": "Carga Arcana 15",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 15%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 15%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier16": {
       "name": {
         "en": "Arcane Charge 16",
-        "text": ""
+        "text": "Carga Arcana 16",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 16%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 16%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier17": {
       "name": {
         "en": "Arcane Charge 17",
-        "text": ""
+        "text": "Carga Arcana 17",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 17%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 17%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier18": {
       "name": {
         "en": "Arcane Charge 18",
-        "text": ""
+        "text": "Carga Arcana 18",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 18%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 18%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier19": {
       "name": {
         "en": "Arcane Charge 19",
-        "text": ""
+        "text": "Carga Arcana 19",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 19%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 19%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier20": {
       "name": {
         "en": "Arcane Charge 20",
-        "text": ""
+        "text": "Carga Arcana 20",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 20%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Seu próximo feitiço de cajado carrega 20%% mais rápido por nível de Carga Arcana.",
+        "machine": true
       }
     },
     "node:arcane_charge": {
       "name": {
         "en": "Arcane Charge",
-        "text": ""
+        "text": "Carga Arcana",
+        "machine": true
       },
       "description": {
         "en": "Each <b>melee</b> hit on an enemy reduces the <b>Charge Time</b> of your next <b>staff</b> spell by <b>%k</b>, stacking up to <b>20</b> times. The stacks last until a staff spell hits.",
-        "text": ""
+        "text": "Cada acerto <b>corpo a corpo</b> em um inimigo reduz o <b>Tempo de Carga</b> do seu próximo feitiço de <b>cajado</b> em <b>%k</b>, acumulando até <b>20</b> vezes. Os acúmulos duram até que um feitiço de cajado acerte.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>-%k</b> Charge Time per stack",
-        "text": ""
+        "text": "<b>-%k</b> de Tempo de Carga por acúmulo",
+        "machine": true
       }
     },
     "node:combat_medicine": {
       "name": {
         "en": "Combat Medicine",
-        "text": ""
+        "text": "Medicina de Combate",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Bandages</b> keep healing you in combat: being hit no longer interrupts them.",
-        "text": ""
+        "text": "Suas <b>Bandagens</b> continuam curando você em combate: ser atingido não as interrompe mais.",
+        "machine": true
       }
     },
     "node:death_from_above": {
       "name": {
         "en": "Crash Down: Impact",
-        "text": ""
+        "text": "Colapso: Impacto",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Crash Down</b> with a <b>two-handed weapon</b> or <b>daggers</b> hits enemies within 4 m instead of 2.4 m.",
-        "text": ""
+        "text": "Seu <b>Colapso</b> com uma <b>arma de duas mãos</b> ou <b>adagas</b> atinge inimigos em um raio de 4 m em vez de 2.4 m.",
+        "machine": true
       }
     },
     "node:point_blank": {
       "name": {
         "en": "Point Blank",
-        "text": ""
+        "text": "À Queima-roupa",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies within <b>10 m</b>, but <b>-25%%</b> beyond <b>15 m</b>. Does nothing if you also have <b>Artillery</b>.",
-        "text": ""
+        "text": "Suas <b>flechas</b> causam <b>+25%%</b> de dano a inimigos em até <b>10 m</b>, mas <b>-25%%</b> além de <b>15 m</b>. Não faz nada se você também tiver <b>Artilharia</b>.",
+        "machine": true
       }
     },
     "node:artillery": {
       "name": {
         "en": "Artillery",
-        "text": ""
+        "text": "Artilharia",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies beyond <b>15 m</b>, but <b>-25%%</b> within <b>10 m</b>. Replaces <b>Point Blank</b> if you have both.",
-        "text": ""
+        "text": "Suas <b>flechas</b> causam <b>+25%%</b> de dano a inimigos além de <b>15 m</b>, mas <b>-25%%</b> em até <b>10 m</b>. Substitui <b>À Queima-roupa</b> se você tiver ambas.",
+        "machine": true
       }
     },
     "buff:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "Saque Rápido",
+        "machine": true
       },
       "description": {
         "en": "After a dodge: your bow draws faster.",
-        "text": ""
+        "text": "Após uma esquiva: seu arco é puxado mais rápido.",
+        "machine": true
       }
     },
     "node:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "Saque Rápido",
+        "machine": true
       },
       "description": {
         "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": ""
+        "text": "Por <b>3</b> segundos após uma <b>esquiva</b>, seu <b>arco</b> é puxado <b>%k</b> mais rápido.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": ""
+        "text": "<b>+%k</b> de velocidade ao puxar o arco após esquivar",
+        "machine": true
       }
     },
     "node:versatile_combatant": {
       "name": {
         "en": "Versatile Combatant",
-        "text": ""
+        "text": "Combatente Versátil",
+        "machine": true
       },
       "description": {
         "en": "A hit with a <b>Sword</b>, <b>Axe</b> or <b>Mace</b> whose specialization you know primes the other two weapon types for <b>5</b> seconds. Your next hit with one of them triggers its specialization for sure:\n\n<b>Cleave</b> strikes the two closest enemies, <b>Maim</b> slows and makes the enemy bleed, <b>Sunder</b> breaks armor and crushes with any attack, no stun needed.",
-        "text": ""
+        "text": "Um acerto com uma <b>Espada</b>, <b>Machado</b> ou <b>Maça</b> cuja especialização você conheça prepara os outros dois tipos de arma por <b>5</b> segundos. Seu próximo acerto com um deles ativa sua especialização com certeza:\n\n<b>Clivar</b> atinge os dois inimigos mais próximos, <b>Mutilar</b> desacelera e faz o inimigo sangrar, <b>Fender</b> quebra a armadura e esmaga com qualquer ataque, sem precisar atordoar.",
+        "machine": true
       }
     },
     "buff:elemental_ice:encrusted": {
       "name": {
         "en": "Encrusted in Frost",
-        "text": ""
+        "text": "Coberto de Geada",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "Velocidade de movimento reduzida em 50 por cento.",
+        "machine": true
       }
     },
     "node:elemental_ice": {
       "name": {
         "en": "Cryomancy",
-        "text": ""
+        "text": "Criomancia",
+        "machine": true
       },
       "description": {
         "en": "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\nWith the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.",
-        "text": ""
+        "text": "A Criomancia faz com que suas <b>Flechas de Gelo Eterno</b> e o feitiço <b>Raio de Gelo</b> (e seu chão congelado) apliquem <b>Coberto de Geada</b> por 8 segundos: o inimigo se move <b>50%%</b> mais devagar. Substitui a lentidão própria do Raio de Gelo. Uma <b>Explosão de Flecha</b> de uma Flecha de Gelo Eterno cobre de geada cada inimigo atingido.\n\nCom a habilidade correspondente, Coberto de Geada se combina com as outras desvantagens elementais:\n\n<b>Veneno Vil</b> (Venomancia): <b>Veneno Congelado</b> por 10 segundos: <b>70%%</b> mais lento, <b>25%%</b> mais dano físico sofrido e o veneno causa dano <b>duas vezes mais rápido</b>.\n\n<b>Chamuscado</b> (Piromancia): <b>Choque Térmico</b>: o inimigo fica <b>50%%</b> mais lento e, após <b>3 segundos</b>, uma explosão de geada causa <b>100%%</b> do dano do acerto a cada inimigo em até <b>3 m</b> e os cobre de geada.\n\n<b>Eletrificado</b> (Eletromancia): você recebe <b>Escudo Estático</b>: o próximo golpe que você sofrer não causa dano físico nem mágico.",
+        "machine": true
       }
     },
     "buff:elemental_poison:vile": {
       "name": {
         "en": "Vile Poison",
-        "text": ""
+        "text": "Veneno Vil",
+        "machine": true
       },
       "description": {
         "en": "Poisoned: takes 15 percent more physical damage (not with Acid Bite's weakness: the highest applies).",
-        "text": ""
+        "text": "Envenenado: sofre 15 por cento mais dano físico (não acumula com a fraqueza de Picada de ácido: aplica-se a maior).",
+        "machine": true
       }
     },
     "buff:elemental_poison:frozen": {
       "name": {
         "en": "Frozen Poison",
-        "text": ""
+        "text": "Veneno Congelado",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 70 percent, takes 25 percent more physical damage, and poison damage every half second.",
-        "text": ""
+        "text": "Velocidade de movimento reduzida em 70 por cento, sofre 25 por cento mais dano físico e dano de veneno a cada meio segundo.",
+        "machine": true
       }
     },
     "node:elemental_poison": {
       "name": {
         "en": "Venomancy",
-        "text": ""
+        "text": "Venomancia",
+        "machine": true
       },
       "description": {
         "en": "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\nWith the matching skill, Vile Poison combines with the other elemental debuffs:\n\n<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of 50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "A Venomancia faz com que suas <b>Flechas Venenosas</b> e o feitiço <b>Picada de ácido</b> (seu cone e seu chão ácido) apliquem <b>Veneno Vil</b> por 8 segundos: o inimigo sofre <b>15%%</b> mais dano físico e <b>12%%</b> do dano do acerto como veneno a cada segundo. Uma <b>Explosão de Flecha</b> de uma Flecha Venenosa envenena cada inimigo atingido. A fraqueza própria de Picada de ácido não acumula com ele: aplica-se a maior.\n\nCom a habilidade correspondente, Veneno Vil se combina com as outras desvantagens elementais:\n\n<b>Chamuscado</b> (Piromancia): o inimigo <b>explode</b> causando <b>50%%</b> do dano do acerto a cada inimigo em até <b>3 m</b>.\n\n<b>Coberto de Geada</b> (Criomancia): <b>Veneno Congelado</b> por 10 segundos: <b>70%%</b> mais lento (em vez de 50%%), <b>25%%</b> mais dano físico sofrido e o veneno causa dano <b>duas vezes mais rápido</b>.\n\n<b>Eletrificado</b> (Eletromancia): <b>Veneno Estático</b> por 10 segundos: <b>20%%</b> do dano do acerto como veneno a cada segundo e <b>4%%</b> de perda de vigor; seus acertos o espalham para cada inimigo em até <b>4 m</b>.",
+        "machine": true
       }
     },
     "buff:elemental_fire:scorched": {
       "name": {
         "en": "Scorched",
-        "text": ""
+        "text": "Chamuscado",
+        "machine": true
       },
       "description": {
         "en": "Takes fire damage every second and leaves a trail of fire.",
-        "text": ""
+        "text": "Sofre dano de fogo a cada segundo e deixa um rastro de fogo.",
+        "machine": true
       }
     },
     "buff:elemental_fire:fuse": {
       "name": {
         "en": "Thermal Shock",
-        "text": ""
+        "text": "Choque Térmico",
+        "machine": true
       },
       "description": {
         "en": "Fire and ice collide: explodes in 3 seconds, dealing the damage of the hit that lit it to everything around it.",
-        "text": ""
+        "text": "Fogo e gelo colidem: explode em 3 segundos, causando o dano do acerto que o acendeu a tudo ao redor.",
+        "machine": true
       }
     },
     "buff:elemental_fire:trail_burn": {
       "name": {
         "en": "Burning Trail",
-        "text": ""
+        "text": "Rastro Ardente",
+        "machine": true
       },
       "description": {
         "en": "Burning in a trail of fire.",
-        "text": ""
+        "text": "Queimando em um rastro de fogo.",
+        "machine": true
       }
     },
     "node:elemental_fire": {
       "name": {
         "en": "Pyromancy",
-        "text": ""
+        "text": "Piromancia",
+        "machine": true
       },
       "description": {
         "en": "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\nWith the matching skill, Scorched combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "A Piromancia faz com que suas <b>Flechas de Fogo Eterno</b> e os feitiços <b>Raio de Fogo</b> e <b>Bola de Fogo</b> apliquem <b>Chamuscado</b> por 8 segundos: o inimigo sofre <b>10%%</b> do dano do acerto como fogo a cada segundo, e as chamas espalham <b>5%%</b> por segundo para inimigos em até <b>2.5 m</b>. Uma <b>Explosão de Flecha</b> de uma Flecha de Fogo Eterno chamusca cada inimigo atingido.\n\nCom a habilidade correspondente, Chamuscado se combina com as outras desvantagens elementais:\n\n<b>Veneno Vil</b> (Venomancia): o inimigo <b>explode</b> causando <b>50%%</b> do dano do acerto a cada inimigo em até <b>3 m</b>.\n\n<b>Coberto de Geada</b> (Criomancia): <b>Choque Térmico</b>: o inimigo fica <b>50%%</b> mais lento e, após <b>3 segundos</b>, uma explosão de geada causa <b>100%%</b> do dano do acerto a cada inimigo em até <b>3 m</b> e os cobre de geada.\n\n<b>Eletrificado</b> (Eletromancia): o inimigo fica <b>ionizado</b>: ele puxa todos os inimigos em até <b>3 m</b> em sua direção por 6 segundos.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:drain": {
       "name": {
         "en": "Electrified",
-        "text": ""
+        "text": "Eletrificado",
+        "machine": true
       },
       "description": {
         "en": "Loses stamina every second.",
-        "text": ""
+        "text": "Perde vigor a cada segundo.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static": {
       "name": {
         "en": "Static Poison",
-        "text": ""
+        "text": "Veneno Estático",
+        "machine": true
       },
       "description": {
         "en": "Takes poison damage and loses stamina every second; hitting it spreads it to enemies nearby.",
-        "text": ""
+        "text": "Sofre dano de veneno e perde vigor a cada segundo; acertá-lo espalha o efeito para inimigos próximos.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static_shell": {
       "name": {
         "en": "Static Shell",
-        "text": ""
+        "text": "Escudo Estático",
+        "machine": true
       },
       "description": {
         "en": "The next hit you take deals no physical or magical damage. Poison still gets through.",
-        "text": ""
+        "text": "O próximo golpe que você sofrer não causa dano físico nem mágico. O veneno ainda atravessa.",
+        "machine": true
       }
     },
     "node:elemental_lightning": {
       "name": {
         "en": "Electromancy",
-        "text": ""
+        "text": "Eletromancia",
+        "machine": true
       },
       "description": {
         "en": "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second (+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> from a Voltaic Arrow electrifies every enemy it hits.\n\nWith the matching skill, Electrified combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "A Eletromancia faz com que suas <b>Flechas Elétricas Eternas</b> e o feitiço <b>Corrente de Relâmpagos</b> apliquem <b>Eletrificado</b> por 8 segundos: o inimigo perde <b>3%%</b> do vigor máximo a cada segundo (+5%% por DES e INT), e esvaziá-lo <b>atordoa</b> o inimigo. Uma <b>Explosão de Flecha</b> de uma Flecha Elétrica eletrifica cada inimigo atingido.\n\nCom a habilidade correspondente, Eletrificado se combina com as outras desvantagens elementais:\n\n<b>Veneno Vil</b> (Venomancia): <b>Veneno Estático</b> por 10 segundos: <b>20%%</b> do dano do acerto como veneno a cada segundo e <b>4%%</b> de perda de vigor; seus acertos o espalham para cada inimigo em até <b>4 m</b>.\n\n<b>Coberto de Geada</b> (Criomancia): você recebe <b>Escudo Estático</b>: o próximo golpe que você sofrer não causa dano físico nem mágico.\n\n<b>Chamuscado</b> (Piromancia): o inimigo fica <b>ionizado</b>: ele puxa todos os inimigos em até <b>3 m</b> em sua direção por 6 segundos.",
+        "machine": true
       }
     },
     "node:flame_protect_me": {
       "name": {
         "en": "Flame, protect me",
-        "text": ""
+        "text": "Chama, proteja-me",
+        "machine": true
       },
       "description": {
         "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": ""
+        "text": "Você ganha armadura física e mágica para cada ponto de <b>Espírito</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> physical and magical armor per point of Spirit",
-        "text": ""
+        "text": "<b>+1</b> de armadura física e mágica por ponto de Espírito",
+        "machine": true
       }
     },
     "node:sapper": {
       "name": {
         "en": "Sapper",
-        "text": ""
+        "text": "Sapador",
+        "machine": true
       },
       "description": {
         "en": "<b>Explosive powder balls</b> (all three tiers) deal <b>%k</b> more damage to terrain.",
-        "text": ""
+        "text": "<b>Bolas de Pó Explosivo</b> (todos os três níveis) causam <b>%k</b> mais dano ao terreno.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> terrain damage per level",
-        "text": ""
+        "text": "<b>+%k</b> de dano ao terreno por nível",
+        "machine": true
       }
     },
     "buff:bards_melody:tier1": {
       "name": {
         "en": "Melody: Heartseeker I",
-        "text": ""
+        "text": "Melodia: Caça-corações I",
+        "machine": true
       },
       "description": {
         "en": "+2%% Critical Chance.",
-        "text": ""
+        "text": "+2%% de Chance de Crítico.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier2": {
       "name": {
         "en": "Melody: Heartseeker II",
-        "text": ""
+        "text": "Melodia: Caça-corações II",
+        "machine": true
       },
       "description": {
         "en": "+4%% Critical Chance and +5%% Critical Damage.",
-        "text": ""
+        "text": "+4%% de Chance de Crítico e +5%% de Dano Crítico.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier3": {
       "name": {
         "en": "Melody: Heartseeker III",
-        "text": ""
+        "text": "Melodia: Caça-corações III",
+        "machine": true
       },
       "description": {
         "en": "+6%% Critical Chance and +10%% Critical Damage.",
-        "text": ""
+        "text": "+6%% de Chance de Crítico e +10%% de Dano Crítico.",
+        "machine": true
       }
     },
     "node:bards_melody": {
       "name": {
         "en": "Melody: Heartseeker",
-        "text": ""
+        "text": "Melodia: Caça-corações",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument for <b>10 seconds</b> grants a <b>30 minute</b> critical strike bonus based on instrument quality:\nCommon: <b>+2%%</b> Critical Chance.\nRare: <b>+4%%</b> Critical Chance, <b>+5%%</b> Critical Damage.\nEpic: <b>+6%%</b> Critical Chance, <b>+10%%</b> Critical Damage.",
-        "text": ""
+        "text": "Tocar um instrumento musical por <b>10 segundos</b> concede um bônus de acerto crítico de <b>30 minutos</b> com base na qualidade do instrumento:\nComum: <b>+2%%</b> de Chance de Crítico.\nRaro: <b>+4%%</b> de Chance de Crítico, <b>+5%%</b> de Dano Crítico.\nÉpico: <b>+6%%</b> de Chance de Crítico, <b>+10%%</b> de Dano Crítico.",
+        "machine": true
       }
     },
     "node:night_song": {
       "name": {
         "en": "Melody of the Sun",
-        "text": ""
+        "text": "Melodia do Sol",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument at <b>night</b> while <b>sheltered</b> and <b>warm</b> accelerates the passage of night just like sleeping in a bed.",
-        "text": ""
+        "text": "Tocar um instrumento musical à <b>noite</b> enquanto estiver <b>abrigado</b> e <b>aquecido</b> acelera a passagem da noite exatamente como dormir em uma cama.",
+        "machine": true
       }
     },
     "node:wandweaving": {
       "name": {
         "en": "Wandweaving",
-        "text": ""
+        "text": "Tecelão de Varinhas",
+        "machine": true
       },
       "description": {
         "en": "Your <b>wands</b> fire faster: the whole shot plays faster, casting motion included. <b>%k</b> more shots per second.",
-        "text": ""
+        "text": "Suas <b>varinhas</b> disparam mais rápido: todo o disparo acontece mais rápido, incluindo o movimento de conjuração. <b>%k</b> mais disparos por segundo.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> wand fire rate",
-        "text": ""
+        "text": "<b>+%k</b> de cadência de disparo com varinha",
+        "machine": true
       }
     },
     "node:long_throw": {
       "name": {
         "en": "Heater",
-        "text": ""
+        "text": "Arremesso Potente",
+        "machine": true
       },
       "description": {
         "en": "You throw <b>Explosive Powder Balls</b> of all tiers <b>%k</b> faster, so they fly farther.",
-        "text": ""
+        "text": "Você arremessa <b>Bolas de Pó Explosivo</b> de todos os níveis <b>%k</b> mais rápido, fazendo com que voem mais longe.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> explosive powder ball velocity",
-        "text": ""
+        "text": "<b>+%k</b> de velocidade de bola de pó explosivo",
+        "machine": true
       }
     },
     "node:fancy_footwork": {
       "name": {
         "en": "Fancy Footwork",
-        "text": ""
+        "text": "Jogo de Pés",
+        "machine": true
       },
       "description": {
         "en": "You move <b>%k</b> faster while aiming, charging, or firing a <b>bow</b>, <b>staff</b>, or <b>wand</b>.",
-        "text": ""
+        "text": "Você se move <b>%k</b> mais rápido enquanto mira, carrega ou dispara um <b>arco</b>, <b>cajado</b> ou <b>varinha</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed while aiming or firing ranged weapons",
-        "text": ""
+        "text": "<b>+%k</b> de velocidade de movimento ao mirar ou disparar armas à distância",
+        "machine": true
       }
     },
     "node:drenched_dog": {
       "name": {
         "en": "Drenched Dog",
-        "text": ""
+        "text": "Cão Encharcado",
+        "machine": true
       },
       "description": {
         "en": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>5%%</b> instead of <b>10%%</b>.\n<b>Wet</b> lasts <b>3</b> minutes shorter.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%%</b> but increases <b>Fire Resistance</b> by <b>30%%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
-        "text": ""
+        "text": "Enfraquece o efeito das desvantagens <b>Molhado</b> e <b>Encharcado</b>.\n\nO Vigor e a Regeneração de Vigor são reduzidos em <b>5%%</b> em vez de <b>10%%</b>.\n<b>Molhado</b> dura <b>3</b> minutos a menos.\n\n<b>Molhado</b> \nreduz o Vigor e a Regeneração de Vigor em <b>30%%</b> por <b>15</b> minutos. Calor reduz o restante da duração.\n\n<b>Encharcado</b> \nreduz o Vigor e a Regeneração de Vigor em <b>30%%</b> por <b>30</b> segundos. Também reduz as <b>Resistências a Gelo e Eletricidade</b> em <b>30%%</b>, mas aumenta a <b>Resistência a Fogo</b> em <b>30%%</b>.\nÉ possível aplicar <b>Encharcado</b> a inimigos.\nA duração de <b>Encharcado</b> não pode ser reduzida por calor, e a condição muda para a desvantagem <b>Molhado</b> quando terminar.",
+        "machine": true
+      }
+    },
+    "node:breathing_technique": {
+      "name": {
+        "en": "Breathing Technique",
+        "text": "Técnica de Respiração",
+        "machine": true
+      },
+      "description": {
+        "en": "Your Stamina Regeneration builds up to its full speed in <b>%k</b> less time.",
+        "text": "Sua Regeneração de Vigor atinge a velocidade máxima em <b>%k</b> menos tempo.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>-%k</b> build-up time",
+        "text": "<b>-%k</b> de tempo de acúmulo",
+        "machine": true
       }
     },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
-        "text": ""
+        "text": "Um soco com poder mágico que empurra e atordoa os inimigos.\n\nSubstitui seus ataques desarmados, desde que você tenha o Mana necessário disponível.\nCom uma varinha ou cajado em mãos, pressione a tecla de habilidade para lançá-lo: quando o soco acertar, sua força ecoa para cada inimigo em até 3 m do alvo.\n\n<b>Custo:</b> %k de Mana",
+        "machine": true
       }
     },
     "vanilla:v_kick": {
       "description": {
         "en": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force, hurls it back and up into the air and fills its <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\nThis counts as a heavy attack.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "Quando equipar uma Arma Corpo a Corpo, poderá executar um Chute atacando enquanto bloqueia.\n\nO Chute causa pouco dano, mas acerta o inimigo com uma força enorme, arremessando-o para trás e para o alto e enchendo a <i>Barra de Atordoamento</i> dele.\n\nO aumento da <i>Barra de Atordoamento</i> é dimensionado com a Destreza.\nO tempo de atordoamento depende do tamanho do inimigo.\nIsto conta como um ataque pesado.\n\n<b>Dominação</b> \nAtacar inimigos que estiverem bloqueando ou aparar seus ataques enche a <i>Barra de Atordoamento</i> deles até que sejam <b>dominados</b>.\nInimigos <b>Dominados</b> ficam vulneráveis a Ataques Impiedosos.",
+        "machine": true
       }
     },
     "buff:v_sneak_attack:ambush": {
       "name": {
         "en": "Ambush",
-        "text": ""
+        "text": "Emboscada",
+        "machine": true
       },
       "description": {
         "en": "Entering combat: +100%% dagger damage and +50%% movement speed for 5 seconds.",
-        "text": ""
+        "text": "Ao entrar em combate: +100%% de dano de adaga e +50%% de velocidade de movimento por 5 segundos.",
+        "machine": true
       }
     },
     "vanilla:v_sneak_attack": {
       "description": {
         "en": "Perform a <b>Sneak Attack</b> by sneaking up to an unaware enemy and pressing <b>%k</b>.\n\n<b>Sneak Attack</b> deals <b>+900%%</b> increased damage.\n\nWhen you enter combat, your <b>dagger</b> damage is increased by <b>100%%</b> and your movement speed by <b>50%%</b> for <b>5</b> seconds, no more than once every <b>45</b> seconds.\n\nWands, Staves and Bows cannot perform Sneak Attacks.",
-        "text": ""
+        "text": "Realize um <b>Ataque Sorrateiro</b> se esgueirando até um inimigo distraído e pressionando <b>%k</b>.\n\n<b>Ataque Sorrateiro</b> causa dano aumentado em <b>+900%%</b>.\n\nQuando você entra em combate, seu dano de <b>adaga</b> aumenta em <b>100%%</b> e sua velocidade de movimento em <b>50%%</b> por <b>5</b> segundos, no máximo uma vez a cada <b>45</b> segundos.\n\nVarinhas, Cajados e Arcos não conseguem realizar um Ataque Sorrateiro.",
+        "machine": true
       }
     },
     "vanilla:v_power_parry": {
       "description": {
         "en": "Your parries fill the enemy's <i>Stun Bar</i> by <b>%k</b> more. The Parry value of your equipment stays the same.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "Suas aparadas enchem a <i>barra de atordoamento</i> do inimigo em <b>%k</b> a mais. O valor de Aparar do seu equipamento continua o mesmo.\n\n<b>Aparada</b>\nVocê pode bloquear com qualquer arma corpo a corpo, protetor ou escudo. Bloquear no momento certo <b>aparará</b> o ataque e preencherá a <i>barra de atordoamento</i> do inimigo.\nEspere até perceber um <b>clarão</b> no inimigo ou projétil para aparar.\n\n<b>Dominação</b> \nAtacar inimigos que estiverem bloqueando ou aparar seus ataques enche a <i>Barra de Atordoamento</i> deles até que sejam <b>dominados</b>.\nInimigos <b>Dominados</b> ficam vulneráveis a Ataques Impiedosos.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
-        "text": ""
+        "text": "<b>%k</b> a mais de preenchimento da <i>barra de atordoamento</i> por aparada e nível",
+        "machine": true
+      }
+    },
+    "vanilla:v_ranger": {
+      "name": {
+        "en": "Wingfoot",
+        "text": "Pés Alados",
+        "machine": true
+      },
+      "description": {
+        "en": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+        "text": "Aumenta seus atributos Destreza e Resistência em <b>%k</b>.\n\nA Regeneração de Vigor Base é aumentada em <b>%k</b>."
+      },
+      "per_level": {
+        "en": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+        "text": "<b>%k</b> Destreza e Resistência por nível.\n<b>%k</b> de Regeneração de Vigor por nível"
+      }
+    },
+    "vanilla:v_fishermans_resolve": {
+      "description": {
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
+        "text": "Aumenta sua Resistência de Pesca em <b>%k</b>.\n\nPermite disputas prolongadas com peixes fisgados.\n\nVocê pode prender a respiração debaixo d'água por mais <b>5</b> segundos por nível.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level",
+        "text": "<b>%k</b> de Resistência de Pesca e <b>5</b> segundos de fôlego por nível",
+        "machine": true
+      }
+    },
+    "vanilla:v_swiftshot_sustenance": {
+      "description": {
+        "en": "Defeating an enemy with a Bow or Dagger has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+        "text": "Derrotar um inimigo com um Arco ou Adaga tem <b>%k</b> de chance de gerar um Orbe de Vigor.\n\nColetar um Orbe restaura <b>10%%</b> do recurso respectivo.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": "<b>%k</b> de chance por nível"
+      }
+    },
+    "vanilla:v_echoing_explosives": {
+      "description": {
+        "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
+        "text": "Cada inimigo atingido por uma <b>Flecha Impactante</b> tem <b>20%%</b> de chance de desencadear uma explosão secundária causando <b>40%%</b> de dano em um raio pequeno.",
+        "machine": true
+      }
+    },
+    "vanilla:v_barbarians_path": {
+      "description": {
+        "en": "Damage with Two-Handed Axes, Clubs, Hammers and Greatswords is increased by <b>%k</b>.",
+        "text": "O dano com Machados, Clavas, Martelos e Espadas Grandes de Duas Mãos é aumentado em <b>%k</b>.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> damage per level",
+        "text": "<b>%k</b> de dano por nível"
+      }
+    },
+    "vanilla:v_titan_edge": {
+      "description": {
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
+        "text": "Enquanto empunhar uma Arma Corpo a Corpo de Duas Mãos, sua Chance de Golpe Crítico é aumentada em <b>1 / 2 / 3%%</b> e seu dano de Golpe Crítico em <b>5 / 10 / 15%%</b> no nível 1 / 2 / 3.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level",
+        "text": "<b>1%%</b> de Chance de Golpe Crítico e <b>%k</b> de dano de Golpe Crítico por nível",
+        "machine": true
       }
     }
   }

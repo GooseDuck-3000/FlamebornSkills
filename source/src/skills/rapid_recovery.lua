@@ -13,7 +13,7 @@
 -- The level reaches the program through a level-scaled node config (Rebound's Value 168593383, scale 1 per level:
 -- 1.0 / 2.0 / 3.0), compared as float bits (positive floats order like their integer bits).
 -- `id_guid = true`: the node id is the hash of its GUID, so Recovery can check it with IsSkillUnlocked.
--- Docs: docs/skills/recovery.md
+-- Docs: docs/flameborn-skills/skills/recovery.md
 local REBOUND = 2166505620
 local PROGRAM_STRUCT = "9781b46d-d823-4d49-a488-1f9eb99623db"
 local HEALTH = "61f22138-a061-4b3f-a15e-35953e731112"

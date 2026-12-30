@@ -6,10 +6,10 @@
 // r14b = 1 for a pet's entry: the same "show" a recently damaged enemy gets; style, the friendly-bar setting and the distance
 // fade stay the game's.
 // The pets are Pets.cs's: on a host (the server world in this process). A joined client knows no pets yet, so its players
-// see the bar as vanilla (open: docs/kiln-port.md "Batch 11").
+// see the bar as vanilla (open: docs/flameborn-skills/kiln-port.md "Batch 11").
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): per health
 // bar entry one volatile read with no pet alive.
-// Docs: docs/skills/wolf-companion.md, docs/data/sigdb-fragment.md
+// Docs: docs/flameborn-skills/skills/wolf-companion.md, docs/data/sigdb-fragment.md
 namespace FlamebornSkills;
 
 using Kiln;

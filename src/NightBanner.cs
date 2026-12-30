@@ -9,7 +9,7 @@
 // on a dedicated server).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): with nobody
 // playing, one read of a number per call.
-// Docs: docs/skills/bard-skills.md; docs/data/sigdb-fragment.md; docs/mechanics/player-and-world-state.md (night skip)
+// Docs: docs/flameborn-skills/skills/bard-skills.md; docs/data/sigdb-fragment.md; docs/mechanics/player-and-world-state.md (night skip)
 namespace FlamebornSkills;
 
 using Kiln;

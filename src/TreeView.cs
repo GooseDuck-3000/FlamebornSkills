@@ -12,7 +12,7 @@
 // block when the screen's zoom (*(*(rbx+40h)+10h)) is below 1.49, so the game takes its own no-levels path; rax is dead
 // after the two paths meet (the draw call clobbers it). HideBadgesZoomedOut, off by default (a screenshot setting).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): the badge hook only with its setting on, and only while the tree screen draws.
-// Docs: docs/mechanics/skill-tree.md "Zoom levels", docs/kiln-port.md "Batch 12"
+// Docs: docs/mechanics/skill-tree.md "Zoom levels", docs/flameborn-skills/kiln-port.md "Batch 12"
 namespace FlamebornSkills;
 
 using System.Runtime.InteropServices;

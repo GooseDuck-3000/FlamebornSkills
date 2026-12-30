@@ -5,7 +5,7 @@
 // The flinch played over the action, the push-back and the damage stay; strong reactions (Boss 5, LongStun 6, TrapStun 7,
 // BeGone 8, ThrowIntoAir 9/10) still interrupt. Protected: reaction types VeryLight 1 .. Heavy 4.
 //
-// How a hit interrupts the player (IDA 2026-11-24, docs/skills/fortified.md): the player hit system calls, per living player,
+// How a hit interrupts the player (IDA 2026-11-24, docs/flameborn-skills/skills/fortified.md): the player hit system calls, per living player,
 //   decide(&reaction, &flag, &hitSequence, &overlay, ..., actorState, playerEntityId)   (14 arguments)
 // which picks the frame's hit on that player and its reaction from the player's DynamicHitReactionBehavior: an overlay (a
 // flinch over the current action) or a hit sequence. A non-zero hitSequence makes the caller request that sequence with
@@ -27,7 +27,7 @@
 // Off with one log line when kiln.hooks is off or a symbol does not resolve on this game build.
 // Server and host only (the hit system runs in the server world).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
-// Docs: docs/skills/fortified.md; the fragment: docs/data/sigdb-fragment.md; docs/kiln-port.md "Batch 8"
+// Docs: docs/flameborn-skills/skills/fortified.md; the fragment: docs/data/sigdb-fragment.md; docs/flameborn-skills/kiln-port.md "Batch 8"
 namespace FlamebornSkills;
 
 using Kiln;

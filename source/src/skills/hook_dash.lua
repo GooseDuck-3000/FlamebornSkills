@@ -6,7 +6,7 @@
 -- carry a hook anchor (312 of 401 enemy types); enemies without one cannot be targeted.
 -- The counterpart Grabbing Hook is parked (its file deleted; git 520fc7b); the DLL still gives Hook Dash precedence if it
 -- returns.
--- Docs: docs/skills/hook-dash.md, docs/mechanics/hookshot.md
+-- Docs: docs/flameborn-skills/skills/hook-dash.md, docs/mechanics/hookshot.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local REBOUND = 2166505620
 

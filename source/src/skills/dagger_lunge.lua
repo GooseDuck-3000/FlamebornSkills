@@ -10,7 +10,7 @@
 --     node, the twin requires it);
 --   * heavy -> heavy: the copy's own Heavy window leads to the copy.
 -- A flag node: no program. id_guid: the gates name the node by its GUID.
--- Docs: docs/skills/dagger-lunge.md
+-- Docs: docs/flameborn-skills/skills/dagger-lunge.md
 local REBOUND = 2166505620
 local HEAVY = "c1f2877e-5e00-4544-8fdf-50bc843ed34a"         -- Attack_Player_Melee_Heavy_Daggers_1_HitFlee
 local LIGHT_1 = "8a3ff9c3-df1c-4627-8dac-7e4296b59fd1"       -- Attack_Player_Double_Daggers01

@@ -6,9 +6,15 @@
 -- owner at the game's skill gate (PullTarget, gated as for a flying enemy: needs Grounding Hook) and again at the hook
 -- attach, where the pull direction is decided. Nothing vanilla is written. Enemies without a hook anchor cannot be
 -- targeted (adding anchors to their templates at start crashed the game: docs/mechanics/hookshot.md).
--- Docs: docs/skills/grabbing-hook.md, docs/mechanics/hookshot.md
+-- The throw plays a copy of the vanilla sequence that grabs 0.1 s earlier (`throw` below), and the enemy flies in 1.5 times as fast on
+-- the same path (aa-better-skills-kiln/src/HookPull.cs).
+-- On arrival the enemy is rooted for 2 s: `rooted` below, a copy of the debuff of the spell Entangle with its vines and sound, applied by
+-- HookPull.cs. It runs the vanilla program 1f1d9752, whose default MovementMod is -1.0 on Movement_Mod (OBSERVED). The program skips
+-- enemies with the tag ccbb2b7a (the Fog Dragon), as Entangle does. A rooted enemy can still attack.
+-- Docs: docs/flameborn-skills/skills/grabbing-hook.md, docs/mechanics/hookshot.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local REBOUND = 2166505620
+local ENTANGLE_DEBUFF = 2202972840   -- 89eed9d4-b36f-4f43-84bc-e414b207b42c, vanilla 6 s
 
 return {
     slug = "grabbing_hook",
@@ -17,9 +23,36 @@ return {
         type = "PassiveSkill",
         clone_of = REBOUND, clone_expect = "Rebound",
         flag = true,   -- no program: Rebound's would add Stamina Regeneration
-        cost = 1, max_level = 0,   -- test cost (balancing pass); no levels (Rebound has 3 and a per-level text)
+        cost = 2, max_level = 0,   -- no levels (Rebound has 3 and a per-level text)
         name = { En_Us = "Grabbing Hook" },
-        description = { En_Us = "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones.\n\n"
+        description = { En_Us = "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. "
+            .. "Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n"
             .. "<b>Hook Dash</b> takes precedence over this skill." },
+        -- Only the grab moves (times in seconds; the events must stay in time order). The length stays vanilla: the player's hook
+        -- animation lasts as long as the throw and breaks on the ground when it is shorter.
+        sequence_copies = { {
+            name = "throw",
+            source = "fda15b51-7ad1-4657-b14c-a5fbd91926a8", expect_name = "Movement_Tool_HookPull_Target",
+            set_events = {
+                { event_type = "keen::actor::ImpulseEvent", set = { time = 0.1 } },                      -- vanilla 0.2
+                { event_type = "keen::VfxNotifierEvent", index = 1, set = { time = 0.1 } },              -- vanilla 0.2
+                { event_type = "keen::actor::EnableAbilityEvent", index = 1, set = { time = 0.1 } },     -- vanilla 0.2
+                { event_type = "keen::actor::HookEvent", set = { time = 0.1 } },                         -- vanilla 0.2: the grab
+            },
+        } },
+        extra_buffs = { {
+            name = "rooted",
+            base_id = ENTANGLE_DEBUFF,
+            effects_from = "base",        -- the vines and the sound
+            slot = "Debuff",
+            apply_type = "ResetTime",
+            name_text = "Rooted",
+            description = "Rooted in place: cannot move.",
+            lifetime_ns = 2 * 1000000000,
+            hide_duration = false,
+            saved = false,
+            impact = "1f1d9752-429e-472a-905f-cd35c5de8b13",
+            configs = {},                 -- the program's default MovementMod is -1.0
+        } },
     },
 }

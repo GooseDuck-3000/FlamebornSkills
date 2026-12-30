@@ -3,7 +3,7 @@
 -- state flags, to see whether it is really stunned), and, while the node is owned, the Sundered / Crushed / watcher
 -- debuffs. Read-only.
 -- 0.71.6: stamina drops are logged without the node too (tagged "owned=0"), as the baseline for the +25 % boss stamina
--- bonus (docs/skills/sunder.md, test checklist 4). Test code only: "Load test skills" gates it, so the "not owned = no
+-- bonus (docs/flameborn-skills/skills/sunder.md, test checklist 4). Test code only: "Load test skills" gates it, so the "not owned = no
 -- cost" rule (docs/mechanics/core-architecture.md#performance-design) is kept for players.
 local log = require("lib.log")
 local ids = require("lib.ids")

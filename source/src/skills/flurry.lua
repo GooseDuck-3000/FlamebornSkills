@@ -4,11 +4,13 @@
 -- vanilla Dexterity node's text). The lights of a combo raise the bonus, the heavy finisher cashes it in (a hit event
 -- arrives after the hit: a stack helps the NEXT hits, docs/mechanics/hits-and-reactions.md).
 --
--- How (docs/skills/flurry.md), all in the node program (no Lua at runtime, no DLL), per frame:
+-- How (docs/flameborn-skills/skills/flurry.md), all in the node program (no Lua at runtime, no DLL), per frame:
 --   * forEachHitEvent: a hit by the player (rootEntity = root) with a dagger (WeaponCategoryType bit 13, mask 0x2000) on
 --     an enemy (hasFaction Faction_AllEnemies, so no props / objects) that is still alive (fetchAttribute(Health) of the
 --     target root > 0) or kills it (wasKillingBlow, slot 6: a killing blow fails the Health test) -> one stack
 --     for the frame (a swing hitting three enemies = one stack);
+--   * Sidestep (skills/sidestep.lua): src/Sidestep.cs puts the hidden marker buff "sidestep" (0.3 s) on the player at each dodge roll;
+--     each time it appears counts like a hit;
 --   * a stack = one of ten end times `t1`..`t10` in the program: the first one that has passed is set to now + the stack time
 --     (none passed = at the cap: nothing). The node's level arrives with its config 168593383 (1.0 / 2.0 / 3.0);
 --   * stacks = how many end times are still ahead; on a change: revert, apply Dexterity_Base + stacks (Add, sint32: the vanilla
@@ -31,6 +33,7 @@ local MAX_STACKS = 10           -- meant never to be reached in normal play
 local SECOND_NS = 1000000000    -- each stack's own time: 1 s per level
 local LEVEL_CONFIG = { config_id = 168593383, scale_factor = 1.0 }   -- = the node's level
 local FLOAT_1_5, FLOAT_2_5 = 0x3FC00000, 0x40200000   -- level 2 / level 3 are above these (float bits order like integers)
+local SIDESTEP_NS = 300000000    -- the dodge marker: shorter than the time between two chained rolls (0.64 s, VERIFIED)
 local TIER_NS = 10 * 1000000000 -- the visible tier: renewed on every counted hit and every change; removed by the program
 
 local function code(...)
@@ -141,6 +144,14 @@ for k = 1, MAX_STACKS do
         configs = indicator_configs(),
     }
 end
+extra[#extra + 1] = {
+    name = "sidestep", name_text = "Sidestep",
+    description = "A dodge just began (hidden marker).",
+    base_id = 3284170290, slot = "Buff", hidden = true, saved = false,   -- Blood Magic's cooldown record, as lib/level_markers.lua
+    lifetime_ns = SIDESTEP_NS, apply_type = "ResetTime",
+    impact = "94c448fe-d497-4c9a-9cc7-612f52d7bd1f",
+    configs = indicator_configs(),
+}
 
 local vars = {
     { "root", "ecs.EntityId" },
@@ -160,6 +171,8 @@ local vars = {
     { "stacklife", "Time" },
     { "tierlife", "Time", ns = TIER_NS },
     { "scored", "bool" },
+    { "side", "BuffTypeReference", guid = "buff:sidestep" },
+    { "dodged", "bool" },    -- the dodge marker was there on the previous frame
     { "now", "sint32" },     -- stacks running, this frame
     { "shown", "sint32" },   -- the stacks applied to Dexterity_Base and shown as the tier
 }
@@ -206,6 +219,15 @@ return {
                     { "iconst1" }, { "gstore", "$scored" },
                     { "br", "hnext" },
                     "decide:",
+                    -- Sidestep: a new dodge marker is worth a stack
+                    { "ecall", "hasBuff", "$side", "$root" }, { "brf", "side_calm" },
+                    { "gload", "$dodged" }, { "brt", "side_end" },
+                    { "iconst1" }, { "gstore", "$dodged" },
+                    { "iconst1" }, { "gstore", "$scored" },
+                    { "br", "side_end" },
+                    "side_calm:",
+                    { "iconst0" }, { "gstore", "$dodged" },
+                    "side_end:",
                     { "gload", "$scored" }, { "brf", "recount" },
                     take_slot(),
                     "recount:",

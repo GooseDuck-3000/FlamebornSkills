@@ -1,5 +1,5 @@
--- PREGAME: make Poison Spitter plants targetable by companions (docs/neon-research.md thread 8,
--- docs/skills/wolf-companion.md issue 15).
+-- PREGAME: make Poison Spitter plants targetable by companions (docs/flameborn-skills/neon-research.md thread 8,
+-- docs/flameborn-skills/skills/wolf-companion.md issue 15).
 --
 -- In enemy_combat_targets (build 27234833, 0x140383050), all three target-insertion paths (spatial sensor scan,
 -- incoming hits, and threat/callout events) run the same validator (0x140381420):

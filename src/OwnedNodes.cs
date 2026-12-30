@@ -7,7 +7,7 @@
 // them costs one read per tree change and nothing else.
 // Server and host only: these events come from the server world, so on a joined client the cache stays empty.
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
-// Docs: docs/kiln-port.md "Batch 4"
+// Docs: docs/flameborn-skills/kiln-port.md "Batch 4"
 namespace FlamebornSkills;
 
 using Kiln;

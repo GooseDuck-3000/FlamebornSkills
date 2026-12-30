@@ -1,7 +1,7 @@
 -- Smithing (runtime part): sitting + the shared Skill key (ingame/hotkey.lua) repairs your equipment like a repair
 -- kit. VERIFIED.
 --
--- Lua decides, the DLL hands the game the events (docs/skills/smithing.md):
+-- Lua decides, the DLL hands the game the events (docs/flameborn-skills/skills/smithing.md):
 --   * conditions: the Smithing node is bought, the player is sitting, the cooldown buff is not on the player, the
 --     native DLL reports "ready";
 --   * the player's entity is recognised in the game by keen::ecs::InventorySetup.linksEntities[1];

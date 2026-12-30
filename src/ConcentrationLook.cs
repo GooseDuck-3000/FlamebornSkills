@@ -12,7 +12,7 @@
 // Kiln marks prediction wraps as not yet run in a real game (ASSUMED until the test; the result goes to the Kiln team).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): a non-owner
 // costs one flag check per prediction step of the local player.
-// Docs: docs/skills/persistent-caster.md; docs/kiln-port.md "Batch 10"
+// Docs: docs/flameborn-skills/skills/persistent-caster.md; docs/flameborn-skills/kiln-port.md "Batch 10"
 namespace FlamebornSkills;
 
 using Kiln;

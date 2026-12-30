@@ -8,7 +8,7 @@
 -- (no Lua, no DLL); every frame the cheapest exit first (a 250 ms time gate: healing has no event to react to); on the
 -- check Health and Health_Max are fetched and the attributes change only when the whole-step value changed (revert,
 -- apply; Momentum's route: own stored values per call site, zeroed before each apply). Shutdown reverts.
--- Docs: docs/skills/cornered-beast-indomitable.md
+-- Docs: docs/flameborn-skills/skills/cornered-beast-indomitable.md
 local REBOUND = 2166505620
 local PROGRAM_STRUCT = "9781b46d-d823-4d49-a488-1f9eb99623db"
 local HEALTH = "61f22138-a061-4b3f-a15e-35953e731112"

@@ -7,7 +7,7 @@
 -- the copied hit record) and spawns a one-shot vanilla effect on the struck enemy. With Versatile Combatant owned it also
 -- handles the weapon primers (below).
 -- Chances: ingame/cleave.lua CHANCE, CHANCE_TWO and the text below.
--- Docs: docs/skills/cleave.md
+-- Docs: docs/flameborn-skills/skills/cleave.md
 local hitcat = require("lib.hit_category")
 local REBOUND = 2166505620
 local ids = require("lib.ids")   -- Versatile Combatant's node and primer GUIDs

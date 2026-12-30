@@ -2,7 +2,7 @@
 -- Heavy attacks cannot be staggered: hits of reaction VeryLight..Heavy no longer interrupt them; their flinch overlay,
 -- push-back and damage stay. Boss hits, long/trap stuns and throws still interrupt.
 -- How: the Kiln part (native/kiln/stagger.cpp) + ingame/fortify.lua; this node is a flag (its own program idles).
--- Docs: docs/skills/fortified.md, docs/mechanics/hits-and-reactions.md
+-- Docs: docs/flameborn-skills/skills/fortified.md, docs/mechanics/hits-and-reactions.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local REBOUND = 2166505620
 local PROGRAM_STRUCT = "9781b46d-d823-4d49-a488-1f9eb99623db"
@@ -16,7 +16,7 @@ return {
         clone_of = REBOUND, clone_expect = "Rebound",
         cost = 3, max_level = 0,
         icon_files = {
-            -- the vanilla-emulation pair of tile463 (docs/icons/tile463.md)
+            -- the vanilla-emulation pair of tile463 (docs/flameborn-skills/icons/tile463.md)
             active = { file = "assets/icons/tile463_red_vanilla_110.png", width = 110, height = 110 },
             inactive = { file = "assets/icons/tile463_gray_vanilla_110.png", width = 110, height = 110 },
         },

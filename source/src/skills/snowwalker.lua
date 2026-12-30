@@ -6,7 +6,7 @@
 -- Snow = 3436267369 (shown in game as "Frost Slow"): a terrain buff (slot TerrainDebuff), not the enemy frost slow
 -- (1599942492, slot Debuff); VERIFIED on snow (probe: Movement_Mod 0.5). 49248981: ASSUMED snow too (program 0e8e8bf3,
 -- the same icon). Both GUIDs constructed with docs/tools/fnv-preimage.ps1.
--- Docs: docs/skills/snowwalker.md
+-- Docs: docs/flameborn-skills/skills/snowwalker.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local terrain = require("lib.terrain_counter")
 

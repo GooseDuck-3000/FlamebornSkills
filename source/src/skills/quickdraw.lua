@@ -1,7 +1,7 @@
 -- Quickdraw (Ranger node, 3 levels, 1 point each)
--- After a dodge the bow draws faster for 3 s: draw SPEED +15 % per level (not draw time: -15 % time per level reached
+-- For 3 s after a dodge (counted from its end) the bow draws faster: draw SPEED +15 % per level (not draw time: -15 % time per level reached
 -- +82 % speed at level 3, too fast). VERIFIED.
--- Docs: docs/skills/quickdraw.md
+-- Docs: docs/flameborn-skills/skills/quickdraw.md
 --
 -- Built as data (no Lua at run time, no DLL), Quick Roll's per-frame dodge trigger (skills/quick_roll.lua) with Fresh Air's level-scaled
 -- value (skills/catch_breath.lua):
@@ -9,9 +9,9 @@
 --     RangedCombat_Spell_ChargeDurationMod), retargeted to RangedCombat_Arrow_ChargeDurationMod, value +0.15 per level (the tooltip's
 --     %k), our own program. The program turns the speed bonus s into the time mod: Add (1 / (1 + s) - 1), i.e. time x 0.870 / 0.769 /
 --     0.690.
---   * program, every frame (`rvm`): isInState(Dodging = actor StateFlag 3). On the frame a dodge starts: deadline = now + 3 s, the
---     buff (3 s, countdown shown) and, if not yet active, applyAttributeValue(attribute, Add, 1 / (1 + level value) - 1). A dodge inside the window
---     moves the deadline and renews the buff. At the deadline: revert. Shutdown (respec, death, world exit): revert, buff off.
+--   * program, every frame (`rvm`): isInState(Dodging = actor StateFlag 3). While dodging: deadline = now + 3 s and, if not yet
+--     active, applyAttributeValue(attribute, Add, 1 / (1 + level value) - 1), so the roll uses up nothing of the 3 s. On the frame the dodge ends: the
+--     buff (3 s, countdown shown). Dodging stays on through chained rolls: the 3 s follow the last one. At the deadline: revert. Shutdown (respec, death, world exit): revert, buff off.
 --   * The bow reads the attribute when its charge parameters refresh (leaving Holster, a cancel, after a shot; not on Aim ->
 --     AimAndCharge: docs/mechanics/attack-speed-and-animation.md, ranged state machine). A draw begun inside the window keeps the
 --     faster time to its end. A draw cancelled by the dodge comes back fast (VERIFIED).
@@ -25,7 +25,7 @@ local FLOAT_CONFIG_BUFF = 2886977219   -- a vanilla buff whose first simple conf
 local ARROW_CHARGE_DURATION_MOD = "cef2661a-eba1-47bb-839a-ac1588ad67d8"   -- RangedCombat_Arrow_ChargeDurationMod (player value 1)
 local MOVEMENT_MOD = "75f222d4-8cb9-4e4b-bb99-73f692d78f07"                -- only for the indicator buff's zero configs
 local ENEMY_ATTENTION = "57069383-e483-461b-bd7f-8f44c18e6391"
-local WINDOW_NS = 3000000000   -- 3 s from the start of the dodge
+local WINDOW_NS = 3000000000   -- 3 s from the end of the dodge
 
 local function change(native)
     return { "ecall", native, "$attr", "$op", "$store", "$sign", "$root", "_", "$chg", site = "change" }   -- $chg: computed at apply
@@ -88,11 +88,9 @@ return {
                     { "ecall", "getRoot", "$root" }, { "pop" },
                     "loop:",
                     { "ecall", "isInState", "$dodging", "$root" }, { "brf", "calm" },
-                    { "gload", "$was" }, { "brt", "check" },          -- still the same dodge
                     { "iconst1" }, { "gstore", "$was" },
-                    -- a dodge starts: (re)start the window and the buff
+                    -- dodging: the window stays full
                     { "gload", "$window" }, { "ltime" }, { "iadd" }, { "gstore", "$until" },
-                    { "ecall", "applyBuff", "$buff", "$root", "_", "_", "$life" }, { "pop" },
                     { "gload", "$active" }, { "brt", "check" },
                     -- draw SPEED +15 % per level: time x 1 / (1 + 0.15 x level); $chg = that - 1 (negative)
                     { "ecall", "add", "$chg", "$addop", "$one", "$val" }, { "pop" },   -- 1 + 0.15 x level
@@ -103,7 +101,10 @@ return {
                     { "iconst1" }, { "gstore", "$active" },
                     { "br", "check" },
                     "calm:",
+                    { "gload", "$was" }, { "brf", "check" },
                     { "iconst0" }, { "gstore", "$was" },
+                    -- the dodge is over: the countdown starts
+                    { "ecall", "applyBuff", "$buff", "$root", "_", "_", "$life" }, { "pop" },
                     "check:",
                     { "gload", "$active" }, { "brf", "frame" },
                     { "gload", "$until" }, { "ltime" }, { "ileq" }, { "brf", "frame" },   -- until <= now: expired

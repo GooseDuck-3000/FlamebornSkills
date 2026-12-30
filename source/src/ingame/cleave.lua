@@ -1,7 +1,7 @@
 -- Cleave (runtime part). The DLL (native/src/hits.cpp) rolls once per real sword or
 -- greatsword hit. This module tells it whether the node is owned and keeps its list of nearby enemies current.
--- Case file: docs/skills/cleave.md.
--- Versatile Combatant (docs/skills/versatile-combatant.md): while that node is owned too and an axe or mace primer
+-- Case file: docs/flameborn-skills/skills/cleave.md.
+-- Versatile Combatant (docs/flameborn-skills/skills/versatile-combatant.md): while that node is owned too and an axe or mace primer
 -- is on the player with a sword in hand, the DLL's next sword hit rolls for sure (cleave.prime, a one-shot flag the hit clears;
 -- re-armed every update while a primer is on, cleared once when it is gone). Skill node program skills/cleave.lua removes the
 -- primers on the sword hit. One BuffContainer read per update, only while both nodes are owned and a sword is held.

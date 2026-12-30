@@ -2,7 +2,7 @@
 -- +1 focus on each dagger hit on an enemy, once Dagger Specialization is owned. Daggers are recognised by the
 -- hit's weapon category, so lore daggers count too.
 -- How: a node program (lib/focus_hits.lua).
--- Docs: docs/skills/focus-gain.md
+-- Docs: docs/flameborn-skills/skills/focus-gain.md
 local focus = require("lib.focus_hits")
 return {
     slug = "focus_daggers",

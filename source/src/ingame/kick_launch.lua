@@ -1,5 +1,5 @@
 -- Kick launch height.
--- Docs: docs/skills/v-kick.md
+-- Docs: docs/flameborn-skills/skills/v-kick.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 -- The DLL (native/src/launch.cpp) swaps the enemies' launch sequence 13c924a6 for our copy (skills/v_kick.lua, sequence
 -- "launch") when the enemy was just hit by our kick's program. This module only tells the DLL the three ids while

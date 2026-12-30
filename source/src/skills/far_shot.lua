@@ -3,7 +3,7 @@
 -- How: a flag node. The DLL scales the launch velocity in each shot's spawn request (native/src/far_shot.cpp); Lua only
 -- reports the level as a velocity factor and the player id (ingame/far_shot.lua). No data copies: every arrow type at once,
 -- nothing to conflict with Arrow Burst's patched arrow program.
--- Docs: docs/skills/far-shot.md
+-- Docs: docs/flameborn-skills/skills/far-shot.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local REBOUND = 2166505620
 

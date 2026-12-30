@@ -1,6 +1,6 @@
 -- Long Throw (slug long_throw): Explosive Powder Balls of all tiers (T1, T3, T4) fly +15 % faster per level (3 levels ->
 -- +45 % at level 3).
--- Docs: docs/skills/long-throw.md
+-- Docs: docs/flameborn-skills/skills/long-throw.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 -- The DLL (native/src/far_shot.cpp) scales the launch velocity of each powder ball as it is spawned. This module only
 -- reports the level (as a factor), the player's entity id, and the log switch: one node read per second, a DLL call only

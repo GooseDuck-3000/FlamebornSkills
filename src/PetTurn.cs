@@ -12,15 +12,15 @@
 // actor_rotation itself uses on the same handle), so the transform is marked changed as the game does it.
 // The pets are Pets.cs's (server or host: the game simulates them there). A joined client runs no AI, so nothing here.
 // The hook lives only while a companion or rat does: installed when the first appears (Update, from Pets.cs's half-second
-// tick), taken out 60 s after the last is gone (so Rat King's 15 s rats do not install it over and over). The loop otherwise
+// tick), taken out 60 s after the last is gone (so Rat King's 20 s rats do not install it over and over). The loop otherwise
 // calls into our code for every turning creature, about 3,300 times a second. Kiln keeps its jump once placed and runs an
 // empty chain then (Kiln docs, hooks.md), so after the first summon the idle cost is Kiln's stub alone, not ours.
 // Rat King's rats get the turn only (a list of their own: the hit-root and health-bar fixes ask IsPet, companions only);
-// Pets.cs adds each at its spawn and takes it out when it is gone or its 15 s are up.
+// Pets.cs adds each at its spawn and takes it out when it is gone or its 20 s are up.
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): no hook while
 // no pet or rat lives (60 s after the last); with one, per turning creature one entity id read and a compare against at
 // most 8 pet and 16 rat ids.
-// Docs: docs/skills/wolf-companion.md (Pet turn), docs/data/sigdb-fragment.md
+// Docs: docs/flameborn-skills/skills/wolf-companion.md (Pet turn), docs/data/sigdb-fragment.md
 namespace FlamebornSkills;
 
 using System.Diagnostics;

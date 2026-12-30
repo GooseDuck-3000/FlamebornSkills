@@ -1,13 +1,13 @@
 -- Rat Mischief (Neutral node, 3 levels)
 -- Each level allows one more rat from Rat King (skills/rat_king.lua). VERIFIED with Rat King.
 --
--- How (docs/skills/rat-king.md, "Cap"): Rat King's program cannot read another node's level, so this node announces it:
+-- How (docs/flameborn-skills/skills/rat-king.md, "Cap"): Rat King's program cannot read another node's level, so this node announces it:
 -- its own program keeps hidden buffs on the player, "level<i>" at level >= i (3 s, renewed every
 -- second; removed at shutdown = respec). Rat King's summon slot 1 + i needs "level<i>".
 -- The node is a clone of Advanced Necromancy (1781808122): its config 168593383 is a ScaledSint32 with factor 1 per
 -- level, so a program variable bound to it holds the node's level. Its own program (e8781d07, raising
 -- MaxSkeletonSpellCount) is replaced by ours.
--- Docs: docs/skills/rat-king.md
+-- Docs: docs/flameborn-skills/skills/rat-king.md
 local ADVANCED_NECROMANCY = 1781808122
 local LEVEL_CONFIG = 168593383
 local BLOOD_MAGIC_COOLDOWN_BUFF = 3284170290

@@ -14,7 +14,7 @@
 --   * skills/cleave.lua (node program): on a sword hit, with this node owned: remove the axe / mace primers, apply the sword
 --     primer. The certain roll itself: ingame/cleave.lua arms the DLL's one-shot flag (cleave.prime, native/src/hits.cpp) while an
 --     axe or mace primer is on and a sword is in hand.
--- Docs: docs/skills/versatile-combatant.md
+-- Docs: docs/flameborn-skills/skills/versatile-combatant.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): data in the
 -- existing hit loops; Lua reads the buffs only while Cleave and this node are owned and a sword is held.
 local REBOUND = 2166505620

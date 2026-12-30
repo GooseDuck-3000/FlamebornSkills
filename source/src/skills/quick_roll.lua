@@ -12,7 +12,7 @@
 --     call per frame per player owning the node.
 -- VERIFIED in game: the dodge goes further; works with Strategic Maneuver, not with Blink (Blink
 -- does not set Dodging; wanted: Blink is strong as is). Both stated in the tooltip.
--- Docs: docs/skills/quick-roll.md
+-- Docs: docs/flameborn-skills/skills/quick-roll.md
 local REBOUND = 2166505620
 local MOVEMENT_MOD = "75f222d4-8cb9-4e4b-bb99-73f692d78f07"
 local BOOST = 0.2                -- +20 % movement speed per level

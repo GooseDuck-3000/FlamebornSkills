@@ -4,7 +4,7 @@
 // attach would offer "pull yourself" and then attach as vanilla). A part may also take its group out itself (Release) and
 // make a new one later: Pet turn's hook lives only while a companion or rat does.
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): work only while a group waits for Kiln's install.
-// Docs: docs/kiln-port.md "Batch 11" (review)
+// Docs: docs/flameborn-skills/kiln-port.md "Batch 11" (review)
 namespace FlamebornSkills;
 
 using Kiln;

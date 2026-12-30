@@ -1,7 +1,7 @@
 -- Pocket Bombs (Ranger node, 3 levels; slug echoing_throwables): the vanilla Echoing Explosives effect for explosive
 -- throwables. Every enemy hit by the blast of a powder ball (TNT T1/T3/T4) has a 17 % chance per level to trigger a secondary
 -- explosion (the vanilla echo) for 20 % damage per level: 17 / 34 / 51 % for 20 / 40 / 60 %.
--- Built as data (docs/skills/echoing-throwables.md):
+-- Built as data (docs/flameborn-skills/skills/echoing-throwables.md):
 --   * node: a clone of Counterstrike (a 3-level passive whose texts show two values) with the level markers of lib/level_markers.lua: the blast cannot read
 --     the node's level, so it checks which hidden marker is on the player. id_guid so the patched program can check the node with
 --     IsSkillUnlocked.

@@ -1,7 +1,7 @@
 -- Veil of Night (Neutral node, 3 levels, 1 point each)
 -- At night, faster movement and less enemy attention (the inverse of Nemesis), shown as a buff: +5 % movement speed and
 -- -5 % attention per level. VERIFIED.
--- Docs: docs/skills/veil-of-night.md
+-- Docs: docs/flameborn-skills/skills/veil-of-night.md
 --
 -- Built as data (how-to: docs/mechanics/impact-programs.md#how-to):
 --   * node: a Nemesis clone (two attribute slots, two level-scaled values), as a PassiveSkill (Nemesis is an
@@ -15,7 +15,7 @@
 --   * buff "Veil of Night": the indicator under the health bar (name, description, icon). It has no effect of its
 --     own: it runs Nemesis's program with both values at 0.
 -- The effect sits in the node, not the buff, so it scales with the level; Lua attribute writes and live config writes
--- do not work for this (docs/skills/veil-of-night.md).
+-- do not work for this (docs/flameborn-skills/skills/veil-of-night.md).
 -- Facts: attribute GUIDs and hash rule in docs/data/attributes.md. The texts' %k come from Ranger's
 -- text arguments (args_from).
 local NEMESIS_NODE = 2346031477

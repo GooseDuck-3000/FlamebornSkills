@@ -1,5 +1,5 @@
 -- Pets (Boar: tank, Wolf: balanced, Tiger: DPS): the summon machinery and shared definitions the pet nodes share.
--- Docs: docs/skills/boar-companion.md, wolf-companion.md, tiger-companion.md
+-- Docs: docs/flameborn-skills/skills/boar-companion.md, wolf-companion.md, tiger-companion.md
 -- Every pet node runs the same node program (summon on the trigger buff, one pet via generation buffs, the
 -- cooldown, the attack marks); they share the buffs (hosted by Wolf Companion, so their GUIDs keep the "wolf_companion" slug),
 -- the pet program (wolf_ai, run by every pet template's Impact component), the call effect (howl_fx / whistle), and

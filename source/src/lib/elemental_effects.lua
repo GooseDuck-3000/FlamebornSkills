@@ -16,7 +16,7 @@
 -- buff with `unless = <a vanilla debuff's GUID>` is not applied while the enemy has that debuff (Vile Poison / Frozen Poison's
 -- physical-damage-taken part while Acid Bite's own +25 % is on), and `clear` removes those buffs (Acid Bite landing after them).
 -- The visible debuff, the mix and the ticks stay.
--- Docs: docs/skills/elemental-effects.md; mapping research: docs/mechanics/ammunition.md ("Debuff per arrow", spells).
+-- Docs: docs/flameborn-skills/skills/elemental-effects.md; mapping research: docs/mechanics/ammunition.md ("Debuff per arrow", spells).
 --
 -- Element: { name = <grid row name>, slug = <its node skill>, node = <node GUID (id_guid)>, debuff = <the visible debuff's GUID,
 --   what a mix looks for>, buffs = { { key, guid, life_ns, damage = true when it takes the hit's damage setup, unless = <GUID>: skipped while

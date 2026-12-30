@@ -3,7 +3,7 @@
 -- category types 7-10) on an enemy, once Two-Handed Specialization is owned. Bows, staffs and daggers have their own
 -- categories and do not count.
 -- How: a node program (lib/focus_hits.lua).
--- Docs: docs/skills/focus-gain.md
+-- Docs: docs/flameborn-skills/skills/focus-gain.md
 local focus = require("lib.focus_hits")
 return {
     slug = "focus_two_handed",

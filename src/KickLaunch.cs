@@ -12,7 +12,7 @@
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): subscribed to
 // EntityKnockbackEvent only while a player owns Kick (Kiln holds every game hit one step while anyone listens); one ring
 // scan of 32 slots per knockback then; one swap armed per Kick hit.
-// Docs: docs/skills/v-kick.md
+// Docs: docs/flameborn-skills/skills/v-kick.md
 namespace FlamebornSkills;
 
 using Kiln;

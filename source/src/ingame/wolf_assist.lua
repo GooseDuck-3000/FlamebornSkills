@@ -1,5 +1,5 @@
 -- Wolf Companion: attack what the player attacks. Works in part (the game rewrites the target, below); parked, as good
--- as it gets for now (docs/skills/wolf-companion.md issue 9).
+-- as it gets for now (docs/flameborn-skills/skills/wolf-companion.md issue 9).
 -- Called by ingame/wolf.lua every update while the wolf is alive; nothing runs otherwise.
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): one
 -- read of the wolf's target slots per update, the marks of at most six enemies, writes only on a change.

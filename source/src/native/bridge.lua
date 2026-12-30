@@ -47,7 +47,7 @@ function M.init()
 end
 
 -- The Kiln part (a Kiln native mod, native/kiln/) answers kiln.ping through the DLL's forwarders: proof that this Lua
--- reaches code Kiln loaded (docs/kiln-port.md, route (b')). Kiln may load it after this mod's first update, so a
+-- reaches code Kiln loaded (docs/flameborn-skills/kiln-port.md, route (b')). Kiln may load it after this mod's first update, so a
 -- failed ping is asked again on later calls (M.available), at most 20 times; the last reason stays in the log.
 local ping_tries = 0
 function M.kiln_ping()

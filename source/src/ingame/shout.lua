@@ -2,7 +2,7 @@
 -- checks the node, the weapon and the cooldown, then asks the DLL to apply the skill's cooldown buff through the game's
 -- ApplyBuffEvent. The node's own program sees the buff and spawns the shockwave on the player; the shockwave finds and hits the
 -- enemies itself (skills/barbarian_shout.lua, lib/shockwave.lua). No enemy scan here; no buff, no shout.
--- Docs: docs/skills/barbarian-shout.md
+-- Docs: docs/flameborn-skills/skills/barbarian-shout.md
 local log = require("lib.log")
 local ids = require("lib.ids")
 local items = require("ingame.items")

@@ -6,1587 +6,2128 @@
     "node:focus_all_weapons": {
       "name": {
         "en": "Focus Gain: Weapons",
-        "text": ""
+        "text": "专注获取：武器",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with weapons. Wands are not affected.",
-        "text": ""
+        "text": "使用武器每次击中获得的专注提高 <b>1</b> 点。魔棒不受影响。",
+        "machine": true
       }
     },
     "node:focus_tools": {
       "name": {
         "en": "Focus Gain: Tools",
-        "text": ""
+        "text": "专注获取：工具",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": ""
+        "text": "提高使用伐木斧和镐每次击中获得的专注。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Focus per hit",
-        "text": ""
+        "text": "每次击中 <b>+1</b> 专注",
+        "machine": true
       }
     },
     "node:focus_daggers": {
       "name": {
         "en": "Focus Gain: Daggers",
-        "text": ""
+        "text": "专注获取：匕首",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with daggers.",
-        "text": ""
+        "text": "使用匕首每次击中获得的专注提高 <b>1</b> 点。",
+        "machine": true
       }
     },
     "node:focus_two_handed": {
       "name": {
         "en": "Focus Gain: Two-Handed",
-        "text": ""
+        "text": "专注获取：双手武器",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with greatswords, greataxes and hammers.",
-        "text": ""
+        "text": "使用大剑、巨斧和战锤每次击中获得的专注提高 <b>1</b> 点。",
+        "machine": true
       }
     },
     "buff:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "夜幕面纱",
+        "machine": true
       },
       "description": {
         "en": "Night: faster movement, enemies notice you less.",
-        "text": ""
+        "text": "夜间：移动更快，敌人更难发现你。",
+        "machine": true
       }
     },
     "node:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "夜幕面纱",
+        "machine": true
       },
       "description": {
         "en": "At night, you move <b>%k</b> faster and enemies notice you <b>%k</b> less.",
-        "text": ""
+        "text": "在夜间，你的移动速度提高 <b>%k</b>，敌人对你的注意降低 <b>%k</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed and <b>-%k</b> enemy attention at night per level",
-        "text": ""
+        "text": "每级夜间移动速度 <b>+%k</b>，敌人注意 <b>-%k</b>",
+        "machine": true
       }
     },
     "node:venom_boss_bane": {
       "name": {
         "en": "Venom Bane",
-        "text": ""
+        "text": "剧毒克星",
+        "machine": true
       },
       "description": {
         "en": "Poison from the <b>Venomous Blades</b> Dagger perk deals <b>15%%</b> more damage to bosses.",
-        "text": ""
+        "text": "匕首专精<b>剧毒之刃</b>的毒素对首领造成的伤害提高 <b>15%%</b>。",
+        "machine": true
       }
     },
     "node:venom_plunge": {
       "name": {
         "en": "Crash Down: Talons",
-        "text": ""
+        "text": "坠落攻击：利爪",
+        "machine": true
       },
       "description": {
         "en": "<b>Crash Down</b> with Daggers always poisons the enemies it hits when using Daggers with the <b>Venomous Blades</b> perk.",
-        "text": ""
+        "text": "使用带有<b>剧毒之刃</b>专精的匕首发动<b>坠落攻击</b>时，必定使命中的所有敌人中毒。",
+        "machine": true
       }
     },
     "buff:smithing": {
       "name": {
         "en": "Cooldown: Smithing",
-        "text": ""
+        "text": "冷却：锻造",
+        "machine": true
       },
       "description": {
         "en": "Your tools need time before you can repair again.",
-        "text": ""
+        "text": "你的工具需要一点时间才能再次修理。",
+        "machine": true
       }
     },
     "node:smithing": {
       "name": {
         "en": "Smithing",
-        "text": ""
+        "text": "锻造",
+        "machine": true
       },
       "description": {
         "en": "While sitting, press the <b>Skill key</b> (default G) to repair your equipment by <b>48%%</b>, like a repair kit.\n\n<b>Cooldown:</b> 10 minutes",
-        "text": ""
+        "text": "坐下时，按下<b>技能键</b>（默认 G）即可修理装备 <b>48%%</b> 的耐久度，效果与修理工具相同。\n\n<b>冷却时间：</b>10 分钟",
+        "machine": true
       }
     },
     "buff:barbarian_shout": {
       "name": {
         "en": "Cooldown: Shout",
-        "text": ""
+        "text": "冷却：战吼",
+        "machine": true
       },
       "description": {
         "en": "Your voice needs a moment before the next Shout.",
-        "text": ""
+        "text": "你的嗓音需要片刻休息才能再次战吼。",
+        "machine": true
       }
     },
     "node:barbarian_shout": {
       "name": {
         "en": "Barbarian Shout",
-        "text": ""
+        "text": "野蛮人战吼",
+        "machine": true
       },
       "description": {
         "en": "With a <b>Two-Handed</b> weapon, press the <b>Skill key</b> (default G) to unleash a <b>Shockwave</b>: it pushes back nearby enemies and fills their <i>Stun Bar</i>, scaling with your Strength and level.\n\n<b>Cooldown:</b> 20 seconds",
-        "text": ""
+        "text": "手持<b>双手</b>武器时，按下<b>技能键</b>（默认 G）释放<b>冲击波</b>：击退附近敌人并填充其<i>晕眩条</i>，效果随你的力量和等级提升。\n\n<b>冷却时间：</b>20 秒",
+        "machine": true
       }
     },
     "node:rat_king": {
       "name": {
         "en": "Rat King",
-        "text": ""
+        "text": "鼠王",
+        "machine": true
       },
       "description": {
-        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
-        "text": ""
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": "每次使用近战武器、弓或投掷物命中时，有 <b>(2 + %k)</b> 的几率召唤一只<b>老鼠</b>为你战斗 20 秒。同时最多存在一只老鼠；<b>鼠群捣乱</b>可增加上限。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> chance per level",
-        "text": ""
+        "text": "每级 <b>%k</b> 几率",
+        "machine": true
       }
     },
     "node:rat_mischief": {
       "name": {
         "en": "Rat Mischief",
-        "text": ""
+        "text": "鼠群捣乱",
+        "machine": true
       },
       "description": {
         "en": "<b>Rat King</b> can have <b>%k</b> more rats at a time.",
-        "text": ""
+        "text": "<b>鼠王</b>同时可拥有的老鼠数量上限增加 <b>%k</b> 只。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> rat per level",
-        "text": ""
+        "text": "每级 <b>%k</b> 只老鼠",
+        "machine": true
       }
     },
     "buff:wolf_companion:mend_fx": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "治疗伙伴",
+        "machine": true
       },
       "description": {
         "en": "Your companion is being mended.",
-        "text": ""
+        "text": "你的伙伴正在接受治疗。",
+        "machine": true
       }
     },
     "buff:wolf_companion:cooldown": {
       "name": {
         "en": "Cooldown: Companion",
-        "text": ""
+        "text": "冷却：伙伴",
+        "machine": true
       },
       "description": {
         "en": "You can summon a companion again when this ends.",
-        "text": ""
+        "text": "此效果结束后可以再次召唤伙伴。",
+        "machine": true
       }
     },
     "node:wolf_companion": {
       "name": {
         "en": "Wolf Companion",
-        "text": ""
+        "text": "孤狼伙伴",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": "手持<b>弓</b>时，在非战斗状态下按下<b>技能键</b>（默认 G）召唤一只与你同级的<b>狼</b>为你并肩作战。非战斗状态下再次按下可将其召回身边。5 秒内连续呼唤两次可将其遣返。你同时只能拥有一位伙伴。\n\n<b>冷却时间：</b>每次召唤后 60 秒，所有伙伴共享。离开世界时狼会离开。",
+        "machine": true
       }
     },
     "node:mend_pet": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "治疗伙伴",
+        "machine": true
       },
       "description": {
         "en": "When you use a <b>Bandage</b> on yourself, your <b>Companion</b> is mended too: it regains <b>4%%</b> of its health every second for 10 seconds, <b>+0.1%%</b> per level of yours (at most <b>8%%</b>). Its healing is not interrupted by hits.",
-        "text": ""
+        "text": "当你对自己使用<b>绷带</b>时，你的<b>伙伴</b>也会得到治疗：每秒恢复 <b>4%%</b> 生命值，持续 10 秒，你的等级每升一级额外 <b>+0.1%%</b>（最高 <b>8%%</b>）。其治疗不会被攻击打断。",
+        "machine": true
       }
     },
     "node:boar_companion": {
       "name": {
         "en": "Boar Companion",
-        "text": ""
+        "text": "野猪伙伴",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": "手持<b>弓</b>时，在非战斗状态下按下<b>技能键</b>（默认 G）召唤一只与你同级的<b>野猪</b>为你并肩作战并吸引敌人仇恨。非战斗状态下再次按下可将其召回身边。5 秒内连续呼唤两次可将其遣返。你同时只能拥有一位伙伴。\n\n<b>冷却时间：</b>每次召唤后 60 秒，所有伙伴共享。离开世界时野猪会离开。",
+        "machine": true
       }
     },
     "node:tiger_companion": {
       "name": {
         "en": "Tiger Companion",
-        "text": ""
+        "text": "剑齿虎伙伴",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": "手持<b>弓</b>时，在非战斗状态下按下<b>技能键</b>（默认 G）召唤一只与你同级的<b>剑齿虎</b>，它能造成高额斩击伤害，且吸引的敌人注意低于你。非战斗状态下再次按下可将其召回身边。5 秒内连续呼唤两次可将其遣返。你同时只能拥有一位伙伴。\n\n<b>冷却时间：</b>每次召唤后 60 秒，所有伙伴共享。离开世界时剑齿虎会离开。",
+        "machine": true
       }
     },
     "node:full_belly": {
       "name": {
         "en": "But what about second 'last meal'?",
-        "text": ""
+        "text": "那第二顿“最后一餐”呢？",
+        "machine": true
       },
       "description": {
         "en": "Requires <b>Last Meal</b>. Your Food buffs last their full duration again, and still persist through death.",
-        "text": ""
+        "text": "需要<b>最后一餐</b>。你的食物增益恢复完整持续时间，且在死亡后依然保留。",
+        "machine": true
       }
     },
     "buff:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "清新空气",
+        "machine": true
       },
       "description": {
         "en": "Out of combat and out of the Shroud: Stamina recharges sooner and faster.",
-        "text": ""
+        "text": "非战斗且不在瘴气中时：体力更快开始恢复且恢复速度更快。",
+        "machine": true
       }
     },
     "node:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "清新空气",
+        "machine": true
       },
       "description": {
         "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": ""
+        "text": "在非战斗且处于<b>瘴气</b>外时，你的基础体力恢复提高 <b>%k</b>，且每级体力恢复延迟缩短 <b>-0.1秒</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay",
-        "text": ""
+        "text": "基础体力恢复 <b>%k</b>，体力恢复延迟 <b>-0.1秒</b>",
+        "machine": true
       }
     },
     "node:spellblade": {
       "name": {
         "en": "Spellblade",
-        "text": ""
+        "text": "魔剑士",
+        "machine": true
       },
       "description": {
         "en": "Your <b>One-Handed</b> weapon damage is increased by <b>(2 + %k)</b> per point of <b>Intelligence</b>.",
-        "text": ""
+        "text": "每点<b>智力</b>使你的<b>单手</b>武器伤害提高 <b>(2 + %k)</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> one-handed damage per point of Intelligence",
-        "text": ""
+        "text": "每点智力使单手武器伤害 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:quick_roll": {
       "name": {
         "en": "Quick Roll",
-        "text": ""
+        "text": "迅捷翻滚",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dodge</b> carries you further: for <b>0.5</b> seconds after you start a dodge, you move <b>%k</b> faster.\n\nWorks with <b>Strategic Maneuver</b>. Does not work with <b>Blink</b>.",
-        "text": ""
+        "text": "每次<b>闪避</b>都能让你移动更远：开始闪避后的 <b>0.5</b> 秒内，你的移动速度提高 <b>%k</b>。\n\n与<b>战术机动</b>兼容，与<b>闪现</b>不兼容。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed during a dodge",
-        "text": ""
+        "text": "闪避期间移动速度 <b>+%k</b>",
+        "machine": true
       }
     },
     "buff:consecrated_parry:burn": {
       "name": {
         "en": "Consecrated Flames",
-        "text": ""
+        "text": "祝圣之焰",
+        "machine": true
       },
       "description": {
         "en": "Burning on consecrated ground.",
-        "text": ""
+        "text": "在祝圣之地燃烧。",
+        "machine": true
       }
     },
     "node:consecrated_parry": {
       "name": {
         "en": "Consecrated Ground",
-        "text": ""
+        "text": "祝圣之地",
+        "machine": true
       },
       "description": {
         "en": "Parrying with a <b>Shield</b> or <b>Ward</b> sets the ground beneath you ablaze. Enemies inside burn twice per second; the fire's strength follows your <b>Parry</b>.\n\n<b>Cooldown:</b> 10 seconds",
-        "text": ""
+        "text": "使用<b>盾牌</b>或<b>结界</b>招架会点燃你脚下的地面。其中的敌人每秒燃烧两次；火焰强度取决于你的<b>招架</b>。\n\n<b>冷却时间：</b>10 秒",
+        "machine": true
       }
     },
     "buff:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "反击",
+        "machine": true
       },
       "description": {
         "en": "Your next attack or spell is a critical hit.",
-        "text": ""
+        "text": "你的下一次攻击或法术必定暴击。",
+        "machine": true
       }
     },
     "node:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "反击",
+        "machine": true
       },
       "description": {
         "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
-        "text": ""
+        "text": "成功<b>招架</b>后，你在 10 秒内的下一次<b>攻击或法术</b>必定造成<b>暴击</b>（近战、远程和魔法暴击率 +100%%）。",
+        "machine": true
+      }
+    },
+    "node:spiked_shell": {
+      "name": {
+        "en": "Spiked Shell",
+        "text": "尖刺护壳",
+        "machine": true
+      },
+      "description": {
+        "en": "Blocking an attack with a <b>Shield</b> deals <b>%k</b> of your <b>physical armor</b> as <b>blunt damage</b> to the attacker and makes it flinch.",
+        "text": "使用<b>盾牌</b>格挡攻击时，会对攻击者造成相当于你<b>物理护甲</b> <b>%k</b> 的<b>钝击伤害</b>，并使其退缩。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of your physical armor as damage",
+        "text": "造成相当于你物理护甲 <b>+%k</b> 的伤害",
+        "machine": true
+      }
+    },
+    "buff:thrown_traps:vulnerable": {
+      "name": {
+        "en": "Vulnerable",
+        "text": "脆弱",
+        "machine": true
+      },
+      "description": {
+        "en": "Hit by a Snap Trap: all physical and elemental resistances lowered by 15 percent.",
+        "text": "被崩裂陷阱击中：所有物理和元素抗性降低百分之 15。",
+        "machine": true
+      }
+    },
+    "node:thrown_traps": {
+      "name": {
+        "en": "Thrown Traps",
+        "text": "投掷陷阱",
+        "machine": true
+      },
+      "description": {
+        "en": "You can craft <b>Throwing Snap Traps</b> at the Workbench: thrown where you aim, they snap shut on the first enemy, damage and stun it, and leave it <b>Vulnerable</b> for <b>15</b> seconds: all its physical and elemental resistances are lowered by <b>15%%</b>. Their damage grows with your level, <b>Strength</b> and <b>Dexterity</b>.",
+        "text": "你可以在工作台制作<b>投掷崩裂陷阱</b>：朝瞄准方向投出后，它会在第一个敌人身上猛然合拢，造成伤害并使其晕眩，同时使其陷入<b>脆弱</b>状态，持续 <b>15</b> 秒：其所有物理和元素抗性降低 <b>15%%</b>。伤害随你的等级、<b>力量</b>和<b>敏捷</b>提高。",
+        "machine": true
+      }
+    },
+    "node:murder_of_crows": {
+      "name": {
+        "en": "Murder of Crows",
+        "text": "乌鸦群",
+        "machine": true
+      },
+      "description": {
+        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
+        "text": "当你进入战斗时，每级技能会召唤一只<b>乌鸦</b>俯冲而下并为你而战，直到战斗结束。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+1</b> crow",
+        "text": "<b>+1</b> 只乌鸦",
+        "machine": true
+      }
+    },
+    "node:conjuration_totems": {
+      "name": {
+        "en": "Conjuration: Totems",
+        "text": "咒法：图腾",
+        "machine": true
+      },
+      "description": {
+        "en": "Your <b>Totems</b> deal <b>%k</b> more damage and last <b>(2 + %k)</b> seconds longer.",
+        "text": "你的<b>图腾</b>造成的伤害提高 <b>%k</b>，且持续时间延长 <b>(2 + %k)</b> 秒。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+7%%</b> damage, <b>+1</b> second",
+        "text": "<b>+7%%</b> 伤害，<b>+1</b> 秒",
+        "machine": true
       }
     },
     "buff:momentum:tier1": {
       "name": {
         "en": "Momentum I",
-        "text": ""
+        "text": "势头 I",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 2%% more damage, and your melee attacks are 3%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "你的连续击中造成的伤害提高 2%%，近战攻击速度提高 3%%。受到伤害会重置该效果。",
+        "machine": true
       }
     },
     "buff:momentum:tier2": {
       "name": {
         "en": "Momentum II",
-        "text": ""
+        "text": "势头 II",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 4%% more damage, and your melee attacks are 6%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "你的连续击中造成的伤害提高 4%%，近战攻击速度提高 6%%。受到伤害会重置该效果。",
+        "machine": true
       }
     },
     "buff:momentum:tier3": {
       "name": {
         "en": "Momentum III",
-        "text": ""
+        "text": "势头 III",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 6%% more damage, and your melee attacks are 9%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "你的连续击中造成的伤害提高 6%%，近战攻击速度提高 9%%。受到伤害会重置该效果。",
+        "machine": true
       }
     },
     "buff:momentum:tier4": {
       "name": {
         "en": "Momentum IV",
-        "text": ""
+        "text": "势头 IV",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 8%% more damage, and your melee attacks are 12%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "你的连续击中造成的伤害提高 8%%，近战攻击速度提高 12%%。受到伤害会重置该效果。",
+        "machine": true
       }
     },
     "buff:momentum:tier5": {
       "name": {
         "en": "Momentum V",
-        "text": ""
+        "text": "势头 V",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 10%% more damage, and your melee attacks are 15%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "你的连续击中造成的伤害提高 10%%，近战攻击速度提高 15%%。受到伤害会重置该效果。",
+        "machine": true
       }
     },
     "buff:momentum:tier6": {
       "name": {
         "en": "Momentum VI",
-        "text": ""
+        "text": "势头 VI",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 12%% more damage, and your melee attacks are 18%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "你的连续击中造成的伤害提高 12%%，近战攻击速度提高 18%%。受到伤害会重置该效果。",
+        "machine": true
       }
     },
     "buff:momentum:tier7": {
       "name": {
         "en": "Momentum VII",
-        "text": ""
+        "text": "势头 VII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 14%% more damage, and your melee attacks are 21%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "你的连续击中造成的伤害提高 14%%，近战攻击速度提高 21%%。受到伤害会重置该效果。",
+        "machine": true
       }
     },
     "buff:momentum:tier8": {
       "name": {
         "en": "Momentum VIII",
-        "text": ""
+        "text": "势头 VIII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 16%% more damage, and your melee attacks are 24%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "你的连续击中造成的伤害提高 16%%，近战攻击速度提高 24%%。受到伤害会重置该效果。",
+        "machine": true
       }
     },
     "buff:momentum:tier9": {
       "name": {
         "en": "Momentum IX",
-        "text": ""
+        "text": "势头 IX",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 18%% more damage, and your melee attacks are 27%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "你的连续击中造成的伤害提高 18%%，近战攻击速度提高 27%%。受到伤害会重置该效果。",
+        "machine": true
       }
     },
     "buff:momentum:tier10": {
       "name": {
         "en": "Momentum X",
-        "text": ""
+        "text": "势头 X",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 20%% more damage, and your melee attacks are 30%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "你的连续击中造成的伤害提高 20%%，近战攻击速度提高 30%%。受到伤害会重置该效果。",
+        "machine": true
       }
     },
     "node:momentum": {
       "name": {
         "en": "Momentum",
-        "text": ""
+        "text": "势头",
+        "machine": true
       },
       "description": {
         "en": "Each consecutive <b>hit</b> increases your damage by <b>2%%</b> and your melee attack speed by <b>3%%</b>, up to <b>20%%</b> damage and <b>30%%</b> attack speed. Taking damage resets the bonus; it also fades 8 seconds after your last hit.",
-        "text": ""
+        "text": "每次连续<b>击中</b>使你的伤害提高 <b>2%%</b>，近战攻击速度提高 <b>3%%</b>，最高可叠加至 <b>20%%</b> 伤害和 <b>30%%</b> 攻击速度。受到伤害会重置该加成；最后一次击中后 8 秒也会消退。",
+        "machine": true
       }
     },
     "node:cleave": {
       "name": {
         "en": "Cleave",
-        "text": ""
+        "text": "顺劈",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Sword</b> and <b>Greatsword</b> hits have a <b>15%%</b> chance to cleave the closest other enemy within <b>5 m</b> and a <b>10%%</b> chance to cleave the two closest: they take the same damage and stagger.",
-        "text": ""
+        "text": "你的<b>剑</b>和<b>大剑</b>击中时有 <b>15%%</b> 的几率顺劈 <b>5 米</b>内最近的另一个敌人，并有 <b>10%%</b> 的几率顺劈最近的两个敌人：它们受到相同的伤害和硬直。",
+        "machine": true
       }
     },
     "buff:maim:maimed": {
       "name": {
         "en": "Maimed",
-        "text": ""
+        "text": "致残",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "移动速度降低百分之 50。",
+        "machine": true
       }
     },
     "buff:maim:rend": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "撕裂",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "流血：每半秒受到一次伤害。",
+        "machine": true
       }
     },
     "buff:maim:rend2": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "撕裂",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "流血：每半秒受到一次伤害。",
+        "machine": true
       }
     },
     "buff:maim:rend3": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "撕裂",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "流血：每半秒受到一次伤害。",
+        "machine": true
       }
     },
     "node:maim": {
       "name": {
         "en": "Maim",
-        "text": ""
+        "text": "致残",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Axe</b> and <b>Great Axe</b> hits have a <b>50%%</b> chance to <b>Maim</b> the enemy, reducing its movement speed by <b>50%%</b> for 8 seconds.\n\nHits have a <b>15%%</b> chance to <b>Rend</b> (<b>Critical hits</b> always): the enemy bleeds for the hit's damage again over 5 seconds. Stacks up to 3 times.",
-        "text": ""
+        "text": "你的<b>斧</b>和<b>巨斧</b>击中时有 <b>50%%</b> 的几率使敌人<b>致残</b>，使其移动速度降低 <b>50%%</b>，持续 8 秒。\n\n击中时有 <b>15%%</b> 的几率造成<b>撕裂</b>（<b>暴击</b>必定触发）：敌人在 5 秒内因流血再次受到该次击中的等额伤害。最多可叠加 3 层。",
+        "machine": true
       }
     },
     "buff:sunder:sundered": {
       "name": {
         "en": "Sundered",
-        "text": ""
+        "text": "破甲",
+        "machine": true
       },
       "description": {
         "en": "Armor broken: takes 25 percent more physical damage.",
-        "text": ""
+        "text": "护甲破碎：受到的物理伤害提高百分之 25。",
+        "machine": true
       }
     },
     "buff:sunder:crushed": {
       "name": {
         "en": "Crushed",
-        "text": ""
+        "text": "粉碎",
+        "machine": true
       },
       "description": {
         "en": "Takes 35 percent more physical damage.",
-        "text": ""
+        "text": "受到的物理伤害提高百分之 35。",
+        "machine": true
       }
     },
     "node:sunder": {
       "name": {
         "en": "Sunder",
-        "text": ""
+        "text": "破甲",
+        "machine": true
       },
       "description": {
         "en": "<b>Heavy attacks</b> and <b>Crash Down</b> with <b>Maces</b> and <b>Hammers</b> break armor: the enemy takes <b>25%%</b> more physical damage for 6 seconds.\n\nHitting a <b>stunned</b> enemy makes it take <b>35%%</b> more physical damage for 5 seconds.\n\nYour hits deal <b>25%%</b> more stamina damage to <b>bosses</b>.",
-        "text": ""
+        "text": "使用<b>锤</b>和<b>战锤</b>发动<b>重击</b>和<b>坠落攻击</b>可击碎护甲：使敌人受到的物理伤害提高 <b>25%%</b>，持续 6 秒。\n\n击中处于<b>晕眩</b>状态的敌人会使其受到的物理伤害提高 <b>35%%</b>，持续 5 秒。\n\n你的攻击对<b>首领</b>造成的体力伤害提高 <b>25%%</b>。",
+        "machine": true
       }
     },
     "node:lightly_fortified": {
       "name": {
         "en": "Lightly Fortified",
-        "text": ""
+        "text": "轻度稳固",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Heavy Attacks</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "敌人的攻击不再<b>打断你的重击</b>。你仍会受到伤害。\n\n无法抵御首领攻击、长时间晕眩或被投掷。",
+        "machine": true
       }
     },
     "node:heavily_fortified": {
       "name": {
         "en": "Heavily Fortified",
-        "text": ""
+        "text": "重度稳固",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Light Attacks</b> or <b>Tool swings</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "敌人的攻击不再<b>打断你的轻击</b>或<b>工具挥击</b>。你仍会受到伤害。\n\n无法抵御首领攻击、长时间晕眩或被投掷。",
+        "machine": true
       }
     },
     "node:steady_footing": {
       "name": {
         "en": "Steady Footing",
-        "text": ""
+        "text": "稳健步伐",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Dodges</b> or <b>drawing your Bow</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "敌人的攻击不再<b>打断你的闪避</b>或<b>拉弓</b>。你仍会受到伤害。\n\n无法抵御首领攻击、长时间晕眩或被投掷。",
+        "machine": true
       }
     },
     "buff:second_wind:cooldown": {
       "name": {
         "en": "Cooldown: Second Wind",
-        "text": ""
+        "text": "冷却：重振旗鼓",
+        "machine": true
       },
       "description": {
         "en": "Second Wind can trigger again when this ends.",
-        "text": ""
+        "text": "此效果结束后，重振旗鼓可再次触发。",
+        "machine": true
       }
     },
     "buff:second_wind:proc": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "重振旗鼓",
+        "machine": true
       },
       "description": {
         "en": "You caught your second wind.",
-        "text": ""
+        "text": "你恢复了元气。",
+        "machine": true
       }
     },
     "node:second_wind": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "重振旗鼓",
+        "machine": true
       },
       "description": {
         "en": "When a hit drops you below <b>20%%</b> Health, you instantly spend your <b>Stamina</b> and <b>Mana</b> down to <b>20%%</b> and regain <b>3 Health</b> for each point spent.\n\n<b>Cooldown:</b> 3 minutes.",
-        "text": ""
+        "text": "当受到攻击使生命值降至 <b>20%%</b> 以下时，立即消耗你的<b>体力</b>和<b>法力</b>至 <b>20%%</b>，每消耗一点恢复 <b>3 点生命值</b>。\n\n<b>冷却时间：</b>3 分钟。",
+        "machine": true
       }
     },
     "node:cornered_beast": {
       "name": {
         "en": "Cornered Beast",
-        "text": ""
+        "text": "困兽犹斗",
+        "machine": true
       },
       "description": {
         "en": "Deal <b>1%%</b> more melee damage per <b>2%%</b> Health missing.\n\nMaximum: <b>+40%%</b> damage, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "每损失 <b>2%%</b> 生命值，近战伤害提高 <b>1%%</b>。\n\n上限：<b>+40%%</b> 伤害（生命值降至最大值的 <b>20%%</b> 时达到）。",
+        "machine": true
       }
     },
     "node:indomitable": {
       "name": {
         "en": "Indomitable",
-        "text": ""
+        "text": "不屈意志",
+        "machine": true
       },
       "description": {
         "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your melee attacks play faster.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "每损失 <b>4%%</b> 生命值，攻击速度提高 <b>1%%</b>：你的近战攻击动作更快。\n\n上限：<b>+20%%</b> 攻击速度（生命值降至最大值的 <b>20%%</b> 时达到）。",
+        "machine": true
       }
     },
     "buff:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "恢复",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "你根据体质恢复生命值。",
+        "machine": true
       }
     },
     "node:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "恢复",
+        "machine": true
       },
       "description": {
         "en": "You regenerate <b>1</b> Health every 2 seconds per <b>2</b> points of <b>Constitution</b> while injured.",
-        "text": ""
+        "text": "受伤时，每 <b>2</b> 点<b>体质</b>使你每 2 秒恢复 <b>1</b> 点生命值。",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr1": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "快速恢复",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "你根据体质恢复生命值。",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr2": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "快速恢复",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "你根据体质恢复生命值。",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr3": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "快速恢复",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "你根据体质恢复生命值。",
+        "machine": true
       }
     },
     "node:rapid_recovery": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "快速恢复",
+        "machine": true
       },
       "description": {
         "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": ""
+        "text": "<b>恢复</b>为你治疗更多生命值：每 <b>2</b> 点<b>体质</b>使你每 2 秒恢复 <b>2</b> / <b>3</b> / <b>4</b> 点生命值（1 / 2 / 3 级），而非 1 点。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Health per 2 points of Constitution",
-        "text": ""
+        "text": "每 2 点体质 <b>+1</b> 生命值",
+        "machine": true
       }
     },
     "node:dagger_lunge": {
       "name": {
         "en": "Dagger Lunge",
-        "text": ""
+        "text": "匕首突刺",
+        "machine": true
       },
       "description": {
         "en": "Your <b>dagger heavy attack</b> lunges <b>three times</b> as far forward.",
-        "text": ""
+        "text": "你的<b>匕首重击</b>向前突进的距离变为<b>三倍</b>。",
+        "machine": true
       }
     },
     "node:vs_scavenger": {
       "name": {
         "en": "Scavenger Bane",
-        "text": ""
+        "text": "拾荒者克星",
+        "machine": true
       },
       "description": {
         "en": "Damage against Scavengers is increased by <b>%k</b>.",
-        "text": ""
+        "text": "对拾荒者造成的伤害提高 <b>%k</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> damage against Scavengers",
-        "text": ""
+        "text": "对拾荒者伤害 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:arrow_burst_simple": {
       "name": {
         "en": "Splinter Shot",
-        "text": ""
+        "text": "碎裂射击",
+        "machine": true
       },
       "description": {
         "en": "Hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> with a <b>simple arrow</b> (wood, flint, scrap, bone, metal, obsidian, moonstone or celestium) causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "使用<b>普通箭矢</b>（木制、燧石、废料、骨制、金属、黑曜石、月长石或天穹石）击中<b>弱点</b>或从<b>背后</b>射击敌人时，会引发爆裂，对 <b>4 米</b>内的所有敌人造成该次击中伤害的<b>一半</b>（含弱点或背刺加成）。",
+        "machine": true
       }
     },
     "node:arrow_burst": {
       "name": {
         "en": "Arrow Burst",
-        "text": ""
+        "text": "箭矢爆裂",
+        "machine": true
       },
       "description": {
         "en": "<b>Splinter Shot</b> also works with <b>Fire</b>, <b>Ice</b>, <b>Lightning</b> and <b>Poison Arrows</b>: hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>碎裂射击</b>同样适用于<b>火焰</b>、<b>寒冰</b>、<b>闪电</b>和<b>淬毒箭矢</b>：击中<b>弱点</b>或从<b>背后</b>射击敌人时，会引发爆裂，对 <b>4 米</b>内的所有敌人造成该次击中伤害的<b>一半</b>（含弱点或背刺加成）。",
+        "machine": true
       }
     },
     "node:evasion_lunge": {
       "name": {
         "en": "Evasive Strike",
-        "text": ""
+        "text": "闪避突袭",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Evasion Attack</b> with a <b>melee weapon</b> dashes further forward.",
-        "text": ""
+        "text": "你使用<b>近战武器</b>发动的<b>闪避攻击</b>向前冲刺得更远。",
+        "machine": true
       }
     },
     "node:persistent_caster": {
       "name": {
         "en": "Concentration",
-        "text": ""
+        "text": "专注施法",
+        "machine": true
       },
       "description": {
         "en": "When you cancel a <b>staff</b> spell before it fires, you keep your casting progress for <b>5</b> seconds.",
-        "text": ""
+        "text": "当你在<b>法杖</b>法术释放前取消施法时，你的施法进度会保留 <b>5</b> 秒。",
+        "machine": true
       }
     },
     "node:echoing_throwables": {
       "name": {
         "en": "Pocket Bombs",
-        "text": ""
+        "text": "袖珍炸弹",
+        "machine": true
       },
       "description": {
         "en": "Every enemy hit by the blast of an <b>explosive powder ball</b> has a <b>%k</b> chance to trigger a secondary explosion in a small radius for <b>%k</b> damage.",
-        "text": ""
+        "text": "被<b>爆炸火药球</b>的爆炸击中的每个敌人都有 <b>%k</b> 的几率在小范围内触发一次二次爆炸，造成 <b>%k</b> 伤害。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> chance and <b>+%k</b> damage",
-        "text": ""
+        "text": "几率 <b>+%k</b> 且伤害 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:marshwalker": {
       "name": {
         "en": "Marshwalker",
-        "text": ""
+        "text": "沼泽行者",
+        "machine": true
       },
       "description": {
         "en": "Mud and tar slow you down <b>%k</b> less.",
-        "text": ""
+        "text": "泥浆和焦油对你的减速效果降低 <b>%k</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "减速降低 <b>%k</b>",
+        "machine": true
       }
     },
     "node:far_shot": {
       "name": {
         "en": "Far Shot",
-        "text": ""
+        "text": "远距离射击",
+        "machine": true
       },
       "description": {
         "en": "Arrows leave your <b>bow</b> <b>%k</b> faster: they fly farther and drop less.",
-        "text": ""
+        "text": "箭矢离开你的<b>弓</b>的速度加快 <b>%k</b>：飞行得更远，下坠更少。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> arrow speed",
-        "text": ""
+        "text": "箭矢速度 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:snowwalker": {
       "name": {
         "en": "Snowwalker",
-        "text": ""
+        "text": "雪地行者",
+        "machine": true
       },
       "description": {
         "en": "Snow slows you down <b>%k</b> less.",
-        "text": ""
+        "text": "雪地对你的减速效果降低 <b>%k</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "减速降低 <b>%k</b>",
+        "machine": true
       }
     },
     "node:glider_turn": {
       "name": {
         "en": "Aerobatics",
-        "text": ""
+        "text": "特技飞行",
+        "machine": true
       },
       "description": {
         "en": "Your <b>glider</b> turns <b>%k</b> faster.",
-        "text": ""
+        "text": "你的<b>滑翔翼</b>转向速度加快 <b>%k</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> glider turn speed",
-        "text": ""
+        "text": "滑翔翼转向速度 <b>+%k</b>",
+        "machine": true
+      }
+    },
+    "buff:grabbing_hook:rooted": {
+      "name": {
+        "en": "Rooted",
+        "text": "定身",
+        "machine": true
+      },
+      "description": {
+        "en": "Rooted in place: cannot move.",
+        "text": "被定身在原地：无法移动。",
+        "machine": true
+      }
+    },
+    "node:grabbing_hook": {
+      "name": {
+        "en": "Grabbing Hook",
+        "text": "抓取钩爪",
+        "machine": true
+      },
+      "description": {
+        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
+        "text": "<b>落地钩</b>可以将<b>任意</b>敌人拉向你，而不仅仅是飞行敌人，且速度更快。被拉过来的敌人会被<b>定身</b>在原地，持续 <b>2</b> 秒。\n\n<b>钩爪突进</b>的优先级高于此技能。",
+        "machine": true
+      }
+    },
+    "node:feather_fall": {
+      "name": {
+        "en": "Levitation",
+        "text": "悬浮术",
+        "machine": true
+      },
+      "description": {
+        "en": "Casting a <b>staff</b> spell while airborne slows down your fall briefly. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast.\n\n<b>Cost:</b> 10 Mana per second",
+        "text": "在空中施放<b>法杖</b>法术会短暂减缓你的下落速度。每次施法都会轻微抬升你并重置坠落伤害，且施法时你仍可继续移动。\n\n<b>消耗：</b>每秒 10 点法力",
+        "machine": true
       }
     },
     "node:hook_dash": {
       "name": {
         "en": "Hook Dash",
-        "text": ""
+        "text": "钩爪突进",
+        "machine": true
       },
       "description": {
         "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
-        "text": ""
+        "text": "<b>巨型屠夫钩</b>可将你拉向<b>任何</b>地面敌人，而不仅仅是大型敌人。",
+        "machine": true
+      }
+    },
+    "node:rapid_blink": {
+      "name": {
+        "en": "Rapid Blink",
+        "text": "急速闪现",
+        "machine": true
+      },
+      "description": {
+        "en": "You recover faster from <b>Blink</b>: you can move, jump, block and attack again <b>55%%</b> sooner, and chain Blinks faster while moving. Without enough Mana, Blink works as usual.\n\n<b>Cost:</b> 10 Mana per Blink\n\nRequires <b>Blink</b>.",
+        "text": "你从<b>闪现</b>中恢复得更快：你可以提前 <b>55%%</b> 再次移动、跳跃、格挡和攻击，并在移动时更快地连续闪现。若法力不足，闪现将按常规方式运作。\n\n<b>消耗：</b>每次闪现 10 点法力\n\n需要<b>闪现</b>。",
+        "machine": true
       }
     },
     "buff:flurry:tier1": {
       "name": {
         "en": "Flurry I",
-        "text": ""
+        "text": "疾风连击 I",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +1 Dexterity (+5%% bow and dagger damage).",
-        "text": ""
+        "text": "你最近的匕首击中提供 +1 敏捷（+5%% 弓和匕首伤害）。",
+        "machine": true
       }
     },
     "buff:flurry:tier2": {
       "name": {
         "en": "Flurry II",
-        "text": ""
+        "text": "疾风连击 II",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +2 Dexterity (+10%% bow and dagger damage).",
-        "text": ""
+        "text": "你最近的匕首击中提供 +2 敏捷（+10%% 弓和匕首伤害）。",
+        "machine": true
       }
     },
     "buff:flurry:tier3": {
       "name": {
         "en": "Flurry III",
-        "text": ""
+        "text": "疾风连击 III",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +3 Dexterity (+15%% bow and dagger damage).",
-        "text": ""
+        "text": "你最近的匕首击中提供 +3 敏捷（+15%% 弓和匕首伤害）。",
+        "machine": true
       }
     },
     "buff:flurry:tier4": {
       "name": {
         "en": "Flurry IV",
-        "text": ""
+        "text": "疾风连击 IV",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +4 Dexterity (+20%% bow and dagger damage).",
-        "text": ""
+        "text": "你最近的匕首击中提供 +4 敏捷（+20%% 弓和匕首伤害）。",
+        "machine": true
       }
     },
     "buff:flurry:tier5": {
       "name": {
         "en": "Flurry V",
-        "text": ""
+        "text": "疾风连击 V",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +5 Dexterity (+25%% bow and dagger damage).",
-        "text": ""
+        "text": "你最近的匕首击中提供 +5 敏捷（+25%% 弓和匕首伤害）。",
+        "machine": true
       }
     },
     "buff:flurry:tier6": {
       "name": {
         "en": "Flurry VI",
-        "text": ""
+        "text": "疾风连击 VI",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +6 Dexterity (+30%% bow and dagger damage).",
-        "text": ""
+        "text": "你最近的匕首击中提供 +6 敏捷（+30%% 弓和匕首伤害）。",
+        "machine": true
       }
     },
     "buff:flurry:tier7": {
       "name": {
         "en": "Flurry VII",
-        "text": ""
+        "text": "疾风连击 VII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +7 Dexterity (+35%% bow and dagger damage).",
-        "text": ""
+        "text": "你最近的匕首击中提供 +7 敏捷（+35%% 弓和匕首伤害）。",
+        "machine": true
       }
     },
     "buff:flurry:tier8": {
       "name": {
         "en": "Flurry VIII",
-        "text": ""
+        "text": "疾风连击 VIII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +8 Dexterity (+40%% bow and dagger damage).",
-        "text": ""
+        "text": "你最近的匕首击中提供 +8 敏捷（+40%% 弓和匕首伤害）。",
+        "machine": true
       }
     },
     "buff:flurry:tier9": {
       "name": {
         "en": "Flurry IX",
-        "text": ""
+        "text": "疾风连击 IX",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +9 Dexterity (+45%% bow and dagger damage).",
-        "text": ""
+        "text": "你最近的匕首击中提供 +9 敏捷（+45%% 弓和匕首伤害）。",
+        "machine": true
       }
     },
     "buff:flurry:tier10": {
       "name": {
         "en": "Flurry X",
-        "text": ""
+        "text": "疾风连击 X",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +10 Dexterity (+50%% bow and dagger damage).",
-        "text": ""
+        "text": "你最近的匕首击中提供 +10 敏捷（+50%% 弓和匕首伤害）。",
+        "machine": true
       }
     },
     "node:flurry": {
       "name": {
         "en": "Flurry",
-        "text": ""
+        "text": "疾风连击",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": ""
+        "text": "每次挥舞<b>匕首</b>击中活体敌人，都会获得持续一段时间的 <b>+1 敏捷</b>，3 级时最长持续 <b>3 秒</b>。每层效果独立消退，最多可叠加至 <b>+10 敏捷</b>。\n\n每点敏捷使弓和匕首伤害提高 5%%。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1 second</b> per stack",
-        "text": ""
+        "text": "每层 <b>+1 秒</b>",
+        "machine": true
+      }
+    },
+    "node:sidestep": {
+      "name": {
+        "en": "Sidestep",
+        "text": "侧步",
+        "machine": true
+      },
+      "description": {
+        "en": "Each <b>dodge</b> grants <b>1</b> stack of <b>Flurry</b>, which lasts as long as the stacks of your current Flurry level.\n\nRequires <b>Flurry</b>. Works with <b>Strategic Maneuver</b>, not with <b>Blink</b>.",
+        "text": "每次<b>闪避</b>都会获得 <b>1</b> 层<b>疾风连击</b>，持续时间与你当前疾风连击等级的层数相同。\n\n需要<b>疾风连击</b>。与<b>战术机动</b>兼容，与<b>闪现</b>不兼容。",
+        "machine": true
       }
     },
     "buff:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "致命连斩",
+        "machine": true
       },
       "description": {
         "en": "Your next melee attack deals 50%% more damage.",
-        "text": ""
+        "text": "你的下一次近战攻击造成的伤害提高 50%%。",
+        "machine": true
       }
     },
     "node:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "致命连斩",
+        "machine": true
       },
       "description": {
         "en": "After a <b>Critical Strike</b> with a <b>Bow</b>, the damage of your next <b>melee</b> attack within 10 seconds is increased by <b>50%%</b>.",
-        "text": ""
+        "text": "使用<b>弓</b>打出<b>暴击</b>后，你在 10 秒内的下一次<b>近战</b>攻击伤害提高 <b>50%%</b>。",
+        "machine": true
       }
     },
     "buff:steady_aim:tier1": {
       "name": {
         "en": "Steady Aim I",
-        "text": ""
+        "text": "稳固瞄准 I",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 20%% more damage.",
-        "text": ""
+        "text": "你的蓄力瞄准使下一支箭矢造成的伤害提高 20%%。",
+        "machine": true
       }
     },
     "buff:steady_aim:tier2": {
       "name": {
         "en": "Steady Aim II",
-        "text": ""
+        "text": "稳固瞄准 II",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 40%% more damage.",
-        "text": ""
+        "text": "你的蓄力瞄准使下一支箭矢造成的伤害提高 40%%。",
+        "machine": true
       }
     },
     "buff:steady_aim:tier3": {
       "name": {
         "en": "Steady Aim III",
-        "text": ""
+        "text": "稳固瞄准 III",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 60%% more damage.",
-        "text": ""
+        "text": "你的蓄力瞄准使下一支箭矢造成的伤害提高 60%%。",
+        "machine": true
       }
     },
     "buff:steady_aim:tier4": {
       "name": {
         "en": "Steady Aim IV",
-        "text": ""
+        "text": "稳固瞄准 IV",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 80%% more damage.",
-        "text": ""
+        "text": "你的蓄力瞄准使下一支箭矢造成的伤害提高 80%%。",
+        "machine": true
       }
     },
     "buff:steady_aim:tier5": {
       "name": {
         "en": "Steady Aim V",
-        "text": ""
+        "text": "稳固瞄准 V",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 100%% more damage.",
-        "text": ""
+        "text": "你的蓄力瞄准使下一支箭矢造成的伤害提高 100%%。",
+        "machine": true
       }
     },
     "node:steady_aim": {
       "name": {
         "en": "Steady Aim",
-        "text": ""
+        "text": "稳固瞄准",
+        "machine": true
       },
       "description": {
         "en": "Holding your <b>Bow</b> at full draw increases the damage of your shot by <b>20%%</b>, and by another <b>20%%</b> for every second you hold your aim, up to <b>100%%</b>.",
-        "text": ""
+        "text": "将<b>弓</b>拉满使你的射击伤害提高 <b>20%%</b>，此后保持瞄准的每秒额外提高 <b>20%%</b>，最高可达 <b>100%%</b>。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier1": {
       "name": {
         "en": "Arcane Charge 1",
-        "text": ""
+        "text": "奥术充能 1",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 1%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 1%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier2": {
       "name": {
         "en": "Arcane Charge 2",
-        "text": ""
+        "text": "奥术充能 2",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 2%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 2%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier3": {
       "name": {
         "en": "Arcane Charge 3",
-        "text": ""
+        "text": "奥术充能 3",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 3%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 3%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier4": {
       "name": {
         "en": "Arcane Charge 4",
-        "text": ""
+        "text": "奥术充能 4",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 4%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 4%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier5": {
       "name": {
         "en": "Arcane Charge 5",
-        "text": ""
+        "text": "奥术充能 5",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 5%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 5%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier6": {
       "name": {
         "en": "Arcane Charge 6",
-        "text": ""
+        "text": "奥术充能 6",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 6%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 6%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier7": {
       "name": {
         "en": "Arcane Charge 7",
-        "text": ""
+        "text": "奥术充能 7",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 7%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 7%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier8": {
       "name": {
         "en": "Arcane Charge 8",
-        "text": ""
+        "text": "奥术充能 8",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 8%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 8%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier9": {
       "name": {
         "en": "Arcane Charge 9",
-        "text": ""
+        "text": "奥术充能 9",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 9%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 9%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier10": {
       "name": {
         "en": "Arcane Charge 10",
-        "text": ""
+        "text": "奥术充能 10",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 10%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 10%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier11": {
       "name": {
         "en": "Arcane Charge 11",
-        "text": ""
+        "text": "奥术充能 11",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 11%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 11%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier12": {
       "name": {
         "en": "Arcane Charge 12",
-        "text": ""
+        "text": "奥术充能 12",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 12%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 12%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier13": {
       "name": {
         "en": "Arcane Charge 13",
-        "text": ""
+        "text": "奥术充能 13",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 13%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 13%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier14": {
       "name": {
         "en": "Arcane Charge 14",
-        "text": ""
+        "text": "奥术充能 14",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 14%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 14%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier15": {
       "name": {
         "en": "Arcane Charge 15",
-        "text": ""
+        "text": "奥术充能 15",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 15%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 15%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier16": {
       "name": {
         "en": "Arcane Charge 16",
-        "text": ""
+        "text": "奥术充能 16",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 16%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 16%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier17": {
       "name": {
         "en": "Arcane Charge 17",
-        "text": ""
+        "text": "奥术充能 17",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 17%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 17%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier18": {
       "name": {
         "en": "Arcane Charge 18",
-        "text": ""
+        "text": "奥术充能 18",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 18%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 18%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier19": {
       "name": {
         "en": "Arcane Charge 19",
-        "text": ""
+        "text": "奥术充能 19",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 19%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 19%%。",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier20": {
       "name": {
         "en": "Arcane Charge 20",
-        "text": ""
+        "text": "奥术充能 20",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 20%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "每级奥术充能使你的下一个法杖法术充能速度提高 20%%。",
+        "machine": true
       }
     },
     "node:arcane_charge": {
       "name": {
         "en": "Arcane Charge",
-        "text": ""
+        "text": "奥术充能",
+        "machine": true
       },
       "description": {
         "en": "Each <b>melee</b> hit on an enemy reduces the <b>Charge Time</b> of your next <b>staff</b> spell by <b>%k</b>, stacking up to <b>20</b> times. The stacks last until a staff spell hits.",
-        "text": ""
+        "text": "每次<b>近战</b>击中敌人都会使你下一个<b>法杖</b>法术的<b>充能时间</b>缩短 <b>%k</b>，最多可叠加 <b>20</b> 层。层数持续至法杖法术命中为止。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>-%k</b> Charge Time per stack",
-        "text": ""
+        "text": "每层充能时间 <b>-%k</b>",
+        "machine": true
       }
     },
     "node:combat_medicine": {
       "name": {
         "en": "Combat Medicine",
-        "text": ""
+        "text": "战地医疗",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Bandages</b> keep healing you in combat: being hit no longer interrupts them.",
-        "text": ""
+        "text": "你的<b>绷带</b>在战斗中也能持续为你治疗：受到攻击不再打断绷带。",
+        "machine": true
       }
     },
     "node:death_from_above": {
       "name": {
         "en": "Crash Down: Impact",
-        "text": ""
+        "text": "坠落攻击：冲击",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Crash Down</b> with a <b>two-handed weapon</b> or <b>daggers</b> hits enemies within 4 m instead of 2.4 m.",
-        "text": ""
+        "text": "你使用<b>双手武器</b>或<b>匕首</b>发动的<b>坠落攻击</b>可击中 4 米内的敌人，而非 2.4 米。",
+        "machine": true
       }
     },
     "node:point_blank": {
       "name": {
         "en": "Point Blank",
-        "text": ""
+        "text": "抵近射击",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies within <b>10 m</b>, but <b>-25%%</b> beyond <b>15 m</b>. Does nothing if you also have <b>Artillery</b>.",
-        "text": ""
+        "text": "你的<b>箭矢</b>对 <b>10 米</b>内的敌人造成的伤害 <b>+25%%</b>，但超过 <b>15 米</b>则 <b>-25%%</b>。如果你同时拥有<b>重炮火力</b>，则此技能无效。",
+        "machine": true
       }
     },
     "node:artillery": {
       "name": {
         "en": "Artillery",
-        "text": ""
+        "text": "重炮火力",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies beyond <b>15 m</b>, but <b>-25%%</b> within <b>10 m</b>. Replaces <b>Point Blank</b> if you have both.",
-        "text": ""
+        "text": "你的<b>箭矢</b>对超过 <b>15 米</b>的敌人造成的伤害 <b>+25%%</b>，但在 <b>10 米</b>内则 <b>-25%%</b>。如果同时拥有，则替代<b>抵近射击</b>。",
+        "machine": true
       }
     },
     "buff:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "速射",
+        "machine": true
       },
       "description": {
         "en": "After a dodge: your bow draws faster.",
-        "text": ""
+        "text": "闪避后：你的拉弓速度更快。",
+        "machine": true
       }
     },
     "node:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "速射",
+        "machine": true
       },
       "description": {
         "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": ""
+        "text": "在<b>闪避</b>后的 <b>3</b> 秒内，你的<b>弓</b>拉弓速度加快 <b>%k</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": ""
+        "text": "闪避后拉弓速度 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:versatile_combatant": {
       "name": {
         "en": "Versatile Combatant",
-        "text": ""
+        "text": "全能战将",
+        "machine": true
       },
       "description": {
         "en": "A hit with a <b>Sword</b>, <b>Axe</b> or <b>Mace</b> whose specialization you know primes the other two weapon types for <b>5</b> seconds. Your next hit with one of them triggers its specialization for sure:\n\n<b>Cleave</b> strikes the two closest enemies, <b>Maim</b> slows and makes the enemy bleed, <b>Sunder</b> breaks armor and crushes with any attack, no stun needed.",
-        "text": ""
+        "text": "使用你已掌握专精的<b>剑</b>、<b>斧</b>或<b>锤</b>击中敌人时，会为另外两种武器类型充能 <b>5</b> 秒。你下一次使用其中一种武器击中时，必定触发其专精效果：\n\n<b>顺劈</b>打击最近的两个敌人，<b>致残</b>使敌人减速并流血，<b>破甲</b>可凭借任意攻击击碎护甲并造成粉碎效果，无需晕眩。",
+        "machine": true
       }
     },
     "buff:elemental_ice:encrusted": {
       "name": {
         "en": "Encrusted in Frost",
-        "text": ""
+        "text": "凝霜覆体",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "移动速度降低百分之 50。",
+        "machine": true
       }
     },
     "node:elemental_ice": {
       "name": {
         "en": "Cryomancy",
-        "text": ""
+        "text": "冰霜秘术",
+        "machine": true
       },
       "description": {
         "en": "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\nWith the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.",
-        "text": ""
+        "text": "冰霜秘术使你的<b>永恒寒冰箭</b>和<b>寒冰箭</b>法术（及其冰冻地面）施加持续 8 秒的<b>凝霜覆体</b>：敌人移动速度降低 <b>50%%</b>。它会覆盖寒冰箭自身的减速效果。永恒寒冰箭触发的<b>箭矢爆裂</b>会使击中的每个敌人凝霜覆体。\n\n搭配对应技能时，凝霜覆体可与其他元素减益产生反应：\n\n<b>剧毒蔓延</b>（剧毒秘术）：持续 10 秒的<b>冰封剧毒</b>：减速 <b>70%%</b>，受到的物理伤害提高 <b>25%%</b>，且毒素跳动速度<b>翻倍</b>。\n\n<b>焦灼</b>（火焰秘术）：<b>热能冲击</b>：敌人减速 <b>50%%</b>，并在 <b>3 秒</b>后引发冰霜爆炸，对 <b>3 米</b>内的每个敌人造成该次击中 <b>100%%</b> 的伤害并使其凝霜覆体。\n\n<b>感电</b>（闪电秘术）：你获得<b>静电护壳</b>：你下次受到的攻击不造成物理或魔法伤害。",
+        "machine": true
       }
     },
     "buff:elemental_poison:vile": {
       "name": {
         "en": "Vile Poison",
-        "text": ""
+        "text": "剧毒蔓延",
+        "machine": true
       },
       "description": {
         "en": "Poisoned: takes 15 percent more physical damage (not with Acid Bite's weakness: the highest applies).",
-        "text": ""
+        "text": "中毒：受到的物理伤害提高百分之 15（不与酸噬的虚弱叠加：取最高值）。",
+        "machine": true
       }
     },
     "buff:elemental_poison:frozen": {
       "name": {
         "en": "Frozen Poison",
-        "text": ""
+        "text": "冰封剧毒",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 70 percent, takes 25 percent more physical damage, and poison damage every half second.",
-        "text": ""
+        "text": "移动速度降低百分之 70，受到的物理伤害提高百分之 25，且每半秒受到一次毒素伤害。",
+        "machine": true
       }
     },
     "node:elemental_poison": {
       "name": {
         "en": "Venomancy",
-        "text": ""
+        "text": "剧毒秘术",
+        "machine": true
       },
       "description": {
         "en": "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\nWith the matching skill, Vile Poison combines with the other elemental debuffs:\n\n<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of 50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "剧毒秘术使你的<b>淬毒箭矢</b>和<b>酸噬</b>法术（其锥形范围和酸液地面）施加持续 8 秒的<b>剧毒蔓延</b>：敌人受到的物理伤害提高 <b>15%%</b>，并每秒受到该次击中伤害 <b>12%%</b> 的毒素伤害。淬毒箭矢触发的<b>箭矢爆裂</b>会使击中的每个敌人中毒。酸噬自身的虚弱不与此效果叠加：取最高值。\n\n搭配对应技能时，剧毒蔓延可与其他元素减益产生反应：\n\n<b>焦灼</b>（火焰秘术）：敌人发生<b>爆炸</b>，对 <b>3 米</b>内的每个敌人造成该次击中 <b>50%%</b> 的伤害。\n\n<b>凝霜覆体</b>（冰霜秘术）：持续 10 秒的<b>冰封剧毒</b>：减速 <b>70%%</b>（而非 50%%），受到的物理伤害提高 <b>25%%</b>，且毒素跳动速度<b>翻倍</b>。\n\n<b>感电</b>（闪电秘术）：持续 10 秒的<b>静电剧毒</b>：每秒造成该次击中伤害 <b>20%%</b> 的毒素伤害并使体力流失 <b>4%%</b>；你的攻击会将其传播至 <b>4 米</b>内的每个敌人。",
+        "machine": true
       }
     },
     "buff:elemental_fire:scorched": {
       "name": {
         "en": "Scorched",
-        "text": ""
+        "text": "焦灼",
+        "machine": true
       },
       "description": {
         "en": "Takes fire damage every second and leaves a trail of fire.",
-        "text": ""
+        "text": "每秒受到火焰伤害并留下一道火焰轨迹。",
+        "machine": true
       }
     },
     "buff:elemental_fire:fuse": {
       "name": {
         "en": "Thermal Shock",
-        "text": ""
+        "text": "热能冲击",
+        "machine": true
       },
       "description": {
         "en": "Fire and ice collide: explodes in 3 seconds, dealing the damage of the hit that lit it to everything around it.",
-        "text": ""
+        "text": "冰火交锋：3 秒后爆炸，对周围一切造成点燃它那次击中的伤害。",
+        "machine": true
       }
     },
     "buff:elemental_fire:trail_burn": {
       "name": {
         "en": "Burning Trail",
-        "text": ""
+        "text": "燃烧轨迹",
+        "machine": true
       },
       "description": {
         "en": "Burning in a trail of fire.",
-        "text": ""
+        "text": "在火焰轨迹中燃烧。",
+        "machine": true
       }
     },
     "node:elemental_fire": {
       "name": {
         "en": "Pyromancy",
-        "text": ""
+        "text": "火焰秘术",
+        "machine": true
       },
       "description": {
         "en": "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\nWith the matching skill, Scorched combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "火焰秘术使你的<b>永恒火焰箭</b>以及<b>火焰矢</b>和<b>火球</b>法术施加持续 8 秒的<b>焦灼</b>：敌人每秒受到该次击中伤害 <b>10%%</b> 的火焰伤害，且火焰每秒向 <b>2.5 米</b>内的敌人蔓延 <b>5%%</b>。永恒火焰箭触发的<b>箭矢爆裂</b>会使击中的每个敌人焦灼。\n\n搭配对应技能时，焦灼可与其他元素减益产生反应：\n\n<b>剧毒蔓延</b>（剧毒秘术）：敌人发生<b>爆炸</b>，对 <b>3 米</b>内的每个敌人造成该次击中 <b>50%%</b> 的伤害。\n\n<b>凝霜覆体</b>（冰霜秘术）：<b>热能冲击</b>：敌人减速 <b>50%%</b>，并在 <b>3 秒</b>后引发冰霜爆炸，对 <b>3 米</b>内的每个敌人造成该次击中 <b>100%%</b> 的伤害并使其凝霜覆体。\n\n<b>感电</b>（闪电秘术）：敌人被<b>电离</b>：在 6 秒内将 <b>3 米</b>内的所有敌人拉向自身。",
+        "machine": true
       }
     },
     "buff:elemental_lightning:drain": {
       "name": {
         "en": "Electrified",
-        "text": ""
+        "text": "感电",
+        "machine": true
       },
       "description": {
         "en": "Loses stamina every second.",
-        "text": ""
+        "text": "每秒流失体力。",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static": {
       "name": {
         "en": "Static Poison",
-        "text": ""
+        "text": "静电剧毒",
+        "machine": true
       },
       "description": {
         "en": "Takes poison damage and loses stamina every second; hitting it spreads it to enemies nearby.",
-        "text": ""
+        "text": "每秒受到毒素伤害并流失体力；击中它会将其传播给附近的敌人。",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static_shell": {
       "name": {
         "en": "Static Shell",
-        "text": ""
+        "text": "静电护壳",
+        "machine": true
       },
       "description": {
         "en": "The next hit you take deals no physical or magical damage. Poison still gets through.",
-        "text": ""
+        "text": "你下次受到的攻击不造成物理或魔法伤害。毒素仍可穿透。",
+        "machine": true
       }
     },
     "node:elemental_lightning": {
       "name": {
         "en": "Electromancy",
-        "text": ""
+        "text": "闪电秘术",
+        "machine": true
       },
       "description": {
         "en": "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second (+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> from a Voltaic Arrow electrifies every enemy it hits.\n\nWith the matching skill, Electrified combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "闪电秘术使你的<b>永恒电流箭矢</b>和<b>连锁闪电</b>法术施加持续 8 秒的<b>感电</b>：敌人每秒流失最大体力的 <b>3%%</b>（每点敏捷和智力 +5%%），体力耗尽时会使敌人<b>晕眩</b>。电流箭矢触发的<b>箭矢爆裂</b>会使击中的每个敌人感电。\n\n搭配对应技能时，感电可与其他元素减益产生反应：\n\n<b>剧毒蔓延</b>（剧毒秘术）：持续 10 秒的<b>静电剧毒</b>：每秒造成该次击中伤害 <b>20%%</b> 的毒素伤害并使体力流失 <b>4%%</b>；你的攻击会将其传播至 <b>4 米</b>内的每个敌人。\n\n<b>凝霜覆体</b>（冰霜秘术）：你获得<b>静电护壳</b>：你下次受到的攻击不造成物理或魔法伤害。\n\n<b>焦灼</b>（火焰秘术）：敌人被<b>电离</b>：在 6 秒内将 <b>3 米</b>内的所有敌人拉向自身。",
+        "machine": true
       }
     },
     "node:flame_protect_me": {
       "name": {
         "en": "Flame, protect me",
-        "text": ""
+        "text": "灵火护佑",
+        "machine": true
       },
       "description": {
         "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": ""
+        "text": "每点<b>精神</b>使你获得物理和魔法护甲。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> physical and magical armor per point of Spirit",
-        "text": ""
+        "text": "每点精神使物理和魔法护甲 <b>+1</b>",
+        "machine": true
       }
     },
     "node:sapper": {
       "name": {
         "en": "Sapper",
-        "text": ""
+        "text": "工兵",
+        "machine": true
       },
       "description": {
         "en": "<b>Explosive powder balls</b> (all three tiers) deal <b>%k</b> more damage to terrain.",
-        "text": ""
+        "text": "所有三个级别的<b>爆炸火药球</b>对地形造成的伤害提高 <b>%k</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> terrain damage per level",
-        "text": ""
+        "text": "每级对地形伤害 <b>+%k</b>",
+        "machine": true
       }
     },
     "buff:bards_melody:tier1": {
       "name": {
         "en": "Melody: Heartseeker I",
-        "text": ""
+        "text": "旋律：寻心者 I",
+        "machine": true
       },
       "description": {
         "en": "+2%% Critical Chance.",
-        "text": ""
+        "text": "+2%% 暴击几率。",
+        "machine": true
       }
     },
     "buff:bards_melody:tier2": {
       "name": {
         "en": "Melody: Heartseeker II",
-        "text": ""
+        "text": "旋律：寻心者 II",
+        "machine": true
       },
       "description": {
         "en": "+4%% Critical Chance and +5%% Critical Damage.",
-        "text": ""
+        "text": "+4%% 暴击几率，+5%% 暴击伤害。",
+        "machine": true
       }
     },
     "buff:bards_melody:tier3": {
       "name": {
         "en": "Melody: Heartseeker III",
-        "text": ""
+        "text": "旋律：寻心者 III",
+        "machine": true
       },
       "description": {
         "en": "+6%% Critical Chance and +10%% Critical Damage.",
-        "text": ""
+        "text": "+6%% 暴击几率，+10%% 暴击伤害。",
+        "machine": true
       }
     },
     "node:bards_melody": {
       "name": {
         "en": "Melody: Heartseeker",
-        "text": ""
+        "text": "旋律：寻心者",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument for <b>10 seconds</b> grants a <b>30 minute</b> critical strike bonus based on instrument quality:\nCommon: <b>+2%%</b> Critical Chance.\nRare: <b>+4%%</b> Critical Chance, <b>+5%%</b> Critical Damage.\nEpic: <b>+6%%</b> Critical Chance, <b>+10%%</b> Critical Damage.",
-        "text": ""
+        "text": "演奏乐器 <b>10 秒</b>，根据乐器品质获得持续 <b>30 分钟</b>的暴击加成：\n普通：暴击几率 <b>+2%%</b>。\n稀有：暴击几率 <b>+4%%</b>，暴击伤害 <b>+5%%</b>。\n史诗：暴击几率 <b>+6%%</b>，暴击伤害 <b>+10%%</b>。",
+        "machine": true
       }
     },
     "node:night_song": {
       "name": {
         "en": "Melody of the Sun",
-        "text": ""
+        "text": "太阳旋律",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument at <b>night</b> while <b>sheltered</b> and <b>warm</b> accelerates the passage of night just like sleeping in a bed.",
-        "text": ""
+        "text": "在<b>夜间</b>处于<b>遮蔽</b>且<b>温暖</b>状态时演奏乐器，会像在床上睡觉一样加速夜晚的流逝。",
+        "machine": true
       }
     },
     "node:wandweaving": {
       "name": {
         "en": "Wandweaving",
-        "text": ""
+        "text": "魔棒编织",
+        "machine": true
       },
       "description": {
         "en": "Your <b>wands</b> fire faster: the whole shot plays faster, casting motion included. <b>%k</b> more shots per second.",
-        "text": ""
+        "text": "你的<b>魔棒</b>发射更快：整个射击动作（包括施法动作）都会加快。每秒发射次数提高 <b>%k</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> wand fire rate",
-        "text": ""
+        "text": "魔棒射速 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:long_throw": {
       "name": {
         "en": "Heater",
-        "text": ""
+        "text": "强力投掷",
+        "machine": true
       },
       "description": {
         "en": "You throw <b>Explosive Powder Balls</b> of all tiers <b>%k</b> faster, so they fly farther.",
-        "text": ""
+        "text": "你投掷所有级别的<b>爆炸火药球</b>速度提高 <b>%k</b>，因此飞得更远。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> explosive powder ball velocity",
-        "text": ""
+        "text": "爆炸火药球速度 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:fancy_footwork": {
       "name": {
         "en": "Fancy Footwork",
-        "text": ""
+        "text": "灵巧步法",
+        "machine": true
       },
       "description": {
         "en": "You move <b>%k</b> faster while aiming, charging, or firing a <b>bow</b>, <b>staff</b>, or <b>wand</b>.",
-        "text": ""
+        "text": "在瞄准、充能或发射<b>弓</b>、<b>法杖</b>或<b>魔棒</b>时，你的移动速度提高 <b>%k</b>。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed while aiming or firing ranged weapons",
-        "text": ""
+        "text": "瞄准或发射远程武器时移动速度 <b>+%k</b>",
+        "machine": true
       }
     },
     "node:drenched_dog": {
       "name": {
         "en": "Drenched Dog",
-        "text": ""
+        "text": "落汤狗",
+        "machine": true
       },
       "description": {
         "en": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>5%%</b> instead of <b>10%%</b>.\n<b>Wet</b> lasts <b>3</b> minutes shorter.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%%</b> but increases <b>Fire Resistance</b> by <b>30%%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
-        "text": ""
+        "text": "削弱<b>潮湿</b>和<b>湿透</b>减益的效果。\n\n体力与体力恢复降低 <b>5%%</b> 而非 <b>10%%</b>。\n<b>潮湿</b>持续时间缩短 <b>3</b> 分钟。\n\n<b>潮湿</b>\n体力与体力恢复降低 <b>30%%</b>，持续 <b>15</b> 分钟。温暖环境将能够缩短此效果的持续时间。\n\n<b>湿透</b>\n体力与体力恢复降低 <b>30%%</b>，持续 <b>30</b> 秒。同时使<b>寒冰与电击抗性</b>降低 <b>30%%</b>，但是<b>火焰抗性</b>将提高 <b>30%%</b>。\n敌人也会进入<b>湿透</b>状态。\n<b>湿透</b>的持续时间无法通过温暖环境缩短，并且等结束时将会变为<b>潮湿</b>减益。",
+        "machine": true
+      }
+    },
+    "node:breathing_technique": {
+      "name": {
+        "en": "Breathing Technique",
+        "text": "呼吸技巧",
+        "machine": true
+      },
+      "description": {
+        "en": "Your Stamina Regeneration builds up to its full speed in <b>%k</b> less time.",
+        "text": "你的体力恢复达到最高速度所需的时间缩短 <b>%k</b>。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>-%k</b> build-up time",
+        "text": "<b>-%k</b> 蓄速时间",
+        "machine": true
       }
     },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
-        "text": ""
+        "text": "能够推开并晕眩命中的敌人的魔法拳击。\n\n拥有足够的法力时，替换原本的徒手攻击。\n手持魔棒或法杖时，按下技能键即可将其掷出：当拳击命中时，其力量会波及目标 3 米内的所有敌人。\n\n<b>消耗：</b>%k 点法力",
+        "machine": true
       }
     },
     "vanilla:v_kick": {
       "description": {
         "en": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force, hurls it back and up into the air and fills its <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\nThis counts as a heavy attack.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "装备近战武器时，你可以通过在格挡状态下攻击来发动一次踢击。\n\n踢击只能造成较少的伤害，但是巨大的冲击力将目标向后上方抛飞，并使敌人的<i>晕眩条</i>上涨。\n\n<i>晕眩条</i>增长幅度受你的敏捷影响。\n晕眩时间取决于敌人的大小。\n这视作一次重击。\n\n<b>压制</b>\n攻击格挡中的敌人或者是招架敌人的攻击都会使他们的<i>晕眩条</i>上涨，直到最后进入<b>被压制</b>状态。\n<b>被压制</b>的敌人将毫无防备，这种时候你可以对其发动残酷打击。",
+        "machine": true
       }
     },
     "buff:v_sneak_attack:ambush": {
       "name": {
         "en": "Ambush",
-        "text": ""
+        "text": "伏击",
+        "machine": true
       },
       "description": {
         "en": "Entering combat: +100%% dagger damage and +50%% movement speed for 5 seconds.",
-        "text": ""
+        "text": "进入战斗：匕首伤害 +100%%，移动速度 +50%%，持续 5 秒。",
+        "machine": true
       }
     },
     "vanilla:v_sneak_attack": {
       "description": {
         "en": "Perform a <b>Sneak Attack</b> by sneaking up to an unaware enemy and pressing <b>%k</b>.\n\n<b>Sneak Attack</b> deals <b>+900%%</b> increased damage.\n\nWhen you enter combat, your <b>dagger</b> damage is increased by <b>100%%</b> and your movement speed by <b>50%%</b> for <b>5</b> seconds, no more than once every <b>45</b> seconds.\n\nWands, Staves and Bows cannot perform Sneak Attacks.",
-        "text": ""
+        "text": "潜行至未警觉的敌人的身后并按 <b>%k</b> 发动一次<b>隐秘攻击</b>。\n\n<b>隐秘攻击</b>造成额外 <b>+900%%</b> 伤害。\n\n当你进入战斗时，你的<b>匕首</b>伤害提高 <b>100%%</b>，移动速度提高 <b>50%%</b>，持续 <b>5</b> 秒，每 <b>45</b> 秒最多触发一次。\n\n魔棒、法杖和弓无法发动隐秘攻击。",
+        "machine": true
       }
     },
     "vanilla:v_power_parry": {
       "description": {
         "en": "Your parries fill the enemy's <i>Stun Bar</i> by <b>%k</b> more. The Parry value of your equipment stays the same.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "你的招架使敌人的<i>晕眩条</i>额外填充 <b>%k</b>。你装备的招架值保持不变。\n\n<b>招架</b>\n你可以使用任意近战武器、结界或者是盾牌进行格挡。看准时机发动格挡将能够<b>招架</b>攻击并使敌人的<i>晕眩条</i>增长。\n在敌人或者是投射物<b>闪烁发光</b>时发动招架。\n\n<b>压制</b>\n攻击格挡中的敌人或者是招架敌人的攻击都会使他们的<i>晕眩条</i>上涨，直到最后进入<b>被压制</b>状态。\n<b>被压制</b>的敌人将毫无防备，这种时候你可以对其发动残酷打击。",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
-        "text": ""
+        "text": "每次招架每级额外填充 <b>%k</b> <i>晕眩条</i>",
+        "machine": true
+      }
+    },
+    "vanilla:v_ranger": {
+      "name": {
+        "en": "Wingfoot",
+        "text": "疾风之足",
+        "machine": true
+      },
+      "description": {
+        "en": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+        "text": "你的敏捷以及耐力属性提高<b>%k</b>。\n\n基础体力恢复提高<b>%k</b>。"
+      },
+      "per_level": {
+        "en": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+        "text": "<b>%k</b>敏捷以及耐力/每级。\n<b>%k</b>体力恢复/每级。"
+      }
+    },
+    "vanilla:v_fishermans_resolve": {
+      "description": {
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
+        "text": "垂钓耐力提高<b>%k</b>。\n\n这将允许你与上钩的鱼进行长时间对抗。\n\n每级可在水下多憋气 <b>5</b> 秒。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level",
+        "text": "<b>%k</b>垂钓耐力与每级 <b>5</b> 秒憋气时间",
+        "machine": true
+      }
+    },
+    "vanilla:v_swiftshot_sustenance": {
+      "description": {
+        "en": "Defeating an enemy with a Bow or Dagger has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+        "text": "使用弓或匕首击败敌人时，有 <b>%k</b> 几率生成一个体力恢复球。\n\n收集恢复球将恢复<b>10%%</b>的对应资源。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": "<b>%k</b>几率/每级"
+      }
+    },
+    "vanilla:v_echoing_explosives": {
+      "description": {
+        "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
+        "text": "被<b>爆炸箭矢</b>击中的每个敌人都有 <b>20%%</b> 的几率在小范围内触发二次爆炸，造成 <b>40%%</b> 的伤害。",
+        "machine": true
+      }
+    },
+    "vanilla:v_barbarians_path": {
+      "description": {
+        "en": "Damage with Two-Handed Axes, Clubs, Hammers and Greatswords is increased by <b>%k</b>.",
+        "text": "使用双手斧、棍棒、锤和大剑造成的伤害提高<b>%k</b>。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> damage per level",
+        "text": "<b>%k</b>伤害/每级"
+      }
+    },
+    "vanilla:v_titan_edge": {
+      "description": {
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
+        "text": "手持双手近战武器时，在等级 1 / 2 / 3 时暴击几率提高 <b>1 / 2 / 3%%</b>，暴击伤害提高 <b>5 / 10 / 15%%</b>。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level",
+        "text": "每级 <b>1%%</b> 暴击几率和 <b>%k</b> 暴击伤害",
+        "machine": true
       }
     }
   }

@@ -3,7 +3,7 @@
 -- Felling Axe Specialization, terrain hits Pickaxe Specialization (the hit does not tell the two tools apart, so what
 -- was hit decides). VERIFIED.
 -- How: a node program (lib/focus_hits.lua).
--- Docs: docs/skills/focus-gain.md
+-- Docs: docs/flameborn-skills/skills/focus-gain.md
 local focus = require("lib.focus_hits")
 return {
     slug = "focus_tools",

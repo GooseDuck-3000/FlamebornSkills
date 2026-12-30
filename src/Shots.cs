@@ -10,7 +10,7 @@
 // rebuilt on the tick thread when someone's owned nodes change, so a player who owns neither costs one lookup per shot.
 // Server and host only (Kiln calls the handler in the server world; the owner cache is empty on a joined client).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
-// Docs: docs/skills/far-shot.md, docs/skills/long-throw.md; docs/kiln-port.md "Batch 7"
+// Docs: docs/flameborn-skills/skills/far-shot.md, docs/flameborn-skills/skills/long-throw.md; docs/flameborn-skills/kiln-port.md "Batch 7"
 namespace FlamebornSkills;
 
 using Kiln;

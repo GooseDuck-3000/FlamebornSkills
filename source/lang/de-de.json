@@ -6,1587 +6,2128 @@
     "node:focus_all_weapons": {
       "name": {
         "en": "Focus Gain: Weapons",
-        "text": ""
+        "text": "Fokusgewinn: Waffen",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with weapons. Wands are not affected.",
-        "text": ""
+        "text": "Erhöht den pro Treffer gewonnenen Fokus mit Waffen um <b>1</b>. Zauberstäbe sind nicht betroffen.",
+        "machine": true
       }
     },
     "node:focus_tools": {
       "name": {
         "en": "Focus Gain: Tools",
-        "text": ""
+        "text": "Fokusgewinn: Werkzeuge",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": ""
+        "text": "Erhöht den pro Treffer gewonnenen Fokus mit Holzfälleräxten und Spitzhacken.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Focus per hit",
-        "text": ""
+        "text": "<b>+1</b> Fokus pro Treffer",
+        "machine": true
       }
     },
     "node:focus_daggers": {
       "name": {
         "en": "Focus Gain: Daggers",
-        "text": ""
+        "text": "Fokusgewinn: Dolche",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with daggers.",
-        "text": ""
+        "text": "Erhöht den pro Treffer gewonnenen Fokus mit Dolchen um <b>1</b>.",
+        "machine": true
       }
     },
     "node:focus_two_handed": {
       "name": {
         "en": "Focus Gain: Two-Handed",
-        "text": ""
+        "text": "Fokusgewinn: Zweihändig",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with greatswords, greataxes and hammers.",
-        "text": ""
+        "text": "Erhöht den pro Treffer gewonnenen Fokus mit Großschwertern, Großäxten und Hämmern um <b>1</b>.",
+        "machine": true
       }
     },
     "buff:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "Schleier der Nacht",
+        "machine": true
       },
       "description": {
         "en": "Night: faster movement, enemies notice you less.",
-        "text": ""
+        "text": "Nacht: schnellere Bewegung, Gegner bemerken dich weniger.",
+        "machine": true
       }
     },
     "node:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "Schleier der Nacht",
+        "machine": true
       },
       "description": {
         "en": "At night, you move <b>%k</b> faster and enemies notice you <b>%k</b> less.",
-        "text": ""
+        "text": "Nachts bewegst du dich <b>%k</b> schneller und Gegner bemerken dich <b>%k</b> weniger.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed and <b>-%k</b> enemy attention at night per level",
-        "text": ""
+        "text": "<b>+%k</b> Bewegungsgeschwindigkeit und <b>-%k</b> Gegneraufmerksamkeit bei Nacht pro Stufe",
+        "machine": true
       }
     },
     "node:venom_boss_bane": {
       "name": {
         "en": "Venom Bane",
-        "text": ""
+        "text": "Giftfluch",
+        "machine": true
       },
       "description": {
         "en": "Poison from the <b>Venomous Blades</b> Dagger perk deals <b>15%%</b> more damage to bosses.",
-        "text": ""
+        "text": "Gift des Dolch-Perks <b>Giftige Klingen</b> verursacht <b>15%%</b> mehr Schaden an Bossen.",
+        "machine": true
       }
     },
     "node:venom_plunge": {
       "name": {
         "en": "Crash Down: Talons",
-        "text": ""
+        "text": "Sturzangriff: Krallen",
+        "machine": true
       },
       "description": {
         "en": "<b>Crash Down</b> with Daggers always poisons the enemies it hits when using Daggers with the <b>Venomous Blades</b> perk.",
-        "text": ""
+        "text": "<b>Sturzangriff</b> mit Dolchen vergiftet getroffene Gegner immer, wenn Dolche mit dem Perk <b>Giftige Klingen</b> verwendet werden.",
+        "machine": true
       }
     },
     "buff:smithing": {
       "name": {
         "en": "Cooldown: Smithing",
-        "text": ""
+        "text": "Abklingzeit: Schmieden",
+        "machine": true
       },
       "description": {
         "en": "Your tools need time before you can repair again.",
-        "text": ""
+        "text": "Deine Werkzeuge brauchen Zeit, bevor du erneut reparieren kannst.",
+        "machine": true
       }
     },
     "node:smithing": {
       "name": {
         "en": "Smithing",
-        "text": ""
+        "text": "Schmieden",
+        "machine": true
       },
       "description": {
         "en": "While sitting, press the <b>Skill key</b> (default G) to repair your equipment by <b>48%%</b>, like a repair kit.\n\n<b>Cooldown:</b> 10 minutes",
-        "text": ""
+        "text": "Drücke im Sitzen die <b>Fertigkeitstaste</b> (Standard: G), um deine Ausrüstung wie mit einem Reparatursatz um <b>48%%</b> zu reparieren.\n\n<b>Abklingzeit:</b> 10 Minuten",
+        "machine": true
       }
     },
     "buff:barbarian_shout": {
       "name": {
         "en": "Cooldown: Shout",
-        "text": ""
+        "text": "Abklingzeit: Schrei",
+        "machine": true
       },
       "description": {
         "en": "Your voice needs a moment before the next Shout.",
-        "text": ""
+        "text": "Deine Stimme braucht einen Moment vor dem nächsten Schrei.",
+        "machine": true
       }
     },
     "node:barbarian_shout": {
       "name": {
         "en": "Barbarian Shout",
-        "text": ""
+        "text": "Barbarenschrei",
+        "machine": true
       },
       "description": {
         "en": "With a <b>Two-Handed</b> weapon, press the <b>Skill key</b> (default G) to unleash a <b>Shockwave</b>: it pushes back nearby enemies and fills their <i>Stun Bar</i>, scaling with your Strength and level.\n\n<b>Cooldown:</b> 20 seconds",
-        "text": ""
+        "text": "Drücke mit einer <b>zweihändigen</b> Waffe die <b>Fertigkeitstaste</b> (Standard: G), um eine <b>Schockwelle</b> auszulösen: Sie stößt nahe Gegner zurück und füllt ihren <i>Betäubungsbalken</i>, skaliert mit deiner Stärke und Stufe.\n\n<b>Abklingzeit:</b> 20 Sekunden",
+        "machine": true
       }
     },
     "node:rat_king": {
       "name": {
         "en": "Rat King",
-        "text": ""
+        "text": "Rattenkönig",
+        "machine": true
       },
       "description": {
-        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
-        "text": ""
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": "Jeder Treffer mit einer Nahkampfwaffe, einem Bogen oder einer Wurfwaffe hat eine Chance von <b>(2 + %k)</b>, eine <b>Ratte</b> zu beschwören, die 20 Sekunden lang für dich kämpft. Immer nur eine Ratte gleichzeitig; <b>Rattenplage</b> erlaubt mehr.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> chance per level",
-        "text": ""
+        "text": "<b>%k</b> Chance pro Stufe",
+        "machine": true
       }
     },
     "node:rat_mischief": {
       "name": {
         "en": "Rat Mischief",
-        "text": ""
+        "text": "Rattenplage",
+        "machine": true
       },
       "description": {
         "en": "<b>Rat King</b> can have <b>%k</b> more rats at a time.",
-        "text": ""
+        "text": "<b>Rattenkönig</b> kann <b>%k</b> weitere Ratten gleichzeitig haben.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> rat per level",
-        "text": ""
+        "text": "<b>%k</b> Ratte pro Stufe",
+        "machine": true
       }
     },
     "buff:wolf_companion:mend_fx": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "Begleiter heilen",
+        "machine": true
       },
       "description": {
         "en": "Your companion is being mended.",
-        "text": ""
+        "text": "Dein Begleiter wird geheilt.",
+        "machine": true
       }
     },
     "buff:wolf_companion:cooldown": {
       "name": {
         "en": "Cooldown: Companion",
-        "text": ""
+        "text": "Abklingzeit: Begleiter",
+        "machine": true
       },
       "description": {
         "en": "You can summon a companion again when this ends.",
-        "text": ""
+        "text": "Du kannst wieder einen Begleiter beschwören, wenn dies endet.",
+        "machine": true
       }
     },
     "node:wolf_companion": {
       "name": {
         "en": "Wolf Companion",
-        "text": ""
+        "text": "Wolfsbegleiter",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": "Drücke außerhalb des Kampfes mit einem <b>Bogen</b> in der Hand die <b>Fertigkeitstaste</b> (Standard: G), um einen <b>Wolf</b> deiner Stufe zu beschwören, der an deiner Seite kämpft. Drücke sie außerhalb des Kampfes erneut, um deinen Wolf zu dir zu rufen. Rufe ihn zweimal innerhalb von 5 Sekunden, um ihn fortzuschicken. Du kannst nur einen Begleiter haben.\n\n<b>Abklingzeit:</b> 60 Sekunden nach jeder Beschwörung, geteilt von allen Begleitern. Der Wolf verschwindet, wenn du die Welt verlässt.",
+        "machine": true
       }
     },
     "node:mend_pet": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "Begleiter heilen",
+        "machine": true
       },
       "description": {
         "en": "When you use a <b>Bandage</b> on yourself, your <b>Companion</b> is mended too: it regains <b>4%%</b> of its health every second for 10 seconds, <b>+0.1%%</b> per level of yours (at most <b>8%%</b>). Its healing is not interrupted by hits.",
-        "text": ""
+        "text": "Wenn du eine <b>Bandage</b> auf dich selbst anwendest, wird auch dein <b>Begleiter</b> geheilt: Er erhält 10 Sekunden lang jede Sekunde <b>4%%</b> seiner Lebenspunkte zurück, <b>+0.1%%</b> pro Stufe von dir (höchstens <b>8%%</b>). Seine Heilung wird durch Treffer nicht unterbrochen.",
+        "machine": true
       }
     },
     "node:boar_companion": {
       "name": {
         "en": "Boar Companion",
-        "text": ""
+        "text": "Wildschweinbegleiter",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": "Drücke außerhalb des Kampfes mit einem <b>Bogen</b> in der Hand die <b>Fertigkeitstaste</b> (Standard: G), um ein <b>Wildschwein</b> deiner Stufe zu beschwören, das an deiner Seite kämpft und Gegner auf sich zieht. Drücke sie außerhalb des Kampfes erneut, um dein Wildschwein zu dir zu rufen. Rufe es zweimal innerhalb von 5 Sekunden, um es fortzuschicken. Du kannst nur einen Begleiter haben.\n\n<b>Abklingzeit:</b> 60 Sekunden nach jeder Beschwörung, geteilt von allen Begleitern. Das Wildschwein verschwindet, wenn du die Welt verlässt.",
+        "machine": true
       }
     },
     "node:tiger_companion": {
       "name": {
         "en": "Tiger Companion",
-        "text": ""
+        "text": "Tigerbegleiter",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": "Drücke außerhalb des Kampfes mit einem <b>Bogen</b> in der Hand die <b>Fertigkeitstaste</b> (Standard: G), um einen <b>Säbelzahntiger</b> deiner Stufe zu beschwören, der hohen Schnittschaden verursacht und weniger Gegneraufmerksamkeit auf sich zieht als du. Drücke sie außerhalb des Kampfes erneut, um deinen Begleiter zu dir zu rufen. Rufe ihn zweimal innerhalb von 5 Sekunden, um ihn fortzuschicken. Du kannst nur einen Begleiter haben.\n\n<b>Abklingzeit:</b> 60 Sekunden nach jeder Beschwörung, geteilt von allen Begleitern. Der Säbelzahntiger verschwindet, wenn du die Welt verlässt.",
+        "machine": true
       }
     },
     "node:full_belly": {
       "name": {
         "en": "But what about second 'last meal'?",
-        "text": ""
+        "text": "Aber was ist mit der zweiten ‚Henkersmahlzeit‘?",
+        "machine": true
       },
       "description": {
         "en": "Requires <b>Last Meal</b>. Your Food buffs last their full duration again, and still persist through death.",
-        "text": ""
+        "text": "Erfordert <b>Henkersmahlzeit</b>. Deine Nahrungsbuffs halten wieder ihre volle Dauer an und bleiben weiterhin über den Tod hinaus bestehen.",
+        "machine": true
       }
     },
     "buff:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "Frische Luft",
+        "machine": true
       },
       "description": {
         "en": "Out of combat and out of the Shroud: Stamina recharges sooner and faster.",
-        "text": ""
+        "text": "Außerhalb des Kampfes und außerhalb des Miasmas: Ausdauer regeneriert sich früher und schneller.",
+        "machine": true
       }
     },
     "node:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "Frische Luft",
+        "machine": true
       },
       "description": {
         "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": ""
+        "text": "Außerhalb des Kampfes und außerhalb des <b>Miasmas</b> wird deine Basis-Ausdauerregeneration um <b>%k</b> erhöht und du erhältst <b>-0.1s</b> Ausdauer-Regenerationsverzögerung pro Stufe.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay",
-        "text": ""
+        "text": "<b>%k</b> Basis-Ausdauerregeneration, <b>-0.1s</b> Ausdauer-Regenerationsverzögerung",
+        "machine": true
       }
     },
     "node:spellblade": {
       "name": {
         "en": "Spellblade",
-        "text": ""
+        "text": "Zauberklinge",
+        "machine": true
       },
       "description": {
         "en": "Your <b>One-Handed</b> weapon damage is increased by <b>(2 + %k)</b> per point of <b>Intelligence</b>.",
-        "text": ""
+        "text": "Dein <b>einhändiger</b> Waffenschaden wird um <b>(2 + %k)</b> pro Punkt <b>Intelligenz</b> erhöht.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> one-handed damage per point of Intelligence",
-        "text": ""
+        "text": "<b>+%k</b> einhändiger Schaden pro Punkt Intelligenz",
+        "machine": true
       }
     },
     "node:quick_roll": {
       "name": {
         "en": "Quick Roll",
-        "text": ""
+        "text": "Schnelle Rolle",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dodge</b> carries you further: for <b>0.5</b> seconds after you start a dodge, you move <b>%k</b> faster.\n\nWorks with <b>Strategic Maneuver</b>. Does not work with <b>Blink</b>.",
-        "text": ""
+        "text": "Jedes <b>Ausweichen</b> trägt dich weiter: Für <b>0.5</b> Sekunden nach Beginn eines Ausweichens bewegst du dich <b>%k</b> schneller.\n\nFunktioniert mit <b>Strategisches Manöver</b>. Funktioniert nicht mit <b>Teleport</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed during a dodge",
-        "text": ""
+        "text": "<b>+%k</b> Bewegungsgeschwindigkeit während eines Ausweichens",
+        "machine": true
       }
     },
     "buff:consecrated_parry:burn": {
       "name": {
         "en": "Consecrated Flames",
-        "text": ""
+        "text": "Geweihte Flammen",
+        "machine": true
       },
       "description": {
         "en": "Burning on consecrated ground.",
-        "text": ""
+        "text": "Brennt auf geweihtem Boden.",
+        "machine": true
       }
     },
     "node:consecrated_parry": {
       "name": {
         "en": "Consecrated Ground",
-        "text": ""
+        "text": "Geweihter Boden",
+        "machine": true
       },
       "description": {
         "en": "Parrying with a <b>Shield</b> or <b>Ward</b> sets the ground beneath you ablaze. Enemies inside burn twice per second; the fire's strength follows your <b>Parry</b>.\n\n<b>Cooldown:</b> 10 seconds",
-        "text": ""
+        "text": "Das Parieren mit einem <b>Schild</b> oder <b>Magieschild</b> setzt den Boden unter dir in Brand. Gegner darin brennen zweimal pro Sekunde; die Stärke des Feuers folgt deiner <b>Parade</b>.\n\n<b>Abklingzeit:</b> 10 Sekunden",
+        "machine": true
       }
     },
     "buff:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "Riposte",
+        "machine": true
       },
       "description": {
         "en": "Your next attack or spell is a critical hit.",
-        "text": ""
+        "text": "Dein nächster Angriff oder Zauber ist ein kritischer Treffer.",
+        "machine": true
       }
     },
     "node:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "Riposte",
+        "machine": true
       },
       "description": {
         "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
-        "text": ""
+        "text": "Eine erfolgreiche <b>Parade</b> macht deinen nächsten <b>Angriff oder Zauber</b> innerhalb von 10 Sekunden zu einem garantierten <b>kritischen Treffer</b> (+100%% kritische Trefferchance für Nahkampf, Fernkampf und Magie).",
+        "machine": true
+      }
+    },
+    "node:spiked_shell": {
+      "name": {
+        "en": "Spiked Shell",
+        "text": "Stachelpanzer",
+        "machine": true
+      },
+      "description": {
+        "en": "Blocking an attack with a <b>Shield</b> deals <b>%k</b> of your <b>physical armor</b> as <b>blunt damage</b> to the attacker and makes it flinch.",
+        "text": "Das Blocken eines Angriffs mit einem <b>Schild</b> fügt dem Angreifer <b>%k</b> deiner <b>physischen Rüstung</b> als <b>Wuchtschaden</b> zu und lässt ihn zurückzucken.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of your physical armor as damage",
+        "text": "<b>+%k</b> deiner physischen Rüstung als Schaden",
+        "machine": true
+      }
+    },
+    "buff:thrown_traps:vulnerable": {
+      "name": {
+        "en": "Vulnerable",
+        "text": "Verwundbar",
+        "machine": true
+      },
+      "description": {
+        "en": "Hit by a Snap Trap: all physical and elemental resistances lowered by 15 percent.",
+        "text": "Von einer Schnappfalle getroffen: Alle physischen und elementaren Resistenzen sind um 15 Prozent verringert.",
+        "machine": true
+      }
+    },
+    "node:thrown_traps": {
+      "name": {
+        "en": "Thrown Traps",
+        "text": "Wurffallen",
+        "machine": true
+      },
+      "description": {
+        "en": "You can craft <b>Throwing Snap Traps</b> at the Workbench: thrown where you aim, they snap shut on the first enemy, damage and stun it, and leave it <b>Vulnerable</b> for <b>15</b> seconds: all its physical and elemental resistances are lowered by <b>15%%</b>. Their damage grows with your level, <b>Strength</b> and <b>Dexterity</b>.",
+        "text": "Du kannst an der Werkbank <b>Wurf-Schnappfallen</b> herstellen: Dort geworfen, wo du hinzielst, schnappen sie beim ersten Gegner zu, fügen ihm Schaden zu, betäuben ihn und machen ihn <b>15</b> Sekunden lang <b>Verwundbar</b>: Alle seine physischen und elementaren Resistenzen sind um <b>15%%</b> verringert. Ihr Schaden steigt mit deiner Stufe, <b>Stärke</b> und <b>Geschick</b>.",
+        "machine": true
+      }
+    },
+    "node:murder_of_crows": {
+      "name": {
+        "en": "Murder of Crows",
+        "text": "Krähenschwarm",
+        "machine": true
+      },
+      "description": {
+        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
+        "text": "Wenn du den Kampf betrittst, stürzt eine <b>Krähe</b> pro Fähigkeitsstufe herab und kämpft für dich, bis der Kampf endet.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+1</b> crow",
+        "text": "<b>+1</b> Krähe",
+        "machine": true
+      }
+    },
+    "node:conjuration_totems": {
+      "name": {
+        "en": "Conjuration: Totems",
+        "text": "Beschwörung: Totems",
+        "machine": true
+      },
+      "description": {
+        "en": "Your <b>Totems</b> deal <b>%k</b> more damage and last <b>(2 + %k)</b> seconds longer.",
+        "text": "Deine <b>Totems</b> verursachen <b>%k</b> mehr Schaden und halten <b>(2 + %k)</b> Sekunden länger.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+7%%</b> damage, <b>+1</b> second",
+        "text": "<b>+7%%</b> Schaden, <b>+1</b> Sekunde",
+        "machine": true
       }
     },
     "buff:momentum:tier1": {
       "name": {
         "en": "Momentum I",
-        "text": ""
+        "text": "Schwung I",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 2%% more damage, and your melee attacks are 3%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Deine aufeinanderfolgenden Treffer verursachen 2%% mehr Schaden und deine Nahkampfangriffe sind 3%% schneller. Schaden zu erleiden setzt dies zurück.",
+        "machine": true
       }
     },
     "buff:momentum:tier2": {
       "name": {
         "en": "Momentum II",
-        "text": ""
+        "text": "Schwung II",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 4%% more damage, and your melee attacks are 6%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Deine aufeinanderfolgenden Treffer verursachen 4%% mehr Schaden und deine Nahkampfangriffe sind 6%% schneller. Schaden zu erleiden setzt dies zurück.",
+        "machine": true
       }
     },
     "buff:momentum:tier3": {
       "name": {
         "en": "Momentum III",
-        "text": ""
+        "text": "Schwung III",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 6%% more damage, and your melee attacks are 9%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Deine aufeinanderfolgenden Treffer verursachen 6%% mehr Schaden und deine Nahkampfangriffe sind 9%% schneller. Schaden zu erleiden setzt dies zurück.",
+        "machine": true
       }
     },
     "buff:momentum:tier4": {
       "name": {
         "en": "Momentum IV",
-        "text": ""
+        "text": "Schwung IV",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 8%% more damage, and your melee attacks are 12%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Deine aufeinanderfolgenden Treffer verursachen 8%% mehr Schaden und deine Nahkampfangriffe sind 12%% schneller. Schaden zu erleiden setzt dies zurück.",
+        "machine": true
       }
     },
     "buff:momentum:tier5": {
       "name": {
         "en": "Momentum V",
-        "text": ""
+        "text": "Schwung V",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 10%% more damage, and your melee attacks are 15%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Deine aufeinanderfolgenden Treffer verursachen 10%% mehr Schaden und deine Nahkampfangriffe sind 15%% schneller. Schaden zu erleiden setzt dies zurück.",
+        "machine": true
       }
     },
     "buff:momentum:tier6": {
       "name": {
         "en": "Momentum VI",
-        "text": ""
+        "text": "Schwung VI",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 12%% more damage, and your melee attacks are 18%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Deine aufeinanderfolgenden Treffer verursachen 12%% mehr Schaden und deine Nahkampfangriffe sind 18%% schneller. Schaden zu erleiden setzt dies zurück.",
+        "machine": true
       }
     },
     "buff:momentum:tier7": {
       "name": {
         "en": "Momentum VII",
-        "text": ""
+        "text": "Schwung VII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 14%% more damage, and your melee attacks are 21%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Deine aufeinanderfolgenden Treffer verursachen 14%% mehr Schaden und deine Nahkampfangriffe sind 21%% schneller. Schaden zu erleiden setzt dies zurück.",
+        "machine": true
       }
     },
     "buff:momentum:tier8": {
       "name": {
         "en": "Momentum VIII",
-        "text": ""
+        "text": "Schwung VIII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 16%% more damage, and your melee attacks are 24%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Deine aufeinanderfolgenden Treffer verursachen 16%% mehr Schaden und deine Nahkampfangriffe sind 24%% schneller. Schaden zu erleiden setzt dies zurück.",
+        "machine": true
       }
     },
     "buff:momentum:tier9": {
       "name": {
         "en": "Momentum IX",
-        "text": ""
+        "text": "Schwung IX",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 18%% more damage, and your melee attacks are 27%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Deine aufeinanderfolgenden Treffer verursachen 18%% mehr Schaden und deine Nahkampfangriffe sind 27%% schneller. Schaden zu erleiden setzt dies zurück.",
+        "machine": true
       }
     },
     "buff:momentum:tier10": {
       "name": {
         "en": "Momentum X",
-        "text": ""
+        "text": "Schwung X",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 20%% more damage, and your melee attacks are 30%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Deine aufeinanderfolgenden Treffer verursachen 20%% mehr Schaden und deine Nahkampfangriffe sind 30%% schneller. Schaden zu erleiden setzt dies zurück.",
+        "machine": true
       }
     },
     "node:momentum": {
       "name": {
         "en": "Momentum",
-        "text": ""
+        "text": "Schwung",
+        "machine": true
       },
       "description": {
         "en": "Each consecutive <b>hit</b> increases your damage by <b>2%%</b> and your melee attack speed by <b>3%%</b>, up to <b>20%%</b> damage and <b>30%%</b> attack speed. Taking damage resets the bonus; it also fades 8 seconds after your last hit.",
-        "text": ""
+        "text": "Jeder aufeinanderfolgende <b>Treffer</b> erhöht deinen Schaden um <b>2%%</b> und deine Nahkampf-Angriffsgeschwindigkeit um <b>3%%</b>, bis zu <b>20%%</b> Schaden und <b>30%%</b> Angriffsgeschwindigkeit. Schaden zu erleiden setzt den Bonus zurück; er klingt außerdem 8 Sekunden nach deinem letzten Treffer ab.",
+        "machine": true
       }
     },
     "node:cleave": {
       "name": {
         "en": "Cleave",
-        "text": ""
+        "text": "Spalten",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Sword</b> and <b>Greatsword</b> hits have a <b>15%%</b> chance to cleave the closest other enemy within <b>5 m</b> and a <b>10%%</b> chance to cleave the two closest: they take the same damage and stagger.",
-        "text": ""
+        "text": "Deine Treffer mit <b>Schwert</b> und <b>Großschwert</b> haben eine Chance von <b>15%%</b>, den nächsten anderen Gegner innerhalb von <b>5 m</b> zu spalten, und eine Chance von <b>10%%</b>, die zwei nächsten zu spalten: Sie erleiden denselben Schaden und werden ins Taumeln gebracht.",
+        "machine": true
       }
     },
     "buff:maim:maimed": {
       "name": {
         "en": "Maimed",
-        "text": ""
+        "text": "Verstümmelt",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "Bewegungsgeschwindigkeit um 50 Prozent verringert.",
+        "machine": true
       }
     },
     "buff:maim:rend": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Zerfetzen",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Blutung: Erleidet jede halbe Sekunde Schaden.",
+        "machine": true
       }
     },
     "buff:maim:rend2": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Zerfetzen",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Blutung: Erleidet jede halbe Sekunde Schaden.",
+        "machine": true
       }
     },
     "buff:maim:rend3": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Zerfetzen",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Blutung: Erleidet jede halbe Sekunde Schaden.",
+        "machine": true
       }
     },
     "node:maim": {
       "name": {
         "en": "Maim",
-        "text": ""
+        "text": "Verstümmeln",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Axe</b> and <b>Great Axe</b> hits have a <b>50%%</b> chance to <b>Maim</b> the enemy, reducing its movement speed by <b>50%%</b> for 8 seconds.\n\nHits have a <b>15%%</b> chance to <b>Rend</b> (<b>Critical hits</b> always): the enemy bleeds for the hit's damage again over 5 seconds. Stacks up to 3 times.",
-        "text": ""
+        "text": "Deine Treffer mit <b>Axt</b> und <b>Großaxt</b> haben eine Chance von <b>50%%</b>, den Gegner zu <b>verstümmeln</b>, was seine Bewegungsgeschwindigkeit 8 Sekunden lang um <b>50%%</b> verringert.\n\nTreffer haben eine Chance von <b>15%%</b> auf <b>Zerfetzen</b> (<b>kritische Treffer</b> immer): Der Gegner blutet 5 Sekunden lang und erleidet den Schaden des Treffers erneut. Bis zu 3-mal stapelbar.",
+        "machine": true
       }
     },
     "buff:sunder:sundered": {
       "name": {
         "en": "Sundered",
-        "text": ""
+        "text": "Zerschmettert",
+        "machine": true
       },
       "description": {
         "en": "Armor broken: takes 25 percent more physical damage.",
-        "text": ""
+        "text": "Rüstung gebrochen: Erleidet 25 Prozent mehr physischen Schaden.",
+        "machine": true
       }
     },
     "buff:sunder:crushed": {
       "name": {
         "en": "Crushed",
-        "text": ""
+        "text": "Zermalmt",
+        "machine": true
       },
       "description": {
         "en": "Takes 35 percent more physical damage.",
-        "text": ""
+        "text": "Erleidet 35 Prozent mehr physischen Schaden.",
+        "machine": true
       }
     },
     "node:sunder": {
       "name": {
         "en": "Sunder",
-        "text": ""
+        "text": "Zerschmettern",
+        "machine": true
       },
       "description": {
         "en": "<b>Heavy attacks</b> and <b>Crash Down</b> with <b>Maces</b> and <b>Hammers</b> break armor: the enemy takes <b>25%%</b> more physical damage for 6 seconds.\n\nHitting a <b>stunned</b> enemy makes it take <b>35%%</b> more physical damage for 5 seconds.\n\nYour hits deal <b>25%%</b> more stamina damage to <b>bosses</b>.",
-        "text": ""
+        "text": "<b>Schwere Angriffe</b> und <b>Sturzangriff</b> mit <b>Streitkolben</b> und <b>Hämmern</b> brechen die Rüstung: Der Gegner erleidet 6 Sekunden lang <b>25%%</b> mehr physischen Schaden.\n\nEinen <b>betäubten</b> Gegner zu treffen lässt ihn 5 Sekunden lang <b>35%%</b> mehr physischen Schaden erleiden.\n\nDeine Treffer verursachen <b>25%%</b> mehr Ausdauerschaden an <b>Bossen</b>.",
+        "machine": true
       }
     },
     "node:lightly_fortified": {
       "name": {
         "en": "Lightly Fortified",
-        "text": ""
+        "text": "Leicht gefestigt",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Heavy Attacks</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Gegnerische Treffer <b>unterbrechen deine schweren Angriffe</b> nicht mehr. Du erleidest den Schaden trotzdem.\n\nSchützt nicht vor Bossangriffen, langen Betäubungen oder dem Weggeschleudertwerden.",
+        "machine": true
       }
     },
     "node:heavily_fortified": {
       "name": {
         "en": "Heavily Fortified",
-        "text": ""
+        "text": "Stark gefestigt",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Light Attacks</b> or <b>Tool swings</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Gegnerische Treffer <b>unterbrechen deine leichten Angriffe</b> oder <b>Werkzeugschwünge</b> nicht mehr. Du erleidest den Schaden trotzdem.\n\nSchützt nicht vor Bossangriffen, langen Betäubungen oder dem Weggeschleudertwerden.",
+        "machine": true
       }
     },
     "node:steady_footing": {
       "name": {
         "en": "Steady Footing",
-        "text": ""
+        "text": "Sicherer Stand",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Dodges</b> or <b>drawing your Bow</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Gegnerische Treffer <b>unterbrechen dein Ausweichen</b> oder <b>das Spannen deines Bogens</b> nicht mehr. Du erleidest den Schaden trotzdem.\n\nSchützt nicht vor Bossangriffen, langen Betäubungen oder dem Weggeschleudertwerden.",
+        "machine": true
       }
     },
     "buff:second_wind:cooldown": {
       "name": {
         "en": "Cooldown: Second Wind",
-        "text": ""
+        "text": "Abklingzeit: Zweiter Atem",
+        "machine": true
       },
       "description": {
         "en": "Second Wind can trigger again when this ends.",
-        "text": ""
+        "text": "Zweiter Atem kann erneut ausgelöst werden, wenn dies endet.",
+        "machine": true
       }
     },
     "buff:second_wind:proc": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "Zweiter Atem",
+        "machine": true
       },
       "description": {
         "en": "You caught your second wind.",
-        "text": ""
+        "text": "Du hast deinen zweiten Atem gefunden.",
+        "machine": true
       }
     },
     "node:second_wind": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "Zweiter Atem",
+        "machine": true
       },
       "description": {
         "en": "When a hit drops you below <b>20%%</b> Health, you instantly spend your <b>Stamina</b> and <b>Mana</b> down to <b>20%%</b> and regain <b>3 Health</b> for each point spent.\n\n<b>Cooldown:</b> 3 minutes.",
-        "text": ""
+        "text": "Wenn ein Treffer dich unter <b>20%%</b> Lebenspunkte bringt, gibst du sofort deine <b>Ausdauer</b> und dein <b>Mana</b> bis auf <b>20%%</b> aus und erhältst <b>3 Lebenspunkte</b> pro ausgegebenem Punkt zurück.\n\n<b>Abklingzeit:</b> 3 Minuten.",
+        "machine": true
       }
     },
     "node:cornered_beast": {
       "name": {
         "en": "Cornered Beast",
-        "text": ""
+        "text": "In die Enge getrieben",
+        "machine": true
       },
       "description": {
         "en": "Deal <b>1%%</b> more melee damage per <b>2%%</b> Health missing.\n\nMaximum: <b>+40%%</b> damage, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "Verursache <b>1%%</b> mehr Nahkampfschaden pro <b>2%%</b> fehlender Lebenspunkte.\n\nMaximum: <b>+40%%</b> Schaden, erreicht bei <b>20%%</b> deiner maximalen Lebenspunkte.",
+        "machine": true
       }
     },
     "node:indomitable": {
       "name": {
         "en": "Indomitable",
-        "text": ""
+        "text": "Unbezwingbar",
+        "machine": true
       },
       "description": {
         "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your melee attacks play faster.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "Greife <b>1%%</b> schneller an pro <b>4%%</b> fehlender Lebenspunkte: Deine Nahkampfangriffe laufen schneller ab.\n\nMaximum: <b>+20%%</b> Angriffsgeschwindigkeit, erreicht bei <b>20%%</b> deiner maximalen Lebenspunkte.",
+        "machine": true
       }
     },
     "buff:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "Erholung",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Du regenerierst Lebenspunkte basierend auf deiner Konstitution.",
+        "machine": true
       }
     },
     "node:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "Erholung",
+        "machine": true
       },
       "description": {
         "en": "You regenerate <b>1</b> Health every 2 seconds per <b>2</b> points of <b>Constitution</b> while injured.",
-        "text": ""
+        "text": "Du regenerierst alle 2 Sekunden <b>1</b> Lebenspunkt pro <b>2</b> Punkte <b>Konstitution</b>, solange du verletzt bist.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr1": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Schnelle Erholung",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Du regenerierst Lebenspunkte basierend auf deiner Konstitution.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr2": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Schnelle Erholung",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Du regenerierst Lebenspunkte basierend auf deiner Konstitution.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr3": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Schnelle Erholung",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Du regenerierst Lebenspunkte basierend auf deiner Konstitution.",
+        "machine": true
       }
     },
     "node:rapid_recovery": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Schnelle Erholung",
+        "machine": true
       },
       "description": {
         "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": ""
+        "text": "<b>Erholung</b> heilt dich stärker: Alle 2 Sekunden erhältst du <b>2</b> / <b>3</b> / <b>4</b> Lebenspunkte (Stufe 1 / 2 / 3) statt 1 für je <b>2</b> Punkte <b>Konstitution</b> zurück.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Health per 2 points of Constitution",
-        "text": ""
+        "text": "<b>+1</b> Lebenspunkt pro 2 Punkte Konstitution",
+        "machine": true
       }
     },
     "node:dagger_lunge": {
       "name": {
         "en": "Dagger Lunge",
-        "text": ""
+        "text": "Dolch-Ausfallschritt",
+        "machine": true
       },
       "description": {
         "en": "Your <b>dagger heavy attack</b> lunges <b>three times</b> as far forward.",
-        "text": ""
+        "text": "Dein <b>schwerer Dolchangriff</b> stößt <b>dreimal</b> so weit nach vorne vor.",
+        "machine": true
       }
     },
     "node:vs_scavenger": {
       "name": {
         "en": "Scavenger Bane",
-        "text": ""
+        "text": "Plünderer-Fluch",
+        "machine": true
       },
       "description": {
         "en": "Damage against Scavengers is increased by <b>%k</b>.",
-        "text": ""
+        "text": "Der Schaden gegen Plünderer wird um <b>%k</b> erhöht.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> damage against Scavengers",
-        "text": ""
+        "text": "<b>+%k</b> Schaden gegen Plünderer",
+        "machine": true
       }
     },
     "node:arrow_burst_simple": {
       "name": {
         "en": "Splinter Shot",
-        "text": ""
+        "text": "Splitterschuss",
+        "machine": true
       },
       "description": {
         "en": "Hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> with a <b>simple arrow</b> (wood, flint, scrap, bone, metal, obsidian, moonstone or celestium) causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "Einen <b>Schwachpunkt</b> zu treffen oder einen Gegner <b>von hinten</b> mit einem <b>einfachen Pfeil</b> (Holz, Feuerstein, Schrott, Knochen, Metall, Obsidian, Mondstein oder Celestium) zu beschießen, löst eine Explosion aus, die jedem Gegner innerhalb von <b>4 m</b> die <b>Hälfte</b> des Trefferschadens samt Schwachpunkt- oder Hinterhaltsbonus zufügt.",
+        "machine": true
       }
     },
     "node:arrow_burst": {
       "name": {
         "en": "Arrow Burst",
-        "text": ""
+        "text": "Pfeilsalve",
+        "machine": true
       },
       "description": {
         "en": "<b>Splinter Shot</b> also works with <b>Fire</b>, <b>Ice</b>, <b>Lightning</b> and <b>Poison Arrows</b>: hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>Splitterschuss</b> funktioniert auch mit <b>Feuer-</b>, <b>Eis-</b>, <b>Blitz-</b> und <b>Giftpfeilen</b>: Einen <b>Schwachpunkt</b> zu treffen oder einen Gegner <b>von hinten</b> zu beschießen, löst eine Explosion aus, die jedem Gegner innerhalb von <b>4 m</b> die <b>Hälfte</b> des Trefferschadens samt Schwachpunkt- oder Hinterhaltsbonus zufügt.",
+        "machine": true
       }
     },
     "node:evasion_lunge": {
       "name": {
         "en": "Evasive Strike",
-        "text": ""
+        "text": "Ausweichhieb",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Evasion Attack</b> with a <b>melee weapon</b> dashes further forward.",
-        "text": ""
+        "text": "Dein <b>Ausweichangriff</b> mit einer <b>Nahkampfwaffe</b> stößt weiter nach vorne vor.",
+        "machine": true
       }
     },
     "node:persistent_caster": {
       "name": {
         "en": "Concentration",
-        "text": ""
+        "text": "Konzentration",
+        "machine": true
       },
       "description": {
         "en": "When you cancel a <b>staff</b> spell before it fires, you keep your casting progress for <b>5</b> seconds.",
-        "text": ""
+        "text": "Wenn du einen <b>Magierstab</b>-Zauber abbrichst, bevor er abgefeuert wird, behältst du deinen Zauberfortschritt <b>5</b> Sekunden lang.",
+        "machine": true
       }
     },
     "node:echoing_throwables": {
       "name": {
         "en": "Pocket Bombs",
-        "text": ""
+        "text": "Taschenbomben",
+        "machine": true
       },
       "description": {
         "en": "Every enemy hit by the blast of an <b>explosive powder ball</b> has a <b>%k</b> chance to trigger a secondary explosion in a small radius for <b>%k</b> damage.",
-        "text": ""
+        "text": "Jeder Gegner, der von der Explosion einer <b>Explosiven Schwarzpulver-Kugel</b> getroffen wird, hat eine Chance von <b>%k</b>, eine Sekundärexplosion in kleinem Radius für <b>%k</b> Schaden auszulösen.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> chance and <b>+%k</b> damage",
-        "text": ""
+        "text": "<b>+%k</b> Chance und <b>+%k</b> Schaden",
+        "machine": true
       }
     },
     "node:marshwalker": {
       "name": {
         "en": "Marshwalker",
-        "text": ""
+        "text": "Sumpfläufer",
+        "machine": true
       },
       "description": {
         "en": "Mud and tar slow you down <b>%k</b> less.",
-        "text": ""
+        "text": "Schlamm und Teer verlangsamen dich <b>%k</b> weniger.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "<b>%k</b> weniger Verlangsamung",
+        "machine": true
       }
     },
     "node:far_shot": {
       "name": {
         "en": "Far Shot",
-        "text": ""
+        "text": "Weitschuss",
+        "machine": true
       },
       "description": {
         "en": "Arrows leave your <b>bow</b> <b>%k</b> faster: they fly farther and drop less.",
-        "text": ""
+        "text": "Pfeile verlassen deinen <b>Bogen</b> <b>%k</b> schneller: Sie fliegen weiter und fallen weniger ab.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> arrow speed",
-        "text": ""
+        "text": "<b>+%k</b> Pfeilgeschwindigkeit",
+        "machine": true
       }
     },
     "node:snowwalker": {
       "name": {
         "en": "Snowwalker",
-        "text": ""
+        "text": "Schneeläufer",
+        "machine": true
       },
       "description": {
         "en": "Snow slows you down <b>%k</b> less.",
-        "text": ""
+        "text": "Schnee verlangsamt dich <b>%k</b> weniger.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "<b>%k</b> weniger Verlangsamung",
+        "machine": true
       }
     },
     "node:glider_turn": {
       "name": {
         "en": "Aerobatics",
-        "text": ""
+        "text": "Kunstflug",
+        "machine": true
       },
       "description": {
         "en": "Your <b>glider</b> turns <b>%k</b> faster.",
-        "text": ""
+        "text": "Dein <b>Gleiter</b> wendet <b>%k</b> schneller.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> glider turn speed",
-        "text": ""
+        "text": "<b>+%k</b> Gleiter-Wendegeschwindigkeit",
+        "machine": true
+      }
+    },
+    "buff:grabbing_hook:rooted": {
+      "name": {
+        "en": "Rooted",
+        "text": "Verwurzelt",
+        "machine": true
+      },
+      "description": {
+        "en": "Rooted in place: cannot move.",
+        "text": "An Ort und Stelle verwurzelt: Kann sich nicht bewegen.",
+        "machine": true
+      }
+    },
+    "node:grabbing_hook": {
+      "name": {
+        "en": "Grabbing Hook",
+        "text": "Greifhaken",
+        "machine": true
+      },
+      "description": {
+        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
+        "text": "<b>Bruchlandungs-Haken</b> zieht <b>jeden</b> Gegner zu dir heran, nicht nur fliegende, und zwar schneller. Herangezogene Gegner werden <b>2</b> Sekunden lang an Ort und Stelle <b>verwurzelt</b>.\n\n<b>Hakensprung</b> hat Vorrang vor dieser Fähigkeit.",
+        "machine": true
+      }
+    },
+    "node:feather_fall": {
+      "name": {
+        "en": "Levitation",
+        "text": "Levitation",
+        "machine": true
+      },
+      "description": {
+        "en": "Casting a <b>staff</b> spell while airborne slows down your fall briefly. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast.\n\n<b>Cost:</b> 10 Mana per second",
+        "text": "Das Wirken eines <b>Magierstab</b>-Zaubers in der Luft verlangsamt deinen Fall kurzzeitig. Jeder Zauber hebt dich leicht an und setzt den Fallschaden zurück, während du dich beim Wirken weiterbewegst.\n\n<b>Kosten:</b> 10 Mana pro Sekunde",
+        "machine": true
       }
     },
     "node:hook_dash": {
       "name": {
         "en": "Hook Dash",
-        "text": ""
+        "text": "Hakensprung",
+        "machine": true
       },
       "description": {
         "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
-        "text": ""
+        "text": "<b>Riesentöter-Haken</b> zieht dich zu <b>jedem</b> Bodengegner, nicht nur zu großen.",
+        "machine": true
+      }
+    },
+    "node:rapid_blink": {
+      "name": {
+        "en": "Rapid Blink",
+        "text": "Schnellteleport",
+        "machine": true
+      },
+      "description": {
+        "en": "You recover faster from <b>Blink</b>: you can move, jump, block and attack again <b>55%%</b> sooner, and chain Blinks faster while moving. Without enough Mana, Blink works as usual.\n\n<b>Cost:</b> 10 Mana per Blink\n\nRequires <b>Blink</b>.",
+        "text": "Du erholst dich schneller vom <b>Teleport</b>: Du kannst dich <b>55%%</b> früher wieder bewegen, springen, blocken und angreifen sowie Teleporte in der Bewegung schneller aneinanderreihen. Ohne genug Mana funktioniert Teleport wie gewohnt.\n\n<b>Kosten:</b> 10 Mana pro Teleport\n\nErfordert <b>Teleport</b>.",
+        "machine": true
       }
     },
     "buff:flurry:tier1": {
       "name": {
         "en": "Flurry I",
-        "text": ""
+        "text": "Wirbel I",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +1 Dexterity (+5%% bow and dagger damage).",
-        "text": ""
+        "text": "Deine jüngsten Dolchtreffer gewähren +1 Geschick (+5%% Bogen- und Dolchschaden).",
+        "machine": true
       }
     },
     "buff:flurry:tier2": {
       "name": {
         "en": "Flurry II",
-        "text": ""
+        "text": "Wirbel II",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +2 Dexterity (+10%% bow and dagger damage).",
-        "text": ""
+        "text": "Deine jüngsten Dolchtreffer gewähren +2 Geschick (+10%% Bogen- und Dolchschaden).",
+        "machine": true
       }
     },
     "buff:flurry:tier3": {
       "name": {
         "en": "Flurry III",
-        "text": ""
+        "text": "Wirbel III",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +3 Dexterity (+15%% bow and dagger damage).",
-        "text": ""
+        "text": "Deine jüngsten Dolchtreffer gewähren +3 Geschick (+15%% Bogen- und Dolchschaden).",
+        "machine": true
       }
     },
     "buff:flurry:tier4": {
       "name": {
         "en": "Flurry IV",
-        "text": ""
+        "text": "Wirbel IV",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +4 Dexterity (+20%% bow and dagger damage).",
-        "text": ""
+        "text": "Deine jüngsten Dolchtreffer gewähren +4 Geschick (+20%% Bogen- und Dolchschaden).",
+        "machine": true
       }
     },
     "buff:flurry:tier5": {
       "name": {
         "en": "Flurry V",
-        "text": ""
+        "text": "Wirbel V",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +5 Dexterity (+25%% bow and dagger damage).",
-        "text": ""
+        "text": "Deine jüngsten Dolchtreffer gewähren +5 Geschick (+25%% Bogen- und Dolchschaden).",
+        "machine": true
       }
     },
     "buff:flurry:tier6": {
       "name": {
         "en": "Flurry VI",
-        "text": ""
+        "text": "Wirbel VI",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +6 Dexterity (+30%% bow and dagger damage).",
-        "text": ""
+        "text": "Deine jüngsten Dolchtreffer gewähren +6 Geschick (+30%% Bogen- und Dolchschaden).",
+        "machine": true
       }
     },
     "buff:flurry:tier7": {
       "name": {
         "en": "Flurry VII",
-        "text": ""
+        "text": "Wirbel VII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +7 Dexterity (+35%% bow and dagger damage).",
-        "text": ""
+        "text": "Deine jüngsten Dolchtreffer gewähren +7 Geschick (+35%% Bogen- und Dolchschaden).",
+        "machine": true
       }
     },
     "buff:flurry:tier8": {
       "name": {
         "en": "Flurry VIII",
-        "text": ""
+        "text": "Wirbel VIII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +8 Dexterity (+40%% bow and dagger damage).",
-        "text": ""
+        "text": "Deine jüngsten Dolchtreffer gewähren +8 Geschick (+40%% Bogen- und Dolchschaden).",
+        "machine": true
       }
     },
     "buff:flurry:tier9": {
       "name": {
         "en": "Flurry IX",
-        "text": ""
+        "text": "Wirbel IX",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +9 Dexterity (+45%% bow and dagger damage).",
-        "text": ""
+        "text": "Deine jüngsten Dolchtreffer gewähren +9 Geschick (+45%% Bogen- und Dolchschaden).",
+        "machine": true
       }
     },
     "buff:flurry:tier10": {
       "name": {
         "en": "Flurry X",
-        "text": ""
+        "text": "Wirbel X",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +10 Dexterity (+50%% bow and dagger damage).",
-        "text": ""
+        "text": "Deine jüngsten Dolchtreffer gewähren +10 Geschick (+50%% Bogen- und Dolchschaden).",
+        "machine": true
       }
     },
     "node:flurry": {
       "name": {
         "en": "Flurry",
-        "text": ""
+        "text": "Wirbel",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": ""
+        "text": "Jeder <b>Dolch</b>-Schwung, der einen lebenden Gegner trifft, gewährt für kurze Zeit <b>+1 Geschick</b>, bis zu <b>3 Sekunden</b> auf Stufe 3. Jeder Stapel läuft einzeln ab, bis zu <b>+10 Geschick</b>.\n\nGeschick erhöht den Bogen- und Dolchschaden um 5%% pro Punkt.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1 second</b> per stack",
-        "text": ""
+        "text": "<b>+1 Sekunde</b> pro Stapel",
+        "machine": true
+      }
+    },
+    "node:sidestep": {
+      "name": {
+        "en": "Sidestep",
+        "text": "Seitenschritt",
+        "machine": true
+      },
+      "description": {
+        "en": "Each <b>dodge</b> grants <b>1</b> stack of <b>Flurry</b>, which lasts as long as the stacks of your current Flurry level.\n\nRequires <b>Flurry</b>. Works with <b>Strategic Maneuver</b>, not with <b>Blink</b>.",
+        "text": "Jedes <b>Ausweichen</b> gewährt <b>1</b> Stapel <b>Wirbel</b>, der so lange anhält wie die Stapel deiner aktuellen Wirbel-Stufe.\n\nErfordert <b>Wirbel</b>. Funktioniert mit <b>Strategisches Manöver</b>, nicht mit <b>Teleport</b>.",
+        "machine": true
       }
     },
     "buff:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "Schneiden und Zerlegen",
+        "machine": true
       },
       "description": {
         "en": "Your next melee attack deals 50%% more damage.",
-        "text": ""
+        "text": "Dein nächster Nahkampfangriff verursacht 50%% mehr Schaden.",
+        "machine": true
       }
     },
     "node:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "Schneiden und Zerlegen",
+        "machine": true
       },
       "description": {
         "en": "After a <b>Critical Strike</b> with a <b>Bow</b>, the damage of your next <b>melee</b> attack within 10 seconds is increased by <b>50%%</b>.",
-        "text": ""
+        "text": "Nach einem <b>kritischen Treffer</b> mit einem <b>Bogen</b> wird der Schaden deines nächsten <b>Nahkampf</b>-Angriffs innerhalb von 10 Sekunden um <b>50%%</b> erhöht.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier1": {
       "name": {
         "en": "Steady Aim I",
-        "text": ""
+        "text": "Ruhiges Zielen I",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 20%% more damage.",
-        "text": ""
+        "text": "Durch das Halten des Zielens verursacht dein nächster Pfeil 20%% mehr Schaden.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier2": {
       "name": {
         "en": "Steady Aim II",
-        "text": ""
+        "text": "Ruhiges Zielen II",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 40%% more damage.",
-        "text": ""
+        "text": "Durch das Halten des Zielens verursacht dein nächster Pfeil 40%% mehr Schaden.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier3": {
       "name": {
         "en": "Steady Aim III",
-        "text": ""
+        "text": "Ruhiges Zielen III",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 60%% more damage.",
-        "text": ""
+        "text": "Durch das Halten des Zielens verursacht dein nächster Pfeil 60%% mehr Schaden.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier4": {
       "name": {
         "en": "Steady Aim IV",
-        "text": ""
+        "text": "Ruhiges Zielen IV",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 80%% more damage.",
-        "text": ""
+        "text": "Durch das Halten des Zielens verursacht dein nächster Pfeil 80%% mehr Schaden.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier5": {
       "name": {
         "en": "Steady Aim V",
-        "text": ""
+        "text": "Ruhiges Zielen V",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 100%% more damage.",
-        "text": ""
+        "text": "Durch das Halten des Zielens verursacht dein nächster Pfeil 100%% mehr Schaden.",
+        "machine": true
       }
     },
     "node:steady_aim": {
       "name": {
         "en": "Steady Aim",
-        "text": ""
+        "text": "Ruhiges Zielen",
+        "machine": true
       },
       "description": {
         "en": "Holding your <b>Bow</b> at full draw increases the damage of your shot by <b>20%%</b>, and by another <b>20%%</b> for every second you hold your aim, up to <b>100%%</b>.",
-        "text": ""
+        "text": "Das Halten deines <b>Bogens</b> bei voller Spannung erhöht den Schaden deines Schusses um <b>20%%</b> und um weitere <b>20%%</b> für jede Sekunde, die du zielst, bis zu <b>100%%</b>.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier1": {
       "name": {
         "en": "Arcane Charge 1",
-        "text": ""
+        "text": "Arkane Ladung 1",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 1%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 1%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier2": {
       "name": {
         "en": "Arcane Charge 2",
-        "text": ""
+        "text": "Arkane Ladung 2",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 2%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 2%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier3": {
       "name": {
         "en": "Arcane Charge 3",
-        "text": ""
+        "text": "Arkane Ladung 3",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 3%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 3%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier4": {
       "name": {
         "en": "Arcane Charge 4",
-        "text": ""
+        "text": "Arkane Ladung 4",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 4%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 4%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier5": {
       "name": {
         "en": "Arcane Charge 5",
-        "text": ""
+        "text": "Arkane Ladung 5",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 5%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 5%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier6": {
       "name": {
         "en": "Arcane Charge 6",
-        "text": ""
+        "text": "Arkane Ladung 6",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 6%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 6%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier7": {
       "name": {
         "en": "Arcane Charge 7",
-        "text": ""
+        "text": "Arkane Ladung 7",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 7%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 7%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier8": {
       "name": {
         "en": "Arcane Charge 8",
-        "text": ""
+        "text": "Arkane Ladung 8",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 8%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 8%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier9": {
       "name": {
         "en": "Arcane Charge 9",
-        "text": ""
+        "text": "Arkane Ladung 9",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 9%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 9%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier10": {
       "name": {
         "en": "Arcane Charge 10",
-        "text": ""
+        "text": "Arkane Ladung 10",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 10%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 10%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier11": {
       "name": {
         "en": "Arcane Charge 11",
-        "text": ""
+        "text": "Arkane Ladung 11",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 11%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 11%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier12": {
       "name": {
         "en": "Arcane Charge 12",
-        "text": ""
+        "text": "Arkane Ladung 12",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 12%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 12%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier13": {
       "name": {
         "en": "Arcane Charge 13",
-        "text": ""
+        "text": "Arkane Ladung 13",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 13%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 13%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier14": {
       "name": {
         "en": "Arcane Charge 14",
-        "text": ""
+        "text": "Arkane Ladung 14",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 14%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 14%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier15": {
       "name": {
         "en": "Arcane Charge 15",
-        "text": ""
+        "text": "Arkane Ladung 15",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 15%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 15%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier16": {
       "name": {
         "en": "Arcane Charge 16",
-        "text": ""
+        "text": "Arkane Ladung 16",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 16%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 16%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier17": {
       "name": {
         "en": "Arcane Charge 17",
-        "text": ""
+        "text": "Arkane Ladung 17",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 17%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 17%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier18": {
       "name": {
         "en": "Arcane Charge 18",
-        "text": ""
+        "text": "Arkane Ladung 18",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 18%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 18%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier19": {
       "name": {
         "en": "Arcane Charge 19",
-        "text": ""
+        "text": "Arkane Ladung 19",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 19%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 19%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier20": {
       "name": {
         "en": "Arcane Charge 20",
-        "text": ""
+        "text": "Arkane Ladung 20",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 20%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Dein nächster Magierstab-Zauber lädt 20%% schneller pro Stufe von Arkane Ladung.",
+        "machine": true
       }
     },
     "node:arcane_charge": {
       "name": {
         "en": "Arcane Charge",
-        "text": ""
+        "text": "Arkane Ladung",
+        "machine": true
       },
       "description": {
         "en": "Each <b>melee</b> hit on an enemy reduces the <b>Charge Time</b> of your next <b>staff</b> spell by <b>%k</b>, stacking up to <b>20</b> times. The stacks last until a staff spell hits.",
-        "text": ""
+        "text": "Jeder <b>Nahkampf</b>-Treffer an einem Gegner verringert die <b>Ladezeit</b> deines nächsten <b>Magierstab</b>-Zaubers um <b>%k</b>, bis zu <b>20</b>-mal stapelbar. Die Stapel bleiben bestehen, bis ein Magierstab-Zauber trifft.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>-%k</b> Charge Time per stack",
-        "text": ""
+        "text": "<b>-%k</b> Ladezeit pro Stapel",
+        "machine": true
       }
     },
     "node:combat_medicine": {
       "name": {
         "en": "Combat Medicine",
-        "text": ""
+        "text": "Gefechtsmedizin",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Bandages</b> keep healing you in combat: being hit no longer interrupts them.",
-        "text": ""
+        "text": "Deine <b>Bandagen</b> heilen dich im Kampf weiter: Getroffen zu werden unterbricht sie nicht mehr.",
+        "machine": true
       }
     },
     "node:death_from_above": {
       "name": {
         "en": "Crash Down: Impact",
-        "text": ""
+        "text": "Sturzangriff: Einschlag",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Crash Down</b> with a <b>two-handed weapon</b> or <b>daggers</b> hits enemies within 4 m instead of 2.4 m.",
-        "text": ""
+        "text": "Dein <b>Sturzangriff</b> mit einer <b>zweihändigen Waffe</b> oder <b>Dolchen</b> trifft Gegner innerhalb von 4 m statt 2.4 m.",
+        "machine": true
       }
     },
     "node:point_blank": {
       "name": {
         "en": "Point Blank",
-        "text": ""
+        "text": "Kernschuss",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies within <b>10 m</b>, but <b>-25%%</b> beyond <b>15 m</b>. Does nothing if you also have <b>Artillery</b>.",
-        "text": ""
+        "text": "Deine <b>Pfeile</b> verursachen <b>+25%%</b> Schaden an Gegnern innerhalb von <b>10 m</b>, aber <b>-25%%</b> jenseits von <b>15 m</b>. Hat keine Wirkung, wenn du auch <b>Artillerie</b> hast.",
+        "machine": true
       }
     },
     "node:artillery": {
       "name": {
         "en": "Artillery",
-        "text": ""
+        "text": "Artillerie",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies beyond <b>15 m</b>, but <b>-25%%</b> within <b>10 m</b>. Replaces <b>Point Blank</b> if you have both.",
-        "text": ""
+        "text": "Deine <b>Pfeile</b> verursachen <b>+25%%</b> Schaden an Gegnern jenseits von <b>15 m</b>, aber <b>-25%%</b> innerhalb von <b>10 m</b>. Ersetzt <b>Kernschuss</b>, wenn du beide hast.",
+        "machine": true
       }
     },
     "buff:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "Schnellzug",
+        "machine": true
       },
       "description": {
         "en": "After a dodge: your bow draws faster.",
-        "text": ""
+        "text": "Nach einem Ausweichen: Dein Bogen spannt sich schneller.",
+        "machine": true
       }
     },
     "node:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "Schnellzug",
+        "machine": true
       },
       "description": {
         "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": ""
+        "text": "Für <b>3</b> Sekunden nach einem <b>Ausweichen</b> spannt sich dein <b>Bogen</b> <b>%k</b> schneller.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": ""
+        "text": "<b>+%k</b> Bogen-Spanngeschwindigkeit nach einem Ausweichen",
+        "machine": true
       }
     },
     "node:versatile_combatant": {
       "name": {
         "en": "Versatile Combatant",
-        "text": ""
+        "text": "Vielseitiger Kämpfer",
+        "machine": true
       },
       "description": {
         "en": "A hit with a <b>Sword</b>, <b>Axe</b> or <b>Mace</b> whose specialization you know primes the other two weapon types for <b>5</b> seconds. Your next hit with one of them triggers its specialization for sure:\n\n<b>Cleave</b> strikes the two closest enemies, <b>Maim</b> slows and makes the enemy bleed, <b>Sunder</b> breaks armor and crushes with any attack, no stun needed.",
-        "text": ""
+        "text": "Ein Treffer mit einem <b>Schwert</b>, einer <b>Axt</b> oder einem <b>Streitkolben</b>, deren Spezialisierung du beherrschst, bereitet die anderen beiden Waffentypen <b>5</b> Sekunden lang vor. Dein nächster Treffer mit einem von ihnen löst seine Spezialisierung sicher aus:\n\n<b>Spalten</b> trifft die beiden nächsten Gegner, <b>Verstümmeln</b> verlangsamt und lässt den Gegner bluten, <b>Zerschmettern</b> bricht Rüstung und zermalmt mit jedem Angriff, ohne dass eine Betäubung nötig ist.",
+        "machine": true
       }
     },
     "buff:elemental_ice:encrusted": {
       "name": {
         "en": "Encrusted in Frost",
-        "text": ""
+        "text": "Frostverkrustet",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "Bewegungsgeschwindigkeit um 50 Prozent verringert.",
+        "machine": true
       }
     },
     "node:elemental_ice": {
       "name": {
         "en": "Cryomancy",
-        "text": ""
+        "text": "Kryomantie",
+        "machine": true
       },
       "description": {
         "en": "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\nWith the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.",
-        "text": ""
+        "text": "Kryomantie bewirkt, dass deine <b>Ewige-Eis-Pfeile</b> und der Zauber <b>Eisbolzen</b> (samt seines gefrorenen Bodens) 8 Sekunden lang <b>Frostverkrustet</b> anwenden: Der Gegner bewegt sich <b>50%%</b> langsamer. Dies ersetzt die eigene Verlangsamung von Eisbolzen. Eine <b>Pfeilsalve</b> eines Ewige-Eis-Pfeils verkrustet jeden getroffenen Gegner mit Frost.\n\nMit der passenden Fertigkeit verbindet sich Frostverkrustet mit den anderen elementaren Debuffs:\n\n<b>Übles Gift</b> (Giftmantie): <b>Gefrorenes Gift</b> für 10 Sekunden: <b>70%%</b> langsamer, <b>25%%</b> mehr erlittener physischer Schaden und das Gift tickt <b>doppelt so schnell</b>.\n\n<b>Versengt</b> (Pyromantie): <b>Thermoschock</b>: Der Gegner ist <b>50%%</b> langsamer, und nach <b>3 Sekunden</b> fügt eine Frostexplosion jedem Gegner innerhalb von <b>3 m</b> <b>100%%</b> des Trefferschadens zu und verkrustet sie mit Frost.\n\n<b>Elektrisiert</b> (Elektromantie): Du erhältst <b>Statische Hülle</b>: Der nächste Treffer, den du erleidest, verursacht keinen physischen oder magischen Schaden.",
+        "machine": true
       }
     },
     "buff:elemental_poison:vile": {
       "name": {
         "en": "Vile Poison",
-        "text": ""
+        "text": "Übles Gift",
+        "machine": true
       },
       "description": {
         "en": "Poisoned: takes 15 percent more physical damage (not with Acid Bite's weakness: the highest applies).",
-        "text": ""
+        "text": "Vergiftet: Erleidet 15 Prozent mehr physischen Schaden (nicht mit Säurebiss-Schwäche: Der höhere Wert gilt).",
+        "machine": true
       }
     },
     "buff:elemental_poison:frozen": {
       "name": {
         "en": "Frozen Poison",
-        "text": ""
+        "text": "Gefrorenes Gift",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 70 percent, takes 25 percent more physical damage, and poison damage every half second.",
-        "text": ""
+        "text": "Bewegungsgeschwindigkeit um 70 Prozent verringert, erleidet 25 Prozent mehr physischen Schaden und Giftschaden jede halbe Sekunde.",
+        "machine": true
       }
     },
     "node:elemental_poison": {
       "name": {
         "en": "Venomancy",
-        "text": ""
+        "text": "Giftmantie",
+        "machine": true
       },
       "description": {
         "en": "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\nWith the matching skill, Vile Poison combines with the other elemental debuffs:\n\n<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of 50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "Giftmantie bewirkt, dass deine <b>Giftpfeile</b> und der Zauber <b>Säurebiss</b> (sein Kegel und sein Säureboden) 8 Sekunden lang <b>Übles Gift</b> anwenden: Der Gegner erleidet <b>15%%</b> mehr physischen Schaden und jede Sekunde <b>12%%</b> des Trefferschadens als Gift. Eine <b>Pfeilsalve</b> eines Giftpfeils vergiftet jeden getroffenen Gegner. Die eigene Schwäche von Säurebiss stapelt sich nicht damit: Der höhere Wert gilt.\n\nMit der passenden Fertigkeit verbindet sich Übles Gift mit den anderen elementaren Debuffs:\n\n<b>Versengt</b> (Pyromantie): Der Gegner <b>explodiert</b> für <b>50%%</b> des Trefferschadens an jedem Gegner innerhalb von <b>3 m</b>.\n\n<b>Frostverkrustet</b> (Kryomantie): <b>Gefrorenes Gift</b> für 10 Sekunden: <b>70%%</b> langsamer (statt 50%%), <b>25%%</b> mehr erlittener physischer Schaden und das Gift tickt <b>doppelt so schnell</b>.\n\n<b>Elektrisiert</b> (Elektromantie): <b>Statisches Gift</b> für 10 Sekunden: jede Sekunde <b>20%%</b> des Trefferschadens als Gift und <b>4%%</b> Ausdauerverlust; deine Treffer verbreiten es auf jeden Gegner innerhalb von <b>4 m</b>.",
+        "machine": true
       }
     },
     "buff:elemental_fire:scorched": {
       "name": {
         "en": "Scorched",
-        "text": ""
+        "text": "Versengt",
+        "machine": true
       },
       "description": {
         "en": "Takes fire damage every second and leaves a trail of fire.",
-        "text": ""
+        "text": "Erleidet jede Sekunde Feuerschaden und hinterlässt eine Feuerspur.",
+        "machine": true
       }
     },
     "buff:elemental_fire:fuse": {
       "name": {
         "en": "Thermal Shock",
-        "text": ""
+        "text": "Thermoschock",
+        "machine": true
       },
       "description": {
         "en": "Fire and ice collide: explodes in 3 seconds, dealing the damage of the hit that lit it to everything around it.",
-        "text": ""
+        "text": "Feuer und Eis prallen aufeinander: Explodiert in 3 Sekunden und fügt allem in der Nähe den Schaden des Treffers zu, der es entzündet hat.",
+        "machine": true
       }
     },
     "buff:elemental_fire:trail_burn": {
       "name": {
         "en": "Burning Trail",
-        "text": ""
+        "text": "Brennende Spur",
+        "machine": true
       },
       "description": {
         "en": "Burning in a trail of fire.",
-        "text": ""
+        "text": "Brennt in einer Feuerspur.",
+        "machine": true
       }
     },
     "node:elemental_fire": {
       "name": {
         "en": "Pyromancy",
-        "text": ""
+        "text": "Pyromantie",
+        "machine": true
       },
       "description": {
         "en": "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\nWith the matching skill, Scorched combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "Pyromantie bewirkt, dass deine <b>Ewige-Feuer-Pfeile</b> sowie die Zauber <b>Feuerblitz</b> und <b>Feuerball</b> 8 Sekunden lang <b>Versengt</b> anwenden: Der Gegner erleidet jede Sekunde <b>10%%</b> des Trefferschadens als Feuer, und die Flammen verbreiten pro Sekunde <b>5%%</b> auf Gegner innerhalb von <b>2.5 m</b>. Eine <b>Pfeilsalve</b> eines Ewige-Feuer-Pfeils versengt jeden getroffenen Gegner.\n\nMit der passenden Fertigkeit verbindet sich Versengt mit den anderen elementaren Debuffs:\n\n<b>Übles Gift</b> (Giftmantie): Der Gegner <b>explodiert</b> für <b>50%%</b> des Trefferschadens an jedem Gegner innerhalb von <b>3 m</b>.\n\n<b>Frostverkrustet</b> (Kryomantie): <b>Thermoschock</b>: Der Gegner ist <b>50%%</b> langsamer, und nach <b>3 Sekunden</b> fügt eine Frostexplosion jedem Gegner innerhalb von <b>3 m</b> <b>100%%</b> des Trefferschadens zu und verkrustet sie mit Frost.\n\n<b>Elektrisiert</b> (Elektromantie): Der Gegner ist <b>ionisiert</b>: Er zieht 6 Sekunden lang jeden Gegner innerhalb von <b>3 m</b> zu sich.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:drain": {
       "name": {
         "en": "Electrified",
-        "text": ""
+        "text": "Elektrisiert",
+        "machine": true
       },
       "description": {
         "en": "Loses stamina every second.",
-        "text": ""
+        "text": "Verliert jede Sekunde Ausdauer.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static": {
       "name": {
         "en": "Static Poison",
-        "text": ""
+        "text": "Statisches Gift",
+        "machine": true
       },
       "description": {
         "en": "Takes poison damage and loses stamina every second; hitting it spreads it to enemies nearby.",
-        "text": ""
+        "text": "Erleidet Giftschaden und verliert jede Sekunde Ausdauer; ihn zu treffen verbreitet es auf nahe Gegner.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static_shell": {
       "name": {
         "en": "Static Shell",
-        "text": ""
+        "text": "Statische Hülle",
+        "machine": true
       },
       "description": {
         "en": "The next hit you take deals no physical or magical damage. Poison still gets through.",
-        "text": ""
+        "text": "Der nächste Treffer, den du erleidest, verursacht keinen physischen oder magischen Schaden. Gift kommt trotzdem durch.",
+        "machine": true
       }
     },
     "node:elemental_lightning": {
       "name": {
         "en": "Electromancy",
-        "text": ""
+        "text": "Elektromantie",
+        "machine": true
       },
       "description": {
         "en": "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second (+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> from a Voltaic Arrow electrifies every enemy it hits.\n\nWith the matching skill, Electrified combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "Elektromantie bewirkt, dass deine <b>Ewige Volta-Pfeile</b> und der Zauber <b>Kettenblitz</b> 8 Sekunden lang <b>Elektrisiert</b> anwenden: Der Gegner verliert jede Sekunde <b>3%%</b> seiner maximalen Ausdauer (+5%% pro Geschick und Intelligenz), und sie zu leeren <b>betäubt</b> den Gegner. Eine <b>Pfeilsalve</b> eines Volta-Pfeils elektrisiert jeden getroffenen Gegner.\n\nMit der passenden Fertigkeit verbindet sich Elektrisiert mit den anderen elementaren Debuffs:\n\n<b>Übles Gift</b> (Giftmantie): <b>Statisches Gift</b> für 10 Sekunden: jede Sekunde <b>20%%</b> des Trefferschadens als Gift und <b>4%%</b> Ausdauerverlust; deine Treffer verbreiten es auf jeden Gegner innerhalb von <b>4 m</b>.\n\n<b>Frostverkrustet</b> (Kryomantie): Du erhältst <b>Statische Hülle</b>: Der nächste Treffer, den du erleidest, verursacht keinen physischen oder magischen Schaden.\n\n<b>Versengt</b> (Pyromantie): Der Gegner ist <b>ionisiert</b>: Er zieht 6 Sekunden lang jeden Gegner innerhalb von <b>3 m</b> zu sich.",
+        "machine": true
       }
     },
     "node:flame_protect_me": {
       "name": {
         "en": "Flame, protect me",
-        "text": ""
+        "text": "Flamme, beschütze mich",
+        "machine": true
       },
       "description": {
         "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": ""
+        "text": "Du erhältst physische und magische Rüstung für jeden Punkt <b>Willenskraft</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> physical and magical armor per point of Spirit",
-        "text": ""
+        "text": "<b>+1</b> physische und magische Rüstung pro Punkt Willenskraft",
+        "machine": true
       }
     },
     "node:sapper": {
       "name": {
         "en": "Sapper",
-        "text": ""
+        "text": "Pionier",
+        "machine": true
       },
       "description": {
         "en": "<b>Explosive powder balls</b> (all three tiers) deal <b>%k</b> more damage to terrain.",
-        "text": ""
+        "text": "<b>Explosive Schwarzpulver-Kugeln</b> (alle drei Stufen) verursachen <b>%k</b> mehr Schaden am Gelände.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> terrain damage per level",
-        "text": ""
+        "text": "<b>+%k</b> Geländeschaden pro Stufe",
+        "machine": true
       }
     },
     "buff:bards_melody:tier1": {
       "name": {
         "en": "Melody: Heartseeker I",
-        "text": ""
+        "text": "Melodie: Herzsucher I",
+        "machine": true
       },
       "description": {
         "en": "+2%% Critical Chance.",
-        "text": ""
+        "text": "+2%% Kritische Trefferchance.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier2": {
       "name": {
         "en": "Melody: Heartseeker II",
-        "text": ""
+        "text": "Melodie: Herzsucher II",
+        "machine": true
       },
       "description": {
         "en": "+4%% Critical Chance and +5%% Critical Damage.",
-        "text": ""
+        "text": "+4%% Kritische Trefferchance und +5%% Kritischer Schaden.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier3": {
       "name": {
         "en": "Melody: Heartseeker III",
-        "text": ""
+        "text": "Melodie: Herzsucher III",
+        "machine": true
       },
       "description": {
         "en": "+6%% Critical Chance and +10%% Critical Damage.",
-        "text": ""
+        "text": "+6%% Kritische Trefferchance und +10%% Kritischer Schaden.",
+        "machine": true
       }
     },
     "node:bards_melody": {
       "name": {
         "en": "Melody: Heartseeker",
-        "text": ""
+        "text": "Melodie: Herzsucher",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument for <b>10 seconds</b> grants a <b>30 minute</b> critical strike bonus based on instrument quality:\nCommon: <b>+2%%</b> Critical Chance.\nRare: <b>+4%%</b> Critical Chance, <b>+5%%</b> Critical Damage.\nEpic: <b>+6%%</b> Critical Chance, <b>+10%%</b> Critical Damage.",
-        "text": ""
+        "text": "Das Spielen eines Musikinstruments für <b>10 Sekunden</b> gewährt <b>30 Minuten</b> lang einen Kritisch-Bonus je nach Instrumentenqualität:\nGewöhnlich: <b>+2%%</b> Kritische Trefferchance.\nSelten: <b>+4%%</b> Kritische Trefferchance, <b>+5%%</b> Kritischer Schaden.\nEpisch: <b>+6%%</b> Kritische Trefferchance, <b>+10%%</b> Kritischer Schaden.",
+        "machine": true
       }
     },
     "node:night_song": {
       "name": {
         "en": "Melody of the Sun",
-        "text": ""
+        "text": "Melodie der Sonne",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument at <b>night</b> while <b>sheltered</b> and <b>warm</b> accelerates the passage of night just like sleeping in a bed.",
-        "text": ""
+        "text": "Das Spielen eines Musikinstruments bei <b>Nacht</b>, während du <b>geschützt</b> und <b>warm</b> bist, beschleunigt das Vergehen der Nacht genau wie das Schlafen in einem Bett.",
+        "machine": true
       }
     },
     "node:wandweaving": {
       "name": {
         "en": "Wandweaving",
-        "text": ""
+        "text": "Zauberstabweben",
+        "machine": true
       },
       "description": {
         "en": "Your <b>wands</b> fire faster: the whole shot plays faster, casting motion included. <b>%k</b> more shots per second.",
-        "text": ""
+        "text": "Deine <b>Zauberstäbe</b> feuern schneller: Der gesamte Schuss läuft schneller ab, einschließlich der Zauberbewegung. <b>%k</b> mehr Schüsse pro Sekunde.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> wand fire rate",
-        "text": ""
+        "text": "<b>+%k</b> Zauberstab-Feuerrate",
+        "machine": true
       }
     },
     "node:long_throw": {
       "name": {
         "en": "Heater",
-        "text": ""
+        "text": "Weitwurf",
+        "machine": true
       },
       "description": {
         "en": "You throw <b>Explosive Powder Balls</b> of all tiers <b>%k</b> faster, so they fly farther.",
-        "text": ""
+        "text": "Du wirfst <b>Explosive Schwarzpulver-Kugeln</b> aller Stufen <b>%k</b> schneller, sodass sie weiter fliegen.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> explosive powder ball velocity",
-        "text": ""
+        "text": "<b>+%k</b> Geschwindigkeit explosiver Schwarzpulver-Kugeln",
+        "machine": true
       }
     },
     "node:fancy_footwork": {
       "name": {
         "en": "Fancy Footwork",
-        "text": ""
+        "text": "Flinke Beinarbeit",
+        "machine": true
       },
       "description": {
         "en": "You move <b>%k</b> faster while aiming, charging, or firing a <b>bow</b>, <b>staff</b>, or <b>wand</b>.",
-        "text": ""
+        "text": "Du bewegst dich <b>%k</b> schneller, während du mit einem <b>Bogen</b>, <b>Magierstab</b> oder <b>Zauberstab</b> zielst, lädst oder feuerst.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed while aiming or firing ranged weapons",
-        "text": ""
+        "text": "<b>+%k</b> Bewegungsgeschwindigkeit beim Zielen oder Feuern von Fernkampfwaffen",
+        "machine": true
       }
     },
     "node:drenched_dog": {
       "name": {
         "en": "Drenched Dog",
-        "text": ""
+        "text": "Durchnässter Hund",
+        "machine": true
       },
       "description": {
         "en": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>5%%</b> instead of <b>10%%</b>.\n<b>Wet</b> lasts <b>3</b> minutes shorter.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%%</b> but increases <b>Fire Resistance</b> by <b>30%%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
-        "text": ""
+        "text": "Schwächt die Wirkung der Debuffs <b>Nass</b> und <b>Durchnässt</b> ab.\n\nAusdauer und Ausdauerregeneration werden um <b>5%%</b> statt <b>10%%</b> verringert.\n<b>Nass</b> hält <b>3</b> Minuten kürzer an.\n\n<b>Nass</b>\nVerringert Ausdauer und Ausdauerregeneration um <b>30 %%</b> für <b>15</b> Minuten. Wärme reduziert die Dauer des Effekts.\n\n<b>Durchnässt</b>\nVerringerte Ausdauer und Ausdauerregeneration um <b>30 %%</b> für <b>30</b> Sekunden. Reduziert außerdem die <b>Eis- und Schockresistenz</b> um <b>30 %%</b>, aber erhöht die <b>Feuerresistenz</b> um <b>30 %%</b>.\n<b>Durchnässt</b> kann auf Feinde gewirkt werden.\nDie Dauer von <b>Durchnässt</b> kann nicht mit Wärme verringert werden und geht nach Beendigung in den <b>Nass</b> Debuff über.",
+        "machine": true
+      }
+    },
+    "node:breathing_technique": {
+      "name": {
+        "en": "Breathing Technique",
+        "text": "Atemtechnik",
+        "machine": true
+      },
+      "description": {
+        "en": "Your Stamina Regeneration builds up to its full speed in <b>%k</b> less time.",
+        "text": "Deine Ausdauerregeneration erreicht ihre volle Geschwindigkeit in <b>%k</b> weniger Zeit.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>-%k</b> build-up time",
+        "text": "<b>-%k</b> Aufbauzeit",
+        "machine": true
       }
     },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
-        "text": ""
+        "text": "Ein magischer Schlag, der getroffene Gegner wegstößt und betäubt.\n\nErsetzt deine unbewaffneten Angriffe, solange du das nötige Mana zur Verfügung hast.\nMit einem Zauberstab oder Magierstab in der Hand drücke die Fertigkeitstaste, um ihn zu schleudern: Wenn dieser Schlag trifft, hallt seine Wucht auf jeden Gegner innerhalb von 3 m um das Ziel wider.\n\n<b>Kosten: %k Mana</b>",
+        "machine": true
       }
     },
     "vanilla:v_kick": {
       "description": {
         "en": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force, hurls it back and up into the air and fills its <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\nThis counts as a heavy attack.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "Mit einer Nahkampfwaffe ausgerüstet kannst du während dem Block einen Kick durchführen.\n\nKicken verursacht wenig Schaden, aber trifft den Gegner mit großer Wucht, schleudert ihn zurück und in die Luft und füllt seinen <i>Betäubungsbalken</i>.\n\nDer <i>Betäubungsbalken</i> füllt sich abhängig stark von deinem Geschick.\nDie Betäubungszeit hängt von der Größe des Gegners ab.\nDies zählt als schwerer Angriff.\n\n<b>Überwältigen</b>\nWenn du blockende Gegner angreifst oder ihre Angriffe parierst, füllt sich ihr <i>Betäubungsbalken</i>, bis sie <b>überwältigt</b> werden.\nGegen <b>überwältigte</b> Gegner kannst du einen Gnadenlosen Angriff durchführen.",
+        "machine": true
       }
     },
     "buff:v_sneak_attack:ambush": {
       "name": {
         "en": "Ambush",
-        "text": ""
+        "text": "Hinterhalt",
+        "machine": true
       },
       "description": {
         "en": "Entering combat: +100%% dagger damage and +50%% movement speed for 5 seconds.",
-        "text": ""
+        "text": "Kampfbeginn: +100%% Dolchschaden und +50%% Bewegungsgeschwindigkeit für 5 Sekunden.",
+        "machine": true
       }
     },
     "vanilla:v_sneak_attack": {
       "description": {
         "en": "Perform a <b>Sneak Attack</b> by sneaking up to an unaware enemy and pressing <b>%k</b>.\n\n<b>Sneak Attack</b> deals <b>+900%%</b> increased damage.\n\nWhen you enter combat, your <b>dagger</b> damage is increased by <b>100%%</b> and your movement speed by <b>50%%</b> for <b>5</b> seconds, no more than once every <b>45</b> seconds.\n\nWands, Staves and Bows cannot perform Sneak Attacks.",
-        "text": ""
+        "text": "Führt einen <b>Schleichangriff</b> aus, wenn an einem unaufmerksamen Gegner <b>%k</b> gedrückt wird.\n\n<b>Schleichangriff</b> verursacht <b>+900%%</b> mehr Schaden.\n\nWenn du den Kampf betrittst, wird dein <b>Dolch</b>-Schaden <b>5</b> Sekunden lang um <b>100%%</b> und deine Bewegungsgeschwindigkeit um <b>50%%</b> erhöht, höchstens einmal alle <b>45</b> Sekunden.\n\nMagierstäbe, Zauberstäbe und Bögen können keine Schleichangriffe ausführen.",
+        "machine": true
       }
     },
     "vanilla:v_power_parry": {
       "description": {
         "en": "Your parries fill the enemy's <i>Stun Bar</i> by <b>%k</b> more. The Parry value of your equipment stays the same.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "Deine Paraden füllen den <i>Betäubungsbalken</i> des Gegners um <b>%k</b> mehr. Der Parierwert deiner Ausrüstung bleibt unverändert.\n\n<b>Parieren</b>\nDu kannst parieren, wenn du eine beliebige Nahkampfwaffe, einen Magieschild oder einen Schild ausgerüstet hast. Ein gut getimter Block <b>pariert</b> den Angriff und füllt den <i>Betäubungsbalken</i> des Gegners auf.\nWarte, bis ein <b>Lichtblitz</b> am Gegner oder am Projektil zu sehen ist, um zu parieren.\n\n<b>Überwältigen</b>\nWenn du blockende Gegner angreifst oder ihre Angriffe parierst, füllt sich ihr <i>Betäubungsbalken</i>, bis sie <b>überwältigt</b> werden.\nGegen <b>überwältigte</b> Gegner kannst du einen Gnadenlosen Angriff durchführen.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
-        "text": ""
+        "text": "<b>%k</b> mehr <i>Betäubungsbalken</i>-Füllung pro Parade und Stufe",
+        "machine": true
+      }
+    },
+    "vanilla:v_ranger": {
+      "name": {
+        "en": "Wingfoot",
+        "text": "Flügelfuß",
+        "machine": true
+      },
+      "description": {
+        "en": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+        "text": "Erhöht dein Geschick und deine Kondition um <b>%k</b>.\n\nDie Grundausdauerregeneration wird um <b>%k</b> erhöht."
+      },
+      "per_level": {
+        "en": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+        "text": "<b>%k</b>Geschick und Kondition pro Stufe.\n<b>%k</b> Ausdauerregeneration pro Stufe."
+      }
+    },
+    "vanilla:v_fishermans_resolve": {
+      "description": {
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
+        "text": "Erhöht deine Angelausdauer um <b>%k</b>.\n\nErmöglicht längere Kämpfe mit angebissenen Fischen.\n\nDu kannst unter Wasser pro Stufe <b>5</b> Sekunden länger die Luft anhalten.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level",
+        "text": "<b>%k</b> Angelausdauer und <b>5</b> Sekunden Atemluft pro Stufe",
+        "machine": true
+      }
+    },
+    "vanilla:v_swiftshot_sustenance": {
+      "description": {
+        "en": "Defeating an enemy with a Bow or Dagger has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+        "text": "Das Besiegen eines Gegners mit einem Bogen oder Dolch hat eine Chance von <b>%k</b>, einen Ausdauer-Orb zu erzeugen.\n\nDas Sammeln eines Orbs stellt <b>10%%</b> der jeweiligen Ressource wieder her.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": "<b>%k</b> Chance pro Stufe"
+      }
+    },
+    "vanilla:v_echoing_explosives": {
+      "description": {
+        "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
+        "text": "Jeder Gegner, der von einem <b>Explosionspfeil</b> getroffen wird, hat eine Chance von <b>20%%</b>, eine Sekundärexplosion für <b>40%%</b> Schaden in einem kleinen Radius auszulösen.",
+        "machine": true
+      }
+    },
+    "vanilla:v_barbarians_path": {
+      "description": {
+        "en": "Damage with Two-Handed Axes, Clubs, Hammers and Greatswords is increased by <b>%k</b>.",
+        "text": "Der Schaden mit zweihändigen Äxten, Keulen, Hämmern und Großschwertern wird um <b>%k</b> erhöht.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> damage per level",
+        "text": "<b>%k</b> Schaden pro Stufe"
+      }
+    },
+    "vanilla:v_titan_edge": {
+      "description": {
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
+        "text": "Solange du eine zweihändige Nahkampfwaffe hältst, wird deine Chance auf einen kritischen Treffer auf Stufe 1 / 2 / 3 um <b>1 / 2 / 3%%</b> und der Schaden eines kritischen Treffers um <b>5 / 10 / 15%%</b> erhöht.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level",
+        "text": "<b>1%%</b> kritische Trefferchance und <b>%k</b> kritischer Trefferschaden pro Stufe",
+        "machine": true
       }
     }
   }

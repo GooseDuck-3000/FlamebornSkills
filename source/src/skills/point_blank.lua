@@ -4,7 +4,7 @@
 -- How: a flag node, no program. The distance check sits in the arrow programs that Splinter Shot and Arrow Burst already
 -- patch (lib/arrow_range_code.lua): regular, bone, eternal Fire / Ice / Lightning and poison arrows, and their
 -- splinters. id_guid because that code names the node by its GUID.
--- Docs: docs/skills/point-blank-artillery.md
+-- Docs: docs/flameborn-skills/skills/point-blank-artillery.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): data only.
 local ECHOING_EXPLOSIVES = 530860338
 

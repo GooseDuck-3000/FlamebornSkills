@@ -14,7 +14,7 @@
 // bow drawn after a swap never counts.
 // Server and host only. Reads only while an owner has a charge open.
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
-// Docs: docs/skills/persistent-caster.md; docs/kiln-port.md "Batch 10"
+// Docs: docs/flameborn-skills/skills/persistent-caster.md; docs/flameborn-skills/kiln-port.md "Batch 10"
 namespace FlamebornSkills;
 
 using Kiln;

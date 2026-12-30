@@ -9,7 +9,7 @@
 --   * DamageMod_Base = 1.00 (1-hit Cut attacks -> 1,000 at L50), smoothstep S-curve 0.35 -> 1.00 over L1..L50
 --   * Susceptibilities: Physical 1.0, Elemental 1.0, Fire 0.5 (wild sabertooth trait), Fog 0.25, Poison 1.0
 --   * EnemyTargetSelectionBonus: -0.25 in total (enemies prefer the player over the Tiger)
--- Docs: docs/skills/tiger-companion.md
+-- Docs: docs/flameborn-skills/skills/tiger-companion.md
 -- Built to the performance best practice (`docs/mechanics/core-architecture.md#performance-design`, 2026-11-24).
 local ids = require("lib.ids")
 local pets = require("lib.pets")
@@ -42,14 +42,14 @@ return {
         id_guid = true,             -- Wolf and Boar node programs check it (stand down)
         cost = 4, max_level = 0,
         icon_files = {
-            -- docs/icons/companion-cat.md: styled dex-green / inactive gray pair (105x110 each)
+            -- docs/flameborn-skills/icons/companion-cat.md: styled dex-green / inactive gray pair (105x110 each)
             active = { file = "assets/icons/Companion_cat_icon_styled.png", width = 105, height = 110 },
             inactive = { file = "assets/icons/Companion_cat_icon_styled_inactive.png", width = 105, height = 110 },
         },
         name = { En_Us = "Tiger Companion" },
         description = { En_Us = "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a "
             .. "<b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. "
-            .. "Press it again out of combat to call your companion to you. You can only have one companion.\n\n"
+            .. "Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n"
             .. "<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world." },
         programs = { pets.pet_program({ name = "tiger_ai", hp_flat = 270, hp_per_lvl = 72, taunt_hex = "0000a0bf" }) },
         program = pets.node_program({ template = "template:tiger", vfx = pets.CALL_FX }),
@@ -63,6 +63,8 @@ return {
         templates = {
             {
                 name = "tiger", source = TIGER_TEMPLATE, expect_name = TIGER_NAME,
+                -- an ally is no target for the grappling hook (docs/mechanics/hookshot.md Fact 19)
+                remove = { "keen::ecs::HookShotAnchorSubEntity" },
                 set = concat(pets.ASSIST_SET, pets.role_stats({
                     health_scale = 0.60,
                     stamina_scale = 0.30,

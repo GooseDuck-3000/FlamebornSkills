@@ -12,11 +12,11 @@
 --     template centred on the player. It re-arms when the buff is gone. No buff, no shout;
 --   * the copy (visual, sound, 4 m collider) runs the shared blast (lib/shockwave.lua): every living enemy it touches gets the hidden
 --     "Shouted" debuff, whose program takes the stamina and deals the hit with the player as the attacker. VERIFIED.
--- Docs: docs/skills/barbarian-shout.md
+-- Docs: docs/flameborn-skills/skills/barbarian-shout.md
 --
 -- Stamina loss: STAMINA_BASE + STAMINA_FACTOR x Strength x level, rounded down, because enemy stamina grows faster than linearly with
 -- level (docs/data/enemy-stats.md); the vanilla 20 + Strength fades. The base keeps it useful at low level and Strength.
--- The hit's other values are the vanilla shockwave's (lib/shockwave.lua). Balancing: docs/balance.md.
+-- The hit's other values are the vanilla shockwave's (lib/shockwave.lua). Balancing: docs/flameborn-skills/balance.md.
 local ids = require("lib.ids")
 local shockwave = require("lib.shockwave")
 
@@ -39,7 +39,7 @@ return {
         -- ActiveSkill: the big node with its own icon (passives draw none; docs/mechanics/icons.md), as Smithing.
         type = "ActiveSkill",
         clone_of = VENOMOUS_BLADES, clone_expect = "Venomous Blades",
-        -- docs/icons/tile676.md: barb_shout_active = the vanilla emulation (pass 4), barb_shout_inactive = the grey
+        -- docs/flameborn-skills/icons/tile676.md: barb_shout_active = the vanilla emulation (pass 4), barb_shout_inactive = the grey
         icon_files = {
             active = { file = "assets/icons/barb_shout_active.png", width = 110, height = 110 },
             inactive = { file = "assets/icons/barb_shout_inactive.png", width = 110, height = 110 },

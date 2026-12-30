@@ -2,7 +2,7 @@
 --   1. skills (and test skills): one add_node per skill that has a `node` AND is placed by the active layout (below);
 --      a skill file's own `ops` (vanilla changes: texts, configs, programs)
 --   2. tuning/vanilla.lua: editor-owned edits to vanilla nodes, in both layers
---   3. the active layout (docs/editor.md "Layers"), editor-owned:
+--   3. the active layout (docs/flameborn-skills/editor.md "Layers"), editor-owned:
 --        "Load test skills" on:  tuning/test_layout.lua  (the test roots, our skills on the side of the tree, their links)
 --        "Load test skills" off: tuning/layout.lua       (the shipped tree: our skills' positions and links)
 -- A skill is placed when the active layout moves it (or makes it, add_node). An unplaced skill is not built, and layout

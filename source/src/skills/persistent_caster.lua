@@ -3,7 +3,7 @@
 -- 4 s and more.
 -- How: a flag node; the DLL does the work (native/src/persistent_caster.cpp); Lua only reports ownership
 -- (ingame/persistent_caster.lua). The slug keeps the working name: the node id is derived from it, so it never changes.
--- Docs: docs/skills/persistent-caster.md
+-- Docs: docs/flameborn-skills/skills/persistent-caster.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local REBOUND = 2166505620
 

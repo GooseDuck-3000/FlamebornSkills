@@ -18,13 +18,17 @@ return {
     "mend_pet",
     "boar_companion",
     "tiger_companion",
-    -- "v_heavy_hitter_tuning",   -- parked: vanilla Heavy Hitter until the balancing pass (docs/balance.md)
+    -- "v_heavy_hitter_tuning",   -- parked: vanilla Heavy Hitter until the balancing pass (docs/flameborn-skills/balance.md)
     "full_belly",
     "catch_breath",          -- Fresh Air
     "spellblade",
     "quick_roll",
     "consecrated_parry",     -- Consecrated Ground
     "riposte",
+    "spiked_shell",          -- blocked hits strike back
+    "thrown_traps",          -- unlocks the Throwing Snap Trap (experimental)
+    "murder_of_crows",       -- crows join the fight
+    "conjuration_totems",    -- totems: more damage, longer life
     "momentum",
     "cleave",
     "maim",
@@ -52,14 +56,20 @@ return {
     "snowwalker",
     "glider_turn",           -- Aerobatics
     "grabbing_hook",         -- Grounding Hook (in testing)
+    "feather_fall",          -- Levitation: Bee Sting for staves (in testing)
     "hook_dash",             -- Giant Slayer Hook
     "v_begone",
     "v_kick",
     "v_sneak_attack",
     "v_shockwave",
+    "rapid_blink",           -- shorter Blink recovery
     "v_power_parry",
-    -- "v_venomous_blades",  -- parked: research placeholder (docs/skills/v-venomous-blades.md)
+    "v_wet_dog", "v_soaked_dog", "v_wanderlust",   -- cost only
+    "v_terror", "v_ranger", "v_fishermans_resolve", "v_swiftshot_sustenance", "v_echoing_explosives",
+    "v_barbarians_path", "v_titan_edge", "v_heavy_hitter",   -- the two-handed weapon nodes
+    -- "v_venomous_blades",  -- parked: research placeholder (docs/flameborn-skills/skills/v-venomous-blades.md)
     "flurry",
+    "sidestep",              -- a dodge gives a Flurry stack
     "dice_and_slice",
     "steady_aim",
     "arcane_charge",
@@ -82,4 +92,6 @@ return {
     "long_throw",
     "fancy_footwork",
     "drenched_dog",          -- after vanilla Wet Dog / Soaked Dog
+    "fire_evocation",        -- Fire Ball empowers and burns the caster, Fire Bolt can fire extra bolts (test build only)
+    "breathing_technique",   -- stamina regeneration builds up faster
 }

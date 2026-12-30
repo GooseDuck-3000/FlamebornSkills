@@ -13,7 +13,7 @@
 --     chain blast (3832918e), whose impact effect plays a small explosion on every tick the player is credited with (as
 --     Maim's Rend; docs/mechanics/hits-and-reactions.md "Weapon category of the tick").
 --     The buff is retargeted to the copy. Disassembly: the dumper's programs.jsonl.
--- Docs: docs/skills/venom-bane.md
+-- Docs: docs/flameborn-skills/skills/venom-bane.md
 local VENOM_MASTERY = 2561298721
 return {
     slug = "venom_boss_bane",

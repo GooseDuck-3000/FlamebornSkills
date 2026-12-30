@@ -1,5 +1,5 @@
 -- Begone! on the Skill key.
--- Docs: docs/skills/v-begone.md
+-- Docs: docs/flameborn-skills/skills/v-begone.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): nothing
 -- runs until the key is pressed; then one owned check, one DLL arm, one emote request; then one DLL read per update until the punch went out (at most ~1.5 s).
 --
@@ -17,7 +17,7 @@ local M = {}
 
 local BEGONE = 3408936759
 local EMOTE_BECKON = 3591134147         -- keen::EmoteResource entry "%k beckons someone"
-local BECKON_SEQUENCE = 1660884023      -- its actionSequence (devscan, docs/skills/log/wolf-companion.md)
+local BECKON_SEQUENCE = 1660884023      -- its actionSequence (devscan, docs/flameborn-skills/skills/log/wolf-companion.md)
 -- our copy of the fists' jab 06cb777d cut to 0.75 s (skills/v_begone.lua; sequences.copy key "<slug>:<name>:sequence"),
 -- so the next G punch can start sooner (the vanilla sequence lasts 1.68 s)
 local PUNCH = ids.guid_for("v_begone:punch:sequence")

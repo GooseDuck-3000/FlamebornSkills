@@ -1,7 +1,7 @@
 -- Steady Aim (Ranger node)
 -- Holding a bow at full draw raises the shot's damage by 20 % at full draw and 20 % more per full second held, up to
 -- +100 %. VERIFIED.
--- Docs: docs/skills/steady-aim.md
+-- Docs: docs/flameborn-skills/skills/steady-aim.md
 --
 -- How (two layers, Flurry's pattern for the attribute and the visible tiers):
 --   * Lua (ingame/steady_aim.lua) reads the bow's RangedWeapon state machine each update while the node is owned and a bow

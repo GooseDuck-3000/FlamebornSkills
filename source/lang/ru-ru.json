@@ -6,1587 +6,2128 @@
     "node:focus_all_weapons": {
       "name": {
         "en": "Focus Gain: Weapons",
-        "text": ""
+        "text": "Накопление средоточия: оружие",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with weapons. Wands are not affected.",
-        "text": ""
+        "text": "Увеличивает получаемое за удар средоточие на <b>1</b> при использовании оружия. Не действует на палочки.",
+        "machine": true
       }
     },
     "node:focus_tools": {
       "name": {
         "en": "Focus Gain: Tools",
-        "text": ""
+        "text": "Накопление средоточия: инструменты",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": ""
+        "text": "Увеличивает получаемое за удар средоточие при использовании топоров лесоруба и кирок.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Focus per hit",
-        "text": ""
+        "text": "<b>+1</b> средоточия за удар",
+        "machine": true
       }
     },
     "node:focus_daggers": {
       "name": {
         "en": "Focus Gain: Daggers",
-        "text": ""
+        "text": "Накопление средоточия: кинжалы",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with daggers.",
-        "text": ""
+        "text": "Увеличивает получаемое за удар средоточие на <b>1</b> при использовании кинжалов.",
+        "machine": true
       }
     },
     "node:focus_two_handed": {
       "name": {
         "en": "Focus Gain: Two-Handed",
-        "text": ""
+        "text": "Накопление средоточия: двуручное",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with greatswords, greataxes and hammers.",
-        "text": ""
+        "text": "Увеличивает получаемое за удар средоточие на <b>1</b> при использовании двуручных мечей, больших топоров и молотов.",
+        "machine": true
       }
     },
     "buff:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "Покров ночи",
+        "machine": true
       },
       "description": {
         "en": "Night: faster movement, enemies notice you less.",
-        "text": ""
+        "text": "Ночь: быстрее передвижение, враги замечают вас хуже.",
+        "machine": true
       }
     },
     "node:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "Покров ночи",
+        "machine": true
       },
       "description": {
         "en": "At night, you move <b>%k</b> faster and enemies notice you <b>%k</b> less.",
-        "text": ""
+        "text": "Ночью вы двигаетесь на <b>%k</b> быстрее, а враги замечают вас на <b>%k</b> реже.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed and <b>-%k</b> enemy attention at night per level",
-        "text": ""
+        "text": "<b>+%k</b> к скорости передвижения и <b>-%k</b> к вниманию врагов ночью за уровень",
+        "machine": true
       }
     },
     "node:venom_boss_bane": {
       "name": {
         "en": "Venom Bane",
-        "text": ""
+        "text": "Ядовитая погибель",
+        "machine": true
       },
       "description": {
         "en": "Poison from the <b>Venomous Blades</b> Dagger perk deals <b>15%%</b> more damage to bosses.",
-        "text": ""
+        "text": "Яд от навыка кинжалов <b>Ядовитые клинки</b> наносит боссам на <b>15%%</b> больше урона.",
+        "machine": true
       }
     },
     "node:venom_plunge": {
       "name": {
         "en": "Crash Down: Talons",
-        "text": ""
+        "text": "Атака в прыжке: когти",
+        "machine": true
       },
       "description": {
         "en": "<b>Crash Down</b> with Daggers always poisons the enemies it hits when using Daggers with the <b>Venomous Blades</b> perk.",
-        "text": ""
+        "text": "<b>Атака в прыжке</b> кинжалами всегда отравляет пораженных врагов, если у кинжалов есть навык <b>Ядовитые клинки</b>.",
+        "machine": true
       }
     },
     "buff:smithing": {
       "name": {
         "en": "Cooldown: Smithing",
-        "text": ""
+        "text": "Перезарядка: кузнечное дело",
+        "machine": true
       },
       "description": {
         "en": "Your tools need time before you can repair again.",
-        "text": ""
+        "text": "Вашим инструментам нужно время, прежде чем вы снова сможете чинить снаряжение.",
+        "machine": true
       }
     },
     "node:smithing": {
       "name": {
         "en": "Smithing",
-        "text": ""
+        "text": "Кузнечное дело",
+        "machine": true
       },
       "description": {
         "en": "While sitting, press the <b>Skill key</b> (default G) to repair your equipment by <b>48%%</b>, like a repair kit.\n\n<b>Cooldown:</b> 10 minutes",
-        "text": ""
+        "text": "Сидя, нажмите <b>клавишу навыка</b> (по умолчанию G), чтобы починить снаряжение на <b>48%%</b>, как ремонтной сумкой.\n\n<b>Перезарядка:</b> 10 минут",
+        "machine": true
       }
     },
     "buff:barbarian_shout": {
       "name": {
         "en": "Cooldown: Shout",
-        "text": ""
+        "text": "Перезарядка: клич",
+        "machine": true
       },
       "description": {
         "en": "Your voice needs a moment before the next Shout.",
-        "text": ""
+        "text": "Вашему голосу нужно передохнуть перед следующим криком.",
+        "machine": true
       }
     },
     "node:barbarian_shout": {
       "name": {
         "en": "Barbarian Shout",
-        "text": ""
+        "text": "Боевой клич варвара",
+        "machine": true
       },
       "description": {
         "en": "With a <b>Two-Handed</b> weapon, press the <b>Skill key</b> (default G) to unleash a <b>Shockwave</b>: it pushes back nearby enemies and fills their <i>Stun Bar</i>, scaling with your Strength and level.\n\n<b>Cooldown:</b> 20 seconds",
-        "text": ""
+        "text": "С <b>двуручным</b> оружием нажмите <b>клавишу навыка</b> (по умолчанию G), чтобы вызвать <b>Ударную волну</b>: она отталкивает ближайших врагов и заполняет их <i>шкалу оглушения</i> в зависимости от вашей Силы и уровня.\n\n<b>Перезарядка:</b> 20 секунд",
+        "machine": true
       }
     },
     "node:rat_king": {
       "name": {
         "en": "Rat King",
-        "text": ""
+        "text": "Крысиный король",
+        "machine": true
       },
       "description": {
-        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
-        "text": ""
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": "Каждое попадание оружием ближнего боя, луком или метательным предметом с шансом <b>(2 + %k)</b> призывает <b>Крысу</b>, которая сражается на вашей стороне 20 секунд. Одновременно только одна крыса; <b>Крысиная стая</b> позволяет призвать больше.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> chance per level",
-        "text": ""
+        "text": "<b>%k</b> шанса за уровень",
+        "machine": true
       }
     },
     "node:rat_mischief": {
       "name": {
         "en": "Rat Mischief",
-        "text": ""
+        "text": "Крысиная стая",
+        "machine": true
       },
       "description": {
         "en": "<b>Rat King</b> can have <b>%k</b> more rats at a time.",
-        "text": ""
+        "text": "<b>Крысиный король</b> может призвать на <b>%k</b> крыс больше одновременно.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> rat per level",
-        "text": ""
+        "text": "<b>%k</b> крыса за уровень",
+        "machine": true
       }
     },
     "buff:wolf_companion:mend_fx": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "Лечение питомца",
+        "machine": true
       },
       "description": {
         "en": "Your companion is being mended.",
-        "text": ""
+        "text": "Ваш спутник восстанавливает здоровье.",
+        "machine": true
       }
     },
     "buff:wolf_companion:cooldown": {
       "name": {
         "en": "Cooldown: Companion",
-        "text": ""
+        "text": "Перезарядка: спутник",
+        "machine": true
       },
       "description": {
         "en": "You can summon a companion again when this ends.",
-        "text": ""
+        "text": "Вы сможете снова призвать спутника, когда этот эффект закончится.",
+        "machine": true
       }
     },
     "node:wolf_companion": {
       "name": {
         "en": "Wolf Companion",
-        "text": ""
+        "text": "Спутник-волк",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": "С <b>луком</b> в руках нажмите <b>клавишу навыка</b> (по умолчанию G) вне боя, чтобы призвать <b>Волка</b> вашего уровня, сражающегося на вашей стороне. Нажмите снова вне боя, чтобы подозвать волка к себе. Позовите его дважды за 5 секунд, чтобы отпустить. У вас может быть только один спутник.\n\n<b>Перезарядка:</b> 60 секунд после каждого призыва, общая для всех спутников. Волк исчезает при выходе из мира.",
+        "machine": true
       }
     },
     "node:mend_pet": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "Лечение питомца",
+        "machine": true
       },
       "description": {
         "en": "When you use a <b>Bandage</b> on yourself, your <b>Companion</b> is mended too: it regains <b>4%%</b> of its health every second for 10 seconds, <b>+0.1%%</b> per level of yours (at most <b>8%%</b>). Its healing is not interrupted by hits.",
-        "text": ""
+        "text": "Когда вы используете <b>Бинт</b> на себе, ваш <b>Спутник</b> тоже лечится: он восстанавливает <b>4%%</b> здоровья каждую секунду в течение 10 секунд, <b>+0.1%%</b> за каждый ваш уровень (максимум <b>8%%</b>). Его лечение не прерывается ударами.",
+        "machine": true
       }
     },
     "node:boar_companion": {
       "name": {
         "en": "Boar Companion",
-        "text": ""
+        "text": "Спутник-кабан",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": "С <b>луком</b> в руках нажмите <b>клавишу навыка</b> (по умолчанию G) вне боя, чтобы призвать <b>Кабана</b> вашего уровня, который сражается на вашей стороне и отвлекает врагов на себя. Нажмите снова вне боя, чтобы подозвать кабана к себе. Позовите его дважды за 5 секунд, чтобы отпустить. У вас может быть только один спутник.\n\n<b>Перезарядка:</b> 60 секунд после каждого призыва, общая для всех спутников. Кабан исчезает при выходе из мира.",
+        "machine": true
       }
     },
     "node:tiger_companion": {
       "name": {
         "en": "Tiger Companion",
-        "text": ""
+        "text": "Спутник-тигр",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": "С <b>луком</b> в руках нажмите <b>клавишу навыка</b> (по умолчанию G) вне боя, чтобы призвать <b>Саблезуба</b> вашего уровня, который наносит высокий режущий урон и привлекает меньше внимания врагов, чем вы. Нажмите снова вне боя, чтобы подозвать спутника к себе. Позовите его дважды за 5 секунд, чтобы отпустить. У вас может быть только один спутник.\n\n<b>Перезарядка:</b> 60 секунд после каждого призыва, общая для всех спутников. Саблезуб исчезает при выходе из мира.",
+        "machine": true
       }
     },
     "node:full_belly": {
       "name": {
         "en": "But what about second 'last meal'?",
-        "text": ""
+        "text": "А как же вторая «последняя трапеза»?",
+        "machine": true
       },
       "description": {
         "en": "Requires <b>Last Meal</b>. Your Food buffs last their full duration again, and still persist through death.",
-        "text": ""
+        "text": "Требуется <b>Последняя трапеза</b>. Эффекты от еды снова действуют полную длительность и по-прежнему сохраняются после смерти.",
+        "machine": true
       }
     },
     "buff:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "Свежий воздух",
+        "machine": true
       },
       "description": {
         "en": "Out of combat and out of the Shroud: Stamina recharges sooner and faster.",
-        "text": ""
+        "text": "Вне боя и вне Пелены: выносливость восстанавливается раньше и быстрее.",
+        "machine": true
       }
     },
     "node:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "Свежий воздух",
+        "machine": true
       },
       "description": {
         "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": ""
+        "text": "Вне боя и за пределами <b>Пелены</b> ваше базовое восстановление выносливости увеличено на <b>%k</b>, а задержка перед восстановлением выносливости снижается на <b>-0.1с</b> за уровень.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay",
-        "text": ""
+        "text": "<b>%k</b> к базовому восстановлению выносливости, <b>-0.1с</b> задержки восстановления",
+        "machine": true
       }
     },
     "node:spellblade": {
       "name": {
         "en": "Spellblade",
-        "text": ""
+        "text": "Магический клинок",
+        "machine": true
       },
       "description": {
         "en": "Your <b>One-Handed</b> weapon damage is increased by <b>(2 + %k)</b> per point of <b>Intelligence</b>.",
-        "text": ""
+        "text": "Урон вашего <b>одноручного оружия</b> увеличивается на <b>(2 + %k)</b> за каждое очко <b>Интеллекта</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> one-handed damage per point of Intelligence",
-        "text": ""
+        "text": "<b>+%k</b> к урону одноручным оружием за очко Интеллекта",
+        "machine": true
       }
     },
     "node:quick_roll": {
       "name": {
         "en": "Quick Roll",
-        "text": ""
+        "text": "Быстрый перекат",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dodge</b> carries you further: for <b>0.5</b> seconds after you start a dodge, you move <b>%k</b> faster.\n\nWorks with <b>Strategic Maneuver</b>. Does not work with <b>Blink</b>.",
-        "text": ""
+        "text": "Каждое <b>уклонение</b> переносит вас дальше: в течение <b>0.5</b> секунды после начала уклонения вы движетесь на <b>%k</b> быстрее.\n\nРаботает со <b>Стратегическим маневром</b>. Не работает с <b>Телепортацией</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed during a dodge",
-        "text": ""
+        "text": "<b>+%k</b> к скорости передвижения во время уклонения",
+        "machine": true
       }
     },
     "buff:consecrated_parry:burn": {
       "name": {
         "en": "Consecrated Flames",
-        "text": ""
+        "text": "Освященное пламя",
+        "machine": true
       },
       "description": {
         "en": "Burning on consecrated ground.",
-        "text": ""
+        "text": "Горение на освященной земле.",
+        "machine": true
       }
     },
     "node:consecrated_parry": {
       "name": {
         "en": "Consecrated Ground",
-        "text": ""
+        "text": "Освященная земля",
+        "machine": true
       },
       "description": {
         "en": "Parrying with a <b>Shield</b> or <b>Ward</b> sets the ground beneath you ablaze. Enemies inside burn twice per second; the fire's strength follows your <b>Parry</b>.\n\n<b>Cooldown:</b> 10 seconds",
-        "text": ""
+        "text": "Парирование <b>Щитом</b> или <b>Жезлом</b> поджигает землю под вами. Враги внутри горят дважды в секунду; сила огня зависит от вашего показателя <b>Парирования</b>.\n\n<b>Перезарядка:</b> 10 секунд",
+        "machine": true
       }
     },
     "buff:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "Контрудар",
+        "machine": true
       },
       "description": {
         "en": "Your next attack or spell is a critical hit.",
-        "text": ""
+        "text": "Ваша следующая атака или заклинание нанесет критический удар.",
+        "machine": true
       }
     },
     "node:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "Контрудар",
+        "machine": true
       },
       "description": {
         "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
-        "text": ""
+        "text": "Успешное <b>Парирование</b> делает вашу следующую <b>атаку или заклинание</b> в течение 10 секунд гарантированным <b>критическим ударом</b> (+100%% к шансу крит. удара в ближнем бою, дальнем бою и магии).",
+        "machine": true
+      }
+    },
+    "node:spiked_shell": {
+      "name": {
+        "en": "Spiked Shell",
+        "text": "Шипастый панцирь",
+        "machine": true
+      },
+      "description": {
+        "en": "Blocking an attack with a <b>Shield</b> deals <b>%k</b> of your <b>physical armor</b> as <b>blunt damage</b> to the attacker and makes it flinch.",
+        "text": "Блокирование атаки <b>щитом</b> наносит атакующему <b>%k</b> от вашей <b>физической брони</b> в виде <b>дробящего урона</b> и заставляет его вздрогнуть.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of your physical armor as damage",
+        "text": "<b>+%k</b> от вашей физической брони в виде урона",
+        "machine": true
+      }
+    },
+    "buff:thrown_traps:vulnerable": {
+      "name": {
+        "en": "Vulnerable",
+        "text": "Уязвимость",
+        "machine": true
+      },
+      "description": {
+        "en": "Hit by a Snap Trap: all physical and elemental resistances lowered by 15 percent.",
+        "text": "Попадание в капкан: все виды физического и стихийного сопротивления снижены на 15 процентов.",
+        "machine": true
+      }
+    },
+    "node:thrown_traps": {
+      "name": {
+        "en": "Thrown Traps",
+        "text": "Метательные ловушки",
+        "machine": true
+      },
+      "description": {
+        "en": "You can craft <b>Throwing Snap Traps</b> at the Workbench: thrown where you aim, they snap shut on the first enemy, damage and stun it, and leave it <b>Vulnerable</b> for <b>15</b> seconds: all its physical and elemental resistances are lowered by <b>15%%</b>. Their damage grows with your level, <b>Strength</b> and <b>Dexterity</b>.",
+        "text": "Вы можете создавать <b>метательные капканы</b> на верстаке: брошенные туда, куда вы целитесь, они захлопываются на первом враге, нанося ему урон, оглушая и делая его <b>уязвимым</b> на <b>15</b> секунд: все его виды физического и стихийного сопротивления снижаются на <b>15%%</b>. Их урон растет с вашим уровнем, <b>Силой</b> и <b>Ловкостью</b>.",
+        "machine": true
+      }
+    },
+    "node:murder_of_crows": {
+      "name": {
+        "en": "Murder of Crows",
+        "text": "Стая ворон",
+        "machine": true
+      },
+      "description": {
+        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
+        "text": "Когда вы вступаете в бой, к вам слетается по <b>вороне</b> за каждый уровень навыка, и они сражаются за вас до конца боя.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+1</b> crow",
+        "text": "<b>+1</b> ворона",
+        "machine": true
+      }
+    },
+    "node:conjuration_totems": {
+      "name": {
+        "en": "Conjuration: Totems",
+        "text": "Призыв: тотемы",
+        "machine": true
+      },
+      "description": {
+        "en": "Your <b>Totems</b> deal <b>%k</b> more damage and last <b>(2 + %k)</b> seconds longer.",
+        "text": "Ваши <b>тотемы</b> наносят на <b>%k</b> больше урона и действуют на <b>(2 + %k)</b> с. дольше.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+7%%</b> damage, <b>+1</b> second",
+        "text": "<b>+7%%</b> урона, <b>+1</b> секунда",
+        "machine": true
       }
     },
     "buff:momentum:tier1": {
       "name": {
         "en": "Momentum I",
-        "text": ""
+        "text": "Импульс I",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 2%% more damage, and your melee attacks are 3%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваши последовательные удары наносят на 2%% больше урона, а атаки ближнего боя на 3%% быстрее. Получение урона сбрасывает эффект.",
+        "machine": true
       }
     },
     "buff:momentum:tier2": {
       "name": {
         "en": "Momentum II",
-        "text": ""
+        "text": "Импульс II",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 4%% more damage, and your melee attacks are 6%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваши последовательные удары наносят на 4%% больше урона, а атаки ближнего боя на 6%% быстрее. Получение урона сбрасывает эффект.",
+        "machine": true
       }
     },
     "buff:momentum:tier3": {
       "name": {
         "en": "Momentum III",
-        "text": ""
+        "text": "Импульс III",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 6%% more damage, and your melee attacks are 9%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваши последовательные удары наносят на 6%% больше урона, а атаки ближнего боя на 9%% быстрее. Получение урона сбрасывает эффект.",
+        "machine": true
       }
     },
     "buff:momentum:tier4": {
       "name": {
         "en": "Momentum IV",
-        "text": ""
+        "text": "Импульс IV",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 8%% more damage, and your melee attacks are 12%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваши последовательные удары наносят на 8%% больше урона, а атаки ближнего боя на 12%% быстрее. Получение урона сбрасывает эффект.",
+        "machine": true
       }
     },
     "buff:momentum:tier5": {
       "name": {
         "en": "Momentum V",
-        "text": ""
+        "text": "Импульс V",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 10%% more damage, and your melee attacks are 15%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваши последовательные удары наносят на 10%% больше урона, а атаки ближнего боя на 15%% быстрее. Получение урона сбрасывает эффект.",
+        "machine": true
       }
     },
     "buff:momentum:tier6": {
       "name": {
         "en": "Momentum VI",
-        "text": ""
+        "text": "Импульс VI",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 12%% more damage, and your melee attacks are 18%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваши последовательные удары наносят на 12%% больше урона, а атаки ближнего боя на 18%% быстрее. Получение урона сбрасывает эффект.",
+        "machine": true
       }
     },
     "buff:momentum:tier7": {
       "name": {
         "en": "Momentum VII",
-        "text": ""
+        "text": "Импульс VII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 14%% more damage, and your melee attacks are 21%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваши последовательные удары наносят на 14%% больше урона, а атаки ближнего боя на 21%% быстрее. Получение урона сбрасывает эффект.",
+        "machine": true
       }
     },
     "buff:momentum:tier8": {
       "name": {
         "en": "Momentum VIII",
-        "text": ""
+        "text": "Импульс VIII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 16%% more damage, and your melee attacks are 24%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваши последовательные удары наносят на 16%% больше урона, а атаки ближнего боя на 24%% быстрее. Получение урона сбрасывает эффект.",
+        "machine": true
       }
     },
     "buff:momentum:tier9": {
       "name": {
         "en": "Momentum IX",
-        "text": ""
+        "text": "Импульс IX",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 18%% more damage, and your melee attacks are 27%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваши последовательные удары наносят на 18%% больше урона, а атаки ближнего боя на 27%% быстрее. Получение урона сбрасывает эффект.",
+        "machine": true
       }
     },
     "buff:momentum:tier10": {
       "name": {
         "en": "Momentum X",
-        "text": ""
+        "text": "Импульс X",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 20%% more damage, and your melee attacks are 30%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваши последовательные удары наносят на 20%% больше урона, а атаки ближнего боя на 30%% быстрее. Получение урона сбрасывает эффект.",
+        "machine": true
       }
     },
     "node:momentum": {
       "name": {
         "en": "Momentum",
-        "text": ""
+        "text": "Импульс",
+        "machine": true
       },
       "description": {
         "en": "Each consecutive <b>hit</b> increases your damage by <b>2%%</b> and your melee attack speed by <b>3%%</b>, up to <b>20%%</b> damage and <b>30%%</b> attack speed. Taking damage resets the bonus; it also fades 8 seconds after your last hit.",
-        "text": ""
+        "text": "Каждое последовательное <b>попадание</b> увеличивает ваш урон на <b>2%%</b> и скорость атак ближнего боя на <b>3%%</b>, вплоть до <b>20%%</b> урона и <b>30%%</b> скорости атаки. Получение урона сбрасывает бонус; он также спадает через 8 секунд после последнего попадания.",
+        "machine": true
       }
     },
     "node:cleave": {
       "name": {
         "en": "Cleave",
-        "text": ""
+        "text": "Рассечение",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Sword</b> and <b>Greatsword</b> hits have a <b>15%%</b> chance to cleave the closest other enemy within <b>5 m</b> and a <b>10%%</b> chance to cleave the two closest: they take the same damage and stagger.",
-        "text": ""
+        "text": "Ваши удары <b>Мечом</b> и <b>Двуручным мечом</b> с шансом <b>15%%</b> рассекают ближайшего другого врага в радиусе <b>5 м</b> и с шансом <b>10%%</b> двух ближайших: они получают такой же урон и оглушение.",
+        "machine": true
       }
     },
     "buff:maim:maimed": {
       "name": {
         "en": "Maimed",
-        "text": ""
+        "text": "Увечье",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "Скорость передвижения снижена на 50 процентов.",
+        "machine": true
       }
     },
     "buff:maim:rend": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Разрыв",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Кровотечение: получает урон каждые полсекунды.",
+        "machine": true
       }
     },
     "buff:maim:rend2": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Разрыв",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Кровотечение: получает урон каждые полсекунды.",
+        "machine": true
       }
     },
     "buff:maim:rend3": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Разрыв",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Кровотечение: получает урон каждые полсекунды.",
+        "machine": true
       }
     },
     "node:maim": {
       "name": {
         "en": "Maim",
-        "text": ""
+        "text": "Увечье",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Axe</b> and <b>Great Axe</b> hits have a <b>50%%</b> chance to <b>Maim</b> the enemy, reducing its movement speed by <b>50%%</b> for 8 seconds.\n\nHits have a <b>15%%</b> chance to <b>Rend</b> (<b>Critical hits</b> always): the enemy bleeds for the hit's damage again over 5 seconds. Stacks up to 3 times.",
-        "text": ""
+        "text": "Ваши удары <b>Топором</b> и <b>Большим топором</b> с шансом <b>50%%</b> наносят врагу <b>Увечье</b>, снижая его скорость передвижения на <b>50%%</b> на 8 секунд.\n\nУдары имеют шанс <b>15%%</b> вызвать <b>Кровотечение</b> (<b>крит. удары</b> — всегда): враг теряет здоровье от кровотечения в размере урона удара за 5 секунд. Суммируется до 3 раз.",
+        "machine": true
       }
     },
     "buff:sunder:sundered": {
       "name": {
         "en": "Sundered",
-        "text": ""
+        "text": "Расколотая броня",
+        "machine": true
       },
       "description": {
         "en": "Armor broken: takes 25 percent more physical damage.",
-        "text": ""
+        "text": "Броня пробита: получает на 25 процентов больше физического урона.",
+        "machine": true
       }
     },
     "buff:sunder:crushed": {
       "name": {
         "en": "Crushed",
-        "text": ""
+        "text": "Сокрушение",
+        "machine": true
       },
       "description": {
         "en": "Takes 35 percent more physical damage.",
-        "text": ""
+        "text": "Получает на 35 процентов больше физического урона.",
+        "machine": true
       }
     },
     "node:sunder": {
       "name": {
         "en": "Sunder",
-        "text": ""
+        "text": "Сокрушение",
+        "machine": true
       },
       "description": {
         "en": "<b>Heavy attacks</b> and <b>Crash Down</b> with <b>Maces</b> and <b>Hammers</b> break armor: the enemy takes <b>25%%</b> more physical damage for 6 seconds.\n\nHitting a <b>stunned</b> enemy makes it take <b>35%%</b> more physical damage for 5 seconds.\n\nYour hits deal <b>25%%</b> more stamina damage to <b>bosses</b>.",
-        "text": ""
+        "text": "<b>Тяжелые атаки</b> и <b>Атака в прыжке</b> <b>Булавами</b> и <b>Молотами</b> пробивают броню: враг получает на <b>25%%</b> больше физического урона в течение 6 секунд.\n\nУдар по <b>оглушенному</b> врагу заставляет его получать на <b>35%%</b> больше физического урона в течение 5 секунд.\n\nВаши удары наносят на <b>25%%</b> больше урона по выносливости <b>боссам</b>.",
+        "machine": true
       }
     },
     "node:lightly_fortified": {
       "name": {
         "en": "Lightly Fortified",
-        "text": ""
+        "text": "Легкая закалка",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Heavy Attacks</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Удары врагов больше не <b>прерывают ваши тяжелые атаки</b>. Вы все еще получаете урон.\n\nНе защищает от атак боссов, долгого оглушения и отбрасывания.",
+        "machine": true
       }
     },
     "node:heavily_fortified": {
       "name": {
         "en": "Heavily Fortified",
-        "text": ""
+        "text": "Тяжелая закалка",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Light Attacks</b> or <b>Tool swings</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Удары врагов больше не <b>прерывают ваши легкие атаки</b> и <b>взмахи инструментом</b>. Вы все еще получаете урон.\n\nНе защищает от атак боссов, долгого оглушения и отбрасывания.",
+        "machine": true
       }
     },
     "node:steady_footing": {
       "name": {
         "en": "Steady Footing",
-        "text": ""
+        "text": "Твердая опора",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Dodges</b> or <b>drawing your Bow</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Удары врагов больше не <b>прерывают ваши уклонения</b> и <b>натягивание лука</b>. Вы все еще получаете урон.\n\nНе защищает от атак боссов, долгого оглушения и отбрасывания.",
+        "machine": true
       }
     },
     "buff:second_wind:cooldown": {
       "name": {
         "en": "Cooldown: Second Wind",
-        "text": ""
+        "text": "Перезарядка: второе дыхание",
+        "machine": true
       },
       "description": {
         "en": "Second Wind can trigger again when this ends.",
-        "text": ""
+        "text": "Второе дыхание сможет сработать снова, когда этот эффект закончится.",
+        "machine": true
       }
     },
     "buff:second_wind:proc": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "Второе дыхание",
+        "machine": true
       },
       "description": {
         "en": "You caught your second wind.",
-        "text": ""
+        "text": "У вас открылось второе дыхание.",
+        "machine": true
       }
     },
     "node:second_wind": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "Второе дыхание",
+        "machine": true
       },
       "description": {
         "en": "When a hit drops you below <b>20%%</b> Health, you instantly spend your <b>Stamina</b> and <b>Mana</b> down to <b>20%%</b> and regain <b>3 Health</b> for each point spent.\n\n<b>Cooldown:</b> 3 minutes.",
-        "text": ""
+        "text": "Когда удар снижает ваше здоровье ниже <b>20%%</b>, вы мгновенно тратите <b>Выносливость</b> и <b>Ману</b> до <b>20%%</b> и восстанавливаете <b>3 Здоровья</b> за каждое потраченное очко.\n\n<b>Перезарядка:</b> 3 минуты.",
+        "machine": true
       }
     },
     "node:cornered_beast": {
       "name": {
         "en": "Cornered Beast",
-        "text": ""
+        "text": "Загнанный зверь",
+        "machine": true
       },
       "description": {
         "en": "Deal <b>1%%</b> more melee damage per <b>2%%</b> Health missing.\n\nMaximum: <b>+40%%</b> damage, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "Наносите на <b>1%%</b> больше урона в ближнем бою за каждые <b>2%%</b> недостающего здоровья.\n\nМаксимум: <b>+40%%</b> урона при <b>20%%</b> от максимального здоровья.",
+        "machine": true
       }
     },
     "node:indomitable": {
       "name": {
         "en": "Indomitable",
-        "text": ""
+        "text": "Неукротимый",
+        "machine": true
       },
       "description": {
         "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your melee attacks play faster.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "Атакуйте на <b>1%%</b> быстрее за каждые <b>4%%</b> недостающего здоровья: ваши атаки ближнего боя выполняются быстрее.\n\nМаксимум: <b>+20%%</b> скорости атаки при <b>20%%</b> от максимального здоровья.",
+        "machine": true
       }
     },
     "buff:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "Восстановление",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Вы восстанавливаете здоровье в зависимости от Телосложения.",
+        "machine": true
       }
     },
     "node:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "Восстановление",
+        "machine": true
       },
       "description": {
         "en": "You regenerate <b>1</b> Health every 2 seconds per <b>2</b> points of <b>Constitution</b> while injured.",
-        "text": ""
+        "text": "Будучи раненым, вы восстанавливаете <b>1</b> ед. здоровья каждые 2 секунды за каждые <b>2</b> очка <b>Телосложения</b>.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr1": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Быстрое восстановление",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Вы восстанавливаете здоровье в зависимости от Телосложения.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr2": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Быстрое восстановление",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Вы восстанавливаете здоровье в зависимости от Телосложения.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr3": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Быстрое восстановление",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Вы восстанавливаете здоровье в зависимости от Телосложения.",
+        "machine": true
       }
     },
     "node:rapid_recovery": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Быстрое восстановление",
+        "machine": true
       },
       "description": {
         "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": ""
+        "text": "<b>Восстановление</b> лечит сильнее: каждые 2 секунды вы восстанавливаете <b>2</b> / <b>3</b> / <b>4</b> ед. здоровья (уровень 1 / 2 / 3) вместо 1 за каждые <b>2</b> очка <b>Телосложения</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Health per 2 points of Constitution",
-        "text": ""
+        "text": "<b>+1</b> здоровья за 2 очка Телосложения",
+        "machine": true
       }
     },
     "node:dagger_lunge": {
       "name": {
         "en": "Dagger Lunge",
-        "text": ""
+        "text": "Выпад с кинжалами",
+        "machine": true
       },
       "description": {
         "en": "Your <b>dagger heavy attack</b> lunges <b>three times</b> as far forward.",
-        "text": ""
+        "text": "Ваша <b>тяжелая атака кинжалами</b> совершает рывок вперед в <b>три раза</b> дальше.",
+        "machine": true
       }
     },
     "node:vs_scavenger": {
       "name": {
         "en": "Scavenger Bane",
-        "text": ""
+        "text": "Гроза мародеров",
+        "machine": true
       },
       "description": {
         "en": "Damage against Scavengers is increased by <b>%k</b>.",
-        "text": ""
+        "text": "Урон по Мародерам увеличен на <b>%k</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> damage against Scavengers",
-        "text": ""
+        "text": "<b>+%k</b> урона по Мародерам",
+        "machine": true
       }
     },
     "node:arrow_burst_simple": {
       "name": {
         "en": "Splinter Shot",
-        "text": ""
+        "text": "Осколочный выстрел",
+        "machine": true
       },
       "description": {
         "en": "Hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> with a <b>simple arrow</b> (wood, flint, scrap, bone, metal, obsidian, moonstone or celestium) causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "Попадание в <b>уязвимую точку</b> или выстрел врагу <b>в спину</b> <b>простой стрелой</b> (деревянной, кремневой, из металлолома, костяной, металлической, обсидиановой, из лунного камня или целестия) вызывает всплеск, наносящий <b>половину</b> урона выстрела, включая бонус за уязвимую точку или удар в спину, каждому врагу в радиусе <b>4 м</b>.",
+        "machine": true
       }
     },
     "node:arrow_burst": {
       "name": {
         "en": "Arrow Burst",
-        "text": ""
+        "text": "Взрывная стрела",
+        "machine": true
       },
       "description": {
         "en": "<b>Splinter Shot</b> also works with <b>Fire</b>, <b>Ice</b>, <b>Lightning</b> and <b>Poison Arrows</b>: hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>Осколочный выстрел</b> также работает с <b>Огненными</b>, <b>Ледяными</b>, <b>Электрическими</b> и <b>Ядовитыми стрелами</b>: попадание в <b>уязвимую точку</b> или выстрел врагу <b>в спину</b> вызывает всплеск, наносящий <b>половину</b> урона выстрела, включая бонус за уязвимую точку или удар в спину, каждому врагу в радиусе <b>4 м</b>.",
+        "machine": true
       }
     },
     "node:evasion_lunge": {
       "name": {
         "en": "Evasive Strike",
-        "text": ""
+        "text": "Выпад при увороте",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Evasion Attack</b> with a <b>melee weapon</b> dashes further forward.",
-        "text": ""
+        "text": "Ваш <b>Удар при увороте</b> <b>оружием ближнего боя</b> совершает рывок дальше вперед.",
+        "machine": true
       }
     },
     "node:persistent_caster": {
       "name": {
         "en": "Concentration",
-        "text": ""
+        "text": "Концентрация",
+        "machine": true
       },
       "description": {
         "en": "When you cancel a <b>staff</b> spell before it fires, you keep your casting progress for <b>5</b> seconds.",
-        "text": ""
+        "text": "Когда вы отменяете заклинание <b>посоха</b> до его применения, прогресс подготовки сохраняется на <b>5</b> секунд.",
+        "machine": true
       }
     },
     "node:echoing_throwables": {
       "name": {
         "en": "Pocket Bombs",
-        "text": ""
+        "text": "Карманные бомбы",
+        "machine": true
       },
       "description": {
         "en": "Every enemy hit by the blast of an <b>explosive powder ball</b> has a <b>%k</b> chance to trigger a secondary explosion in a small radius for <b>%k</b> damage.",
-        "text": ""
+        "text": "Каждый враг, задетый взрывом <b>сферы с взрывчатым порошком</b>, с шансом <b>%k</b> вызывает повторный взрыв в малом радиусе на <b>%k</b> урона.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> chance and <b>+%k</b> damage",
-        "text": ""
+        "text": "<b>+%k</b> шанса и <b>+%k</b> урона",
+        "machine": true
       }
     },
     "node:marshwalker": {
       "name": {
         "en": "Marshwalker",
-        "text": ""
+        "text": "Болотоход",
+        "machine": true
       },
       "description": {
         "en": "Mud and tar slow you down <b>%k</b> less.",
-        "text": ""
+        "text": "Грязь и смола замедляют вас на <b>%k</b> меньше.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "<b>%k</b> меньше замедления",
+        "machine": true
       }
     },
     "node:far_shot": {
       "name": {
         "en": "Far Shot",
-        "text": ""
+        "text": "Дальний выстрел",
+        "machine": true
       },
       "description": {
         "en": "Arrows leave your <b>bow</b> <b>%k</b> faster: they fly farther and drop less.",
-        "text": ""
+        "text": "Стрелы вылетают из вашего <b>лука</b> на <b>%k</b> быстрее: они летят дальше и меньше снижаются.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> arrow speed",
-        "text": ""
+        "text": "<b>+%k</b> к скорости стрел",
+        "machine": true
       }
     },
     "node:snowwalker": {
       "name": {
         "en": "Snowwalker",
-        "text": ""
+        "text": "Снегоход",
+        "machine": true
       },
       "description": {
         "en": "Snow slows you down <b>%k</b> less.",
-        "text": ""
+        "text": "Снег замедляет вас на <b>%k</b> меньше.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "<b>%k</b> меньше замедления",
+        "machine": true
       }
     },
     "node:glider_turn": {
       "name": {
         "en": "Aerobatics",
-        "text": ""
+        "text": "Акробатика",
+        "machine": true
       },
       "description": {
         "en": "Your <b>glider</b> turns <b>%k</b> faster.",
-        "text": ""
+        "text": "Ваш <b>планер</b> поворачивает на <b>%k</b> быстрее.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> glider turn speed",
-        "text": ""
+        "text": "<b>+%k</b> к скорости поворота планера",
+        "machine": true
+      }
+    },
+    "buff:grabbing_hook:rooted": {
+      "name": {
+        "en": "Rooted",
+        "text": "Обездвиживание",
+        "machine": true
+      },
+      "description": {
+        "en": "Rooted in place: cannot move.",
+        "text": "Обездвижен на месте: не может двигаться.",
+        "machine": true
+      }
+    },
+    "node:grabbing_hook": {
+      "name": {
+        "en": "Grabbing Hook",
+        "text": "Хватающий крюк",
+        "machine": true
+      },
+      "description": {
+        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
+        "text": "<b>Крюк птицелова</b> притягивает к вам <b>любого</b> врага, а не только летающих, и делает это быстрее. Притянутые враги <b>обездвиживаются</b> на месте на <b>2</b> секунды.\n\n<b>Рывок крюком</b> имеет приоритет над этим навыком.",
+        "machine": true
+      }
+    },
+    "node:feather_fall": {
+      "name": {
+        "en": "Levitation",
+        "text": "Левитация",
+        "machine": true
+      },
+      "description": {
+        "en": "Casting a <b>staff</b> spell while airborne slows down your fall briefly. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast.\n\n<b>Cost:</b> 10 Mana per second",
+        "text": "Применение заклинания <b>посоха</b> в воздухе ненадолго замедляет ваше падение. Каждое заклинание слегка приподнимает вас и сбрасывает урон от падения, а во время сотворения вы продолжаете двигаться.\n\n<b>Затраты:</b> 10 ед. маны в секунду",
+        "machine": true
       }
     },
     "node:hook_dash": {
       "name": {
         "en": "Hook Dash",
-        "text": ""
+        "text": "Рывок крюком",
+        "machine": true
       },
       "description": {
         "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
-        "text": ""
+        "text": "<b>Крюк убийцы великанов</b> притягивает вас к <b>любому</b> наземному врагу, а не только к крупным.",
+        "machine": true
+      }
+    },
+    "node:rapid_blink": {
+      "name": {
+        "en": "Rapid Blink",
+        "text": "Быстрая телепортация",
+        "machine": true
+      },
+      "description": {
+        "en": "You recover faster from <b>Blink</b>: you can move, jump, block and attack again <b>55%%</b> sooner, and chain Blinks faster while moving. Without enough Mana, Blink works as usual.\n\n<b>Cost:</b> 10 Mana per Blink\n\nRequires <b>Blink</b>.",
+        "text": "Вы быстрее восстанавливаетесь после <b>Телепортации</b>: можете снова двигаться, прыгать, блокировать и атаковать на <b>55%%</b> раньше, а также быстрее выполнять серию телепортаций на ходу. Если маны недостаточно, Телепортация работает как обычно.\n\n<b>Затраты:</b> 10 ед. маны за Телепортацию\n\nТребуется <b>Телепортация</b>.",
+        "machine": true
       }
     },
     "buff:flurry:tier1": {
       "name": {
         "en": "Flurry I",
-        "text": ""
+        "text": "Шквал I",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +1 Dexterity (+5%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваши недавние удары кинжалами дают +1 Ловкости (+5%% урона луком и кинжалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier2": {
       "name": {
         "en": "Flurry II",
-        "text": ""
+        "text": "Шквал II",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +2 Dexterity (+10%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваши недавние удары кинжалами дают +2 Ловкости (+10%% урона луком и кинжалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier3": {
       "name": {
         "en": "Flurry III",
-        "text": ""
+        "text": "Шквал III",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +3 Dexterity (+15%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваши недавние удары кинжалами дают +3 Ловкости (+15%% урона луком и кинжалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier4": {
       "name": {
         "en": "Flurry IV",
-        "text": ""
+        "text": "Шквал IV",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +4 Dexterity (+20%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваши недавние удары кинжалами дают +4 Ловкости (+20%% урона луком и кинжалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier5": {
       "name": {
         "en": "Flurry V",
-        "text": ""
+        "text": "Шквал V",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +5 Dexterity (+25%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваши недавние удары кинжалами дают +5 Ловкости (+25%% урона луком и кинжалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier6": {
       "name": {
         "en": "Flurry VI",
-        "text": ""
+        "text": "Шквал VI",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +6 Dexterity (+30%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваши недавние удары кинжалами дают +6 Ловкости (+30%% урона луком и кинжалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier7": {
       "name": {
         "en": "Flurry VII",
-        "text": ""
+        "text": "Шквал VII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +7 Dexterity (+35%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваши недавние удары кинжалами дают +7 Ловкости (+35%% урона луком и кинжалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier8": {
       "name": {
         "en": "Flurry VIII",
-        "text": ""
+        "text": "Шквал VIII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +8 Dexterity (+40%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваши недавние удары кинжалами дают +8 Ловкости (+40%% урона луком и кинжалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier9": {
       "name": {
         "en": "Flurry IX",
-        "text": ""
+        "text": "Шквал IX",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +9 Dexterity (+45%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваши недавние удары кинжалами дают +9 Ловкости (+45%% урона луком и кинжалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier10": {
       "name": {
         "en": "Flurry X",
-        "text": ""
+        "text": "Шквал X",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +10 Dexterity (+50%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваши недавние удары кинжалами дают +10 Ловкости (+50%% урона луком и кинжалами).",
+        "machine": true
       }
     },
     "node:flurry": {
       "name": {
         "en": "Flurry",
-        "text": ""
+        "text": "Шквал",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": ""
+        "text": "Каждый взмах <b>кинжалами</b>, попавший по живому врагу, дает <b>+1 Ловкости</b> на короткое время, до <b>3 секунд</b> на 3-м уровне. Каждый заряд спадает отдельно, максимум <b>+10 Ловкости</b>.\n\nЛовкость увеличивает урон луков и кинжалов на 5%% за очко.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1 second</b> per stack",
-        "text": ""
+        "text": "<b>+1 секунда</b> за заряд",
+        "machine": true
+      }
+    },
+    "node:sidestep": {
+      "name": {
+        "en": "Sidestep",
+        "text": "Уход в сторону",
+        "machine": true
+      },
+      "description": {
+        "en": "Each <b>dodge</b> grants <b>1</b> stack of <b>Flurry</b>, which lasts as long as the stacks of your current Flurry level.\n\nRequires <b>Flurry</b>. Works with <b>Strategic Maneuver</b>, not with <b>Blink</b>.",
+        "text": "Каждое <b>уклонение</b> дает <b>1</b> заряд эффекта <b>Шквал</b>, который длится столько же, сколько заряды вашего текущего уровня Шквала.\n\nТребуется <b>Шквал</b>. Работает со <b>Стратегическим маневром</b>, но не с <b>Телепортацией</b>.",
+        "machine": true
       }
     },
     "buff:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "Нарезка и рубка",
+        "machine": true
       },
       "description": {
         "en": "Your next melee attack deals 50%% more damage.",
-        "text": ""
+        "text": "Ваша следующая атака ближнего боя наносит на 50%% больше урона.",
+        "machine": true
       }
     },
     "node:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "Нарезка и рубка",
+        "machine": true
       },
       "description": {
         "en": "After a <b>Critical Strike</b> with a <b>Bow</b>, the damage of your next <b>melee</b> attack within 10 seconds is increased by <b>50%%</b>.",
-        "text": ""
+        "text": "После <b>критического удара</b> из <b>лука</b> урон вашей следующей атаки <b>ближнего боя</b> в течение 10 секунд увеличивается на <b>50%%</b>.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier1": {
       "name": {
         "en": "Steady Aim I",
-        "text": ""
+        "text": "Верный прицел I",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 20%% more damage.",
-        "text": ""
+        "text": "Удержание прицела увеличивает урон следующей стрелы на 20%%.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier2": {
       "name": {
         "en": "Steady Aim II",
-        "text": ""
+        "text": "Верный прицел II",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 40%% more damage.",
-        "text": ""
+        "text": "Удержание прицела увеличивает урон следующей стрелы на 40%%.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier3": {
       "name": {
         "en": "Steady Aim III",
-        "text": ""
+        "text": "Верный прицел III",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 60%% more damage.",
-        "text": ""
+        "text": "Удержание прицела увеличивает урон следующей стрелы на 60%%.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier4": {
       "name": {
         "en": "Steady Aim IV",
-        "text": ""
+        "text": "Верный прицел IV",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 80%% more damage.",
-        "text": ""
+        "text": "Удержание прицела увеличивает урон следующей стрелы на 80%%.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier5": {
       "name": {
         "en": "Steady Aim V",
-        "text": ""
+        "text": "Верный прицел V",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 100%% more damage.",
-        "text": ""
+        "text": "Удержание прицела увеличивает урон следующей стрелы на 100%%.",
+        "machine": true
       }
     },
     "node:steady_aim": {
       "name": {
         "en": "Steady Aim",
-        "text": ""
+        "text": "Верный прицел",
+        "machine": true
       },
       "description": {
         "en": "Holding your <b>Bow</b> at full draw increases the damage of your shot by <b>20%%</b>, and by another <b>20%%</b> for every second you hold your aim, up to <b>100%%</b>.",
-        "text": ""
+        "text": "Удержание <b>лука</b> при полном натяжении увеличивает урон выстрела на <b>20%%</b> и еще на <b>20%%</b> за каждую секунду удержания прицела, вплоть до <b>100%%</b>.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier1": {
       "name": {
         "en": "Arcane Charge 1",
-        "text": ""
+        "text": "Тайный заряд 1",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 1%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 1%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier2": {
       "name": {
         "en": "Arcane Charge 2",
-        "text": ""
+        "text": "Тайный заряд 2",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 2%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 2%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier3": {
       "name": {
         "en": "Arcane Charge 3",
-        "text": ""
+        "text": "Тайный заряд 3",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 3%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 3%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier4": {
       "name": {
         "en": "Arcane Charge 4",
-        "text": ""
+        "text": "Тайный заряд 4",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 4%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 4%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier5": {
       "name": {
         "en": "Arcane Charge 5",
-        "text": ""
+        "text": "Тайный заряд 5",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 5%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 5%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier6": {
       "name": {
         "en": "Arcane Charge 6",
-        "text": ""
+        "text": "Тайный заряд 6",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 6%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 6%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier7": {
       "name": {
         "en": "Arcane Charge 7",
-        "text": ""
+        "text": "Тайный заряд 7",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 7%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 7%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier8": {
       "name": {
         "en": "Arcane Charge 8",
-        "text": ""
+        "text": "Тайный заряд 8",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 8%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 8%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier9": {
       "name": {
         "en": "Arcane Charge 9",
-        "text": ""
+        "text": "Тайный заряд 9",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 9%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 9%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier10": {
       "name": {
         "en": "Arcane Charge 10",
-        "text": ""
+        "text": "Тайный заряд 10",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 10%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 10%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier11": {
       "name": {
         "en": "Arcane Charge 11",
-        "text": ""
+        "text": "Тайный заряд 11",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 11%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 11%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier12": {
       "name": {
         "en": "Arcane Charge 12",
-        "text": ""
+        "text": "Тайный заряд 12",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 12%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 12%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier13": {
       "name": {
         "en": "Arcane Charge 13",
-        "text": ""
+        "text": "Тайный заряд 13",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 13%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 13%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier14": {
       "name": {
         "en": "Arcane Charge 14",
-        "text": ""
+        "text": "Тайный заряд 14",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 14%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 14%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier15": {
       "name": {
         "en": "Arcane Charge 15",
-        "text": ""
+        "text": "Тайный заряд 15",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 15%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 15%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier16": {
       "name": {
         "en": "Arcane Charge 16",
-        "text": ""
+        "text": "Тайный заряд 16",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 16%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 16%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier17": {
       "name": {
         "en": "Arcane Charge 17",
-        "text": ""
+        "text": "Тайный заряд 17",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 17%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 17%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier18": {
       "name": {
         "en": "Arcane Charge 18",
-        "text": ""
+        "text": "Тайный заряд 18",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 18%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 18%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier19": {
       "name": {
         "en": "Arcane Charge 19",
-        "text": ""
+        "text": "Тайный заряд 19",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 19%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 19%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier20": {
       "name": {
         "en": "Arcane Charge 20",
-        "text": ""
+        "text": "Тайный заряд 20",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 20%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше следующее заклинание посоха подготавливается на 20%% быстрее за уровень Тайного заряда.",
+        "machine": true
       }
     },
     "node:arcane_charge": {
       "name": {
         "en": "Arcane Charge",
-        "text": ""
+        "text": "Тайный заряд",
+        "machine": true
       },
       "description": {
         "en": "Each <b>melee</b> hit on an enemy reduces the <b>Charge Time</b> of your next <b>staff</b> spell by <b>%k</b>, stacking up to <b>20</b> times. The stacks last until a staff spell hits.",
-        "text": ""
+        "text": "Каждое попадание в <b>ближнем бою</b> по врагу сокращает <b>Время подготовки</b> вашего следующего заклинания <b>посоха</b> на <b>%k</b>, суммируясь до <b>20</b> раз. Заряды сохраняются, пока заклинание посоха не попадет в цель.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>-%k</b> Charge Time per stack",
-        "text": ""
+        "text": "<b>-%k</b> времени подготовки за заряд",
+        "machine": true
       }
     },
     "node:combat_medicine": {
       "name": {
         "en": "Combat Medicine",
-        "text": ""
+        "text": "Полевая медицина",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Bandages</b> keep healing you in combat: being hit no longer interrupts them.",
-        "text": ""
+        "text": "Ваши <b>Бинты</b> продолжают лечить вас в бою: получаемые удары больше не прерывают их действие.",
+        "machine": true
       }
     },
     "node:death_from_above": {
       "name": {
         "en": "Crash Down: Impact",
-        "text": ""
+        "text": "Атака в прыжке: удар",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Crash Down</b> with a <b>two-handed weapon</b> or <b>daggers</b> hits enemies within 4 m instead of 2.4 m.",
-        "text": ""
+        "text": "Ваша <b>Атака в прыжке</b> <b>двуручным оружием</b> или <b>кинжалами</b> поражает врагов в радиусе 4 м вместо 2.4 м.",
+        "machine": true
       }
     },
     "node:point_blank": {
       "name": {
         "en": "Point Blank",
-        "text": ""
+        "text": "В упор",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies within <b>10 m</b>, but <b>-25%%</b> beyond <b>15 m</b>. Does nothing if you also have <b>Artillery</b>.",
-        "text": ""
+        "text": "Ваши <b>стрелы</b> наносят <b>+25%%</b> урона врагам ближе <b>10 м</b>, но <b>-25%%</b> дальше <b>15 м</b>. Не действует, если у вас также есть <b>Артиллерия</b>.",
+        "machine": true
       }
     },
     "node:artillery": {
       "name": {
         "en": "Artillery",
-        "text": ""
+        "text": "Артиллерия",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies beyond <b>15 m</b>, but <b>-25%%</b> within <b>10 m</b>. Replaces <b>Point Blank</b> if you have both.",
-        "text": ""
+        "text": "Ваши <b>стрелы</b> наносят <b>+25%%</b> урона врагам дальше <b>15 м</b>, но <b>-25%%</b> ближе <b>10 м</b>. Заменяет <b>В упор</b>, если взяты оба навыка.",
+        "machine": true
       }
     },
     "buff:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "Быстрый выстрел",
+        "machine": true
       },
       "description": {
         "en": "After a dodge: your bow draws faster.",
-        "text": ""
+        "text": "После уворота: ваш лук натягивается быстрее.",
+        "machine": true
       }
     },
     "node:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "Быстрый выстрел",
+        "machine": true
       },
       "description": {
         "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": ""
+        "text": "В течение <b>3</b> секунд после <b>уклонения</b> ваш <b>лук</b> натягивается на <b>%k</b> быстрее.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": ""
+        "text": "<b>+%k</b> к скорости натяжения лука после уклонения",
+        "machine": true
       }
     },
     "node:versatile_combatant": {
       "name": {
         "en": "Versatile Combatant",
-        "text": ""
+        "text": "Универсальный боец",
+        "machine": true
       },
       "description": {
         "en": "A hit with a <b>Sword</b>, <b>Axe</b> or <b>Mace</b> whose specialization you know primes the other two weapon types for <b>5</b> seconds. Your next hit with one of them triggers its specialization for sure:\n\n<b>Cleave</b> strikes the two closest enemies, <b>Maim</b> slows and makes the enemy bleed, <b>Sunder</b> breaks armor and crushes with any attack, no stun needed.",
-        "text": ""
+        "text": "Удар <b>Мечом</b>, <b>Топором</b> или <b>Булавой</b>, чья специализация вам известна, подготавливает два других типа оружия на <b>5</b> секунд. Ваш следующий удар одним из них гарантированно активирует его специализацию:\n\n<b>Рассечение</b> поражает двух ближайших врагов, <b>Увечье</b> замедляет и вызывает кровотечение у врага, <b>Сокрушение</b> пробивает броню и сокрушает любой атакой без необходимости оглушения.",
+        "machine": true
       }
     },
     "buff:elemental_ice:encrusted": {
       "name": {
         "en": "Encrusted in Frost",
-        "text": ""
+        "text": "Обледенение",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "Скорость передвижения снижена на 50 процентов.",
+        "machine": true
       }
     },
     "node:elemental_ice": {
       "name": {
         "en": "Cryomancy",
-        "text": ""
+        "text": "Криомантия",
+        "machine": true
       },
       "description": {
         "en": "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\nWith the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.",
-        "text": ""
+        "text": "Криомантия позволяет вашим <b>Вечным ледяным стрелам</b> и заклинанию <b>Ледяная стрела</b> (и его мерзлой земле) накладывать <b>Обледенение</b> на 8 секунд: враг движется на <b>50%%</b> медленнее. Заменяет собственное замедление Ледяной стрелы. <b>Взрывная стрела</b> от Вечной ледяной стрелы обледеняет каждого задетого врага.\n\nПри наличии подходящего навыка Обледенение сочетается с другими стихийными эффектами:\n\n<b>Едкий яд</b> (Ядомантия): <b>Ледяной яд</b> на 10 секунд: на <b>70%%</b> медленнее, на <b>25%%</b> больше получаемого физического урона, а яд срабатывает <b>вдвое чаще</b>.\n\n<b>Ожог</b> (Пиромантия): <b>Термический шок</b>: враг на <b>50%%</b> медленнее, а через <b>3 секунды</b> морозный взрыв наносит <b>100%%</b> урона удара всем врагам в радиусе <b>3 м</b> и накладывает Обледенение.\n\n<b>Наэлектризован</b> (Электромантия): вы получаете <b>Статический панцирь</b>: следующий полученный удар не наносит физического или магического урона.",
+        "machine": true
       }
     },
     "buff:elemental_poison:vile": {
       "name": {
         "en": "Vile Poison",
-        "text": ""
+        "text": "Едкий яд",
+        "machine": true
       },
       "description": {
         "en": "Poisoned: takes 15 percent more physical damage (not with Acid Bite's weakness: the highest applies).",
-        "text": ""
+        "text": "Отравление: получает на 15 процентов больше физического урона (не суммируется с уязвимостью Едкого укуса: действует сильнейший эффект).",
+        "machine": true
       }
     },
     "buff:elemental_poison:frozen": {
       "name": {
         "en": "Frozen Poison",
-        "text": ""
+        "text": "Ледяной яд",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 70 percent, takes 25 percent more physical damage, and poison damage every half second.",
-        "text": ""
+        "text": "Скорость передвижения снижена на 70 процентов, получает на 25 процентов больше физического урона и урон от яда каждые полсекунды.",
+        "machine": true
       }
     },
     "node:elemental_poison": {
       "name": {
         "en": "Venomancy",
-        "text": ""
+        "text": "Ядомантия",
+        "machine": true
       },
       "description": {
         "en": "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\nWith the matching skill, Vile Poison combines with the other elemental debuffs:\n\n<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of 50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "Ядомантия позволяет вашим <b>Ядовитым стрелам</b> и заклинанию <b>Едкий укус</b> (его конусу и кислотной луже) накладывать <b>Едкий яд</b> на 8 секунд: враг получает на <b>15%%</b> больше физического урона и <b>12%%</b> урона удара в виде яда каждую секунду. <b>Взрывная стрела</b> от Ядовитой стрелы отравляет каждого задетого врага. Собственная уязвимость Едкого укуса не суммируется с этим: действует сильнейший эффект.\n\nПри наличии подходящего навыка Едкий яд сочетается с другими стихийными эффектами:\n\n<b>Ожог</b> (Пиромантия): враг <b>взрывается</b>, нанося <b>50%%</b> урона удара всем врагам в радиусе <b>3 м</b>.\n\n<b>Обледенение</b> (Криомантия): <b>Ледяной яд</b> на 10 секунд: на <b>70%%</b> медленнее (вместо 50%%), на <b>25%%</b> больше получаемого физического урона, а яд срабатывает <b>вдвое чаще</b>.\n\n<b>Наэлектризован</b> (Электромантия): <b>Статический яд</b> на 10 секунд: <b>20%%</b> урона удара в виде яда каждую секунду и потеря <b>4%%</b> выносливости; ваши удары распространяют его на всех врагов в радиусе <b>4 м</b>.",
+        "machine": true
       }
     },
     "buff:elemental_fire:scorched": {
       "name": {
         "en": "Scorched",
-        "text": ""
+        "text": "Ожог",
+        "machine": true
       },
       "description": {
         "en": "Takes fire damage every second and leaves a trail of fire.",
-        "text": ""
+        "text": "Получает урон от огня каждую секунду и оставляет огненный след.",
+        "machine": true
       }
     },
     "buff:elemental_fire:fuse": {
       "name": {
         "en": "Thermal Shock",
-        "text": ""
+        "text": "Термический шок",
+        "machine": true
       },
       "description": {
         "en": "Fire and ice collide: explodes in 3 seconds, dealing the damage of the hit that lit it to everything around it.",
-        "text": ""
+        "text": "Огонь и лед сталкиваются: взрывается через 3 секунды, нанося урон вызвавшего эффект удара всему вокруг.",
+        "machine": true
       }
     },
     "buff:elemental_fire:trail_burn": {
       "name": {
         "en": "Burning Trail",
-        "text": ""
+        "text": "Горящий след",
+        "machine": true
       },
       "description": {
         "en": "Burning in a trail of fire.",
-        "text": ""
+        "text": "Горит в огненном следе.",
+        "machine": true
       }
     },
     "node:elemental_fire": {
       "name": {
         "en": "Pyromancy",
-        "text": ""
+        "text": "Пиромантия",
+        "machine": true
       },
       "description": {
         "en": "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\nWith the matching skill, Scorched combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "Пиромантия позволяет вашим <b>Вечным огненным стрелам</b> и заклинаниям <b>Огненная стрела</b> и <b>Огненный шар</b> накладывать <b>Ожог</b> на 8 секунд: враг получает <b>10%%</b> урона удара в виде огня каждую секунду, а пламя распространяет <b>5%%</b> в секунду на врагов в радиусе <b>2.5 м</b>. <b>Взрывная стрела</b> от Вечной огненной стрелы поджигает каждого задетого врага.\n\nПри наличии подходящего навыка Ожог сочетается с другими стихийными эффектами:\n\n<b>Едкий яд</b> (Ядомантия): враг <b>взрывается</b>, нанося <b>50%%</b> урона удара всем врагам в радиусе <b>3 м</b>.\n\n<b>Обледенение</b> (Криомантия): <b>Термический шок</b>: враг на <b>50%%</b> медленнее, а через <b>3 секунды</b> морозный взрыв наносит <b>100%%</b> урона удара всем врагам в радиусе <b>3 м</b> и накладывает Обледенение.\n\n<b>Наэлектризован</b> (Электромантия): враг <b>ионизирован</b>: он притягивает к себе всех врагов в радиусе <b>3 м</b> в течение 6 секунд.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:drain": {
       "name": {
         "en": "Electrified",
-        "text": ""
+        "text": "Наэлектризован",
+        "machine": true
       },
       "description": {
         "en": "Loses stamina every second.",
-        "text": ""
+        "text": "Теряет выносливость каждую секунду.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static": {
       "name": {
         "en": "Static Poison",
-        "text": ""
+        "text": "Статический яд",
+        "machine": true
       },
       "description": {
         "en": "Takes poison damage and loses stamina every second; hitting it spreads it to enemies nearby.",
-        "text": ""
+        "text": "Получает урон от яда и теряет выносливость каждую секунду; удары по цели распространяют эффект на ближайших врагов.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static_shell": {
       "name": {
         "en": "Static Shell",
-        "text": ""
+        "text": "Статический панцирь",
+        "machine": true
       },
       "description": {
         "en": "The next hit you take deals no physical or magical damage. Poison still gets through.",
-        "text": ""
+        "text": "Следующий полученный удар не наносит физического или магического урона. Яд все равно проходит.",
+        "machine": true
       }
     },
     "node:elemental_lightning": {
       "name": {
         "en": "Electromancy",
-        "text": ""
+        "text": "Электромантия",
+        "machine": true
       },
       "description": {
         "en": "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second (+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> from a Voltaic Arrow electrifies every enemy it hits.\n\nWith the matching skill, Electrified combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "Электромантия позволяет вашим <b>Стрелам вечного электричества</b> и заклинанию <b>Цепная молния</b> накладывать эффект <b>Наэлектризован</b> на 8 секунд: враг теряет <b>3%%</b> от макс. выносливости каждую секунду (+5%% за очко Ловкости и Интеллекта), а ее обнуление <b>оглушает</b> врага. <b>Взрывная стрела</b> от Стрелы вечного электричества электризует каждого задетого врага.\n\nПри наличии подходящего навыка эффект Наэлектризован сочетается с другими стихийными эффектами:\n\n<b>Едкий яд</b> (Ядомантия): <b>Статический яд</b> на 10 секунд: <b>20%%</b> урона удара в виде яда каждую секунду и потеря <b>4%%</b> выносливости; ваши удары распространяют его на всех врагов в радиусе <b>4 м</b>.\n\n<b>Обледенение</b> (Криомантия): вы получаете <b>Статический панцирь</b>: следующий полученный удар не наносит физического или магического урона.\n\n<b>Ожог</b> (Пиромантия): враг <b>ионизирован</b>: он притягивает к себе всех врагов в радиусе <b>3 м</b> в течение 6 секунд.",
+        "machine": true
       }
     },
     "node:flame_protect_me": {
       "name": {
         "en": "Flame, protect me",
-        "text": ""
+        "text": "Пламя, защити меня",
+        "machine": true
       },
       "description": {
         "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": ""
+        "text": "Вы получаете физическую и магическую броню за каждое очко <b>Духа</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> physical and magical armor per point of Spirit",
-        "text": ""
+        "text": "<b>+1</b> к физической и магической броне за очко Духа",
+        "machine": true
       }
     },
     "node:sapper": {
       "name": {
         "en": "Sapper",
-        "text": ""
+        "text": "Сапер",
+        "machine": true
       },
       "description": {
         "en": "<b>Explosive powder balls</b> (all three tiers) deal <b>%k</b> more damage to terrain.",
-        "text": ""
+        "text": "<b>Сферы с взрывчатым порошком</b> (всех трех уровней) наносят на <b>%k</b> больше урона рельефу.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> terrain damage per level",
-        "text": ""
+        "text": "<b>+%k</b> урона рельефу за уровень",
+        "machine": true
       }
     },
     "buff:bards_melody:tier1": {
       "name": {
         "en": "Melody: Heartseeker I",
-        "text": ""
+        "text": "Мелодия: Пронзатель сердец I",
+        "machine": true
       },
       "description": {
         "en": "+2%% Critical Chance.",
-        "text": ""
+        "text": "+2%% к шансу крит. удара.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier2": {
       "name": {
         "en": "Melody: Heartseeker II",
-        "text": ""
+        "text": "Мелодия: Пронзатель сердец II",
+        "machine": true
       },
       "description": {
         "en": "+4%% Critical Chance and +5%% Critical Damage.",
-        "text": ""
+        "text": "+4%% к шансу крит. удара и +5%% к крит. урону.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier3": {
       "name": {
         "en": "Melody: Heartseeker III",
-        "text": ""
+        "text": "Мелодия: Пронзатель сердец III",
+        "machine": true
       },
       "description": {
         "en": "+6%% Critical Chance and +10%% Critical Damage.",
-        "text": ""
+        "text": "+6%% к шансу крит. удара и +10%% к крит. урону.",
+        "machine": true
       }
     },
     "node:bards_melody": {
       "name": {
         "en": "Melody: Heartseeker",
-        "text": ""
+        "text": "Мелодия: Пронзатель сердец",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument for <b>10 seconds</b> grants a <b>30 minute</b> critical strike bonus based on instrument quality:\nCommon: <b>+2%%</b> Critical Chance.\nRare: <b>+4%%</b> Critical Chance, <b>+5%%</b> Critical Damage.\nEpic: <b>+6%%</b> Critical Chance, <b>+10%%</b> Critical Damage.",
-        "text": ""
+        "text": "Игра на музыкальном инструменте в течение <b>10 секунд</b> дает бонус к критическим ударам на <b>30 минут</b> в зависимости от качества инструмента:\nОбычный: <b>+2%%</b> к шансу крит. удара.\nРедкий: <b>+4%%</b> к шансу крит. удара, <b>+5%%</b> к крит. урону.\nЭпический: <b>+6%%</b> к шансу крит. удара, <b>+10%%</b> к крит. урону.",
+        "machine": true
       }
     },
     "node:night_song": {
       "name": {
         "en": "Melody of the Sun",
-        "text": ""
+        "text": "Мелодия солнца",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument at <b>night</b> while <b>sheltered</b> and <b>warm</b> accelerates the passage of night just like sleeping in a bed.",
-        "text": ""
+        "text": "Игра на музыкальном инструменте <b>ночью</b> в <b>укрытии</b> и <b>тепле</b> ускоряет течение ночи так же, как сон в кровати.",
+        "machine": true
       }
     },
     "node:wandweaving": {
       "name": {
         "en": "Wandweaving",
-        "text": ""
+        "text": "Плетение палочкой",
+        "machine": true
       },
       "description": {
         "en": "Your <b>wands</b> fire faster: the whole shot plays faster, casting motion included. <b>%k</b> more shots per second.",
-        "text": ""
+        "text": "Ваши <b>палочки</b> стреляют быстрее: весь выстрел, включая движение замаха, выполняется быстрее. Скорострельность выше на <b>%k</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> wand fire rate",
-        "text": ""
+        "text": "<b>+%k</b> к скорострельности палочек",
+        "machine": true
       }
     },
     "node:long_throw": {
       "name": {
         "en": "Heater",
-        "text": ""
+        "text": "Дальний бросок",
+        "machine": true
       },
       "description": {
         "en": "You throw <b>Explosive Powder Balls</b> of all tiers <b>%k</b> faster, so they fly farther.",
-        "text": ""
+        "text": "Вы бросаете <b>Сферы с взрывчатым порошком</b> всех уровней на <b>%k</b> быстрее, поэтому они летят дальше.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> explosive powder ball velocity",
-        "text": ""
+        "text": "<b>+%k</b> к скорости полета сфер с взрывчатым порошком",
+        "machine": true
       }
     },
     "node:fancy_footwork": {
       "name": {
         "en": "Fancy Footwork",
-        "text": ""
+        "text": "Ловкие шаги",
+        "machine": true
       },
       "description": {
         "en": "You move <b>%k</b> faster while aiming, charging, or firing a <b>bow</b>, <b>staff</b>, or <b>wand</b>.",
-        "text": ""
+        "text": "Вы двигаетесь на <b>%k</b> быстрее во время прицеливания, подготовки или стрельбы из <b>лука</b>, <b>посоха</b> или <b>палочки</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed while aiming or firing ranged weapons",
-        "text": ""
+        "text": "<b>+%k</b> к скорости передвижения при прицеливании или стрельбе из дальнобойного оружия",
+        "machine": true
       }
     },
     "node:drenched_dog": {
       "name": {
         "en": "Drenched Dog",
-        "text": ""
+        "text": "Промокшая собака",
+        "machine": true
       },
       "description": {
         "en": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>5%%</b> instead of <b>10%%</b>.\n<b>Wet</b> lasts <b>3</b> minutes shorter.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%%</b> but increases <b>Fire Resistance</b> by <b>30%%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
-        "text": ""
+        "text": "Ослабляет действие отрицательных эффектов <b>Сырость</b> и <b>Промокшая одежда</b>.\n\nВыносливость и скорость ее восстановления снижаются на <b>5%%</b> вместо <b>10%%</b>.\n<b>Сырость</b> длится на <b>3</b> минуты меньше.\n\n<b>Сырость</b> \nНа <b>15</b> минут запас выносливости и скорость ее восстановления уменьшаются на <b>30%%</b>. Тепло позволяет уменьшить длительность эффекта.\n\n<b>Промокшие одежды</b> \nНа <b>30</b> секунд запас выносливости и скорость ее восстановления уменьшаются на <b>30%%</b>. <b>Сопротивление льду и молнии</b> также уменьшаются на <b>30%%</b>, а <b>сопротивление огню</b> – увеличивается на <b>30%%</b>.\nЭффект <b>«Промокшие одежды»</b> можно наложить на врагов.\nТепло не позволяет уменьшить длительность эффекта <b>«Промокшие одежды»</b>. По окончании действия накладывается эффект <b>«Сырость»</b>.",
+        "machine": true
+      }
+    },
+    "node:breathing_technique": {
+      "name": {
+        "en": "Breathing Technique",
+        "text": "Техника дыхания",
+        "machine": true
+      },
+      "description": {
+        "en": "Your Stamina Regeneration builds up to its full speed in <b>%k</b> less time.",
+        "text": "Восстановление выносливости разгоняется до полной скорости на <b>%k</b> быстрее.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>-%k</b> build-up time",
+        "text": "<b>-%k</b> времени разгона",
+        "machine": true
       }
     },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
-        "text": ""
+        "text": "Усиленный магией удар, отталкивающий и оглушающий пораженные цели.\n\nПри достаточном запасе маны заменяет атаки без оружия.\nС палочкой или посохом в руке нажмите клавишу навыка, чтобы метнуть его: при попадании удара его сила отдается эхом по каждому врагу в радиусе 3 м от цели.\n\n<b>Затраты:</b> %k ед. маны",
+        "machine": true
       }
     },
     "vanilla:v_kick": {
       "description": {
         "en": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force, hurls it back and up into the air and fills its <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\nThis counts as a heavy attack.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "При атаке оружием ближнего боя, выполненной из блока, можно пнуть врага.\n\nПинок наносит немного урона, но сила этого удара позволяет отбросить цель назад и в воздух и заполнить ее <i>шкалу оглушения</i>.\n\nОбъем заполнения <i>шкалы</i> зависит от показателя ловкости.\nДлительность оглушения зависит от размеров врага.\nСчитается тяжелой атакой.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
+        "machine": true
       }
     },
     "buff:v_sneak_attack:ambush": {
       "name": {
         "en": "Ambush",
-        "text": ""
+        "text": "Засада",
+        "machine": true
       },
       "description": {
         "en": "Entering combat: +100%% dagger damage and +50%% movement speed for 5 seconds.",
-        "text": ""
+        "text": "При вступлении в бой: +100%% урона кинжалами и +50%% скорости передвижения на 5 секунд.",
+        "machine": true
       }
     },
     "vanilla:v_sneak_attack": {
       "description": {
         "en": "Perform a <b>Sneak Attack</b> by sneaking up to an unaware enemy and pressing <b>%k</b>.\n\n<b>Sneak Attack</b> deals <b>+900%%</b> increased damage.\n\nWhen you enter combat, your <b>dagger</b> damage is increased by <b>100%%</b> and your movement speed by <b>50%%</b> for <b>5</b> seconds, no more than once every <b>45</b> seconds.\n\nWands, Staves and Bows cannot perform Sneak Attacks.",
-        "text": ""
+        "text": "Чтобы выполнить <b>скрытную атаку</b>, нужно незаметно подкрасться к врагу и нажать <b>%k</b>.\n\n<b>Скрытная атака</b> наносит на <b>900%%</b> больше урона.\n\nПри вступлении в бой урон ваших <b>кинжалов</b> увеличивается на <b>100%%</b>, а скорость передвижения на <b>50%%</b> на <b>5</b> секунд, не чаще раза в <b>45</b> секунд.\n\nСкрытные атаки недоступны при использовании жезлов, посохов и луков.",
+        "machine": true
       }
     },
     "vanilla:v_power_parry": {
       "description": {
         "en": "Your parries fill the enemy's <i>Stun Bar</i> by <b>%k</b> more. The Parry value of your equipment stays the same.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "Ваше парирование заполняет <i>шкалу оглушения</i> врага на <b>%k</b> больше. Показатель парирования вашего снаряжения остается прежним.\n\n<b>Парирование</b>\nБлокировать атаки можно с помощью оружия ближнего боя, жезла или щита. При удачно поставленном блоке удар <b>парируется</b>. Одновременно с этим заполняется <i>шкала оглушения</i> напавшего врага.\nДля проведения парирования нужно дождаться появления особой <b>вспышки</b> на оружии или снаряде противника.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
-        "text": ""
+        "text": "<b>%k</b> к заполнению <i>шкалы оглушения</i> за парирование и уровень",
+        "machine": true
+      }
+    },
+    "vanilla:v_ranger": {
+      "name": {
+        "en": "Wingfoot",
+        "text": "Крылоног",
+        "machine": true
+      },
+      "description": {
+        "en": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+        "text": "Показатели ловкости и выносливости увеличиваются на <b>%k</b>.\n\nБазовая скорость восстановления выносливости увеличивается на <b>%k</b>."
+      },
+      "per_level": {
+        "en": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+        "text": "<b>%k</b> ловкости и выносливости за уровень.\n<b>%k</b> восстановления выносливости за уровень."
+      }
+    },
+    "vanilla:v_fishermans_resolve": {
+      "description": {
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
+        "text": "Выносливость при ловле рыбы увеличивается на <b>%k</b>.\n\nТеперь добычу можно дольше удерживать на крючке.\n\nВы можете задерживать дыхание под водой на <b>5</b> с дольше за уровень.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level",
+        "text": "<b>%k</b> ед. выносливости при ловле рыбы и <b>5</b> с задержки дыхания за уровень",
+        "machine": true
+      }
+    },
+    "vanilla:v_swiftshot_sustenance": {
+      "description": {
+        "en": "Defeating an enemy with a Bow or Dagger has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+        "text": "При победе над врагом с помощью лука или кинжала с вероятностью <b>%k</b> появляется сфера выносливости.\n\nПри получении сферы восстанавливается <b>10%%</b> запаса соответствующего ресурса.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": "<b>%k</b> вероятности за уровень"
+      }
+    },
+    "vanilla:v_echoing_explosives": {
+      "description": {
+        "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
+        "text": "Каждый враг, пораженный <b>взрывной стрелой</b>, с вероятностью <b>20%%</b> вызывает вторичный взрыв, наносящий <b>40%%</b> урона в небольшом радиусе.",
+        "machine": true
+      }
+    },
+    "vanilla:v_barbarians_path": {
+      "description": {
+        "en": "Damage with Two-Handed Axes, Clubs, Hammers and Greatswords is increased by <b>%k</b>.",
+        "text": "Урон при использовании двуручных топоров, дубин, молотов и двуручных мечей увеличивается на <b>%k</b>.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> damage per level",
+        "text": "<b>%k</b> ед. урона за уровень"
+      }
+    },
+    "vanilla:v_titan_edge": {
+      "description": {
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
+        "text": "Когда вы держите двуручное оружие ближнего боя, вероятность критического удара увеличивается на <b>1 / 2 / 3%%</b>, а урон от критического удара — на <b>5 / 10 / 15%%</b> на уровне 1 / 2 / 3.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level",
+        "text": "<b>1%%</b> вероятности критического удара и <b>%k</b> урона от критического удара за уровень",
+        "machine": true
       }
     }
   }

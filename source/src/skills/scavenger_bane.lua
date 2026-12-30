@@ -2,7 +2,7 @@
 -- Damage against Scavengers +5 % per level. VERIFIED (3/3: a hit on a Scavenger 12 -> 14).
 -- How: a clone of Cull the Herd (2584030793) with its attribute config retargeted to the Scavenger damage attribute; the
 -- cloned game program applies the bonus, no runtime code of ours.
--- Docs: docs/skills/scavenger-bane.md
+-- Docs: docs/flameborn-skills/skills/scavenger-bane.md
 return {
     slug = "vs_scavenger",
     node = {

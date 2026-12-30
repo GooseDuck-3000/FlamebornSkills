@@ -1,7 +1,7 @@
 -- Shockwave (VANILLA skill changed; Warrior node): its shockwave hits every enemy in its 4 m sphere. Vanilla usually hits only the
 -- parried one (vanilla bug V9, docs/data/vanilla-bugs.md). Trigger (parry, or breaking a block), range, look and values are
 -- vanilla's: 20 + Strength stamina, a long stun at 0 stamina, else a light reaction; push-back Big; no damage.
--- Docs: docs/skills/v-shockwave.md
+-- Docs: docs/flameborn-skills/skills/v-shockwave.md
 --
 -- How: the vanilla shockwave template runs our blast (lib/shockwave.lua) instead of 19b143a8, which reads one collision batch and
 -- destroys itself. The node and its program 48531bb8 stay vanilla; nothing else spawns this template (dump).

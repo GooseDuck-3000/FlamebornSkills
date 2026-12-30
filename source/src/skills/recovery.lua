@@ -13,7 +13,7 @@
 --     Intelligence -> Constitution, and Skill::skill (offset 448) Waters Of Life (c2afb659…, node 2152967169) -> none
 --     (zero GUID: Rapid Recovery has its own copies). The heal stays a Healing-type hit every 2 s (green numbers,
 --     healing modifiers apply).
--- Docs: docs/skills/recovery.md
+-- Docs: docs/flameborn-skills/skills/recovery.md
 local ids = require("lib.ids")
 
 local REBOUND = 2166505620

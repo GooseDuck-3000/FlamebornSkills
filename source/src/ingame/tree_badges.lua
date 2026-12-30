@@ -1,4 +1,4 @@
--- Skill tree zoom-out level badge hiding, a screenshot setting (docs/neon-research.md thread 1).
+-- Skill tree zoom-out level badge hiding, a screenshot setting (docs/flameborn-skills/neon-research.md thread 1).
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 -- Syncs the live toggle `tree_hide_badges_zoomed_out` from extended.mod.json to native/src/tree_badges.cpp on change only.
 local log = require("lib.log")

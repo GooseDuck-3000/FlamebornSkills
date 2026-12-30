@@ -6,1587 +6,2128 @@
     "node:focus_all_weapons": {
       "name": {
         "en": "Focus Gain: Weapons",
-        "text": ""
+        "text": "Накопичення фокусу: зброя",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with weapons. Wands are not affected.",
-        "text": ""
+        "text": "Збільшує кількість фокусу за удар зброєю на <b>1</b>. На палички не діє.",
+        "machine": true
       }
     },
     "node:focus_tools": {
       "name": {
         "en": "Focus Gain: Tools",
-        "text": ""
+        "text": "Накопичення фокусу: інструменти",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": ""
+        "text": "Збільшує кількість фокусу за удар рубальними сокирами та кирками.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Focus per hit",
-        "text": ""
+        "text": "<b>+1</b> фокусу за удар",
+        "machine": true
       }
     },
     "node:focus_daggers": {
       "name": {
         "en": "Focus Gain: Daggers",
-        "text": ""
+        "text": "Накопичення фокусу: кинджали",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with daggers.",
-        "text": ""
+        "text": "Збільшує кількість фокусу за удар кинджалами на <b>1</b>.",
+        "machine": true
       }
     },
     "node:focus_two_handed": {
       "name": {
         "en": "Focus Gain: Two-Handed",
-        "text": ""
+        "text": "Накопичення фокусу: дворучна зброя",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with greatswords, greataxes and hammers.",
-        "text": ""
+        "text": "Збільшує кількість фокусу за удар дворучними мечами, великими сокирами та молотами на <b>1</b>.",
+        "machine": true
       }
     },
     "buff:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "Покров ночі",
+        "machine": true
       },
       "description": {
         "en": "Night: faster movement, enemies notice you less.",
-        "text": ""
+        "text": "Ніч: швидший рух, вороги помічають вас гірше.",
+        "machine": true
       }
     },
     "node:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "Покров ночі",
+        "machine": true
       },
       "description": {
         "en": "At night, you move <b>%k</b> faster and enemies notice you <b>%k</b> less.",
-        "text": ""
+        "text": "Уночі ви рухаєтеся на <b>%k</b> швидше, а вороги помічають вас на <b>%k</b> рідше.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed and <b>-%k</b> enemy attention at night per level",
-        "text": ""
+        "text": "<b>+%k</b> швидкості руху та <b>-%k</b> уваги ворогів уночі за рівень",
+        "machine": true
       }
     },
     "node:venom_boss_bane": {
       "name": {
         "en": "Venom Bane",
-        "text": ""
+        "text": "Згуба отрути",
+        "machine": true
       },
       "description": {
         "en": "Poison from the <b>Venomous Blades</b> Dagger perk deals <b>15%%</b> more damage to bosses.",
-        "text": ""
+        "text": "Отрута від навички кинджалів <b>Отруєні леза</b> завдає босам на <b>15%%</b> більше ушкодження.",
+        "machine": true
       }
     },
     "node:venom_plunge": {
       "name": {
         "en": "Crash Down: Talons",
-        "text": ""
+        "text": "Атака в стрибку: кігті",
+        "machine": true
       },
       "description": {
         "en": "<b>Crash Down</b> with Daggers always poisons the enemies it hits when using Daggers with the <b>Venomous Blades</b> perk.",
-        "text": ""
+        "text": "<b>Атака в стрибку</b> кинджалами завжди отруює уражених ворогів, якщо кинджали мають навичку <b>Отруєні леза</b>.",
+        "machine": true
       }
     },
     "buff:smithing": {
       "name": {
         "en": "Cooldown: Smithing",
-        "text": ""
+        "text": "Перезарядка: ковальство",
+        "machine": true
       },
       "description": {
         "en": "Your tools need time before you can repair again.",
-        "text": ""
+        "text": "Вашим інструментам потрібен час, перш ніж ви знову зможете лагодити спорядження.",
+        "machine": true
       }
     },
     "node:smithing": {
       "name": {
         "en": "Smithing",
-        "text": ""
+        "text": "Ковальство",
+        "machine": true
       },
       "description": {
         "en": "While sitting, press the <b>Skill key</b> (default G) to repair your equipment by <b>48%%</b>, like a repair kit.\n\n<b>Cooldown:</b> 10 minutes",
-        "text": ""
+        "text": "Сидячи, натисніть <b>клавішу навички</b> (типово G), щоб полагодити спорядження на <b>48%%</b>, як ремнабором.\n\n<b>Перезарядка:</b> 10 хвилин",
+        "machine": true
       }
     },
     "buff:barbarian_shout": {
       "name": {
         "en": "Cooldown: Shout",
-        "text": ""
+        "text": "Перезарядка: клич",
+        "machine": true
       },
       "description": {
         "en": "Your voice needs a moment before the next Shout.",
-        "text": ""
+        "text": "Вашому голосу потрібна мить перед наступним криком.",
+        "machine": true
       }
     },
     "node:barbarian_shout": {
       "name": {
         "en": "Barbarian Shout",
-        "text": ""
+        "text": "Бойовий клич варвара",
+        "machine": true
       },
       "description": {
         "en": "With a <b>Two-Handed</b> weapon, press the <b>Skill key</b> (default G) to unleash a <b>Shockwave</b>: it pushes back nearby enemies and fills their <i>Stun Bar</i>, scaling with your Strength and level.\n\n<b>Cooldown:</b> 20 seconds",
-        "text": ""
+        "text": "Із <b>дворучною</b> зброєю натисніть <b>клавішу навички</b> (типово G), щоб спричинити <b>Ударну хвилю</b>: вона відштовхує ворогів поблизу та заповнює їхню <i>шкалу оглушення</i> залежно від вашої Сили та рівня.\n\n<b>Перезарядка:</b> 20 секунд",
+        "machine": true
       }
     },
     "node:rat_king": {
       "name": {
         "en": "Rat King",
-        "text": ""
+        "text": "Щурячий король",
+        "machine": true
       },
       "description": {
-        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
-        "text": ""
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": "Кожне влучання зброєю ближнього бою, луком або метальною зброєю має шанс <b>(2 + %k)</b> закликати <b>Щура</b>, який б'ється за вас 20 секунд. Лише один щур одночасно; <b>Щуряча зграя</b> дозволяє більше.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> chance per level",
-        "text": ""
+        "text": "<b>%k</b> шансу за рівень",
+        "machine": true
       }
     },
     "node:rat_mischief": {
       "name": {
         "en": "Rat Mischief",
-        "text": ""
+        "text": "Щуряча зграя",
+        "machine": true
       },
       "description": {
         "en": "<b>Rat King</b> can have <b>%k</b> more rats at a time.",
-        "text": ""
+        "text": "<b>Щурячий король</b> може мати на <b>%k</b> щурів більше одночасно.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> rat per level",
-        "text": ""
+        "text": "<b>%k</b> щур за рівень",
+        "machine": true
       }
     },
     "buff:wolf_companion:mend_fx": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "Лікування супутника",
+        "machine": true
       },
       "description": {
         "en": "Your companion is being mended.",
-        "text": ""
+        "text": "Ваш супутник лікується.",
+        "machine": true
       }
     },
     "buff:wolf_companion:cooldown": {
       "name": {
         "en": "Cooldown: Companion",
-        "text": ""
+        "text": "Перезарядка: супутник",
+        "machine": true
       },
       "description": {
         "en": "You can summon a companion again when this ends.",
-        "text": ""
+        "text": "Ви зможете знову закликати супутника, коли цей ефект завершиться.",
+        "machine": true
       }
     },
     "node:wolf_companion": {
       "name": {
         "en": "Wolf Companion",
-        "text": ""
+        "text": "Супутник-вовк",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": "Із <b>луком</b> у руці натисніть <b>клавішу навички</b> (типово G) поза боєм, щоб закликати <b>Вовка</b> вашого рівня, який б'ється на вашому боці. Натисніть знову поза боєм, щоб покликати вовка до себе. Покличте його двічі за 5 секунд, щоб відпустити. У вас може бути лише один супутник.\n\n<b>Перезарядка:</b> 60 секунд після кожного призову, спільна для всіх супутників. Вовк зникає, коли ви залишаєте світ.",
+        "machine": true
       }
     },
     "node:mend_pet": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "Лікування супутника",
+        "machine": true
       },
       "description": {
         "en": "When you use a <b>Bandage</b> on yourself, your <b>Companion</b> is mended too: it regains <b>4%%</b> of its health every second for 10 seconds, <b>+0.1%%</b> per level of yours (at most <b>8%%</b>). Its healing is not interrupted by hits.",
-        "text": ""
+        "text": "Коли ви використовуєте <b>Бинт</b> на собі, ваш <b>Супутник</b> також лікується: він відновлює <b>4%%</b> здоров'я щосекунди протягом 10 секунд, <b>+0.1%%</b> за кожен ваш рівень (щонайбільше <b>8%%</b>). Його лікування не переривається ударами.",
+        "machine": true
       }
     },
     "node:boar_companion": {
       "name": {
         "en": "Boar Companion",
-        "text": ""
+        "text": "Супутник-кабан",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": "Із <b>луком</b> у руці натисніть <b>клавішу навички</b> (типово G) поза боєм, щоб закликати <b>Кабана</b> вашого рівня, який б'ється на вашому боці та привертає ворогів до себе. Натисніть знову поза боєм, щоб покликати кабана до себе. Покличте його двічі за 5 секунд, щоб відпустити. У вас може бути лише один супутник.\n\n<b>Перезарядка:</b> 60 секунд після кожного призову, спільна для всіх супутників. Кабан зникає, коли ви залишаєте світ.",
+        "machine": true
       }
     },
     "node:tiger_companion": {
       "name": {
         "en": "Tiger Companion",
-        "text": ""
+        "text": "Супутник-тигр",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": "Із <b>луком</b> у руці натисніть <b>клавішу навички</b> (типово G) поза боєм, щоб закликати <b>Шаблезуба</b> вашого рівня, який завдає великого ріжучого ушкодження і привертає менше уваги ворогів, ніж ви. Натисніть знову поза боєм, щоб покликати супутника до себе. Покличте його двічі за 5 секунд, щоб відпустити. У вас може бути лише один супутник.\n\n<b>Перезарядка:</b> 60 секунд після кожного призову, спільна для всіх супутників. Шаблезуб зникає, коли ви залишаєте світ.",
+        "machine": true
       }
     },
     "node:full_belly": {
       "name": {
         "en": "But what about second 'last meal'?",
-        "text": ""
+        "text": "А як щодо другої «останньої вечері»?",
+        "machine": true
       },
       "description": {
         "en": "Requires <b>Last Meal</b>. Your Food buffs last their full duration again, and still persist through death.",
-        "text": ""
+        "text": "Потрібна <b>Остання вечеря</b>. Ваші бонуси від їжі знову тривають повний час і досі зберігаються після смерті.",
+        "machine": true
       }
     },
     "buff:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "Свіже повітря",
+        "machine": true
       },
       "description": {
         "en": "Out of combat and out of the Shroud: Stamina recharges sooner and faster.",
-        "text": ""
+        "text": "Поза боєм і поза Саваном: витривалість відновлюється раніше й швидше.",
+        "machine": true
       }
     },
     "node:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "Свіже повітря",
+        "machine": true
       },
       "description": {
         "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": ""
+        "text": "Поза боєм і за межами <b>Савану</b> ваша базова регенерація витривалості збільшується на <b>%k</b>, а затримка перед її відновленням зменшується на <b>-0.1с</b> за рівень.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay",
-        "text": ""
+        "text": "<b>%k</b> базової регенерації витривалості, <b>-0.1с</b> затримки відновлення",
+        "machine": true
       }
     },
     "node:spellblade": {
       "name": {
         "en": "Spellblade",
-        "text": ""
+        "text": "Магічний клинок",
+        "machine": true
       },
       "description": {
         "en": "Your <b>One-Handed</b> weapon damage is increased by <b>(2 + %k)</b> per point of <b>Intelligence</b>.",
-        "text": ""
+        "text": "Ушкодження вашої <b>одноручної</b> зброї збільшується на <b>(2 + %k)</b> за кожне очко <b>Інтелекту</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> one-handed damage per point of Intelligence",
-        "text": ""
+        "text": "<b>+%k</b> ушкодження одноручною зброєю за очко Інтелекту",
+        "machine": true
       }
     },
     "node:quick_roll": {
       "name": {
         "en": "Quick Roll",
-        "text": ""
+        "text": "Швидкий перекат",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dodge</b> carries you further: for <b>0.5</b> seconds after you start a dodge, you move <b>%k</b> faster.\n\nWorks with <b>Strategic Maneuver</b>. Does not work with <b>Blink</b>.",
-        "text": ""
+        "text": "Кожне <b>ухилення</b> несе вас далі: протягом <b>0.5</b> секунди після початку ухилення ви рухаєтеся на <b>%k</b> швидше.\n\nПрацює зі <b>Стратегічним маневруванням</b>. Не працює з <b>Блимом</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed during a dodge",
-        "text": ""
+        "text": "<b>+%k</b> швидкості руху під час ухилення",
+        "machine": true
       }
     },
     "buff:consecrated_parry:burn": {
       "name": {
         "en": "Consecrated Flames",
-        "text": ""
+        "text": "Освячене полум'я",
+        "machine": true
       },
       "description": {
         "en": "Burning on consecrated ground.",
-        "text": ""
+        "text": "Горить на освяченій землі.",
+        "machine": true
       }
     },
     "node:consecrated_parry": {
       "name": {
         "en": "Consecrated Ground",
-        "text": ""
+        "text": "Освячена земля",
+        "machine": true
       },
       "description": {
         "en": "Parrying with a <b>Shield</b> or <b>Ward</b> sets the ground beneath you ablaze. Enemies inside burn twice per second; the fire's strength follows your <b>Parry</b>.\n\n<b>Cooldown:</b> 10 seconds",
-        "text": ""
+        "text": "Парирування <b>Щитом</b> або <b>Оберегом</b> підпалює землю під вами. Вороги всередині горять двічі на секунду; сила вогню залежить від вашого <b>Парирування</b>.\n\n<b>Перезарядка:</b> 10 секунд",
+        "machine": true
       }
     },
     "buff:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "Контрудар",
+        "machine": true
       },
       "description": {
         "en": "Your next attack or spell is a critical hit.",
-        "text": ""
+        "text": "Ваша наступна атака або заклинання буде критичним ударом.",
+        "machine": true
       }
     },
     "node:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "Контрудар",
+        "machine": true
       },
       "description": {
         "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
-        "text": ""
+        "text": "Успішне <b>Парирування</b> робить вашу наступну <b>атаку або заклинання</b> протягом 10 секунд гарантованим <b>критичним ударом</b> (+100%% шансу критичного удару в ближньому бою, на відстані та в магії).",
+        "machine": true
+      }
+    },
+    "node:spiked_shell": {
+      "name": {
+        "en": "Spiked Shell",
+        "text": "Шипастий панцир",
+        "machine": true
+      },
+      "description": {
+        "en": "Blocking an attack with a <b>Shield</b> deals <b>%k</b> of your <b>physical armor</b> as <b>blunt damage</b> to the attacker and makes it flinch.",
+        "text": "Блокування атаки <b>щитом</b> завдає нападникові <b>%k</b> від вашої <b>фізичної броні</b> у вигляді <b>дробильного ушкодження</b> та змушує його здригнутися.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of your physical armor as damage",
+        "text": "<b>+%k</b> від вашої фізичної броні у вигляді шкоди",
+        "machine": true
+      }
+    },
+    "buff:thrown_traps:vulnerable": {
+      "name": {
+        "en": "Vulnerable",
+        "text": "Вразливість",
+        "machine": true
+      },
+      "description": {
+        "en": "Hit by a Snap Trap: all physical and elemental resistances lowered by 15 percent.",
+        "text": "Влучання капканом: усі види фізичного та стихійного опору знижено на 15 відсотків.",
+        "machine": true
+      }
+    },
+    "node:thrown_traps": {
+      "name": {
+        "en": "Thrown Traps",
+        "text": "Метальні пастки",
+        "machine": true
+      },
+      "description": {
+        "en": "You can craft <b>Throwing Snap Traps</b> at the Workbench: thrown where you aim, they snap shut on the first enemy, damage and stun it, and leave it <b>Vulnerable</b> for <b>15</b> seconds: all its physical and elemental resistances are lowered by <b>15%%</b>. Their damage grows with your level, <b>Strength</b> and <b>Dexterity</b>.",
+        "text": "Ви можете виготовляти <b>метальні капкани</b> на верстаті: кинуті туди, куди ви цілитеся, вони замикаються на першому ворогові, завдають йому шкоди, приголомшують і роблять його <b>вразливим</b> на <b>15</b> секунд: усі його види фізичного та стихійного опору знижуються на <b>15%%</b>. Їхня шкода зростає з вашим рівнем, <b>Силою</b> та <b>Спритністю</b>.",
+        "machine": true
+      }
+    },
+    "node:murder_of_crows": {
+      "name": {
+        "en": "Murder of Crows",
+        "text": "Зграя ворон",
+        "machine": true
+      },
+      "description": {
+        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
+        "text": "Коли ви вступаєте в бій, на ваш бік злітається по <b>вороні</b> за кожен рівень навички, і вони б'ються за вас до завершення бою.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+1</b> crow",
+        "text": "<b>+1</b> ворона",
+        "machine": true
+      }
+    },
+    "node:conjuration_totems": {
+      "name": {
+        "en": "Conjuration: Totems",
+        "text": "Прикликання: тотеми",
+        "machine": true
+      },
+      "description": {
+        "en": "Your <b>Totems</b> deal <b>%k</b> more damage and last <b>(2 + %k)</b> seconds longer.",
+        "text": "Ваші <b>тотеми</b> завдають на <b>%k</b> більше шкоди та діють на <b>(2 + %k)</b> с довше.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+7%%</b> damage, <b>+1</b> second",
+        "text": "<b>+7%%</b> шкоди, <b>+1</b> секунда",
+        "machine": true
       }
     },
     "buff:momentum:tier1": {
       "name": {
         "en": "Momentum I",
-        "text": ""
+        "text": "Імпульс I",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 2%% more damage, and your melee attacks are 3%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваші послідовні удари завдають на 2%% більше ушкодження, а атаки ближнього бою на 3%% швидші. Отримання ушкодження скидає ефект.",
+        "machine": true
       }
     },
     "buff:momentum:tier2": {
       "name": {
         "en": "Momentum II",
-        "text": ""
+        "text": "Імпульс II",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 4%% more damage, and your melee attacks are 6%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваші послідовні удари завдають на 4%% більше ушкодження, а атаки ближнього бою на 6%% швидші. Отримання ушкодження скидає ефект.",
+        "machine": true
       }
     },
     "buff:momentum:tier3": {
       "name": {
         "en": "Momentum III",
-        "text": ""
+        "text": "Імпульс III",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 6%% more damage, and your melee attacks are 9%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваші послідовні удари завдають на 6%% більше ушкодження, а атаки ближнього бою на 9%% швидші. Отримання ушкодження скидає ефект.",
+        "machine": true
       }
     },
     "buff:momentum:tier4": {
       "name": {
         "en": "Momentum IV",
-        "text": ""
+        "text": "Імпульс IV",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 8%% more damage, and your melee attacks are 12%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваші послідовні удари завдають на 8%% більше ушкодження, а атаки ближнього бою на 12%% швидші. Отримання ушкодження скидає ефект.",
+        "machine": true
       }
     },
     "buff:momentum:tier5": {
       "name": {
         "en": "Momentum V",
-        "text": ""
+        "text": "Імпульс V",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 10%% more damage, and your melee attacks are 15%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваші послідовні удари завдають на 10%% більше ушкодження, а атаки ближнього бою на 15%% швидші. Отримання ушкодження скидає ефект.",
+        "machine": true
       }
     },
     "buff:momentum:tier6": {
       "name": {
         "en": "Momentum VI",
-        "text": ""
+        "text": "Імпульс VI",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 12%% more damage, and your melee attacks are 18%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваші послідовні удари завдають на 12%% більше ушкодження, а атаки ближнього бою на 18%% швидші. Отримання ушкодження скидає ефект.",
+        "machine": true
       }
     },
     "buff:momentum:tier7": {
       "name": {
         "en": "Momentum VII",
-        "text": ""
+        "text": "Імпульс VII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 14%% more damage, and your melee attacks are 21%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваші послідовні удари завдають на 14%% більше ушкодження, а атаки ближнього бою на 21%% швидші. Отримання ушкодження скидає ефект.",
+        "machine": true
       }
     },
     "buff:momentum:tier8": {
       "name": {
         "en": "Momentum VIII",
-        "text": ""
+        "text": "Імпульс VIII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 16%% more damage, and your melee attacks are 24%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваші послідовні удари завдають на 16%% більше ушкодження, а атаки ближнього бою на 24%% швидші. Отримання ушкодження скидає ефект.",
+        "machine": true
       }
     },
     "buff:momentum:tier9": {
       "name": {
         "en": "Momentum IX",
-        "text": ""
+        "text": "Імпульс IX",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 18%% more damage, and your melee attacks are 27%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваші послідовні удари завдають на 18%% більше ушкодження, а атаки ближнього бою на 27%% швидші. Отримання ушкодження скидає ефект.",
+        "machine": true
       }
     },
     "buff:momentum:tier10": {
       "name": {
         "en": "Momentum X",
-        "text": ""
+        "text": "Імпульс X",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 20%% more damage, and your melee attacks are 30%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "Ваші послідовні удари завдають на 20%% більше ушкодження, а атаки ближнього бою на 30%% швидші. Отримання ушкодження скидає ефект.",
+        "machine": true
       }
     },
     "node:momentum": {
       "name": {
         "en": "Momentum",
-        "text": ""
+        "text": "Імпульс",
+        "machine": true
       },
       "description": {
         "en": "Each consecutive <b>hit</b> increases your damage by <b>2%%</b> and your melee attack speed by <b>3%%</b>, up to <b>20%%</b> damage and <b>30%%</b> attack speed. Taking damage resets the bonus; it also fades 8 seconds after your last hit.",
-        "text": ""
+        "text": "Кожне послідовне <b>влучання</b> збільшує ваше ушкодження на <b>2%%</b> і швидкість атак ближнього бою на <b>3%%</b>, аж до <b>20%%</b> ушкодження і <b>30%%</b> швидкості атаки. Отримання ушкодження скидає бонус; він також зникає через 8 секунд після останнього влучання.",
+        "machine": true
       }
     },
     "node:cleave": {
       "name": {
         "en": "Cleave",
-        "text": ""
+        "text": "Розсічення",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Sword</b> and <b>Greatsword</b> hits have a <b>15%%</b> chance to cleave the closest other enemy within <b>5 m</b> and a <b>10%%</b> chance to cleave the two closest: they take the same damage and stagger.",
-        "text": ""
+        "text": "Ваші удари <b>Мечем</b> і <b>Дворучним мечем</b> мають шанс <b>15%%</b> розсікти найближчого іншого ворога в радіусі <b>5 м</b> і шанс <b>10%%</b> розсікти двох найближчих: вони отримують таке саме ушкодження та хитання.",
+        "machine": true
       }
     },
     "buff:maim:maimed": {
       "name": {
         "en": "Maimed",
-        "text": ""
+        "text": "Каліцтво",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "Швидкість руху зменшена на 50 відсотків.",
+        "machine": true
       }
     },
     "buff:maim:rend": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Розрив",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Кровотеча: отримує ушкодження кожні півсекунди.",
+        "machine": true
       }
     },
     "buff:maim:rend2": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Розрив",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Кровотеча: отримує ушкодження кожні півсекунди.",
+        "machine": true
       }
     },
     "buff:maim:rend3": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "Розрив",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "Кровотеча: отримує ушкодження кожні півсекунди.",
+        "machine": true
       }
     },
     "node:maim": {
       "name": {
         "en": "Maim",
-        "text": ""
+        "text": "Каліцтво",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Axe</b> and <b>Great Axe</b> hits have a <b>50%%</b> chance to <b>Maim</b> the enemy, reducing its movement speed by <b>50%%</b> for 8 seconds.\n\nHits have a <b>15%%</b> chance to <b>Rend</b> (<b>Critical hits</b> always): the enemy bleeds for the hit's damage again over 5 seconds. Stacks up to 3 times.",
-        "text": ""
+        "text": "Ваші удари <b>Сокирою</b> та <b>Великою сокирою</b> мають шанс <b>50%%</b> <b>Скалічити</b> ворога, зменшивши його швидкість руху на <b>50%%</b> на 8 секунд.\n\nУдари мають шанс <b>15%%</b> викликати <b>Розрив</b> (<b>критичні удари</b> — завжди): ворог стікає кров'ю, отримуючи ушкодження удару знову протягом 5 секунд. Накопичується до 3 разів.",
+        "machine": true
       }
     },
     "buff:sunder:sundered": {
       "name": {
         "en": "Sundered",
-        "text": ""
+        "text": "Розбита броня",
+        "machine": true
       },
       "description": {
         "en": "Armor broken: takes 25 percent more physical damage.",
-        "text": ""
+        "text": "Броня пробита: отримує на 25 відсотків більше фізичного ушкодження.",
+        "machine": true
       }
     },
     "buff:sunder:crushed": {
       "name": {
         "en": "Crushed",
-        "text": ""
+        "text": "Розтрощення",
+        "machine": true
       },
       "description": {
         "en": "Takes 35 percent more physical damage.",
-        "text": ""
+        "text": "Отримує на 35 відсотків більше фізичного ушкодження.",
+        "machine": true
       }
     },
     "node:sunder": {
       "name": {
         "en": "Sunder",
-        "text": ""
+        "text": "Розтрощення",
+        "machine": true
       },
       "description": {
         "en": "<b>Heavy attacks</b> and <b>Crash Down</b> with <b>Maces</b> and <b>Hammers</b> break armor: the enemy takes <b>25%%</b> more physical damage for 6 seconds.\n\nHitting a <b>stunned</b> enemy makes it take <b>35%%</b> more physical damage for 5 seconds.\n\nYour hits deal <b>25%%</b> more stamina damage to <b>bosses</b>.",
-        "text": ""
+        "text": "<b>Важкі атаки</b> та <b>Атака в стрибку</b> <b>Булавами</b> та <b>Молотами</b> пробивають броню: ворог отримує на <b>25%%</b> більше фізичного ушкодження протягом 6 секунд.\n\nУдар по <b>оглушеному</b> ворогу змушує його отримувати на <b>35%%</b> більше фізичного ушкодження протягом 5 секунд.\n\nВаші удари завдають <b>босам</b> на <b>25%%</b> більше ушкодження витривалості.",
+        "machine": true
       }
     },
     "node:lightly_fortified": {
       "name": {
         "en": "Lightly Fortified",
-        "text": ""
+        "text": "Легке загартування",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Heavy Attacks</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Удари ворогів більше не <b>переривають ваші важкі атаки</b>. Ви все одно отримуєте ушкодження.\n\nНе захищає від атак босів, тривалого оглушення чи відкидання.",
+        "machine": true
       }
     },
     "node:heavily_fortified": {
       "name": {
         "en": "Heavily Fortified",
-        "text": ""
+        "text": "Важке загартування",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Light Attacks</b> or <b>Tool swings</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Удари ворогів більше не <b>переривають ваші легкі атаки</b> та <b>змахи інструментом</b>. Ви все одно отримуєте ушкодження.\n\nНе захищає від атак босів, тривалого оглушення чи відкидання.",
+        "machine": true
       }
     },
     "node:steady_footing": {
       "name": {
         "en": "Steady Footing",
-        "text": ""
+        "text": "Стійка опора",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Dodges</b> or <b>drawing your Bow</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "Удари ворогів більше не <b>переривають ваші ухилення</b> та <b>натягування лука</b>. Ви все одно отримуєте ушкодження.\n\nНе захищає від атак босів, тривалого оглушення чи відкидання.",
+        "machine": true
       }
     },
     "buff:second_wind:cooldown": {
       "name": {
         "en": "Cooldown: Second Wind",
-        "text": ""
+        "text": "Перезарядка: друге дихання",
+        "machine": true
       },
       "description": {
         "en": "Second Wind can trigger again when this ends.",
-        "text": ""
+        "text": "Друге дихання зможе спрацювати знову, коли цей ефект завершиться.",
+        "machine": true
       }
     },
     "buff:second_wind:proc": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "Друге дихання",
+        "machine": true
       },
       "description": {
         "en": "You caught your second wind.",
-        "text": ""
+        "text": "У вас відкрилося друге дихання.",
+        "machine": true
       }
     },
     "node:second_wind": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "Друге дихання",
+        "machine": true
       },
       "description": {
         "en": "When a hit drops you below <b>20%%</b> Health, you instantly spend your <b>Stamina</b> and <b>Mana</b> down to <b>20%%</b> and regain <b>3 Health</b> for each point spent.\n\n<b>Cooldown:</b> 3 minutes.",
-        "text": ""
+        "text": "Коли удар знижує ваше Здоров'я нижче <b>20%%</b>, ви миттєво витрачаєте <b>Витривалість</b> і <b>Ману</b> до <b>20%%</b> і відновлюєте <b>3 Здоров'я</b> за кожне витрачене очко.\n\n<b>Перезарядка:</b> 3 хвилини.",
+        "machine": true
       }
     },
     "node:cornered_beast": {
       "name": {
         "en": "Cornered Beast",
-        "text": ""
+        "text": "Загнаний звір",
+        "machine": true
       },
       "description": {
         "en": "Deal <b>1%%</b> more melee damage per <b>2%%</b> Health missing.\n\nMaximum: <b>+40%%</b> damage, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "Завдавайте на <b>1%%</b> більше ушкодження в ближньому бою за кожні <b>2%%</b> втраченого Здоров'я.\n\nМаксимум: <b>+40%%</b> ушкодження при <b>20%%</b> від максимального Здоров'я.",
+        "machine": true
       }
     },
     "node:indomitable": {
       "name": {
         "en": "Indomitable",
-        "text": ""
+        "text": "Незламний",
+        "machine": true
       },
       "description": {
         "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your melee attacks play faster.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "Атакуйте на <b>1%%</b> швидше за кожні <b>4%%</b> втраченого Здоров'я: ваші атаки ближнього бою виконуються швидше.\n\nМаксимум: <b>+20%%</b> швидкості атаки при <b>20%%</b> від максимального Здоров'я.",
+        "machine": true
       }
     },
     "buff:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "Відновлення",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Ви відновлюєте Здоров'я залежно від Комплекції.",
+        "machine": true
       }
     },
     "node:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "Відновлення",
+        "machine": true
       },
       "description": {
         "en": "You regenerate <b>1</b> Health every 2 seconds per <b>2</b> points of <b>Constitution</b> while injured.",
-        "text": ""
+        "text": "Коли ви поранені, ви відновлюєте <b>1</b> од. Здоров'я кожні 2 секунди за кожні <b>2</b> очки <b>Комплекції</b>.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr1": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Швидке відновлення",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Ви відновлюєте Здоров'я залежно від Комплекції.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr2": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Швидке відновлення",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Ви відновлюєте Здоров'я залежно від Комплекції.",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr3": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Швидке відновлення",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "Ви відновлюєте Здоров'я залежно від Комплекції.",
+        "machine": true
       }
     },
     "node:rapid_recovery": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "Швидке відновлення",
+        "machine": true
       },
       "description": {
         "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": ""
+        "text": "<b>Відновлення</b> лікує сильніше: кожні 2 секунди ви відновлюєте <b>2</b> / <b>3</b> / <b>4</b> од. Здоров'я (рівень 1 / 2 / 3) замість 1 за кожні <b>2</b> очки <b>Комплекції</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Health per 2 points of Constitution",
-        "text": ""
+        "text": "<b>+1</b> Здоров'я за 2 очки Комплекції",
+        "machine": true
       }
     },
     "node:dagger_lunge": {
       "name": {
         "en": "Dagger Lunge",
-        "text": ""
+        "text": "Випад кинджалами",
+        "machine": true
       },
       "description": {
         "en": "Your <b>dagger heavy attack</b> lunges <b>three times</b> as far forward.",
-        "text": ""
+        "text": "Ваша <b>важка атака кинджалами</b> робить випад уперед у <b>три рази</b> далі.",
+        "machine": true
       }
     },
     "node:vs_scavenger": {
       "name": {
         "en": "Scavenger Bane",
-        "text": ""
+        "text": "Гроза падальників",
+        "machine": true
       },
       "description": {
         "en": "Damage against Scavengers is increased by <b>%k</b>.",
-        "text": ""
+        "text": "Ушкодження проти Падальників збільшено на <b>%k</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> damage against Scavengers",
-        "text": ""
+        "text": "<b>+%k</b> ушкодження проти Падальників",
+        "machine": true
       }
     },
     "node:arrow_burst_simple": {
       "name": {
         "en": "Splinter Shot",
-        "text": ""
+        "text": "Уламковий постріл",
+        "machine": true
       },
       "description": {
         "en": "Hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> with a <b>simple arrow</b> (wood, flint, scrap, bone, metal, obsidian, moonstone or celestium) causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "Влучання у <b>слабке місце</b> або постріл ворогу <b>в спину</b> <b>простою стрілою</b> (дерев'яною, кременевою, з брухту, кістяною, металевою, обсидіановою, з місячного каменю або целестію) спричиняє сплеск, що завдає <b>половину</b> ушкодження влучання, включно з бонусом за слабке місце або удар у спину, кожному ворогу в радіусі <b>4 м</b>.",
+        "machine": true
       }
     },
     "node:arrow_burst": {
       "name": {
         "en": "Arrow Burst",
-        "text": ""
+        "text": "Вибухова стріла",
+        "machine": true
       },
       "description": {
         "en": "<b>Splinter Shot</b> also works with <b>Fire</b>, <b>Ice</b>, <b>Lightning</b> and <b>Poison Arrows</b>: hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>Уламковий постріл</b> також працює з <b>Вогняними</b>, <b>Крижаними</b>, <b>Електричними</b> та <b>Отруйними стрілами</b>: влучання у <b>слабке місце</b> або постріл ворогу <b>в спину</b> спричиняє сплеск, що завдає <b>половину</b> ушкодження влучання, включно з бонусом за слабке місце або удар у спину, кожному ворогу в радіусі <b>4 м</b>.",
+        "machine": true
       }
     },
     "node:evasion_lunge": {
       "name": {
         "en": "Evasive Strike",
-        "text": ""
+        "text": "Атака з ухиленням: випад",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Evasion Attack</b> with a <b>melee weapon</b> dashes further forward.",
-        "text": ""
+        "text": "Ваша <b>Атака з ухиленням</b> зі <b>зброєю ближнього бою</b> робить довший ривок уперед.",
+        "machine": true
       }
     },
     "node:persistent_caster": {
       "name": {
         "en": "Concentration",
-        "text": ""
+        "text": "Концентрація",
+        "machine": true
       },
       "description": {
         "en": "When you cancel a <b>staff</b> spell before it fires, you keep your casting progress for <b>5</b> seconds.",
-        "text": ""
+        "text": "Коли ви скасовуєте заклинання <b>посоха</b> до його випуску, ви зберігаєте прогрес підготовки протягом <b>5</b> секунд.",
+        "machine": true
       }
     },
     "node:echoing_throwables": {
       "name": {
         "en": "Pocket Bombs",
-        "text": ""
+        "text": "Кишенькові бомби",
+        "machine": true
       },
       "description": {
         "en": "Every enemy hit by the blast of an <b>explosive powder ball</b> has a <b>%k</b> chance to trigger a secondary explosion in a small radius for <b>%k</b> damage.",
-        "text": ""
+        "text": "Кожен ворог, уражений вибухом <b>вибухової кулі</b>, має шанс <b>%k</b> спричинити повторний вибух у малому радіусі на <b>%k</b> ушкодження.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> chance and <b>+%k</b> damage",
-        "text": ""
+        "text": "<b>+%k</b> шансу та <b>+%k</b> ушкодження",
+        "machine": true
       }
     },
     "node:marshwalker": {
       "name": {
         "en": "Marshwalker",
-        "text": ""
+        "text": "Болотяник",
+        "machine": true
       },
       "description": {
         "en": "Mud and tar slow you down <b>%k</b> less.",
-        "text": ""
+        "text": "Багно та смола сповільнюють вас на <b>%k</b> менше.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "<b>%k</b> менше сповільнення",
+        "machine": true
       }
     },
     "node:far_shot": {
       "name": {
         "en": "Far Shot",
-        "text": ""
+        "text": "Дальній постріл",
+        "machine": true
       },
       "description": {
         "en": "Arrows leave your <b>bow</b> <b>%k</b> faster: they fly farther and drop less.",
-        "text": ""
+        "text": "Стріли вилітають із вашого <b>лука</b> на <b>%k</b> швидше: вони летять далі й менше знижуються.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> arrow speed",
-        "text": ""
+        "text": "<b>+%k</b> швидкості стріл",
+        "machine": true
       }
     },
     "node:snowwalker": {
       "name": {
         "en": "Snowwalker",
-        "text": ""
+        "text": "Снігохід",
+        "machine": true
       },
       "description": {
         "en": "Snow slows you down <b>%k</b> less.",
-        "text": ""
+        "text": "Сніг сповільнює вас на <b>%k</b> менше.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "<b>%k</b> менше сповільнення",
+        "machine": true
       }
     },
     "node:glider_turn": {
       "name": {
         "en": "Aerobatics",
-        "text": ""
+        "text": "Акробатика",
+        "machine": true
       },
       "description": {
         "en": "Your <b>glider</b> turns <b>%k</b> faster.",
-        "text": ""
+        "text": "Ваш <b>планер</b> повертає на <b>%k</b> швидше.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> glider turn speed",
-        "text": ""
+        "text": "<b>+%k</b> швидкості повороту планера",
+        "machine": true
+      }
+    },
+    "buff:grabbing_hook:rooted": {
+      "name": {
+        "en": "Rooted",
+        "text": "Знерухомлення",
+        "machine": true
+      },
+      "description": {
+        "en": "Rooted in place: cannot move.",
+        "text": "Знерухомлений на місці: не може рухатися.",
+        "machine": true
+      }
+    },
+    "node:grabbing_hook": {
+      "name": {
+        "en": "Grabbing Hook",
+        "text": "Хапальний гак",
+        "machine": true
+      },
+      "description": {
+        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
+        "text": "<b>Заземлюючий гак</b> притягує до вас <b>будь-якого</b> ворога, а не лише летючих, і робить це швидше. Притягнуті вороги <b>знерухомлюються</b> на місці на <b>2</b> секунди.\n\n<b>Ривок гаком</b> має пріоритет над цією навичкою.",
+        "machine": true
+      }
+    },
+    "node:feather_fall": {
+      "name": {
+        "en": "Levitation",
+        "text": "Левітація",
+        "machine": true
+      },
+      "description": {
+        "en": "Casting a <b>staff</b> spell while airborne slows down your fall briefly. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast.\n\n<b>Cost:</b> 10 Mana per second",
+        "text": "Застосування закляття <b>посоха</b> в повітрі ненадовго сповільнює ваше падіння. Кожне закляття злегка підіймає вас і скидає шкоду від падіння, а під час чаклування ви продовжуєте рухатися.\n\n<b>Витрати:</b> 10 оч. мани за секунду",
+        "machine": true
       }
     },
     "node:hook_dash": {
       "name": {
         "en": "Hook Dash",
-        "text": ""
+        "text": "Ривок гаком",
+        "machine": true
       },
       "description": {
         "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
-        "text": ""
+        "text": "<b>Гак вбивці велетнів</b> притягує вас до <b>будь-якого</b> наземного ворога, а не лише до великих.",
+        "machine": true
+      }
+    },
+    "node:rapid_blink": {
+      "name": {
+        "en": "Rapid Blink",
+        "text": "Швидкий блим",
+        "machine": true
+      },
+      "description": {
+        "en": "You recover faster from <b>Blink</b>: you can move, jump, block and attack again <b>55%%</b> sooner, and chain Blinks faster while moving. Without enough Mana, Blink works as usual.\n\n<b>Cost:</b> 10 Mana per Blink\n\nRequires <b>Blink</b>.",
+        "text": "Ви швидше відновлюєтеся після <b>Блиму</b>: можете знову рухатися, стрибати, блокувати та атакувати на <b>55%%</b> раніше, а також швидше поєднувати Блим у русі. Якщо мани недостатньо, Блим працює як зазвичай.\n\n<b>Витрати:</b> 10 оч. мани за Блим\n\nПотрібен <b>Блим</b>.",
+        "machine": true
       }
     },
     "buff:flurry:tier1": {
       "name": {
         "en": "Flurry I",
-        "text": ""
+        "text": "Шквал I",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +1 Dexterity (+5%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваші недавні удари кинджалами дають +1 Спритності (+5%% ушкодження луками та кинджалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier2": {
       "name": {
         "en": "Flurry II",
-        "text": ""
+        "text": "Шквал II",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +2 Dexterity (+10%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваші недавні удари кинджалами дають +2 Спритності (+10%% ушкодження луками та кинджалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier3": {
       "name": {
         "en": "Flurry III",
-        "text": ""
+        "text": "Шквал III",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +3 Dexterity (+15%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваші недавні удари кинджалами дають +3 Спритності (+15%% ушкодження луками та кинджалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier4": {
       "name": {
         "en": "Flurry IV",
-        "text": ""
+        "text": "Шквал IV",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +4 Dexterity (+20%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваші недавні удари кинджалами дають +4 Спритності (+20%% ушкодження луками та кинджалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier5": {
       "name": {
         "en": "Flurry V",
-        "text": ""
+        "text": "Шквал V",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +5 Dexterity (+25%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваші недавні удари кинджалами дають +5 Спритності (+25%% ушкодження луками та кинджалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier6": {
       "name": {
         "en": "Flurry VI",
-        "text": ""
+        "text": "Шквал VI",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +6 Dexterity (+30%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваші недавні удари кинджалами дають +6 Спритності (+30%% ушкодження луками та кинджалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier7": {
       "name": {
         "en": "Flurry VII",
-        "text": ""
+        "text": "Шквал VII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +7 Dexterity (+35%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваші недавні удари кинджалами дають +7 Спритності (+35%% ушкодження луками та кинджалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier8": {
       "name": {
         "en": "Flurry VIII",
-        "text": ""
+        "text": "Шквал VIII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +8 Dexterity (+40%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваші недавні удари кинджалами дають +8 Спритності (+40%% ушкодження луками та кинджалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier9": {
       "name": {
         "en": "Flurry IX",
-        "text": ""
+        "text": "Шквал IX",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +9 Dexterity (+45%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваші недавні удари кинджалами дають +9 Спритності (+45%% ушкодження луками та кинджалами).",
+        "machine": true
       }
     },
     "buff:flurry:tier10": {
       "name": {
         "en": "Flurry X",
-        "text": ""
+        "text": "Шквал X",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +10 Dexterity (+50%% bow and dagger damage).",
-        "text": ""
+        "text": "Ваші недавні удари кинджалами дають +10 Спритності (+50%% ушкодження луками та кинджалами).",
+        "machine": true
       }
     },
     "node:flurry": {
       "name": {
         "en": "Flurry",
-        "text": ""
+        "text": "Шквал",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": ""
+        "text": "Кожен замах <b>кинджалами</b>, що влучив по живому ворогу, дає <b>+1 Спритності</b> на короткий час, до <b>3 секунд</b> на 3-му рівні. Кожен заряд зникає окремо, максимум <b>+10 Спритності</b>.\n\nСпритність збільшує ушкодження луків і кинджалів на 5%% за очко.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1 second</b> per stack",
-        "text": ""
+        "text": "<b>+1 секунда</b> за заряд",
+        "machine": true
+      }
+    },
+    "node:sidestep": {
+      "name": {
+        "en": "Sidestep",
+        "text": "Крок убік",
+        "machine": true
+      },
+      "description": {
+        "en": "Each <b>dodge</b> grants <b>1</b> stack of <b>Flurry</b>, which lasts as long as the stacks of your current Flurry level.\n\nRequires <b>Flurry</b>. Works with <b>Strategic Maneuver</b>, not with <b>Blink</b>.",
+        "text": "Кожне <b>ухилення</b> дає <b>1</b> заряд ефекту <b>Шквал</b>, який триває стільки ж, скільки заряди вашого поточного рівня Шквалу.\n\nПотрібен <b>Шквал</b>. Працює зі <b>Стратегічним маневруванням</b>, але не з <b>Блимом</b>.",
+        "machine": true
       }
     },
     "buff:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "Січення й різання",
+        "machine": true
       },
       "description": {
         "en": "Your next melee attack deals 50%% more damage.",
-        "text": ""
+        "text": "Ваша наступна атака ближнього бою завдає на 50%% більше ушкодження.",
+        "machine": true
       }
     },
     "node:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "Січення й різання",
+        "machine": true
       },
       "description": {
         "en": "After a <b>Critical Strike</b> with a <b>Bow</b>, the damage of your next <b>melee</b> attack within 10 seconds is increased by <b>50%%</b>.",
-        "text": ""
+        "text": "Після <b>критичного удару</b> з <b>Лука</b> ушкодження вашої наступної атаки <b>ближнього бою</b> протягом 10 секунд збільшується на <b>50%%</b>.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier1": {
       "name": {
         "en": "Steady Aim I",
-        "text": ""
+        "text": "Влучний приціл I",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 20%% more damage.",
-        "text": ""
+        "text": "Утримання прицілу збільшує ушкодження наступної стріли на 20%%.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier2": {
       "name": {
         "en": "Steady Aim II",
-        "text": ""
+        "text": "Влучний приціл II",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 40%% more damage.",
-        "text": ""
+        "text": "Утримання прицілу збільшує ушкодження наступної стріли на 40%%.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier3": {
       "name": {
         "en": "Steady Aim III",
-        "text": ""
+        "text": "Влучний приціл III",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 60%% more damage.",
-        "text": ""
+        "text": "Утримання прицілу збільшує ушкодження наступної стріли на 60%%.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier4": {
       "name": {
         "en": "Steady Aim IV",
-        "text": ""
+        "text": "Влучний приціл IV",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 80%% more damage.",
-        "text": ""
+        "text": "Утримання прицілу збільшує ушкодження наступної стріли на 80%%.",
+        "machine": true
       }
     },
     "buff:steady_aim:tier5": {
       "name": {
         "en": "Steady Aim V",
-        "text": ""
+        "text": "Влучний приціл V",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 100%% more damage.",
-        "text": ""
+        "text": "Утримання прицілу збільшує ушкодження наступної стріли на 100%%.",
+        "machine": true
       }
     },
     "node:steady_aim": {
       "name": {
         "en": "Steady Aim",
-        "text": ""
+        "text": "Влучний приціл",
+        "machine": true
       },
       "description": {
         "en": "Holding your <b>Bow</b> at full draw increases the damage of your shot by <b>20%%</b>, and by another <b>20%%</b> for every second you hold your aim, up to <b>100%%</b>.",
-        "text": ""
+        "text": "Утримання <b>лука</b> при повному натягу збільшує ушкодження пострілу на <b>20%%</b> і ще на <b>20%%</b> за кожну секунду утримання прицілу, аж до <b>100%%</b>.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier1": {
       "name": {
         "en": "Arcane Charge 1",
-        "text": ""
+        "text": "Таємний заряд 1",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 1%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 1%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier2": {
       "name": {
         "en": "Arcane Charge 2",
-        "text": ""
+        "text": "Таємний заряд 2",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 2%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 2%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier3": {
       "name": {
         "en": "Arcane Charge 3",
-        "text": ""
+        "text": "Таємний заряд 3",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 3%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 3%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier4": {
       "name": {
         "en": "Arcane Charge 4",
-        "text": ""
+        "text": "Таємний заряд 4",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 4%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 4%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier5": {
       "name": {
         "en": "Arcane Charge 5",
-        "text": ""
+        "text": "Таємний заряд 5",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 5%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 5%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier6": {
       "name": {
         "en": "Arcane Charge 6",
-        "text": ""
+        "text": "Таємний заряд 6",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 6%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 6%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier7": {
       "name": {
         "en": "Arcane Charge 7",
-        "text": ""
+        "text": "Таємний заряд 7",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 7%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 7%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier8": {
       "name": {
         "en": "Arcane Charge 8",
-        "text": ""
+        "text": "Таємний заряд 8",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 8%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 8%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier9": {
       "name": {
         "en": "Arcane Charge 9",
-        "text": ""
+        "text": "Таємний заряд 9",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 9%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 9%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier10": {
       "name": {
         "en": "Arcane Charge 10",
-        "text": ""
+        "text": "Таємний заряд 10",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 10%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 10%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier11": {
       "name": {
         "en": "Arcane Charge 11",
-        "text": ""
+        "text": "Таємний заряд 11",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 11%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 11%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier12": {
       "name": {
         "en": "Arcane Charge 12",
-        "text": ""
+        "text": "Таємний заряд 12",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 12%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 12%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier13": {
       "name": {
         "en": "Arcane Charge 13",
-        "text": ""
+        "text": "Таємний заряд 13",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 13%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 13%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier14": {
       "name": {
         "en": "Arcane Charge 14",
-        "text": ""
+        "text": "Таємний заряд 14",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 14%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 14%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier15": {
       "name": {
         "en": "Arcane Charge 15",
-        "text": ""
+        "text": "Таємний заряд 15",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 15%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 15%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier16": {
       "name": {
         "en": "Arcane Charge 16",
-        "text": ""
+        "text": "Таємний заряд 16",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 16%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 16%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier17": {
       "name": {
         "en": "Arcane Charge 17",
-        "text": ""
+        "text": "Таємний заряд 17",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 17%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 17%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier18": {
       "name": {
         "en": "Arcane Charge 18",
-        "text": ""
+        "text": "Таємний заряд 18",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 18%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 18%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier19": {
       "name": {
         "en": "Arcane Charge 19",
-        "text": ""
+        "text": "Таємний заряд 19",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 19%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 19%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier20": {
       "name": {
         "en": "Arcane Charge 20",
-        "text": ""
+        "text": "Таємний заряд 20",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 20%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "Ваше наступне заклинання посоха заряджається на 20%% швидше за рівень Таємного заряду.",
+        "machine": true
       }
     },
     "node:arcane_charge": {
       "name": {
         "en": "Arcane Charge",
-        "text": ""
+        "text": "Таємний заряд",
+        "machine": true
       },
       "description": {
         "en": "Each <b>melee</b> hit on an enemy reduces the <b>Charge Time</b> of your next <b>staff</b> spell by <b>%k</b>, stacking up to <b>20</b> times. The stacks last until a staff spell hits.",
-        "text": ""
+        "text": "Кожне влучання в <b>ближньому бою</b> по ворогу скорочує <b>Час зарядки</b> вашого наступного заклинання <b>посоха</b> на <b>%k</b>, накопичуючись до <b>20</b> разів. Заряди тривають, доки заклинання посоха не влучить у ціль.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>-%k</b> Charge Time per stack",
-        "text": ""
+        "text": "<b>-%k</b> часу зарядки за заряд",
+        "machine": true
       }
     },
     "node:combat_medicine": {
       "name": {
         "en": "Combat Medicine",
-        "text": ""
+        "text": "Бойова медицина",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Bandages</b> keep healing you in combat: being hit no longer interrupts them.",
-        "text": ""
+        "text": "Ваші <b>Бинти</b> продовжують лікувати вас у бою: отримані удари більше не переривають їх.",
+        "machine": true
       }
     },
     "node:death_from_above": {
       "name": {
         "en": "Crash Down: Impact",
-        "text": ""
+        "text": "Атака в стрибку: удар",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Crash Down</b> with a <b>two-handed weapon</b> or <b>daggers</b> hits enemies within 4 m instead of 2.4 m.",
-        "text": ""
+        "text": "Ваша <b>Атака в стрибку</b> <b>дворучною зброєю</b> або <b>кинджалами</b> вражає ворогів у радіусі 4 м замість 2.4 м.",
+        "machine": true
       }
     },
     "node:point_blank": {
       "name": {
         "en": "Point Blank",
-        "text": ""
+        "text": "Впритул",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies within <b>10 m</b>, but <b>-25%%</b> beyond <b>15 m</b>. Does nothing if you also have <b>Artillery</b>.",
-        "text": ""
+        "text": "Ваші <b>стріли</b> завдають <b>+25%%</b> ушкодження ворогам у межах <b>10 м</b>, але <b>-25%%</b> далі <b>15 м</b>. Не діє, якщо у вас також є <b>Артилерія</b>.",
+        "machine": true
       }
     },
     "node:artillery": {
       "name": {
         "en": "Artillery",
-        "text": ""
+        "text": "Артилерія",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies beyond <b>15 m</b>, but <b>-25%%</b> within <b>10 m</b>. Replaces <b>Point Blank</b> if you have both.",
-        "text": ""
+        "text": "Ваші <b>стріли</b> завдають <b>+25%%</b> ушкодження ворогам далі <b>15 м</b>, але <b>-25%%</b> у межах <b>10 м</b>. Замінює <b>Впритул</b>, якщо маєте обидва.",
+        "machine": true
       }
     },
     "buff:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "Швидкий постріл",
+        "machine": true
       },
       "description": {
         "en": "After a dodge: your bow draws faster.",
-        "text": ""
+        "text": "Після ухилення: ваш лук натягується швидше.",
+        "machine": true
       }
     },
     "node:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "Швидкий постріл",
+        "machine": true
       },
       "description": {
         "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": ""
+        "text": "Протягом <b>3</b> секунд після <b>ухилення</b> ваш <b>лук</b> натягується на <b>%k</b> швидше.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": ""
+        "text": "<b>+%k</b> швидкості натягування лука після ухилення",
+        "machine": true
       }
     },
     "node:versatile_combatant": {
       "name": {
         "en": "Versatile Combatant",
-        "text": ""
+        "text": "Універсальний боєць",
+        "machine": true
       },
       "description": {
         "en": "A hit with a <b>Sword</b>, <b>Axe</b> or <b>Mace</b> whose specialization you know primes the other two weapon types for <b>5</b> seconds. Your next hit with one of them triggers its specialization for sure:\n\n<b>Cleave</b> strikes the two closest enemies, <b>Maim</b> slows and makes the enemy bleed, <b>Sunder</b> breaks armor and crushes with any attack, no stun needed.",
-        "text": ""
+        "text": "Удар <b>Мечем</b>, <b>Сокирою</b> або <b>Булавою</b>, чию спеціалізацію ви знаєте, готує два інші типи зброї на <b>5</b> секунд. Ваше наступне влучання одним із них гарантовано активує його спеціалізацію:\n\n<b>Розсічення</b> вражає двох найближчих ворогів, <b>Каліцтво</b> сповільнює та викликає кровотечу у ворога, <b>Розтрощення</b> пробиває броню і трощить будь-якою атакою без потреби оглушення.",
+        "machine": true
       }
     },
     "buff:elemental_ice:encrusted": {
       "name": {
         "en": "Encrusted in Frost",
-        "text": ""
+        "text": "Вкритий інеєм",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "Швидкість руху зменшена на 50 відсотків.",
+        "machine": true
       }
     },
     "node:elemental_ice": {
       "name": {
         "en": "Cryomancy",
-        "text": ""
+        "text": "Кріомантія",
+        "machine": true
       },
       "description": {
         "en": "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\nWith the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.",
-        "text": ""
+        "text": "Кріомантія дозволяє вашим <b>Вічним крижаним стрілам</b> і заклинанню <b>Крижаний болт</b> (і його замерзлій землі) накладати <b>Вкритий інеєм</b> на 8 секунд: ворог рухається на <b>50%%</b> повільніше. Замінює власне сповільнення Крижаного болта. <b>Вибухова стріла</b> від Вічної крижаної стріли вкриває інеєм кожного ураженого ворога.\n\nЗ відповідною навичкою Вкритий інеєм поєднується з іншими стихійними ослабленнями:\n\n<b>Мерзенна отрута</b> (Отрутомантія): <b>Крижана отрута</b> на 10 секунд: на <b>70%%</b> повільніше, на <b>25%%</b> більше отримуваного фізичного ушкодження, а отрута діє <b>вдвічі швидше</b>.\n\n<b>Обпалений</b> (Піромантія): <b>Термічний шок</b>: ворог на <b>50%%</b> повільніший, а через <b>3 секунди</b> морозний вибух завдає <b>100%%</b> ушкодження удару кожному ворогу в радіусі <b>3 м</b> і вкриває їх інеєм.\n\n<b>Наелектризований</b> (Електромантія): ви отримуєте <b>Статичний панцир</b>: наступний отриманий удар не завдає фізичного чи магічного ушкодження.",
+        "machine": true
       }
     },
     "buff:elemental_poison:vile": {
       "name": {
         "en": "Vile Poison",
-        "text": ""
+        "text": "Мерзенна отрута",
+        "machine": true
       },
       "description": {
         "en": "Poisoned: takes 15 percent more physical damage (not with Acid Bite's weakness: the highest applies).",
-        "text": ""
+        "text": "Отруєний: отримує на 15 відсотків більше фізичного ушкодження (не поєднується зі слабкістю Кислотного укусу: діє сильніший ефект).",
+        "machine": true
       }
     },
     "buff:elemental_poison:frozen": {
       "name": {
         "en": "Frozen Poison",
-        "text": ""
+        "text": "Крижана отрута",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 70 percent, takes 25 percent more physical damage, and poison damage every half second.",
-        "text": ""
+        "text": "Швидкість руху зменшена на 70 відсотків, отримує на 25 відсотків більше фізичного ушкодження та ушкодження від отрути кожні півсекунди.",
+        "machine": true
       }
     },
     "node:elemental_poison": {
       "name": {
         "en": "Venomancy",
-        "text": ""
+        "text": "Отрутомантія",
+        "machine": true
       },
       "description": {
         "en": "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\nWith the matching skill, Vile Poison combines with the other elemental debuffs:\n\n<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of 50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "Отрутомантія дозволяє вашим <b>Отруйним стрілам</b> і заклинанню <b>Кислотний укус</b> (його конусу та кислотній землі) накладати <b>Мерзенну отруту</b> на 8 секунд: ворог отримує на <b>15%%</b> більше фізичного ушкодження та <b>12%%</b> ушкодження удару як отруту щосекунди. <b>Вибухова стріла</b> від Отруйної стріли отруює кожного ураженого ворога. Власна слабкість Кислотного укусу не складається з цим: діє сильніший ефект.\n\nЗ відповідною навичкою Мерзенна отрута поєднується з іншими стихійними ослабленнями:\n\n<b>Обпалений</b> (Піромантія): ворог <b>вибухає</b>, завдаючи <b>50%%</b> ушкодження удару кожному ворогу в радіусі <b>3 м</b>.\n\n<b>Вкритий інеєм</b> (Кріомантія): <b>Крижана отрута</b> на 10 секунд: на <b>70%%</b> повільніше (замість 50%%), на <b>25%%</b> більше отримуваного фізичного ушкодження, а отрута діє <b>вдвічі швидше</b>.\n\n<b>Наелектризований</b> (Електромантія): <b>Статична отрута</b> на 10 секунд: <b>20%%</b> ушкодження удару як отрута щосекунди і <b>4%%</b> втрати витривалості; ваші удари поширюють її на кожного ворога в радіусі <b>4 м</b>.",
+        "machine": true
       }
     },
     "buff:elemental_fire:scorched": {
       "name": {
         "en": "Scorched",
-        "text": ""
+        "text": "Обпалений",
+        "machine": true
       },
       "description": {
         "en": "Takes fire damage every second and leaves a trail of fire.",
-        "text": ""
+        "text": "Отримує вогняне ушкодження щосекунди та залишає вогняний слід.",
+        "machine": true
       }
     },
     "buff:elemental_fire:fuse": {
       "name": {
         "en": "Thermal Shock",
-        "text": ""
+        "text": "Термічний шок",
+        "machine": true
       },
       "description": {
         "en": "Fire and ice collide: explodes in 3 seconds, dealing the damage of the hit that lit it to everything around it.",
-        "text": ""
+        "text": "Вогонь і крига стикаються: вибухає через 3 секунди, завдаючи ушкодження удару, що його спричинив, усьому навколо.",
+        "machine": true
       }
     },
     "buff:elemental_fire:trail_burn": {
       "name": {
         "en": "Burning Trail",
-        "text": ""
+        "text": "Палаючий слід",
+        "machine": true
       },
       "description": {
         "en": "Burning in a trail of fire.",
-        "text": ""
+        "text": "Горить у вогняному сліді.",
+        "machine": true
       }
     },
     "node:elemental_fire": {
       "name": {
         "en": "Pyromancy",
-        "text": ""
+        "text": "Піромантія",
+        "machine": true
       },
       "description": {
         "en": "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\nWith the matching skill, Scorched combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "Піромантія дозволяє вашим <b>Вічним вогняним стрілам</b> і заклинанням <b>Вогняний заряд</b> та <b>Вогняна куля</b> накладати <b>Обпалений</b> на 8 секунд: ворог отримує <b>10%%</b> ушкодження удару як вогонь щосекунди, а полум'я поширює <b>5%%</b> за секунду на ворогів у радіусі <b>2.5 м</b>. <b>Вибухова стріла</b> від Вічної вогняної стріли обпалює кожного ураженого ворога.\n\nЗ відповідною навичкою Обпалений поєднується з іншими стихійними ослабленнями:\n\n<b>Мерзенна отрута</b> (Отрутомантія): ворог <b>вибухає</b>, завдаючи <b>50%%</b> ушкодження удару кожному ворогу в радіусі <b>3 м</b>.\n\n<b>Вкритий інеєм</b> (Кріомантія): <b>Термічний шок</b>: ворог на <b>50%%</b> повільніший, а через <b>3 секунди</b> морозний вибух завдає <b>100%%</b> ушкодження удару кожному ворогу в радіусі <b>3 м</b> і вкриває їх інеєм.\n\n<b>Наелектризований</b> (Електромантія): ворог <b>іонізований</b>: він притягує до себе кожного ворога в радіусі <b>3 м</b> протягом 6 секунд.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:drain": {
       "name": {
         "en": "Electrified",
-        "text": ""
+        "text": "Наелектризований",
+        "machine": true
       },
       "description": {
         "en": "Loses stamina every second.",
-        "text": ""
+        "text": "Втрачає витривалість щосекунди.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static": {
       "name": {
         "en": "Static Poison",
-        "text": ""
+        "text": "Статична отрута",
+        "machine": true
       },
       "description": {
         "en": "Takes poison damage and loses stamina every second; hitting it spreads it to enemies nearby.",
-        "text": ""
+        "text": "Отримує ушкодження від отрути та втрачає витривалість щосекунди; удари по ньому поширюють ефект на ворогів поблизу.",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static_shell": {
       "name": {
         "en": "Static Shell",
-        "text": ""
+        "text": "Статичний панцир",
+        "machine": true
       },
       "description": {
         "en": "The next hit you take deals no physical or magical damage. Poison still gets through.",
-        "text": ""
+        "text": "Наступний отриманий удар не завдає фізичного чи магічного ушкодження. Отрута все одно проходить.",
+        "machine": true
       }
     },
     "node:elemental_lightning": {
       "name": {
         "en": "Electromancy",
-        "text": ""
+        "text": "Електромантія",
+        "machine": true
       },
       "description": {
         "en": "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second (+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> from a Voltaic Arrow electrifies every enemy it hits.\n\nWith the matching skill, Electrified combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "Електромантія дозволяє вашим <b>Стрілам вічної гальваніки</b> та заклинанню <b>Ланцюгова блискавка</b> накладати <b>Наелектризований</b> на 8 секунд: ворог втрачає <b>3%%</b> максимальної витривалості щосекунди (+5%% за Спритність та Інтелект), а її вичерпання <b>оглушує</b> ворога. <b>Вибухова стріла</b> від Стріли вічної гальваніки електризує кожного ураженого ворога.\n\nЗ відповідною навичкою Наелектризований поєднується з іншими стихійними ослабленнями:\n\n<b>Мерзенна отрута</b> (Отрутомантія): <b>Статична отрута</b> на 10 секунд: <b>20%%</b> ушкодження удару як отрута щосекунди і <b>4%%</b> втрати витривалості; ваші удари поширюють її на кожного ворога в радіусі <b>4 м</b>.\n\n<b>Вкритий інеєм</b> (Кріомантія): ви отримуєте <b>Статичний панцир</b>: наступний отриманий удар не завдає фізичного чи магічного ушкодження.\n\n<b>Обпалений</b> (Піромантія): ворог <b>іонізований</b>: він притягує до себе кожного ворога в радіусі <b>3 м</b> протягом 6 секунд.",
+        "machine": true
       }
     },
     "node:flame_protect_me": {
       "name": {
         "en": "Flame, protect me",
-        "text": ""
+        "text": "Полум'я, захисти мене",
+        "machine": true
       },
       "description": {
         "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": ""
+        "text": "Ви отримуєте фізичну та магічну броню за кожне очко <b>Духу</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> physical and magical armor per point of Spirit",
-        "text": ""
+        "text": "<b>+1</b> фізичної та магічної броні за очко Духу",
+        "machine": true
       }
     },
     "node:sapper": {
       "name": {
         "en": "Sapper",
-        "text": ""
+        "text": "Сапер",
+        "machine": true
       },
       "description": {
         "en": "<b>Explosive powder balls</b> (all three tiers) deal <b>%k</b> more damage to terrain.",
-        "text": ""
+        "text": "<b>Вибухові кулі</b> (усіх трьох рівнів) завдають на <b>%k</b> більше ушкодження рельєфу.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> terrain damage per level",
-        "text": ""
+        "text": "<b>+%k</b> ушкодження рельєфу за рівень",
+        "machine": true
       }
     },
     "buff:bards_melody:tier1": {
       "name": {
         "en": "Melody: Heartseeker I",
-        "text": ""
+        "text": "Мелодія: Серцеїд I",
+        "machine": true
       },
       "description": {
         "en": "+2%% Critical Chance.",
-        "text": ""
+        "text": "+2%% до шансу критичного удару.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier2": {
       "name": {
         "en": "Melody: Heartseeker II",
-        "text": ""
+        "text": "Мелодія: Серцеїд II",
+        "machine": true
       },
       "description": {
         "en": "+4%% Critical Chance and +5%% Critical Damage.",
-        "text": ""
+        "text": "+4%% до шансу критичного удару та +5%% до критичного ушкодження.",
+        "machine": true
       }
     },
     "buff:bards_melody:tier3": {
       "name": {
         "en": "Melody: Heartseeker III",
-        "text": ""
+        "text": "Мелодія: Серцеїд III",
+        "machine": true
       },
       "description": {
         "en": "+6%% Critical Chance and +10%% Critical Damage.",
-        "text": ""
+        "text": "+6%% до шансу критичного удару та +10%% до критичного ушкодження.",
+        "machine": true
       }
     },
     "node:bards_melody": {
       "name": {
         "en": "Melody: Heartseeker",
-        "text": ""
+        "text": "Мелодія: Серцеїд",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument for <b>10 seconds</b> grants a <b>30 minute</b> critical strike bonus based on instrument quality:\nCommon: <b>+2%%</b> Critical Chance.\nRare: <b>+4%%</b> Critical Chance, <b>+5%%</b> Critical Damage.\nEpic: <b>+6%%</b> Critical Chance, <b>+10%%</b> Critical Damage.",
-        "text": ""
+        "text": "Гра на музичному інструменті протягом <b>10 секунд</b> надає <b>30-хвилинний</b> бонус до критичних ударів залежно від якості інструмента:\nЗвичайний: <b>+2%%</b> шансу критичного удару.\nРідкісний: <b>+4%%</b> шансу критичного удару, <b>+5%%</b> критичного ушкодження.\nЕпічний: <b>+6%%</b> шансу критичного удару, <b>+10%%</b> критичного ушкодження.",
+        "machine": true
       }
     },
     "node:night_song": {
       "name": {
         "en": "Melody of the Sun",
-        "text": ""
+        "text": "Мелодія сонця",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument at <b>night</b> while <b>sheltered</b> and <b>warm</b> accelerates the passage of night just like sleeping in a bed.",
-        "text": ""
+        "text": "Гра на музичному інструменті <b>вночі</b> під <b>дахом</b> і в <b>теплі</b> прискорює плин ночі так само, як сон у ліжку.",
+        "machine": true
       }
     },
     "node:wandweaving": {
       "name": {
         "en": "Wandweaving",
-        "text": ""
+        "text": "Плетіння паличкою",
+        "machine": true
       },
       "description": {
         "en": "Your <b>wands</b> fire faster: the whole shot plays faster, casting motion included. <b>%k</b> more shots per second.",
-        "text": ""
+        "text": "Ваші <b>палички</b> стріляють швидше: увесь постріл виконується швидше, включно з рухом замаху. Скорострільність вища на <b>%k</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> wand fire rate",
-        "text": ""
+        "text": "<b>+%k</b> швидкострільності паличок",
+        "machine": true
       }
     },
     "node:long_throw": {
       "name": {
         "en": "Heater",
-        "text": ""
+        "text": "Дальній кидок",
+        "machine": true
       },
       "description": {
         "en": "You throw <b>Explosive Powder Balls</b> of all tiers <b>%k</b> faster, so they fly farther.",
-        "text": ""
+        "text": "Ви кидаєте <b>Вибухові кулі</b> всіх рівнів на <b>%k</b> швидше, тому вони летять далі.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> explosive powder ball velocity",
-        "text": ""
+        "text": "<b>+%k</b> швидкості вибухових куль",
+        "machine": true
       }
     },
     "node:fancy_footwork": {
       "name": {
         "en": "Fancy Footwork",
-        "text": ""
+        "text": "Спритні кроки",
+        "machine": true
       },
       "description": {
         "en": "You move <b>%k</b> faster while aiming, charging, or firing a <b>bow</b>, <b>staff</b>, or <b>wand</b>.",
-        "text": ""
+        "text": "Ви рухаєтеся на <b>%k</b> швидше під час прицілювання, заряджання або стрільби з <b>лука</b>, <b>посоха</b> або <b>палички</b>.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed while aiming or firing ranged weapons",
-        "text": ""
+        "text": "<b>+%k</b> швидкості руху під час прицілювання або стрільби з далекобійної зброї",
+        "machine": true
       }
     },
     "node:drenched_dog": {
       "name": {
         "en": "Drenched Dog",
-        "text": ""
+        "text": "Промоклий пес",
+        "machine": true
       },
       "description": {
         "en": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>5%%</b> instead of <b>10%%</b>.\n<b>Wet</b> lasts <b>3</b> minutes shorter.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%%</b> but increases <b>Fire Resistance</b> by <b>30%%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
-        "text": ""
+        "text": "Послаблює дію ефектів <b>Мокро</b> та <b>Мокріше нікуди</b>.\n\nВитривалість та її регенерація зменшуються на <b>5%%</b> замість <b>10%%</b>.\n<b>Мокро</b> триває на <b>3</b> хвилини менше.\n\nСтатус <b>Мокро</b> \nзменшує витривалість та її регенерацію на <b>30%%</b> протягом <b>15</b> хв. Знаходження у теплі зменшує дію нег. ефекту.\n\nСтатус <b>Мокріше нікуди</b> \nзменшує витривалість і її регенерацію на <b>30%%</b> протягом <b>30</b> сек. Також зменшуються <b>опір крижаному й шоковому ушкодженню</b> на <b>30%%</b>, але при цьому збільшується <b>вогнестійкість</b> на <b>30%%</b>.\nЕфект <b>Мокріше нікуди</b> може перейти на ворогів.\n<b>Мокріше нікуди</b> діє навіть при знаходженні у теплому місці. З часом змінюється на статус <b>Мокро</b>.",
+        "machine": true
+      }
+    },
+    "node:breathing_technique": {
+      "name": {
+        "en": "Breathing Technique",
+        "text": "Техніка дихання",
+        "machine": true
+      },
+      "description": {
+        "en": "Your Stamina Regeneration builds up to its full speed in <b>%k</b> less time.",
+        "text": "Регенерація витривалості виходить на повну швидкість на <b>%k</b> швидше.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>-%k</b> build-up time",
+        "text": "<b>-%k</b> часу розгону",
+        "machine": true
       }
     },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
-        "text": ""
+        "text": "Удар, посилений магією, який відштовхує та приголомшує уражених супротивників.\n\nЗамінює ваші атаки без зброї доти, поки у вас достатньо мани.\nІз паличкою чи посохом у руці натисніть клавішу навички, щоб метнути його: коли удар влучає, його сила відлунює по кожному ворогу в радіусі 3 м від цілі.\n\n<b>Витрати:</b> %k оч. мани",
+        "machine": true
       }
     },
     "vanilla:v_kick": {
       "description": {
         "en": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force, hurls it back and up into the air and fills its <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\nThis counts as a heavy attack.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "Узявши зброю ближнього бою, ви можете вдарити ворога ногою при блокуванні.\n\nУдар ногою не завдає великої шкоди, але при цьому ціль сильно відкидає назад і вгору, а її <i>шкала оглушення</i> заповнюється.\n\nЗбільшення показнику <i>оглушення</i> залежить від спритності.\nЧас оглушення залежить від розміру противника.\nВважається важкою атакою.\n\n<b>Долання</b> \nАтакуючи ворогів, які поставили блок, або при парируванні їхніх атак, ви заповнюєте їхню <i>шкалу оглушення</i>. Врешті-решт вони стають <b>здоланими</b>.\n<b>Здоланий</b> ворог відкривається для безжалісної атаки.",
+        "machine": true
       }
     },
     "buff:v_sneak_attack:ambush": {
       "name": {
         "en": "Ambush",
-        "text": ""
+        "text": "Засідка",
+        "machine": true
       },
       "description": {
         "en": "Entering combat: +100%% dagger damage and +50%% movement speed for 5 seconds.",
-        "text": ""
+        "text": "Вступ у бій: +100%% ушкодження кинджалів і +50%% швидкості руху на 5 секунд.",
+        "machine": true
       }
     },
     "vanilla:v_sneak_attack": {
       "description": {
         "en": "Perform a <b>Sneak Attack</b> by sneaking up to an unaware enemy and pressing <b>%k</b>.\n\n<b>Sneak Attack</b> deals <b>+900%%</b> increased damage.\n\nWhen you enter combat, your <b>dagger</b> damage is increased by <b>100%%</b> and your movement speed by <b>50%%</b> for <b>5</b> seconds, no more than once every <b>45</b> seconds.\n\nWands, Staves and Bows cannot perform Sneak Attacks.",
-        "text": ""
+        "text": "Завдавайте удари ворогам крадькома за допомогою <b>скрадливої атаки</b>, натиснувши <b>%k</b>.\n\n<b>Скрадлива атака</b> завдає <b>+900%%</b> ушкодження.\n\nКоли ви вступаєте в бій, ушкодження ваших <b>кинджалів</b> збільшується на <b>100%%</b>, а швидкість руху — на <b>50%%</b> на <b>5</b> секунд, не частіше ніж раз на <b>45</b> секунд.\n\nЗ паличками, посохами й луками неможливо виконати скрадливі атаки.",
+        "machine": true
       }
     },
     "vanilla:v_power_parry": {
       "description": {
         "en": "Your parries fill the enemy's <i>Stun Bar</i> by <b>%k</b> more. The Parry value of your equipment stays the same.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "Ваше парирування заповнює <i>шкалу оглушення</i> ворога на <b>%k</b> більше. Значення парирування вашого спорядження залишається незмінним.\n\n<b>Парирування</b>\nДля парирування достатньо екіпірувати будь-яку зброю ближнього бою, оберіг чи щит. Вчасно виконаним блокуванням можна <b>спарирувати</b> атаку й заповнити <i>шкалу оглушення</i>.\nДочекайтеся <b>спалаху</b> на ворогу чи снаряді, щоб виконати парирування.\n\n<b>Долання</b> \nАтакуючи ворогів, які поставили блок, або при парируванні їхніх атак, ви заповнюєте їхню <i>шкалу оглушення</i>. Врешті-решт вони стають <b>здоланими</b>.\n<b>Здоланий</b> ворог відкривається для безжалісної атаки.",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
-        "text": ""
+        "text": "<b>%k</b> більше заповнення <i>шкали оглушення</i> за парирування та рівень",
+        "machine": true
+      }
+    },
+    "vanilla:v_ranger": {
+      "name": {
+        "en": "Wingfoot",
+        "text": "Крилоніг",
+        "machine": true
+      },
+      "description": {
+        "en": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+        "text": "Збільшує ваші атрибути «Спритність» й «Стійкість» на <b>%k</b>.\n\nБазову регенерацію витривалості збільшено на <b>%k</b>."
+      },
+      "per_level": {
+        "en": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+        "text": "<b>%k</b> атрибутів Спритність та Стійкість за рівень.\n<b>%k</b> од. регенерації витривалості за рівень."
+      }
+    },
+    "vanilla:v_fishermans_resolve": {
+      "description": {
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
+        "text": "Збільшує вашу стійкість рибалки на <b>%k</b>.\n\nЦе дозволяє довше не давати рибі зірватися з гачка.\n\nВи можете затримувати дихання під водою на <b>5</b> секунд довше за рівень.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level",
+        "text": "<b>%k</b> од. стійкості рибалки та <b>5</b> секунд дихання за рівень",
+        "machine": true
+      }
+    },
+    "vanilla:v_swiftshot_sustenance": {
+      "description": {
+        "en": "Defeating an enemy with a Bow or Dagger has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+        "text": "Перемога над ворогом за допомогою лука чи кинджала з імовірністю <b>%k</b> створює сферу витривалості.\n\nЗбирання сфери відновлює <b>10%%</b> відповідного ресурсу.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": "<b>%k</b> шансу за рівень"
+      }
+    },
+    "vanilla:v_echoing_explosives": {
+      "description": {
+        "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
+        "text": "Кожен ворог, уражений <b>вибуховою стрілою</b>, має <b>20%%</b> шансу спричинити вторинний вибух, який завдає <b>40%%</b> ушкодження в малому радіусі.",
+        "machine": true
+      }
+    },
+    "vanilla:v_barbarians_path": {
+      "description": {
+        "en": "Damage with Two-Handed Axes, Clubs, Hammers and Greatswords is increased by <b>%k</b>.",
+        "text": "Ушкодження дворучними сокирами, довбнями, молотами та дворучними мечами збільшено на <b>%k</b>.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> damage per level",
+        "text": "<b>%k</b> од. ушкодження за рівень"
+      }
+    },
+    "vanilla:v_titan_edge": {
+      "description": {
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
+        "text": "Коли ви тримаєте дворучну зброю ближнього бою, ваш шанс критичного влучання збільшується на <b>1 / 2 / 3%%</b>, а ушкодження від критичного влучання — на <b>5 / 10 / 15%%</b> на рівні 1 / 2 / 3.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level",
+        "text": "<b>1%%</b> шансу критичного влучання та <b>%k</b> ушкодження від критичного влучання за рівень",
+        "machine": true
       }
     }
   }

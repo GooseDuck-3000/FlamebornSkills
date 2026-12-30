@@ -3,7 +3,7 @@
 --     debuff with our icon; a separate buff, so it stacks with the dagger version and never replaces it);
 --   * hits on a stunned enemy (stamina 0): "Crushed", +35 % physical damage taken for 5 s (a copy of the Breach debuff);
 --   * bosses lose 25 % more stamina while a mace is hitting them (a hidden watcher debuff).
--- VERIFIED. Values: balancing pass. Docs: docs/skills/sunder.md
+-- VERIFIED. Values: balancing pass. Docs: docs/flameborn-skills/skills/sunder.md
 --
 -- All data, no DLL or Lua at runtime. Node program, every frame over the hit events: the player's hit, not parried or
 -- immune, weapon category type OneHandClub, TwoHandClub or TwoHandHammer (mask 0x0302), target root is an enemy.
@@ -55,7 +55,7 @@ local function stun_hit()
         "$dexattr", "$push", "$stun", "$dmg", "$acat", "$wcat", "$mat", "_", "$cbb", "_", "_", "_", "_", "_" }
 end
 
--- forEachHitEvent with the slots we read (25 arguments; docs/skills/momentum.md has the table).
+-- forEachHitEvent with the slots we read (25 arguments; docs/flameborn-skills/skills/momentum.md has the table).
 local function hit_event()
     local slots = { [0] = "$parried", [1] = "$blocked", [5] = "$immune", [12] = "$wcat", [14] = "$hroot", [16] = "$troot",
         [23] = "$hidx", [24] = "$htick" }

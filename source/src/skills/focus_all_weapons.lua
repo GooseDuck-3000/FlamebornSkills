@@ -2,7 +2,7 @@
 -- +1 focus on each of the owner's weapon hits on an enemy. Each weapon type follows the vanilla rule: no focus
 -- before its Specialization is owned. Wands are not affected; staffs have no Specialization node, so no gate.
 -- How: a node program (lib/focus_hits.lua), per player; no shared item data.
--- Docs: docs/skills/focus-gain.md
+-- Docs: docs/flameborn-skills/skills/focus-gain.md
 local focus = require("lib.focus_hits")
 return {
     slug = "focus_all_weapons",

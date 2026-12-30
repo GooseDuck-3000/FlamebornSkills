@@ -12,7 +12,7 @@
 -- targetEntity (forEachHitEvent argument 17) is unconnected in vanilla, a one-word iconst0 at word 13: a splice connects it.
 -- VERIFIED (test node "Hit Target"): hits on the player have targetEntity = the player; hits on the pet carry the player as
 -- targetRootEntity and the pet as targetEntity.
--- Docs: docs/skills/combat-medicine.md
+-- Docs: docs/flameborn-skills/skills/combat-medicine.md
 -- Built to the performance best practice (`docs/mechanics/core-architecture.md#performance-design`, 2026-11-24): flag node,
 -- no program; the checks run only inside the watcher (10 s per bandage), only on a hit that would end the heal.
 local VENOM_MASTERY = 2561298721

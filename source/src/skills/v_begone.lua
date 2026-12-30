@@ -4,7 +4,7 @@
 --   * with a wand or staff in hand, the Skill key (G) throws that punch, and when it connects its force echoes to every
 --     enemy within 3 m of the target (push and Begone! stun, no damage).
 -- The knockback-and-launch punch this node once carried lives in Kick now (skills/v_kick.lua).
--- Docs: docs/skills/v-begone.md
+-- Docs: docs/flameborn-skills/skills/v-begone.md
 --
 -- How:
 --   * G: ingame/begone_g.lua; the DLL plays our sequence `punch` in place of one emote (native/src/emote_swap.cpp). It is a

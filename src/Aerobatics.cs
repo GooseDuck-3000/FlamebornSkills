@@ -12,7 +12,7 @@
 // client predicts its own glide: both sides scale it alike).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): with no owner
 // anywhere, one volatile read per gliding actor update.
-// Docs: docs/skills/glider-turn.md; docs/kiln-port.md "Batch 10"; docs/data/sigdb-fragment.md
+// Docs: docs/flameborn-skills/skills/glider-turn.md; docs/flameborn-skills/kiln-port.md "Batch 10"; docs/data/sigdb-fragment.md
 namespace FlamebornSkills;
 
 using System.Runtime.InteropServices;

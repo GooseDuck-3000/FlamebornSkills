@@ -4,9 +4,9 @@
 -- shield/ward at its level, with its modifiers), times the magic fire damage mod. Balancing target: the ground deals
 -- (parry x fire mod) per second to every enemy inside, as two ticks of (parry / 2 x fire mod). VERIFIED (burns, follows
 -- the parry, Arsonist applies).
--- Docs: docs/skills/consecrated-ground.md
+-- Docs: docs/flameborn-skills/skills/consecrated-ground.md
 --
--- How (docs/skills/consecrated-ground.md, "Parry-scaled variant"):
+-- How (docs/flameborn-skills/skills/consecrated-ground.md, "Parry-scaled variant"):
 --   * node program, every frame: loops the parry events (forEachParryEvent: out blocker, out attacker, out
 --     staminaDrain sint32, index, tick; as the vanilla Shockwave 48531bb8). On a parry by the player:
 --       - shield or ward? ParryProficiency_Base >= 0.75 (shields 0.8-1.2 and wards 1.0 from their item config

@@ -6,7 +6,7 @@
 -- How: the Kiln mod's C# part (src/Speed.cs): Health read 4 times a second for owners only, one per-player melee total
 -- with Momentum, sent on change. This node is a flag (its own program idles).
 -- The values live in src/Speed.cs (IndomitableStep, IndomitableCap); keep the tooltip below in step.
--- Docs: docs/skills/cornered-beast-indomitable.md
+-- Docs: docs/flameborn-skills/skills/cornered-beast-indomitable.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local REBOUND = 2166505620
 local PROGRAM_STRUCT = "9781b46d-d823-4d49-a488-1f9eb99623db"

@@ -10,9 +10,11 @@ internal static class NodeIds
     public const uint BarbarianShout = 0x8555964e;   // barbarian_shout
     public const uint BardsMelody = 0xcfa5b2cf;   // bards_melody
     public const uint BoarCompanion = 0x59da5ba9;   // boar_companion
+    public const uint BreathingTechnique = 0x4dbfadeb;   // breathing_technique
     public const uint CatchBreath = 0xa4788428;   // catch_breath
     public const uint Cleave = 0x855cd14e;   // cleave
     public const uint CombatMedicine = 0x67a6860a;   // combat_medicine
+    public const uint ConjurationTotems = 0xfc7f7e23;   // conjuration_totems
     public const uint ConsecratedParry = 0xe11ea892;   // consecrated_parry
     public const uint CorneredBeast = 0x06a930f2;   // cornered_beast
     public const uint DaggerLunge = 0x45b98929;   // dagger_lunge
@@ -27,6 +29,7 @@ internal static class NodeIds
     public const uint EvasionLunge = 0x1fa042fc;   // evasion_lunge
     public const uint FancyFootwork = 0x9ec8317d;   // fancy_footwork
     public const uint FarShot = 0xa8d2dc18;   // far_shot
+    public const uint FeatherFall = 0x1a885253;   // feather_fall
     public const uint FlameProtectMe = 0x33794bd4;   // flame_protect_me
     public const uint Flurry = 0xe4949bea;   // flurry
     public const uint FocusAllWeapons = 0x943af388;   // focus_all_weapons
@@ -35,6 +38,7 @@ internal static class NodeIds
     public const uint FocusTwoHanded = 0x0ed03254;   // focus_two_handed
     public const uint FullBelly = 0x6283e114;   // full_belly
     public const uint GliderTurn = 0x6eb080ab;   // glider_turn
+    public const uint GrabbingHook = 0xa10105c0;   // grabbing_hook
     public const uint HeavilyFortified = 0xa7eab285;   // heavily_fortified
     public const uint HookDash = 0xb87c8db6;   // hook_dash
     public const uint Indomitable = 0x35a825ba;   // indomitable
@@ -44,11 +48,13 @@ internal static class NodeIds
     public const uint Marshwalker = 0x0b169713;   // marshwalker
     public const uint MendPet = 0x86fcde3b;   // mend_pet
     public const uint Momentum = 0x98458134;   // momentum
+    public const uint MurderOfCrows = 0x16aacea0;   // murder_of_crows
     public const uint NightSong = 0x0825cfd0;   // night_song
     public const uint PersistentCaster = 0xdb48b80a;   // persistent_caster
     public const uint PointBlank = 0xe5a5e2de;   // point_blank
     public const uint QuickRoll = 0x91508b29;   // quick_roll
     public const uint Quickdraw = 0x0ec0ac4b;   // quickdraw
+    public const uint RapidBlink = 0x2a4a7485;   // rapid_blink
     public const uint RapidRecovery = 0x94dc2b7d;   // rapid_recovery
     public const uint RatKing = 0x8dae8d71;   // rat_king
     public const uint RatMischief = 0x2c0b02c6;   // rat_mischief
@@ -56,12 +62,15 @@ internal static class NodeIds
     public const uint Riposte = 0x13b5a230;   // riposte
     public const uint Sapper = 0xdbdb4449;   // sapper
     public const uint SecondWind = 0xe6b19d3d;   // second_wind
+    public const uint Sidestep = 0xead28fef;   // sidestep
     public const uint Smithing = 0x1ef53826;   // smithing
     public const uint Snowwalker = 0xb2b616d7;   // snowwalker
     public const uint Spellblade = 0xd0b08f1e;   // spellblade
+    public const uint SpikedShell = 0x6b8a427d;   // spiked_shell
     public const uint SteadyAim = 0x2c205fea;   // steady_aim
     public const uint SteadyFooting = 0xd8d6ad03;   // steady_footing
     public const uint Sunder = 0x2ec6c0af;   // sunder
+    public const uint ThrownTraps = 0x8d2d0de7;   // thrown_traps
     public const uint TigerCompanion = 0x96f8aeac;   // tiger_companion
     public const uint VeilOfNight = 0x7d921b5b;   // veil_of_night
     public const uint VenomBossBane = 0xe9e4ae71;   // venom_boss_bane
@@ -71,7 +80,7 @@ internal static class NodeIds
     public const uint Wandweaving = 0x7118c139;   // wandweaving
     public const uint WolfCompanion = 0x52d01443;   // wolf_companion
     public const uint DebugVitality = 0x1ec56834;   // debug_vitality (test build only)
-    public const uint GrabbingHook = 0xa10105c0;   // grabbing_hook (test build only)
+    public const uint FireEvocation = 0x454de2df;   // fire_evocation (test build only)
 }
 
 internal static class BuffIds
@@ -143,6 +152,8 @@ internal static class BuffIds
     public const uint FlurryTier8 = 0x975fbb97;   // flurry:tier8
     public const uint FlurryTier9 = 0x8f44a767;   // flurry:tier9
     public const uint FlurryTier10 = 0x05eb0b1a;   // flurry:tier10
+    public const uint FlurrySidestep = 0x818d65c6;   // flurry:sidestep
+    public const uint GrabbingHookRooted = 0xec6532e4;   // grabbing_hook:rooted
     public const uint MaimMaimed = 0x6ece59d9;   // maim:maimed
     public const uint MaimRend = 0xc30a7e82;   // maim:rend
     public const uint MaimRend2 = 0x57fd8199;   // maim:rend2
@@ -174,6 +185,7 @@ internal static class BuffIds
     public const uint SecondWindProc = 0x7d42af52;   // second_wind:proc
     public const uint Smithing = 0xaab456d5;   // smithing
     public const uint Spellblade = 0x5f45deb9;   // spellblade
+    public const uint SpikedShellSpikes = 0xa019b0c1;   // spiked_shell:spikes
     public const uint SteadyAimTier1 = 0x0426fdf9;   // steady_aim:tier1
     public const uint SteadyAimTier2 = 0xfe85aead;   // steady_aim:tier2
     public const uint SteadyAimTier3 = 0x93e914b5;   // steady_aim:tier3
@@ -182,6 +194,7 @@ internal static class BuffIds
     public const uint SunderWatch = 0x69943a36;   // sunder:watch
     public const uint SunderSundered = 0xb91e8894;   // sunder:sundered
     public const uint SunderCrushed = 0xf68d9b9d;   // sunder:crushed
+    public const uint ThrownTrapsVulnerable = 0x79adcd59;   // thrown_traps:vulnerable
     public const uint VeilOfNight = 0xe4cb8835;   // veil_of_night
     public const uint VenomPlunge = 0x9dc44bf3;   // venom_plunge
     public const uint VersatileCombatantPrimerSword = 0x053611b5;   // versatile_combatant:primer_sword
@@ -274,6 +287,8 @@ internal static class BuffGuids
     public static readonly Guid FlurryTier8 = new("b7cddb7f-4e91-47ba-9c69-dfdd92b021d0");   // flurry:tier8
     public static readonly Guid FlurryTier9 = new("0fe11c6a-1de3-474f-9de4-4698a27aae15");   // flurry:tier9
     public static readonly Guid FlurryTier10 = new("09e6ffbc-a272-4b7f-939a-06d689121049");   // flurry:tier10
+    public static readonly Guid FlurrySidestep = new("01a516a8-c8f3-48b3-b19e-f76e9aa11751");   // flurry:sidestep
+    public static readonly Guid GrabbingHookRooted = new("86ebcafe-8dac-439f-b5e4-2e803fd218e9");   // grabbing_hook:rooted
     public static readonly Guid MaimMaimed = new("f73c1d98-59b9-478f-afde-496aa7a1c3e1");   // maim:maimed
     public static readonly Guid MaimRend = new("c674c122-a4bb-48a5-987f-6a4c51a8b18f");   // maim:rend
     public static readonly Guid MaimRend2 = new("8f0bb8fa-9006-46ff-8ab2-d3ac1d00faa9");   // maim:rend2
@@ -305,6 +320,7 @@ internal static class BuffGuids
     public static readonly Guid SecondWindProc = new("08e54ab0-0765-4435-8649-7726a4ba86cb");   // second_wind:proc
     public static readonly Guid Smithing = new("a1495f1e-73b2-4fb3-b26e-ac3cc4090481");   // smithing
     public static readonly Guid Spellblade = new("687666a5-9775-4374-808f-3b4fdbc49e9e");   // spellblade
+    public static readonly Guid SpikedShellSpikes = new("9faf62d5-35b3-400e-840c-dc63488969ec");   // spiked_shell:spikes
     public static readonly Guid SteadyAimTier1 = new("6e35b272-b4c8-4403-ba8e-2de4dce03215");   // steady_aim:tier1
     public static readonly Guid SteadyAimTier2 = new("63cfa449-29a6-4a80-9f66-ad67ac04db8e");   // steady_aim:tier2
     public static readonly Guid SteadyAimTier3 = new("d6d42204-2b9f-46c5-b956-21d2ff429dd3");   // steady_aim:tier3
@@ -313,6 +329,7 @@ internal static class BuffGuids
     public static readonly Guid SunderWatch = new("d18f75cd-bd7f-4390-9184-725fb75dbc7a");   // sunder:watch
     public static readonly Guid SunderSundered = new("724e1b76-9e1e-46a5-a494-10485341d40f");   // sunder:sundered
     public static readonly Guid SunderCrushed = new("a46c7102-55b7-4cdb-ad70-40b8336681b9");   // sunder:crushed
+    public static readonly Guid ThrownTrapsVulnerable = new("999a75da-7ef1-43bd-b4c0-9b9062a948d3");   // thrown_traps:vulnerable
     public static readonly Guid VeilOfNight = new("57ee35ae-be72-40a9-96c3-0ce027155533");   // veil_of_night
     public static readonly Guid VenomPlunge = new("4b626452-b41c-446f-928e-6f24485cb009");   // venom_plunge
     public static readonly Guid VersatileCombatantPrimerSword = new("1b67bb3f-ea6b-46ce-8f69-48c1e3bb1090");   // versatile_combatant:primer_sword
@@ -334,4 +351,9 @@ internal static class BuffGuids
     public static readonly Guid WolfCompanionGen7 = new("85fd6e8b-21d3-471c-8537-a77dbcb69416");   // wolf_companion:gen7
     public static readonly Guid WolfCompanionMendFx = new("f8364695-18e9-4668-803c-0b439b4c488e");   // wolf_companion:mend_fx
     public static readonly Guid WolfCompanionCooldown = new("d9aa8425-f719-41fe-abec-c083e2116654");   // wolf_companion:cooldown
+}
+
+internal static class BuildKind
+{
+    public static readonly bool Test = false;   // built with --test
 }

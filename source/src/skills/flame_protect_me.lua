@@ -1,9 +1,9 @@
 -- Flame, protect me (Mage node, 2 levels, 3 points each)
 -- +1 physical and +1 magical armor per point of Spirit per level (level 2 = 2 x Spirit on both armors). Each level cuts
 -- damage taken by the Spirit amount (VERIFIED: 8 Spirit, the same hit 81 / 73 / 65 at level 0 / 1 / 2).
--- Docs: docs/skills/flame-protect-me.md
+-- Docs: docs/flameborn-skills/skills/flame-protect-me.md
 --
--- Built as data (Spellblade's pattern, skills/spellblade.lua; docs/skills/flame-protect-me.md; no DLL):
+-- Built as data (Spellblade's pattern, skills/spellblade.lua; docs/flameborn-skills/skills/flame-protect-me.md; no DLL):
 --   * node: a Rebound clone (any passive; its configs are unused), with our own program.
 --   * node program: every second fetchAttribute(Spirit) (sint32; Spirit = Spirit_Base + Spirit_Flame_Base, OBSERVED
 --     attributes.jsonl) -> the same number as a uint32 -> applyAttributeValue(Add) on ArmorPoints_Physical_Adder and

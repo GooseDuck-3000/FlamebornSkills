@@ -1,10 +1,13 @@
 ![Flameborn Skills](source/assets/icons/banner_split_1.png)
 # Flameborn Skills
-A skill tree overhaul for **Enshrouded**: 67 new skills placed into the game's own skill tree, a few vanilla skills
+A skill tree overhaul for **Enshrouded**: 76 new skills placed into the game's own skill tree, a few vanilla skills
 reworked, and some bugfixes thrown in for good measure. More to come, actively maintained and developed. Balanced around more enemy density and more boss health world options. Needs **Kiln**, just install the mod via the launcher!
 
-> [!IMPORTANT]
-> **Now with Multiplayer support!**
+<div align="center">
+
+### 🟣 Now with Multiplayer support! 🟣 Now with support for all languages! 🟣
+
+</div>
 
 > [!WARNING]
 > **Important if you're updating from 1.0.5!!**
@@ -38,17 +41,18 @@ It also doesn't really contain valuable buffs or bonuses. Well now it has both b
 | New skill | Effect |
 |---|---|
 | Scavenger Bane | +5%/10%/15% damage against Scavengers. |
-| Rat King | Melee, bow and throwable hits have a 5%/8%/11% chance to summon a Rat that fights for you for 15 s. |
+| Rat King | Melee, bow and throwable hits have a 5%/8%/11% chance to summon a Rat that fights for you for 20 s. |
 | Rat Mischief | Rat King can keep 1/2/3 more rats at a time. |
+| Murder of Crows | When you enter combat, 1/2/3 Crows swoop in and fight for you until combat ends. |
 | Boar Companion | Summon a Boar of your level: a tank that draws enemies to itself. |
 | Wolf Companion | Summon a Wolf of your level: a balanced companion. |
 | Tiger Companion | Summon a Sabertooth of your level: high damage, draws less attention. |
 | Mend Pet | Bandaging yourself also heals your companion: 4% of its Health per second for 10 s, plus 0.1% per level of yours (at most 8%). |
+| Thrown Traps | Craft Throwing Snap Traps at the Workbench: they snap shut on the first enemy, damage and stun it, and lower all its physical and elemental resistances by 15% for 15 s. Damage grows with your level, Strength and Dexterity. |
 
-One companion at a time. Summon and call it back with the Skill key while holding a bow, out of combat.
+One companion at a time. Summon and call it back with the Skill key while holding a bow, out of combat. Call it twice within 5 seconds to send it away.
 
 ### ![alt text](source/assets/icons/label_ranger_32_nodes-1.png)
-
 In vanilla ranger suffers from one big problem; "Explosive arrows rule, other arrows drool". Explosive Arrow Ranger is probably the most degenerate build in the game from a gameplay perspective (*maybe* tied with Wizard blizzard/PoF spam). The problem as I see it is that none of the other arrow types reach even a fraction of the sustained damage, crowd control, and burst of explosive arrows. While i initially set out to nerf Ranger (targeting explosive arrows specifically), Ranger actually ended up being one of the classes with the most new additions. The central idea here is simple: Reduce the power level of explosive arrows *slightly*, while giving the Ranger other tools and ways of dealing AoE damage that are also useful to other classes. The new tools are especially more party-play friendly, and are aimed at enabling better multiclassing for melees. 
 
 | New skill | Effect |
@@ -62,12 +66,14 @@ In vanilla ranger suffers from one big problem; "Explosive arrows rule, other ar
 | Quickdraw | For 3 s after a dodge, your bow draws 15%/30%/45% faster. |
 | Steady Aim | Holding full draw: +20% damage, +20% more per second held, up to +100%. |
 
+
 ### ![alt text](source/assets/icons/label_assassin_32_nodes-1.png)
 Assassin is very weak in vanilla. Daggers are outmatched in damage by almost all other builds, stealth is a borderline completely useless mechanic,  and daggers don't have a strong identity. From this the approach becomes clear; Buff the damage output slightly, put something useful on Sneak Attack, and lean into the dagger identity of fast hits, hit and run, and poison. Assassin also gets easy access to a few more interesting movement options.
 
 | New skill | Effect |
 |---|---|
 | Flurry | Each dagger hit grants +1 Dexterity for 1/2/3 s, up to +10. Each point is +5% bow and dagger damage. |
+| Sidestep | Requires Flurry: each dodge grants a stack of it. Works with Strategic Maneuver, not with Blink. |
 | Focus Gain: Daggers | +1 Focus per hit with daggers. |
 | Dice and Slice | After a bow crit, your next melee attack within 10 s deals 50% more damage. |
 | Venom Bane | Venomous Blades poison deals 15% more damage to bosses. |
@@ -87,24 +93,25 @@ In vanilla this serves almost exclusively as a secondary tree for casters. My ap
 | Cryomancy | Eternal Ice Arrows and Ice Bolt encrust in frost: -50% movement speed for 8 s. Combines with other elements for special effects. |
 
 ### ![alt text](source/assets/icons/label_wizard_32_nodes-1.png)
-Wizard is my favorite playstyle, but it suffers from some of the same degeneracy that Ranger does. The optimal strategy is to stay at the edge of casting range, and spamming blizzard/pof. While i haven't actually made large additions to the Wizard yet, some of this two-spell-spam is softened by the addition of the elemental combos in the trickster tree. Still WIP, i'm going to add more stuff to wizard to give them a reason to use other spells.
+Wizard is my favorite playstyle, but it suffers from some of the same degeneracy that Ranger does. The optimal strategy is to stay at the edge of casting range, and spamming blizzard/pof. While i have only made a few smaller additions to the Wizard for now, some of this two-spell-spam is softened by the addition of the elemental combos in the trickster tree. Still WIP, i'm going to add more stuff to wizard to give them a reason to use other spells.
 
 | New skill | Effect |
 |---|---|
 | Concentration | Cancelling a staff spell keeps its casting progress for 5 s. Mages can now dodge. |
+| Levitation | Casting a staff spell in the air slows your fall. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast (10 Mana per second). |
 
 ### ![alt text](source/assets/icons/label_healer_32_nodes-1.png)
-Not really a full-fledged tree in vanilla, in my opinion. Like Trickster, its problem is that is just Wizard bonuses in disguise. It lacks a strong identity and is mostly comprised of generic "good skills", such as water aura and scaling health per INT. This tree will be getting more bonuses to strengthen its identity as a team- or summon-focused support, but for now the changes to it are fairly minimal, besides layout changes and a few separate (good!) additions.
+Not really a full-fledged tree in vanilla, in my opinion. Like Trickster, its problem is that is just Wizard bonuses in disguise. It lacks a strong identity and is mostly comprised of generic "good skills", such as water aura and scaling health per INT. This tree will be getting more bonuses to strengthen its identity as a team- or summon-focused support/caster, but for now the changes to it are fairly minimal, besides layout changes and a few separate (good!) additions.
 
 | New skill | Effect |
 |---|---|
 | Combat Medicine | Being hit no longer interrupts your bandages. |
+| Conjuration: Totems | Your Totems deal 7%/14%/21% more damage and last 3/4/5 s longer. |
 | Flame, protect me | +1/+2 physical and magical armor per point of Spirit. |
 
 ### ![alt text](source/assets/icons/label_battlemage_32_nodes-1.png)
 >"And you call it a 'Battlemage' despite the fact it's obviously a wander?"  
 >"uhh Yes!"  
-
 Battlemage tree retains all its wand bonuses but also gains a few skills that explicitly target the 1h Melee/Caster playstyle.
 
 | New skill | Effect |
@@ -112,6 +119,7 @@ Battlemage tree retains all its wand bonuses but also gains a few skills that ex
 | Wandweaving | Your wands fire 8%/16%/24% faster. |
 | Spellblade | One-handed weapon damage gains +3%/4%/5% per point of Intelligence. |
 | Arcane Charge | Each melee hit shortens your next spell's charge time by 1%/2%/3%, up to 20 stacks (20%/40%/60%). They last until you hit a staff spell. |
+| Rapid Blink | Requires Blink: you can move, jump, block and attack again 55% sooner after a Blink, and chain Blinks faster while moving (10 Mana per Blink). |
 
 ### ![alt text](source/assets/icons/label_guardian_32_nodes-1.png)
 Vanilla guardian is to melee what trickster is to caster; A tree that contains just a few "must have" skills for melee builds, with no strong identity of its own. My approach here was to lean into the paladin class fantasy giving 1h/shield its own specific damage avenue via a shield-parry skill, and putting the new battlemage nodes close to it.
@@ -122,6 +130,7 @@ Vanilla guardian is to melee what trickster is to caster; A tree that contains j
 | Evasive Strike | Your Evasion Attack dashes further forward, with every melee weapon. |
 | Momentum | Each consecutive hit grants a stacking +2% damage and +3% melee attack speed bonus, up to +20% / +30%. Taking damage resets it, and it times out after 8s of no hits. |
 | Consecrated Ground | Parrying with a Shield or Ward sets the ground beneath you ablaze: enemies inside burn twice per second, scales with parry power (10s internal cooldown). |
+| Spiked Shell | Blocking with a Shield deals 25%/50%/75% of your physical armor as blunt damage to the attacker and makes it flinch. |
 
 ### ![alt text](source/assets/icons/label_warrior_32_nodes-1.png)
 Again a tree with a fairly narrow spectrum of bonuses. Warrior now contains a few new nodes meant to differentiate, and give incentive to use, the games different weapon types.
@@ -156,6 +165,7 @@ A lacklustre tree with a couple of non-negotiables for melee builds. It has had 
 | Crash Down: Talons | Crash Down with Venomous Blades daggers always poisons. |
 | Second Wind | When a hit drops you below 20% Health, you spend your Stamina and Mana down to 20% and regain 3 Health per point spent (3 min cooldown). |
 | Recovery / Rapid Recovery | While injured, regenerate 1 Health per 2 points of Constitution every 2 s. Rapid Recovery raises it to 2/3/4 Health. |
+| Breathing Technique | Your stamina regeneration builds up to full speed in 25%/50%/75% less time. |
 
 ### Generic or skills between trees
 | New skill | Effect |
@@ -165,18 +175,26 @@ A lacklustre tree with a couple of non-negotiables for melee builds. It has had 
 | Aerobatics | Your glider turns 10%/20%/30% faster. |
 | Veil of Night | At night you move 5%/10%/15% faster and enemies notice you 5%/10%/15% less. |
 | Hook Dash (linked to Giant Slayer) | The Giant Slayer Hook pulls you to any ground enemy, not only large ones. |
+| Grabbing Hook (linked to Grounding Hook) | The Grounding Hook pulls any enemy to you, not only flying ones, and faster. Pulled enemies are rooted for 2 s. Hook Dash takes precedence. |
 | Melody of the Sun | Playing an instrument at night, sheltered and warm, passes the night like sleeping. |
 | Melody: Heartseeker | Playing an instrument for 10 s grants a 30 min bonus: +2 / 4 / 6% critical chance with a Common / Rare / Epic instrument, and +5 / 10% critical damage with a Rare / Epic one. |
 
 ### Vanilla skills changed
-More nerfs and buffs will be added after Christmas.
-
 | Skill | Change |
 |---|---|
-| Begone! | With a wand or staff, the Skill key throws the magic punch. |
+| Begone! | With a wand or staff, the Skill key throws the magic punch. Costs 50 Mana (was 30). |
 | Power Parry | Text only: the tooltip now says that it fills the enemy's stun bar faster. |
 | Kick | Pushes back and sends enemies flying. Use around ledges for memes. |
 | Sneak Attack | Entering combat also grants Ambush: +100% dagger damage and +50% movement speed for 5 s (45 s cooldown). |
+| Barbarian's Path | The two-handed damage bonus (+5% per level) now covers greatswords too. |
+| Titan Edge | With a two-handed melee weapon in hand: +1%/2%/3% critical chance and +5%/10%/15% critical damage. Replaces the greatsword damage bonus, which is part of Barbarian's Path now. |
+| Heavy Hitter | Two-handed melee weapons attack 12% faster (was 10%). |
+| Terror | 15% stun chance per level (was 20%). |
+| Echoing Explosives | 20% chance for a second explosion with 40% damage (was 40% chance, 50% damage). |
+| Swiftshot Sustenance | Dagger kills can spawn a Stamina Orb too, not only bow kills. |
+| Fisherman's Resolve | +7 Fishing Endurance per level (was 5), and 5 more seconds of breath under water per level. |
+| Ranger | Renamed to Wingfoot, the effect stays the same. |
+| Wet Dog, Soaked Dog, Wanderlust | Cost 2 skill points (was 3). |
 
 ### Vanilla bugfixes
 More to come as i find them. 
@@ -189,6 +207,7 @@ More to come as i find them.
 | Bronze Poison Arrows count as regular arrows; every other poison arrow is a special one. | They are special arrows: Multi Shot Trigger works with them instead of Multi Shot. | Always |
 | Begone!'s punch costs 30 Mana, but its hand glow and trail only show with 55 or more. | The punch and its effects need the same amount (50 Mana, Flameborn Skills' cost for Begone!). | With Begone! |
 | Any hit the game counts as yours ends your bandage's healing, including hits on your animal companion. | Hits on your companion no longer end it. With Combat Medicine, hits on you don't either. | With Mend Pet or Combat Medicine |
+| Pulling an enemy to you with the grappling hook usually skips your character's animation when you stand on the ground. | The animation plays on the ground too, as it does in the air. | Always |
 
 ### Install
 1. Install Kiln.
@@ -196,37 +215,29 @@ More to come as i find them.
 3. Start the game.
 **Always take backups when modding.** Kiln does this automatically for characters AND worlds. But I still recommend this (you never know).
 To uninstall, delete the mod via the Kiln launcher. To play with the vanilla tree without uninstalling, switch the mod off in Kiln, you won't lose skill points as the vanilla game will simply give you a full respec (for free!).
-
 ### Compatibility
 **[color=#00FF00]Spellblade (Kiln mod):[/color]** both mods run and work together! Cykelfar, the creator of Spellblade has a compatibility patch available under downloads on the [nexusmods page](https://www.nexusmods.com/enshrouded/mods/551). 
 
-**[color=#FFFF00]Ascension (ShroudLink mod):[/color]** both mods run together, but Ascension's **Paragon** tab currently shows the normal skill tree instead of the Paragon tree. Ascension itself still works: its points, attribute points and the MODS page are fine, you just can't see or buy Paragon skills on that tab. This happens with any Kiln mod that changes the game's skill tree (Spellblade too), not just this one. It's a clash between Kiln's skill-tree page and ShroudLink's addon, and it's been reported to the Kiln team. 
+**[color=#00FF00]Find - Base Storage and Skill Search (Kiln mod):[/color]** both mods run and work together! Greeneye's mods work with Kiln, just follow the installation instructions on the [nexusmods page](https://www.nexusmods.com/enshrouded/mods/200). 
+
+**[color=#00FF00]Ascension (ShroudLink mod):[/color]** both mods run and work together! Kiln has added support for the Ascension tree. Requires the latest version of Kiln and Ascension. 
 
 ### Coming soon!
 I'm working on this mod actively, so more stuff will come soon:
-- Cross-mod support
 - Item bonuses to skills from this mod on vanilla items
 - A few item/spell tweaks
 - More nodes (!!) to enable even cooler multiclassing  
-  - More beastmaster stuff  
-  - Improvements to mage  
-  - Bomb expansion  
-  - More goodies for melee  
-  - Sneak attack rework  
-  - Healer becomes a true support class  
-
+- More beastmaster stuff, Improvements to mage, Bomb expansion, More goodies for melee, Healer becomes a true support class
 ### Bug reports
 To report a bug turn on
 **DLL debug logging**, and give me the log. 
-
 Multiplayer has been tested, but might not be perfect yet. If you encounter issues, let me know!
-
 ### Credits
 - **[Kiln](https://github.com/frostdev-ops/kiln)**, massive shoutout to the Kiln team, without them this wouldn't be possible.  
 - **[ShroudForge](https://shroudforge.net)**, the mod loader that helped me get started on this project, and without which this mod would also not have happened.
 - Icons: the game's own icons, free RPG icon packs, and icons from Obsidian Entertainment's Pillars of Eternity II: Deadfire (i recommend this game a lot btw), as well as Larian Studios' Baldur's Gate 3 (also just fantastic).
-- **Translators**
-  - French: Styx and Vryx (and thank you for testing!)
 
+**Translators**
+* French: Styx and Vryx (and thank you for testing!)
 ### License
 [MIT](LICENSE). Enshrouded and its assets belong to Keen Games; this mod is not affiliated with or endorsed by them.

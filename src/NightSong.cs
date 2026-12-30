@@ -10,7 +10,7 @@
 // (flameborn-skills:nightsong) when it changes, and every 2 s while it is above 0 (for a player who joins meanwhile).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): with no owner
 // on the server, one owner check per read.
-// Docs: docs/skills/bard-skills.md; docs/kiln-port.md "Batch 10"
+// Docs: docs/flameborn-skills/skills/bard-skills.md; docs/flameborn-skills/kiln-port.md "Batch 10"
 namespace FlamebornSkills;
 
 using Kiln;

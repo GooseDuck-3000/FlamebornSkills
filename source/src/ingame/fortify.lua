@@ -9,7 +9,7 @@
 -- disagreed). This module only
 -- reports which of the three nodes are owned (and the player's entity id): one UnlockedSkillNodes read per second for all
 -- three (hotkey.owned_many), a DLL call only when something changed. Nothing per update, no logging of its own.
--- Research and addresses: docs/skills/fortified.md.
+-- Research and addresses: docs/flameborn-skills/skills/fortified.md.
 local log = require("lib.log")
 local native = require("native.bridge")
 local enemy_scan = require("ingame.targets")

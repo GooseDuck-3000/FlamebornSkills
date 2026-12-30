@@ -1,10 +1,10 @@
 -- Rat King (Neutral node, Beastmaster group; 3 levels): every hit with a melee weapon, a bow or a throwable has a
--- chance (2 % + 3 % per level: 5 / 8 / 11 %) to summon a rat that fights for you for 15 s. RAT_BASE rat at a time; each level of Rat
+-- chance (2 % + 3 % per level: 5 / 8 / 11 %) to summon a rat that fights for you for 20 s. RAT_BASE rat at a time; each level of Rat
 -- Mischief (skills/rat_mischief.lua) allows one more (up to RAT_MAX). Spawn effect: the necromancy gem's summon VFX at the hit
 -- enemy's feet. On hit, not on kill: fits the Beastmaster (and boss fights) better. VERIFIED.
--- Docs: docs/skills/rat-king.md
+-- Docs: docs/flameborn-skills/skills/rat-king.md
 --
--- Built after the vanilla Necromancer (node 2500131673, program bfcd8d16, docs/skills/rat-king.md):
+-- Built after the vanilla Necromancer (node 2500131673, program bfcd8d16, docs/flameborn-skills/skills/rat-king.md):
 --   * node: Necromancer clone; its chance config 3726022082 scaled to CHANCE_PER_LEVEL; a config only multiplies, so the
 --     program adds CHANCE_BASE before the roll;
 --   * program: patched copy of bfcd8d16 (the node runs it): hit stream -> my hit (the killing-blow check reads $always) -> target is a root entity
@@ -14,7 +14,8 @@
 --     most RAT_MAX rats live at once (a rat killed early frees its slot only when its lifetime would end);
 --   * rat: copy of a vanilla rat template with Faction PlayerAlly, plus LifeTime (RAT_LIFE_NS) and DoNotSave taken
 --     from the Skull Companion (Player_Companion_FlyingSkull_NecromancerSkill: Faction PlayerAlly, LifeTime 60 s,
---     DoNotSave, CopyParentLevel), random loot off (docs/mechanics/templates-and-summons.md#how-to).
+--     DoNotSave, CopyParentLevel), random loot off (docs/mechanics/templates-and-summons.md#how-to);
+--   * health: the wild rat's for its level + a flat 2000, given at the spawn (src/Pets.cs, Kiln's Combat.RaiseMaxHealth).
 local NECROMANCER = 2500131673
 local NECRO_PROGRAM = "bfcd8d16-dc8a-40b6-92c2-d925a4b965c9"
 local SKULL_COMPANION = "bcdbe0d5-8d17-442b-9c45-9d0971923d7b"
@@ -27,7 +28,7 @@ local CHANCE_BASE = 0x3CA3D70A   -- float 0.02
 local CHANCE_PER_LEVEL = 0.03
 local RAT_BASE = 1   -- rats without Rat Mischief
 local RAT_MAX = 4    -- with Rat Mischief level 3
-local RAT_LIFE_NS = 15 * 1000000000
+local RAT_LIFE_NS = 20 * 1000000000
 -- keen::WeaponCategoryType bits: 0-3 one-handed (axe, club, sword, weapon), 4 bow, 7-10 two-handed (axe, club,
 -- hammer, greatsword), 12 throwable, 13 dagger. Not: 5 staff, 6 wand, 11 fists, 14 skill, 15 gem.
 local RAT_WEAPONS = 0x379F
@@ -40,7 +41,7 @@ local MISCHIEF = {}
 for i = 1, RAT_MAX - RAT_BASE do MISCHIEF[i] = ids.guid_for("rat_mischief:level" .. i .. ":buff") end
 -- The necromancy gem's summon effect (devscan), spawned where the rat appears.
 local SPAWN_VFX = "9852b802-6210-4122-82f6-d2bf5e0c277a"   -- VFX_Player_Companion_Skeleton_GemOfNecromancy_Spawn
--- The rat's lifetime: the LifeTime component (RAT_LIFE_NS), VERIFIED (gone at 15 s) once the rat may die again
+-- The rat's lifetime: the LifeTime component (RAT_LIFE_NS), VERIFIED (gone when it is up) once the rat may die again
 -- (Actor.allowDeathSequence true); no timer buff needed.
 -- Attacks (charge only, no scratch): the rat arsenal 374bcb56 (research arsenals.jsonl) has the bite
 -- 9e74e442 (1 m, selected at 0-5 m) and the leap fd0c8823 (3 m, selected at 5-10 m with a clear path), one cooldown
@@ -108,7 +109,7 @@ return {
         name = { En_Us = "Rat King" },
         -- %k = the config at the current level; the 2 is CHANCE_BASE, which the config does not hold
         description = { En_Us = "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that "
-            .. "fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more." },
+            .. "fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more." },
         per_level = { En_Us = "<b>%k</b> chance per level" },
         configs = { { config_id = 3726022082, scale_factor = CHANCE_PER_LEVEL } },
         program = { patch = "hits" },
@@ -166,13 +167,15 @@ return {
         templates = {
             {
                 name = "rat", source = RAT_TEMPLATE, expect_name = RAT_NAME,
+                -- an ally is no target for the grappling hook (docs/mechanics/hookshot.md Fact 19)
+                remove = { "keen::ecs::HookShotAnchorSubEntity" },
                 set = {
                     { component = "keen::ecs::Faction", field = "faction", value = "PlayerAlly" },
                     { component = "keen::ecs::RandomLoot", field = "disableRandomLoot", value = true, optional = true },
                     -- charge only (our arsenal copy above)
                     { component = "keen::ecs::EnemyArsenalReference", field = "arsenal", value = ARSENAL },
                     -- Fighting like a summon, not a wild rat (a wild rat waits long before attacking and screeches first).
-                    -- Values compared with the attacking skeleton companion (docs/skills/rat-king.md):
+                    -- Values compared with the attacking skeleton companion (docs/flameborn-skills/skills/rat-king.md):
                     -- Attack rhythm (rats clung to the enemy's feet with 1 s / 1.5 m; the wild rat paces
                     -- at 3 m and strikes every 3 s): pace at about 2.25 m (more variation), strike every 1.5 s.
                     { component = BEHAVIOR, path = "combatSetup.cooldownGroups[1].cooldown.value", value = 1500000000 },

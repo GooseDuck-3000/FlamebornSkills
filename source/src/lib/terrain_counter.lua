@@ -1,5 +1,5 @@
 -- Terrain counter (shared by Marshwalker and Snowwalker: one node per terrain, more terrains may come with a DLC): a node program that cancels part of the movement penalty of the terrain debuff the player stands in.
--- Mechanic: docs/mechanics/buffs-and-attributes.md ("Terrain debuffs"). Skills: docs/skills/marshwalker.md, docs/skills/snowwalker.md.
+-- Mechanic: docs/mechanics/buffs-and-attributes.md ("Terrain debuffs"). Skills: docs/flameborn-skills/skills/marshwalker.md, docs/flameborn-skills/skills/snowwalker.md.
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): runs only for
 -- owners, in the game's VM, every 100 ms; no Lua, no DLL.
 --

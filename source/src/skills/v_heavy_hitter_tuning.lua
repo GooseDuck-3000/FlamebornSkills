@@ -1,5 +1,5 @@
 -- Heavy Hitter tuning (VANILLA skill change). PARKED: not loaded (commented out in skills/_list.lua) until the balancing
--- pass (docs/balance.md); vanilla Heavy Hitter ships unchanged.
+-- pass (docs/flameborn-skills/balance.md); vanilla Heavy Hitter ships unchanged.
 -- Idea: two-handed melee weapons are slightly underpowered; raise the vanilla node's attack speed bonus. No node of our
 -- own; build/attack_speed.lua scans the attack sequences.
 -- Docs: docs/mechanics/attack-speed-and-animation.md

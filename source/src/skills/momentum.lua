@@ -2,7 +2,7 @@
 -- Each consecutive hit on an enemy adds a stack, up to 10: +2 % damage per stack (this file) and +3 % melee attack
 -- speed per stack (ingame/attack_speed.lua reads the highest tier buff and reports it to the DLL's per-player
 -- follow-up slots). Taking damage resets the stacks; they also end 8 s after the last hit.
--- Docs: docs/skills/momentum.md
+-- Docs: docs/flameborn-skills/skills/momentum.md
 --
 -- How: the damage part is the node's own Impact program (no Lua, no DLL), run every frame over forEachHitEvent:
 --   * hit taken: a hit on the player (targetRootEntity = root) that cost health (healthChange ~= 0). Blocked and

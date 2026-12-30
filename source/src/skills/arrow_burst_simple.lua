@@ -4,7 +4,7 @@
 -- Fossilized Bone (Ivory), Iron, Steel, Golden Steel, Obsidian, Moonstone, Celestium, and every arrow that fires the bone
 -- projectile (Bone, Blunt, Bone Eternal: one shared template, Projectile_Player_ArrowT2_Bone). Arrow Burst (bought behind
 -- this node) adds the elemental and poison arrows.
--- Docs: docs/skills/arrow-burst.md
+-- Docs: docs/flameborn-skills/skills/arrow-burst.md
 -- Built as data, no scan, no Lua, no DLL; nothing runs until an arrow lands:
 --   * node: a clone of Echoing Explosives (530860338), a flag; id_guid so the patched programs can check it.
 --   * the burst grid (shared: Arrow Burst's patches spawn it too), lib/arrow_burst_code.lua: per tier (weak spot x1.5 / x2 /

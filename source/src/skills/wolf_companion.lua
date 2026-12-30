@@ -1,8 +1,8 @@
 -- Wolf Companion (Neutral node, Beastmaster capstone): ONE permanent wolf ally of the player's level, the Balanced pet
 -- of the trio (Boar = Tank, Wolf = Balanced, Tiger = DPS; docs/data/enemy-stats.md "Current values"). VERIFIED.
 -- Skill key (default G) with a bow in hand: out of combat and no companion -> summon; companion alive and out of combat ->
--- recall (put in front of the player).
--- Docs: docs/skills/wolf-companion.md
+-- recall (put in front of the player); a second recall within 5 s dismisses it.
+-- Docs: docs/flameborn-skills/skills/wolf-companion.md
 --
 -- Shared companion machinery: node_program, shared_buffs, pet_program (wolf_ai), whistle_sound,
 -- call_fx_template (howl_fx), and ASSIST_SET live in lib/pets.lua and are hosted here so every shared GUID keeps the
@@ -15,7 +15,7 @@ local VENOMOUS_BLADES = 1985702775
 local TOTEM_FIRE = "a5035522-fa03-4b5c-874a-24ea87a0e405"        -- Base_Prop_Player_Ally_Totem_Projectile_Fire
 local SPAWN_VFX = "9852b802-6210-4122-82f6-d2bf5e0c277a"         -- VFX_Player_Companion_Skeleton_GemOfNecromancy_Spawn
 local SKELETON_SPELL_1 = "3fce9d9b-fc72-4400-afbe-d966a062b27d"  -- Player_Companion_Lesser_Skeleton_Weakling_Necromancy_Spell_1
--- The wild wolf (devscan; docs/skills/wolf-companion.md)
+-- The wild wolf (devscan; docs/flameborn-skills/skills/wolf-companion.md)
 local WOLF_TEMPLATE, WOLF_NAME = "54c99a9f-d6d1-4cd9-84bb-dd001915ca98", "Enemy_Wildbeast_Wolf_hook_AG2"
 local BEHAVIOR = "keen::ecs::Enemy01BehaviorState"
 local LOCO = "keen::ecs::Locomotion"
@@ -69,7 +69,7 @@ return {
         name = { En_Us = "Wolf Companion" },
         description = { En_Us = "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat "
             .. "to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to "
-            .. "call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> "
+            .. "call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> "
             .. (TESTING and "20 seconds (test value)" or "60 seconds") .. " after each summon, shared by all companions. "
             .. "The wolf leaves when you leave the world." },
         -- shared companion buffs, pet AI program, whistle sound, and call FX live in lib/pets.lua
@@ -98,6 +98,8 @@ return {
             pets.call_fx_template(),
             {
                 name = "wolf", source = WOLF_TEMPLATE, expect_name = WOLF_NAME,
+                -- an ally is no target for the grappling hook (docs/mechanics/hookshot.md Fact 19)
+                remove = { "keen::ecs::HookShotAnchorSubEntity" },
                 set = concat(TARGET_SWITCHING and TARGET_SWITCH_SET or {}, ASSIST_TARGET and pets.ASSIST_SET or {},
                     pets.role_stats({
                         health_scale = 0.90,

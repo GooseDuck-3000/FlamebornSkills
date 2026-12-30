@@ -1,6 +1,6 @@
 -- Boar Companion (Neutral node): the Tank pet of the trio (Boar = Tank, Wolf = Balanced, Tiger = DPS;
 -- docs/data/enemy-stats.md "Current values"). VERIFIED.
--- Docs: docs/skills/boar-companion.md
+-- Docs: docs/flameborn-skills/skills/boar-companion.md
 --
 -- Summoned like the wolf (Skill key, bow in hand, out of combat), and on its own: no Wolf Companion needed. With both nodes
 -- owned only the boar comes (Wolf Companion's node program stands down while this node is owned, lib/pets.lua).
@@ -61,7 +61,7 @@ return {
         name = { En_Us = "Boar Companion" },
         description = { En_Us = "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a "
             .. "<b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat "
-            .. "to call your boar to you. You can only have one companion.\n\n"
+            .. "to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n"
             .. "<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world." },
         -- the shared summon effect with the whistle (SPAWN_VFX has no sound)
         -- attention -0.2 on top of the 1.0 the copied component starts at: total 0.8, above the player (0) and the Wolf (0),
@@ -90,6 +90,8 @@ return {
         templates = {
             {
                 name = "boar", source = BOAR_TEMPLATE, expect_name = BOAR_NAME,
+                -- an ally is no target for the grappling hook (docs/mechanics/hookshot.md Fact 19)
+                remove = { "keen::ecs::HookShotAnchorSubEntity" },
                 set = concat(pets.ASSIST_SET, pets.role_stats({
                     health_scale = 1.30,
                     stamina_scale = 1.00,

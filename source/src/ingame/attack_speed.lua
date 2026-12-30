@@ -1,7 +1,7 @@
 -- Per-player attack speed: the ONE owner of the melee attack speed bonus. Adds up every
 -- contributor into one total per player and sends it to the DLL (native/src/attack_speed.cpp), which scales that
 -- player's own combo follow-up slots: next attack at original / (1 + total). Nothing shared is written (never edit the shared attack
--- sequences; docs/skills/cornered-beast-indomitable.md).
+-- sequences; docs/flameborn-skills/skills/cornered-beast-indomitable.md).
 --
 -- Contributors (additive):
 --   * Momentum (slug momentum): +3 % per tier I-X (the tier buffs of skills/momentum.lua);

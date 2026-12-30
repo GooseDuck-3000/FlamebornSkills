@@ -22,7 +22,7 @@
 // same in the client and the server exe (build 27410447 / 27410843).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): per hook target
 // candidate, a few compares; IsUnlocked calls only for an enemy anchor of a pull type, and only while someone owns either node.
-// Docs: docs/skills/hook-dash.md, docs/skills/grabbing-hook.md, docs/mechanics/hookshot.md; docs/kiln-port.md "Batch 10";
+// Docs: docs/flameborn-skills/skills/hook-dash.md, docs/flameborn-skills/skills/grabbing-hook.md, docs/mechanics/hookshot.md; docs/flameborn-skills/kiln-port.md "Batch 10";
 // docs/data/sigdb-fragment.md
 namespace FlamebornSkills;
 
@@ -39,7 +39,9 @@ internal static unsafe class HookDash
     private static readonly long[] RingEntity = new long[Ring];   // anchor entity + 1 (0 = empty)
     private static readonly byte[] RingType = new byte[Ring];     // the decided type
     private static readonly long[] RingAt = new long[Ring];
+    private static readonly byte[] RingOriginal = new byte[Ring]; // the anchor's own type
     private static int _next;
+
     [ThreadStatic] private static uint t_attachEntity;
     private static Logger? _log;
     private static int _logged;
@@ -86,14 +88,14 @@ internal static unsafe class HookDash
         {
             *(byte*)(r.Rbp + TypeSlot) = PullSelf;
             r.R8 = PullSelf;
-            Remember((uint)r.Rdi, PullSelf);
+            Remember((uint)r.Rdi, PullSelf, type);
         }
         else if (_isUnlocked(NodeIds.GrabbingHook, r.Rdx, r.Rcx) != 0)
         {
             *(byte*)(r.Rbp + TypeSlot) = PullTarget;
             r.R8 = PullTarget;
             *(byte*)(r.Rsp + 0x20) = 1;   // gated as a flying enemy: needs Grounding Hook (a ground pull target needs a node the tree lacks)
-            Remember((uint)r.Rdi, PullTarget);
+            Remember((uint)r.Rdi, PullTarget, type);
         }
     }
 
@@ -114,7 +116,20 @@ internal static unsafe class HookDash
             _log?.Info($"hook dash: attach to entity {entity}: type {type} -> {(want == PullSelf ? "pull yourself" : "pull the target")}");
     }
 
-    private static void Remember(uint entity, byte type)
+    internal enum Decision { None, Dash, Grab }   // Dash: only where the anchor itself says "pull the target"
+
+    /// <summary>What was decided for this anchor in the last seconds (any thread).</summary>
+    internal static Decision Decided(uint entity)
+    {
+        long key = entity + 1L, now = Environment.TickCount64;
+        for (int i = 0; i < Ring; i++)
+            if (Volatile.Read(ref RingEntity[i]) == key && now - Volatile.Read(ref RingAt[i]) < RememberMs)
+                return Volatile.Read(ref RingType[i]) == PullTarget ? Decision.Grab
+                    : Volatile.Read(ref RingOriginal[i]) == PullTarget ? Decision.Dash : Decision.None;
+        return Decision.None;
+    }
+
+    private static void Remember(uint entity, byte type, byte original)
     {
         if (entity == 0) return;
         long key = entity + 1L, now = Environment.TickCount64;
@@ -122,11 +137,13 @@ internal static unsafe class HookDash
             if (Volatile.Read(ref RingEntity[i]) == key)
             {
                 Volatile.Write(ref RingType[i], type);
+                Volatile.Write(ref RingOriginal[i], original);
                 Volatile.Write(ref RingAt[i], now);
                 return;
             }
         int k = (Interlocked.Increment(ref _next) & int.MaxValue) % Ring;
         Volatile.Write(ref RingType[k], type);
+        Volatile.Write(ref RingOriginal[k], original);
         Volatile.Write(ref RingAt[k], now);
         Volatile.Write(ref RingEntity[k], key);
     }

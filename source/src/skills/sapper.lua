@@ -1,9 +1,9 @@
 -- Sapper (Neutral node, 3 levels, 1 point each)
 -- Explosive powder balls (T1/T3/T4) deal 12 % more damage to terrain per level: they dig 12 / 24 / 36 % harder. VERIFIED
 -- (6 throws instead of 7).
--- Docs: docs/skills/sapper.md
+-- Docs: docs/flameborn-skills/skills/sapper.md
 --
--- Built as data (docs/skills/sapper.md; no DLL, no Lua at runtime):
+-- Built as data (docs/flameborn-skills/skills/sapper.md; no DLL, no Lua at runtime):
 --   * node: a Quick Charge clone (a 3-level passive, as Quickdraw), 1 point per level; config 168593383 = 0.12 per
 --     level (the tooltip's %k; the node program tells the level by it).
 --   * node program (lib/level_markers.lua): every second, the hidden marker of the current level on the player ("lvl1" / "lvl2" / "lvl3", 3 s), the
@@ -26,7 +26,7 @@ local HANDLE = 4294901760
 
 -- The baseline: the crater program's own DamageTerraformingSetup default, the same for all three tiers. Vanilla
 -- digs with it, not with the templates' config (3000 .. 25): a test with very hard 250 (10 x the config) needed ~14
--- throws where vanilla needs 7, so vanilla ~ 2 x 250 (416 fits; docs/skills/sapper.md Log). Guarded: the patch is
+-- throws where vanilla needs 7, so vanilla ~ 2 x 250 (416 fits; docs/flameborn-skills/skills/sapper.md Log). Guarded: the patch is
 -- refused if the program's default no longer reads this (set_data `expect` below).
 local DIG_DEFAULT = { 1666, 1250, 833, 625, 416 }   -- soft, slightly hard, moderately hard, hard, very hard
 local DIG_DEFAULT_HEX = "82060000e20400004103000071020000a0010000"   -- the same, as stored at data offset 20
@@ -36,7 +36,7 @@ local function craters()
     for _, t in ipairs(powder.TIERS) do
         for l = 1, powder.SAPPER_LEVELS do
             -- the copy runs its own crater program (patches below); its config is not what the dig reads
-            -- (docs/skills/sapper.md Open issue 0), so the copy changes nothing else.
+            -- (docs/flameborn-skills/skills/sapper.md Open issue 0), so the copy changes nothing else.
             -- name -> GUID guid_for("sapper:crater_<tier>_l<level>:template") = powder.sapper_crater(tier, level)
             list[#list + 1] = { name = "crater_" .. t.tier .. "_l" .. l, source = t.crater, expect_name = t.crater_name,
                 program_patch = "dig_" .. t.tier .. "_l" .. l }

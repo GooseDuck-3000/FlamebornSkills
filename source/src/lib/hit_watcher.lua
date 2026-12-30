@@ -2,7 +2,7 @@
 -- effect that needs the damage a hit DEALT (after crits, weak spots, backstabs, the player's mods, the enemy's resistance) handed
 -- to something else. The route VERIFIED by a confirm run (docs/mechanics/impact-programs.md, "Dealt damage into an
 -- explosion").
--- Docs: docs/skills/elemental-effects.md (Open issue 28); docs/BACKLOG.md "Port to Kiln" (single listener)
+-- Docs: docs/flameborn-skills/skills/elemental-effects.md (Open issue 28); docs/flameborn-skills/BACKLOG.md "Port to Kiln" (single listener)
 --
 -- How an effect uses it (a program cannot call another; they leave things for each other):
 --   1. the effect's program puts a short hidden MARKER on the enemy (one marker type per effect: the marker is the label);
@@ -60,7 +60,7 @@ function M.entries()
     return out
 end
 
--- forEachHitEvent with the slots we read (25 arguments; docs/skills/momentum.md has the table). `health` is the hit's health
+-- forEachHitEvent with the slots we read (25 arguments; docs/flameborn-skills/skills/momentum.md has the table). `health` is the hit's health
 -- change: **negative** for damage (OBSERVED from the tick rounding; Rend takes
 -- its magnitude). A setup built from it holds the negative amount and still deals it; anything rounding it takes |x| first
 -- (lib/tick_ceil.lua).

@@ -8,7 +8,7 @@
 -- The node sits behind Evasion Attack: an entry holds one requiredSkill, so owning this node alone would grant the
 -- attack. No combo window leads into an evasion attack, so the item entry is the only path.
 -- A flag node: no program. id_guid: the gate names the node by its GUID.
--- Docs: docs/skills/evasion-lunge.md
+-- Docs: docs/flameborn-skills/skills/evasion-lunge.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): data only.
 local REBOUND = 2166505620
 local EVASION_ATTACK_GUID = "9ac92905-a279-49c0-bf3b-71d7073f4d9b"  -- its GUID in the item entries

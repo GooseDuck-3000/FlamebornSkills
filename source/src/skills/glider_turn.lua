@@ -3,7 +3,7 @@
 -- How: a flag node with levels. The DLL scales the glider's yaw / pitch / roll rates for the owner as the game reads them
 -- (native/src/glider_turn.cpp); Lua only reports ownership, the player id and the factor (ingame/glider_turn.lua).
 -- Nothing vanilla is touched: every glider at once.
--- Docs: docs/skills/glider-turn.md
+-- Docs: docs/flameborn-skills/skills/glider-turn.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local REBOUND = 2166505620
 

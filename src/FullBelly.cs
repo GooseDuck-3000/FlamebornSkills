@@ -12,7 +12,7 @@
 //    once a second on the tick thread (LocalSkills on a joined client, else the world's own tree).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): the hooks
 // run only for food (the game calls food_mult for nothing else), one IsUnlocked call when Last Meal is owned.
-// Docs: docs/skills/full-belly.md; docs/kiln-port.md "Batch 8"
+// Docs: docs/flameborn-skills/skills/full-belly.md; docs/flameborn-skills/kiln-port.md "Batch 8"
 namespace FlamebornSkills;
 
 using Kiln;

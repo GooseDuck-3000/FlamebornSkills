@@ -40,7 +40,7 @@ function M.tick(player)
         if id and id ~= 0 then player_id = math.floor(id) end
     end
     local id = on and player_id or 0
-    -- (Point Blank + Artillery research, docs/skills/point-blank-artillery.md): while logging is on, the player's position
+    -- (Point Blank + Artillery research, docs/flameborn-skills/skills/point-blank-artillery.md): while logging is on, the player's position
     -- for the damage log's ranged distance; sent only when the player moved more than 5 cm.
     if on and player then
         local x, y, z = targets.position(player)

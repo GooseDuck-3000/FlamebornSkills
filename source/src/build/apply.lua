@@ -469,7 +469,7 @@ function M.run(files)
         H.set_cost = simple("costs")
         H.set_max_level = simple("maxLevel")
 
-        -- Node colour (docs/editor.md "Tree edits"): the editor's Class, written into the
+        -- Node colour (docs/flameborn-skills/editor.md "Tree edits"): the editor's Class, written into the
         -- layout files (our skills, per view) and tuning/vanilla.lua (vanilla nodes, with `expect` = the dump's class).
         -- { op = "set_class", node = <id or slug>, value = "Warrior" | "Ranger" | "Mage" | "Neutral", expect = ... }.
         -- Sets classAlignment by name (as add_node sets `type`). VERIFIED: the game colours the node by it

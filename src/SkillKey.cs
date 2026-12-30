@@ -4,6 +4,7 @@
 //   * standing, a two-handed weapon in hand     -> Barbarian Shout
 //   * standing, a bow in hand                   -> Wolf, Boar or Tiger Companion (summon / recall)
 //   * standing, a wand or staff in hand         -> Begone! (vanilla node): its punch
+//   * standing, anything else in hand           -> free (one-handed weapons, daggers, empty hands)
 // How: the client registers the key (Kiln.Ui KeyBindings, not on a dedicated server) and sends one empty message per
 // press on our channel; the server (or the host) reads the sender from the channel (never from the message), picks the
 // context from Kiln's player state (sitting, the item in hand and its weapon category) and hands the press to that skill,
@@ -16,7 +17,7 @@
 // More skills add a context here instead of a key of their own (the shared Skill key: docs/mechanics/player-and-world-state.md#facts).
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): nothing
 // runs until a press; one Players lookup and one category read per press; no log line for a skill the player does not own.
-// Docs: docs/kiln-port.md "Skill key"
+// Docs: docs/flameborn-skills/kiln-port.md "Skill key"
 namespace FlamebornSkills;
 
 using Kiln;
@@ -40,7 +41,6 @@ internal static class SkillKey
     // The game's weapon category names, as ActionSpeed.WeaponCategories lists them (kiln.log, VERIFIED 2026-12-26: OneHandAxe,
     // OneHandClub, OneHandSword, OneHandWeapon, RangedBow, RangedStaff, RangedWand, TwoHandAxe, TwoHandClub, TwoHandHammer,
     // GreatSword, UnarmedFists, Throwable, Dagger, Skill, Gem)
-    private static readonly HashSet<string> TwoHanded = new(StringComparer.OrdinalIgnoreCase) { "GreatSword", "TwoHandAxe", "TwoHandClub", "TwoHandHammer" };
     private static readonly HashSet<string> Bows = new(StringComparer.OrdinalIgnoreCase) { "RangedBow" };
     private static readonly HashSet<string> Casters = new(StringComparer.OrdinalIgnoreCase) { "RangedStaff", "RangedWand" };
 
@@ -66,6 +66,7 @@ internal static class SkillKey
     public static void Forget(EntityId player)
     {
         LastPress.Remove(player);
+        ThrownTraps.Forget(player);
         PunchAt.Remove(player);
         ShoutRequested.Remove(player);
     }
@@ -101,7 +102,7 @@ internal static class SkillKey
         catch (KilnUnavailableException) { }
         LogCategoriesOnce();
 
-        if (TwoHanded.Contains(category)) { if (OwnedNodes.Level(entity, NodeIds.BarbarianShout) > 0) Shout(entity, category); }
+        if (TwoHander.IsTwoHanded(category)) { if (OwnedNodes.Level(entity, NodeIds.BarbarianShout) > 0) Shout(entity, category); }
         else if (Bows.Contains(category)) Pets.Press(player);
         else if (Casters.Contains(category)) Punch(entity, category);
         else if (OwnedNodes.Level(entity, NodeIds.Smithing) + OwnedNodes.Level(entity, NodeIds.BarbarianShout)

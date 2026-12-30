@@ -1,7 +1,7 @@
 -- Drenched Dog (Warrior node): third step of vanilla Wet Dog / Soaked Dog. Wet and Soaked reduce Stamina
--- and Stamina Regeneration by 5 % instead of 10 %, and Wet lasts 3 minutes shorter. docs/skills/drenched-dog.md.
+-- and Stamina Regeneration by 5 % instead of 10 %, and Wet lasts 3 minutes shorter. docs/flameborn-skills/skills/drenched-dog.md.
 --
--- Built as data, the way the precursors work (docs/skills/drenched-dog.md "Built from"):
+-- Built as data, the way the precursors work (docs/flameborn-skills/skills/drenched-dog.md "Built from"):
 --   * node: Wet Dog clone (flag node, no program of its own in vanilla), id_guid so programs can check it with
 --     IsSkillUnlocked. Wet Dog / Soaked Dog are only flags: the Wet and Soaked buff programs check them and swap
 --     their -0.3 configs for constants -0.2 (Wet Dog) / -0.1 (both) (OBSERVED, dumper gem_programs.jsonl).

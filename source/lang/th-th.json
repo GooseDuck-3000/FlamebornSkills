@@ -6,1587 +6,2128 @@
     "node:focus_all_weapons": {
       "name": {
         "en": "Focus Gain: Weapons",
-        "text": ""
+        "text": "สะสมโฟกัส: อาวุธ",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with weapons. Wands are not affected.",
-        "text": ""
+        "text": "เพิ่มโฟกัสที่ได้รับต่อการโจมตีด้วยอาวุธขึ้น <b>1</b> หน่วย ไม่มีผลกับคทาเวท",
+        "machine": true
       }
     },
     "node:focus_tools": {
       "name": {
         "en": "Focus Gain: Tools",
-        "text": ""
+        "text": "สะสมโฟกัส: เครื่องมือ",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": ""
+        "text": "เพิ่มโฟกัสที่ได้รับต่อการโจมตีด้วยขวานตัดไม้และอีเต้อ",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Focus per hit",
-        "text": ""
+        "text": "<b>+1</b> โฟกัสต่อการโจมตี",
+        "machine": true
       }
     },
     "node:focus_daggers": {
       "name": {
         "en": "Focus Gain: Daggers",
-        "text": ""
+        "text": "สะสมโฟกัส: มีดสั้น",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with daggers.",
-        "text": ""
+        "text": "เพิ่มโฟกัสที่ได้รับต่อการโจมตีด้วยมีดสั้นขึ้น <b>1</b> หน่วย",
+        "machine": true
       }
     },
     "node:focus_two_handed": {
       "name": {
         "en": "Focus Gain: Two-Handed",
-        "text": ""
+        "text": "สะสมโฟกัส: อาวุธสองมือ",
+        "machine": true
       },
       "description": {
         "en": "Increases the Focus gained per hit by <b>1</b> with greatswords, greataxes and hammers.",
-        "text": ""
+        "text": "เพิ่มโฟกัสที่ได้รับต่อการโจมตีด้วยดาบใหญ่ ขวานใหญ่ และค้อนขึ้น <b>1</b> หน่วย",
+        "machine": true
       }
     },
     "buff:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "ม่านแห่งรัตติกาล",
+        "machine": true
       },
       "description": {
         "en": "Night: faster movement, enemies notice you less.",
-        "text": ""
+        "text": "กลางคืน: เคลื่อนที่เร็วขึ้น ศัตรูสังเกตเห็นคุณน้อยลง",
+        "machine": true
       }
     },
     "node:veil_of_night": {
       "name": {
         "en": "Veil of Night",
-        "text": ""
+        "text": "ม่านแห่งรัตติกาล",
+        "machine": true
       },
       "description": {
         "en": "At night, you move <b>%k</b> faster and enemies notice you <b>%k</b> less.",
-        "text": ""
+        "text": "ในเวลากลางคืน คุณเคลื่อนที่เร็วขึ้น <b>%k</b> และศัตรูสนใจคุณน้อยลง <b>%k</b>",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed and <b>-%k</b> enemy attention at night per level",
-        "text": ""
+        "text": "ความเร็วเคลื่อนที่ <b>+%k</b> และลดความสนใจของศัตรู <b>-%k</b> ในเวลากลางคืนต่อเลเวล",
+        "machine": true
       }
     },
     "node:venom_boss_bane": {
       "name": {
         "en": "Venom Bane",
-        "text": ""
+        "text": "พิษสังหารบอส",
+        "machine": true
       },
       "description": {
         "en": "Poison from the <b>Venomous Blades</b> Dagger perk deals <b>15%%</b> more damage to bosses.",
-        "text": ""
+        "text": "พิษจากความสามารถมีดสั้น <b>คมดาบพิษ</b> สร้างความเสียหายต่อบอสเพิ่มขึ้น <b>15%%</b>",
+        "machine": true
       }
     },
     "node:venom_plunge": {
       "name": {
         "en": "Crash Down: Talons",
-        "text": ""
+        "text": "ทุบทำลาย: กรงเล็บ",
+        "machine": true
       },
       "description": {
         "en": "<b>Crash Down</b> with Daggers always poisons the enemies it hits when using Daggers with the <b>Venomous Blades</b> perk.",
-        "text": ""
+        "text": "<b>การทุบทำลาย</b> ด้วยมีดสั้นจะทำให้ศัตรูที่ถูกโจมตีติดพิษเสมอ เมื่อใช้มีดสั้นที่มีความสามารถ <b>คมดาบพิษ</b>",
+        "machine": true
       }
     },
     "buff:smithing": {
       "name": {
         "en": "Cooldown: Smithing",
-        "text": ""
+        "text": "คูลดาวน์: ตีเหล็ก",
+        "machine": true
       },
       "description": {
         "en": "Your tools need time before you can repair again.",
-        "text": ""
+        "text": "เครื่องมือของคุณต้องใช้เวลาสักครู่ก่อนจะซ่อมแซมได้อีกครั้ง",
+        "machine": true
       }
     },
     "node:smithing": {
       "name": {
         "en": "Smithing",
-        "text": ""
+        "text": "ตีเหล็ก",
+        "machine": true
       },
       "description": {
         "en": "While sitting, press the <b>Skill key</b> (default G) to repair your equipment by <b>48%%</b>, like a repair kit.\n\n<b>Cooldown:</b> 10 minutes",
-        "text": ""
+        "text": "ขณะนั่งอยู่ กด <b>ปุ่มสกิล</b> (ค่าเริ่มต้น G) เพื่อซ่อมแซมอุปกรณ์ของคุณ <b>48%%</b> เหมือนใช้ชุดซ่อมแซม\n\n<b>คูลดาวน์:</b> 10 นาที",
+        "machine": true
       }
     },
     "buff:barbarian_shout": {
       "name": {
         "en": "Cooldown: Shout",
-        "text": ""
+        "text": "คูลดาวน์: คำราม",
+        "machine": true
       },
       "description": {
         "en": "Your voice needs a moment before the next Shout.",
-        "text": ""
+        "text": "เสียงของคุณต้องพักสักครู่ก่อนจะคำรามครั้งต่อไปได้",
+        "machine": true
       }
     },
     "node:barbarian_shout": {
       "name": {
         "en": "Barbarian Shout",
-        "text": ""
+        "text": "เสียงคำรามคนเถื่อน",
+        "machine": true
       },
       "description": {
         "en": "With a <b>Two-Handed</b> weapon, press the <b>Skill key</b> (default G) to unleash a <b>Shockwave</b>: it pushes back nearby enemies and fills their <i>Stun Bar</i>, scaling with your Strength and level.\n\n<b>Cooldown:</b> 20 seconds",
-        "text": ""
+        "text": "เมื่อถืออาวุธ <b>สองมือ</b> กด <b>ปุ่มสกิล</b> (ค่าเริ่มต้น G) เพื่อปล่อย <b>คลื่นกระแทก</b>: ผลักศัตรูใกล้เคียงและเพิ่ม <i>แถบมึนงง</i> ของพวกมัน โดยเพิ่มขึ้นตามความแข็งแกร่งและเลเวลของคุณ\n\n<b>คูลดาวน์:</b> 20 วินาที",
+        "machine": true
       }
     },
     "node:rat_king": {
       "name": {
         "en": "Rat King",
-        "text": ""
+        "text": "ราชาหนู",
+        "machine": true
       },
       "description": {
-        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 15 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
-        "text": ""
+        "en": "Every hit with a melee weapon, a bow or a throwable has a <b>(2 + %k)</b> chance to summon a <b>Rat</b> that fights for you for 20 seconds. One rat at a time; <b>Rat Mischief</b> allows more.",
+        "text": "ทุกการโจมตีด้วยอาวุธระยะประชิด ธนู หรืออาวุธขว้าง มีโอกาส <b>(2 + %k)</b> ที่จะอัญเชิญ <b>หนู</b> ออกมาช่วยต่อสู้เป็นเวลา 20 วินาที มีได้ครั้งละหนึ่งตัว; <b>ฝูงหนูจอมป่วน</b> จะช่วยเพิ่มจำนวนได้",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> chance per level",
-        "text": ""
+        "text": "โอกาส <b>%k</b> ต่อเลเวล",
+        "machine": true
       }
     },
     "node:rat_mischief": {
       "name": {
         "en": "Rat Mischief",
-        "text": ""
+        "text": "ฝูงหนูจอมป่วน",
+        "machine": true
       },
       "description": {
         "en": "<b>Rat King</b> can have <b>%k</b> more rats at a time.",
-        "text": ""
+        "text": "<b>ราชาหนู</b> สามารถมีหนูพร้อมกันได้เพิ่มขึ้น <b>%k</b> ตัว",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> rat per level",
-        "text": ""
+        "text": "<b>%k</b> ตัวต่อเลเวล",
+        "machine": true
       }
     },
     "buff:wolf_companion:mend_fx": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "รักษาคู่หู",
+        "machine": true
       },
       "description": {
         "en": "Your companion is being mended.",
-        "text": ""
+        "text": "คู่หูของคุณกำลังได้รับการรักษา",
+        "machine": true
       }
     },
     "buff:wolf_companion:cooldown": {
       "name": {
         "en": "Cooldown: Companion",
-        "text": ""
+        "text": "คูลดาวน์: คู่หู",
+        "machine": true
       },
       "description": {
         "en": "You can summon a companion again when this ends.",
-        "text": ""
+        "text": "คุณสามารถอัญเชิญคู่หูได้อีกครั้งเมื่อผลนี้สิ้นสุดลง",
+        "machine": true
       }
     },
     "node:wolf_companion": {
       "name": {
         "en": "Wolf Companion",
-        "text": ""
+        "text": "คู่หูหมาป่า",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Wolf</b> of your level that fights at your side. Press it again out of combat to call your wolf to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The wolf leaves when you leave the world.",
+        "text": "เมื่อถือ <b>ธนู</b> อยู่ในมือ กด <b>ปุ่มสกิล</b> (ค่าเริ่มต้น G) นอกการต่อสู้เพื่ออัญเชิญ <b>หมาป่า</b> เลเวลเดียวกับคุณออกมาต่อสู้เคียงข้าง กดอีกครั้งนอกการต่อสู้เพื่อเรียกหมาป่ามาหาคุณ เรียกสองครั้งภายใน 5 วินาทีเพื่อส่งมันกลับ คุณมีคู่หูได้เพียงตัวเดียวเท่านั้น\n\n<b>คูลดาวน์:</b> 60 วินาทีหลังการอัญเชิญแต่ละครั้ง ใช้ร่วมกันทุกคู่หู หมาป่าจะจากไปเมื่อคุณออกจากโลก",
+        "machine": true
       }
     },
     "node:mend_pet": {
       "name": {
         "en": "Mend Pet",
-        "text": ""
+        "text": "รักษาคู่หู",
+        "machine": true
       },
       "description": {
         "en": "When you use a <b>Bandage</b> on yourself, your <b>Companion</b> is mended too: it regains <b>4%%</b> of its health every second for 10 seconds, <b>+0.1%%</b> per level of yours (at most <b>8%%</b>). Its healing is not interrupted by hits.",
-        "text": ""
+        "text": "เมื่อคุณใช้ <b>ผ้าพันแผล</b> กับตัวเอง <b>คู่หู</b> ของคุณจะได้รับการรักษาด้วย: ฟื้นฟูพลังชีวิต <b>4%%</b> ทุกวินาทีเป็นเวลา 10 วินาที และเพิ่มขึ้น <b>+0.1%%</b> ต่อเลเวลของคุณ (สูงสุด <b>8%%</b>) การรักษาจะไม่ถูกขัดจังหวะเมื่อถูกโจมตี",
+        "machine": true
       }
     },
     "node:boar_companion": {
       "name": {
         "en": "Boar Companion",
-        "text": ""
+        "text": "คู่หูหมูป่า",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Boar</b> of your level that fights at your side and draws enemies to itself. Press it again out of combat to call your boar to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The boar leaves when you leave the world.",
+        "text": "เมื่อถือ <b>ธนู</b> อยู่ในมือ กด <b>ปุ่มสกิล</b> (ค่าเริ่มต้น G) นอกการต่อสู้เพื่ออัญเชิญ <b>หมูป่า</b> เลเวลเดียวกับคุณออกมาต่อสู้เคียงข้างและดึงดูดศัตรูเข้าหาตัวเอง กดอีกครั้งนอกการต่อสู้เพื่อเรียกหมูป่ามาหาคุณ เรียกสองครั้งภายใน 5 วินาทีเพื่อส่งมันกลับ คุณมีคู่หูได้เพียงตัวเดียวเท่านั้น\n\n<b>คูลดาวน์:</b> 60 วินาทีหลังการอัญเชิญแต่ละครั้ง ใช้ร่วมกันทุกคู่หู หมูป่าจะจากไปเมื่อคุณออกจากโลก",
+        "machine": true
       }
     },
     "node:tiger_companion": {
       "name": {
         "en": "Tiger Companion",
-        "text": ""
+        "text": "คู่หูเสือเขี้ยวดาบ",
+        "machine": true
       },
       "description": {
-        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
-        "text": ""
+        "en": "With a <b>Bow</b> in hand, press the <b>Skill key</b> (default G) out of combat to summon a <b>Sabertooth</b> of your level that deals high cutting damage while drawing less enemy attention than you. Press it again out of combat to call your companion to you. Call it twice within 5 seconds to send it away. You can only have one companion.\n\n<b>Cooldown:</b> 60 seconds after each summon, shared by all companions. The sabertooth leaves when you leave the world.",
+        "text": "เมื่อถือ <b>ธนู</b> อยู่ในมือ กด <b>ปุ่มสกิล</b> (ค่าเริ่มต้น G) นอกการต่อสู้เพื่ออัญเชิญ <b>เสือเขี้ยวดาบ</b> เลเวลเดียวกับคุณที่สร้างความเสียหายฟันอย่างรุนแรงและดึงดูดความสนใจจากศัตรูน้อยกว่าคุณ กดอีกครั้งนอกการต่อสู้เพื่อเรียกคู่หูมาหาคุณ เรียกสองครั้งภายใน 5 วินาทีเพื่อส่งมันกลับ คุณมีคู่หูได้เพียงตัวเดียวเท่านั้น\n\n<b>คูลดาวน์:</b> 60 วินาทีหลังการอัญเชิญแต่ละครั้ง ใช้ร่วมกันทุกคู่หู เสือเขี้ยวดาบจะจากไปเมื่อคุณออกจากโลก",
+        "machine": true
       }
     },
     "node:full_belly": {
       "name": {
         "en": "But what about second 'last meal'?",
-        "text": ""
+        "text": "แล้ว 'อาหารมื้อสุดท้าย' มื้อที่สองล่ะ?",
+        "machine": true
       },
       "description": {
         "en": "Requires <b>Last Meal</b>. Your Food buffs last their full duration again, and still persist through death.",
-        "text": ""
+        "text": "ต้องมี <b>อาหารมื้อสุดท้าย</b> บัฟอาหารของคุณจะคงอยู่เต็มระยะเวลาอีกครั้ง และยังคงอยู่แม้หลังความตาย",
+        "machine": true
       }
     },
     "buff:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "อากาศบริสุทธิ์",
+        "machine": true
       },
       "description": {
         "en": "Out of combat and out of the Shroud: Stamina recharges sooner and faster.",
-        "text": ""
+        "text": "นอกการต่อสู้และอยู่นอกชราวด์: พลังกายเริ่มฟื้นฟูเร็วขึ้นและฟื้นตัวไวขึ้น",
+        "machine": true
       }
     },
     "node:catch_breath": {
       "name": {
         "en": "Fresh Air",
-        "text": ""
+        "text": "อากาศบริสุทธิ์",
+        "machine": true
       },
       "description": {
         "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": ""
+        "text": "เมื่ออยู่นอกการต่อสู้และอยู่นอก <b>ชราวด์</b> การฟื้นฟูพลังกายพื้นฐานของคุณจะเพิ่มขึ้น <b>%k</b> และลดหน่วงเวลาก่อนฟื้นฟูพลังกายลง <b>-0.1 วินาที</b> ต่อเลเวล",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay",
-        "text": ""
+        "text": "ฟื้นฟูพลังกายพื้นฐาน <b>%k</b>, ลดหน่วงเวลาฟื้นฟูพลังกาย <b>-0.1 วินาที</b>",
+        "machine": true
       }
     },
     "node:spellblade": {
       "name": {
         "en": "Spellblade",
-        "text": ""
+        "text": "ดาบเวทมนตร์",
+        "machine": true
       },
       "description": {
         "en": "Your <b>One-Handed</b> weapon damage is increased by <b>(2 + %k)</b> per point of <b>Intelligence</b>.",
-        "text": ""
+        "text": "ความเสียหายของอาวุธ <b>มือเดียว</b> ของคุณเพิ่มขึ้น <b>(2 + %k)</b> ต่อค่า <b>ปัญญา</b> 1 หน่วย",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> one-handed damage per point of Intelligence",
-        "text": ""
+        "text": "ความเสียหายอาวุธมือเดียว <b>+%k</b> ต่อค่าปัญญา 1 หน่วย",
+        "machine": true
       }
     },
     "node:quick_roll": {
       "name": {
         "en": "Quick Roll",
-        "text": ""
+        "text": "กลิ้งหลบฉับไว",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dodge</b> carries you further: for <b>0.5</b> seconds after you start a dodge, you move <b>%k</b> faster.\n\nWorks with <b>Strategic Maneuver</b>. Does not work with <b>Blink</b>.",
-        "text": ""
+        "text": "การ <b>หลบหลีก</b> แต่ละครั้งจะพาคุณไปได้ไกลขึ้น: เป็นเวลา <b>0.5</b> วินาทีหลังเริ่มหลบหลีก คุณจะเคลื่อนที่เร็วขึ้น <b>%k</b>\n\nใช้ร่วมกับ <b>โจมตีเชิงกลยุทธ์</b> ได้ ไม่สามารถใช้ร่วมกับ <b>เคลื่อนที่พริบตา</b>",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed during a dodge",
-        "text": ""
+        "text": "ความเร็วเคลื่อนที่ <b>+%k</b> ระหว่างการหลบหลีก",
+        "machine": true
       }
     },
     "buff:consecrated_parry:burn": {
       "name": {
         "en": "Consecrated Flames",
-        "text": ""
+        "text": "เปลวเพลิงศักดิ์สิทธิ์",
+        "machine": true
       },
       "description": {
         "en": "Burning on consecrated ground.",
-        "text": ""
+        "text": "กำลังถูกเผาไหม้บนพื้นดินศักดิ์สิทธิ์",
+        "machine": true
       }
     },
     "node:consecrated_parry": {
       "name": {
         "en": "Consecrated Ground",
-        "text": ""
+        "text": "พื้นดินศักดิ์สิทธิ์",
+        "machine": true
       },
       "description": {
         "en": "Parrying with a <b>Shield</b> or <b>Ward</b> sets the ground beneath you ablaze. Enemies inside burn twice per second; the fire's strength follows your <b>Parry</b>.\n\n<b>Cooldown:</b> 10 seconds",
-        "text": ""
+        "text": "การป้องปัดด้วย <b>โล่</b> หรือ <b>โล่เวทมนตร์</b> จะจุดไฟเผาพื้นใต้เท้าคุณ ศัตรูที่อยู่ข้างในจะถูกเผาสองครั้งต่อวินาที; ความแรงของไฟขึ้นอยู่กับค่า <b>ป้องปัด</b> ของคุณ\n\n<b>คูลดาวน์:</b> 10 วินาที",
+        "machine": true
       }
     },
     "buff:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "สวนกลับ",
+        "machine": true
       },
       "description": {
         "en": "Your next attack or spell is a critical hit.",
-        "text": ""
+        "text": "การโจมตีหรือเวทมนตร์ครั้งถัดไปของคุณจะเป็นคริติคอล",
+        "machine": true
       }
     },
     "node:riposte": {
       "name": {
         "en": "Riposte",
-        "text": ""
+        "text": "สวนกลับ",
+        "machine": true
       },
       "description": {
         "en": "Landing a <b>Parry</b> makes your next <b>attack or spell</b> within 10 seconds a guaranteed <b>critical hit</b> (+100%% critical chance for melee, ranged and magic).",
-        "text": ""
+        "text": "การ <b>ป้องปัด</b> สำเร็จจะทำให้ <b>การโจมตีหรือเวทมนตร์</b> ครั้งถัดไปของคุณภายใน 10 วินาทีติด <b>คริติคอล</b> แน่นอน (+100%% โอกาสคริติคอลสำหรับระยะประชิด ระยะไกล และเวทมนตร์)",
+        "machine": true
+      }
+    },
+    "node:spiked_shell": {
+      "name": {
+        "en": "Spiked Shell",
+        "text": "เกราะหนาม",
+        "machine": true
+      },
+      "description": {
+        "en": "Blocking an attack with a <b>Shield</b> deals <b>%k</b> of your <b>physical armor</b> as <b>blunt damage</b> to the attacker and makes it flinch.",
+        "text": "การบล็อกการโจมตีด้วย <b>โล่</b> จะสร้างความเสียหายแบบ <b>กระแทก</b> เท่ากับ <b>%k</b> ของ <b>เกราะกายภาพ</b> ของคุณแก่ผู้โจมตีและทำให้ศัตรูชะงัก",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of your physical armor as damage",
+        "text": "สร้างความเสียหาย <b>+%k</b> ของเกราะกายภาพของคุณ",
+        "machine": true
+      }
+    },
+    "buff:thrown_traps:vulnerable": {
+      "name": {
+        "en": "Vulnerable",
+        "text": "เปราะบาง",
+        "machine": true
+      },
+      "description": {
+        "en": "Hit by a Snap Trap: all physical and elemental resistances lowered by 15 percent.",
+        "text": "ถูกกับดักสปริง: ความต้านทานกายภาพและธาตุทั้งหมดลดลง 15 เปอร์เซ็นต์",
+        "machine": true
+      }
+    },
+    "node:thrown_traps": {
+      "name": {
+        "en": "Thrown Traps",
+        "text": "กับดักขว้าง",
+        "machine": true
+      },
+      "description": {
+        "en": "You can craft <b>Throwing Snap Traps</b> at the Workbench: thrown where you aim, they snap shut on the first enemy, damage and stun it, and leave it <b>Vulnerable</b> for <b>15</b> seconds: all its physical and elemental resistances are lowered by <b>15%%</b>. Their damage grows with your level, <b>Strength</b> and <b>Dexterity</b>.",
+        "text": "คุณสามารถคราฟต์ <b>กับดักสปริงขว้าง</b> ที่โต๊ะทำงานได้: เมื่อขว้างไปยังจุดที่เล็ง กับดักจะงับศัตรูตัวแรก สร้างความเสียหายและทำให้มึนงง พร้อมทั้งติดสถานะ <b>เปราะบาง</b> เป็นเวลา <b>15</b> วินาที: ความต้านทานกายภาพและธาตุทั้งหมดจะลดลง <b>15%%</b> ความเสียหายจะเพิ่มขึ้นตามเลเวล <b>ความแข็งแกร่ง</b> และ <b>ความคล่องแคล่ว</b> ของคุณ",
+        "machine": true
+      }
+    },
+    "node:murder_of_crows": {
+      "name": {
+        "en": "Murder of Crows",
+        "text": "ฝูงอีกา",
+        "machine": true
+      },
+      "description": {
+        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
+        "text": "เมื่อคุณเข้าสู่การต่อสู้ <b>อีกา</b> 1 ตัวต่อเลเวลสกิลจะโฉบลงมาและต่อสู้เคียงข้างคุณจนกว่าการต่อสู้จะจบลง",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+1</b> crow",
+        "text": "อีกา <b>+1</b> ตัว",
+        "machine": true
+      }
+    },
+    "node:conjuration_totems": {
+      "name": {
+        "en": "Conjuration: Totems",
+        "text": "อัญเชิญ: โทเทม",
+        "machine": true
+      },
+      "description": {
+        "en": "Your <b>Totems</b> deal <b>%k</b> more damage and last <b>(2 + %k)</b> seconds longer.",
+        "text": "<b>โทเทม</b> ของคุณสร้างความเสียหายเพิ่มขึ้น <b>%k</b> และคงอยู่นานขึ้น <b>(2 + %k)</b> วินาที",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+7%%</b> damage, <b>+1</b> second",
+        "text": "ความเสียหาย <b>+7%%</b>, <b>+1</b> วินาที",
+        "machine": true
       }
     },
     "buff:momentum:tier1": {
       "name": {
         "en": "Momentum I",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง I",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 2%% more damage, and your melee attacks are 3%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "การโจมตีต่อเนื่องของคุณสร้างความเสียหายเพิ่มขึ้น 2%% และการโจมตีระยะประชิดเร็วขึ้น 3%% การได้รับความเสียหายจะรีเซ็ตผลนี้",
+        "machine": true
       }
     },
     "buff:momentum:tier2": {
       "name": {
         "en": "Momentum II",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง II",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 4%% more damage, and your melee attacks are 6%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "การโจมตีต่อเนื่องของคุณสร้างความเสียหายเพิ่มขึ้น 4%% และการโจมตีระยะประชิดเร็วขึ้น 6%% การได้รับความเสียหายจะรีเซ็ตผลนี้",
+        "machine": true
       }
     },
     "buff:momentum:tier3": {
       "name": {
         "en": "Momentum III",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง III",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 6%% more damage, and your melee attacks are 9%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "การโจมตีต่อเนื่องของคุณสร้างความเสียหายเพิ่มขึ้น 6%% และการโจมตีระยะประชิดเร็วขึ้น 9%% การได้รับความเสียหายจะรีเซ็ตผลนี้",
+        "machine": true
       }
     },
     "buff:momentum:tier4": {
       "name": {
         "en": "Momentum IV",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง IV",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 8%% more damage, and your melee attacks are 12%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "การโจมตีต่อเนื่องของคุณสร้างความเสียหายเพิ่มขึ้น 8%% และการโจมตีระยะประชิดเร็วขึ้น 12%% การได้รับความเสียหายจะรีเซ็ตผลนี้",
+        "machine": true
       }
     },
     "buff:momentum:tier5": {
       "name": {
         "en": "Momentum V",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง V",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 10%% more damage, and your melee attacks are 15%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "การโจมตีต่อเนื่องของคุณสร้างความเสียหายเพิ่มขึ้น 10%% และการโจมตีระยะประชิดเร็วขึ้น 15%% การได้รับความเสียหายจะรีเซ็ตผลนี้",
+        "machine": true
       }
     },
     "buff:momentum:tier6": {
       "name": {
         "en": "Momentum VI",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง VI",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 12%% more damage, and your melee attacks are 18%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "การโจมตีต่อเนื่องของคุณสร้างความเสียหายเพิ่มขึ้น 12%% และการโจมตีระยะประชิดเร็วขึ้น 18%% การได้รับความเสียหายจะรีเซ็ตผลนี้",
+        "machine": true
       }
     },
     "buff:momentum:tier7": {
       "name": {
         "en": "Momentum VII",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง VII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 14%% more damage, and your melee attacks are 21%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "การโจมตีต่อเนื่องของคุณสร้างความเสียหายเพิ่มขึ้น 14%% และการโจมตีระยะประชิดเร็วขึ้น 21%% การได้รับความเสียหายจะรีเซ็ตผลนี้",
+        "machine": true
       }
     },
     "buff:momentum:tier8": {
       "name": {
         "en": "Momentum VIII",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง VIII",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 16%% more damage, and your melee attacks are 24%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "การโจมตีต่อเนื่องของคุณสร้างความเสียหายเพิ่มขึ้น 16%% และการโจมตีระยะประชิดเร็วขึ้น 24%% การได้รับความเสียหายจะรีเซ็ตผลนี้",
+        "machine": true
       }
     },
     "buff:momentum:tier9": {
       "name": {
         "en": "Momentum IX",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง IX",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 18%% more damage, and your melee attacks are 27%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "การโจมตีต่อเนื่องของคุณสร้างความเสียหายเพิ่มขึ้น 18%% และการโจมตีระยะประชิดเร็วขึ้น 27%% การได้รับความเสียหายจะรีเซ็ตผลนี้",
+        "machine": true
       }
     },
     "buff:momentum:tier10": {
       "name": {
         "en": "Momentum X",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง X",
+        "machine": true
       },
       "description": {
         "en": "Your consecutive hits deal 20%% more damage, and your melee attacks are 30%% faster. Taking damage resets it.",
-        "text": ""
+        "text": "การโจมตีต่อเนื่องของคุณสร้างความเสียหายเพิ่มขึ้น 20%% และการโจมตีระยะประชิดเร็วขึ้น 30%% การได้รับความเสียหายจะรีเซ็ตผลนี้",
+        "machine": true
       }
     },
     "node:momentum": {
       "name": {
         "en": "Momentum",
-        "text": ""
+        "text": "แรงส่งต่อเนื่อง",
+        "machine": true
       },
       "description": {
         "en": "Each consecutive <b>hit</b> increases your damage by <b>2%%</b> and your melee attack speed by <b>3%%</b>, up to <b>20%%</b> damage and <b>30%%</b> attack speed. Taking damage resets the bonus; it also fades 8 seconds after your last hit.",
-        "text": ""
+        "text": "การ <b>โจมตี</b> ต่อเนื่องแต่ละครั้งจะเพิ่มความเสียหายของคุณ <b>2%%</b> และความเร็วโจมตีระยะประชิด <b>3%%</b> สูงสุด <b>20%%</b> ความเสียหาย และ <b>30%%</b> ความเร็วโจมตี การได้รับความเสียหายจะรีเซ็ตโบนัสนี้; และจะจางหายไป 8 วินาทีหลังการโจมตีครั้งสุดท้าย",
+        "machine": true
       }
     },
     "node:cleave": {
       "name": {
         "en": "Cleave",
-        "text": ""
+        "text": "ฟันกวาด",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Sword</b> and <b>Greatsword</b> hits have a <b>15%%</b> chance to cleave the closest other enemy within <b>5 m</b> and a <b>10%%</b> chance to cleave the two closest: they take the same damage and stagger.",
-        "text": ""
+        "text": "การโจมตีด้วย <b>ดาบ</b> และ <b>ดาบใหญ่</b> มีโอกาส <b>15%%</b> ที่จะฟันกวาดศัตรูที่อยู่ใกล้ที่สุดอีกตัวในระยะ <b>5 เมตร</b> และมีโอกาส <b>10%%</b> ที่จะฟันกวาดศัตรูที่ใกล้ที่สุดสองตัว: พวกมันจะได้รับความเสียหายและชะงักเท่ากัน",
+        "machine": true
       }
     },
     "buff:maim:maimed": {
       "name": {
         "en": "Maimed",
-        "text": ""
+        "text": "พิการ",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "ความเร็วเคลื่อนที่ลดลง 50 เปอร์เซ็นต์",
+        "machine": true
       }
     },
     "buff:maim:rend": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "ฉีกกระชาก",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "เลือดออก: ได้รับความเสียหายทุกครึ่งวินาที",
+        "machine": true
       }
     },
     "buff:maim:rend2": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "ฉีกกระชาก",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "เลือดออก: ได้รับความเสียหายทุกครึ่งวินาที",
+        "machine": true
       }
     },
     "buff:maim:rend3": {
       "name": {
         "en": "Rend",
-        "text": ""
+        "text": "ฉีกกระชาก",
+        "machine": true
       },
       "description": {
         "en": "Bleeding: takes damage every half second.",
-        "text": ""
+        "text": "เลือดออก: ได้รับความเสียหายทุกครึ่งวินาที",
+        "machine": true
       }
     },
     "node:maim": {
       "name": {
         "en": "Maim",
-        "text": ""
+        "text": "ทำให้พิการ",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Axe</b> and <b>Great Axe</b> hits have a <b>50%%</b> chance to <b>Maim</b> the enemy, reducing its movement speed by <b>50%%</b> for 8 seconds.\n\nHits have a <b>15%%</b> chance to <b>Rend</b> (<b>Critical hits</b> always): the enemy bleeds for the hit's damage again over 5 seconds. Stacks up to 3 times.",
-        "text": ""
+        "text": "การโจมตีด้วย <b>ขวาน</b> และ <b>ขวานใหญ่</b> มีโอกาส <b>50%%</b> ที่จะทำให้ศัตรู <b>พิการ</b> ลดความเร็วเคลื่อนที่ลง <b>50%%</b> เป็นเวลา 8 วินาที\n\nการโจมตีมีโอกาส <b>15%%</b> ที่จะทำให้เกิด <b>ฉีกกระชาก</b> (<b>คริติคอล</b> จะติดเสมอ): ศัตรูจะเลือดออกและได้รับความเสียหายเท่ากับการโจมตีนั้นซ้ำตลอด 5 วินาที ซ้อนทับได้สูงสุด 3 ครั้ง",
+        "machine": true
       }
     },
     "buff:sunder:sundered": {
       "name": {
         "en": "Sundered",
-        "text": ""
+        "text": "เกราะแตก",
+        "machine": true
       },
       "description": {
         "en": "Armor broken: takes 25 percent more physical damage.",
-        "text": ""
+        "text": "เกราะแตก: ได้รับความเสียหายกายภาพเพิ่มขึ้น 25 เปอร์เซ็นต์",
+        "machine": true
       }
     },
     "buff:sunder:crushed": {
       "name": {
         "en": "Crushed",
-        "text": ""
+        "text": "บดขยี้",
+        "machine": true
       },
       "description": {
         "en": "Takes 35 percent more physical damage.",
-        "text": ""
+        "text": "ได้รับความเสียหายกายภาพเพิ่มขึ้น 35 เปอร์เซ็นต์",
+        "machine": true
       }
     },
     "node:sunder": {
       "name": {
         "en": "Sunder",
-        "text": ""
+        "text": "ทำลายเกราะ",
+        "machine": true
       },
       "description": {
         "en": "<b>Heavy attacks</b> and <b>Crash Down</b> with <b>Maces</b> and <b>Hammers</b> break armor: the enemy takes <b>25%%</b> more physical damage for 6 seconds.\n\nHitting a <b>stunned</b> enemy makes it take <b>35%%</b> more physical damage for 5 seconds.\n\nYour hits deal <b>25%%</b> more stamina damage to <b>bosses</b>.",
-        "text": ""
+        "text": "<b>การโจมตีหนัก</b> และ <b>การทุบทำลาย</b> ด้วย <b>กระบอง</b> และ <b>ค้อน</b> จะทำลายเกราะ: ศัตรูจะได้รับความเสียหายกายภาพเพิ่มขึ้น <b>25%%</b> เป็นเวลา 6 วินาที\n\nการโจมตีศัตรูที่ <b>มึนงง</b> จะทำให้ได้รับความเสียหายกายภาพเพิ่มขึ้น <b>35%%</b> เป็นเวลา 5 วินาที\n\nการโจมตีของคุณสร้างความเสียหายพลังกายต่อ <b>บอส</b> เพิ่มขึ้น <b>25%%</b>",
+        "machine": true
       }
     },
     "node:lightly_fortified": {
       "name": {
         "en": "Lightly Fortified",
-        "text": ""
+        "text": "มั่นคงระดับต้น",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Heavy Attacks</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "การโจมตีของศัตรูจะไม่ <b>ขัดจังหวะการโจมตีหนักของคุณ</b> อีกต่อไป คุณยังคงได้รับความเสียหายตามปกติ\n\nไม่ป้องกันการโจมตีของบอส การมึนงงระยะยาว หรือการถูกจับเหวี่ยง",
+        "machine": true
       }
     },
     "node:heavily_fortified": {
       "name": {
         "en": "Heavily Fortified",
-        "text": ""
+        "text": "มั่นคงระดับสูง",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Light Attacks</b> or <b>Tool swings</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "การโจมตีของศัตรูจะไม่ <b>ขัดจังหวะการโจมตีเบา</b> หรือ <b>การใช้เครื่องมือ</b> ของคุณอีกต่อไป คุณยังคงได้รับความเสียหายตามปกติ\n\nไม่ป้องกันการโจมตีของบอส การมึนงงระยะยาว หรือการถูกจับเหวี่ยง",
+        "machine": true
       }
     },
     "node:steady_footing": {
       "name": {
         "en": "Steady Footing",
-        "text": ""
+        "text": "ก้าวอย่างมั่นคง",
+        "machine": true
       },
       "description": {
         "en": "Enemy hits no longer <b>interrupt your Dodges</b> or <b>drawing your Bow</b>. You still take the damage.\n\nDoes not protect against boss attacks, long stuns or being thrown.",
-        "text": ""
+        "text": "การโจมตีของศัตรูจะไม่ <b>ขัดจังหวะการหลบหลีก</b> หรือ <b>การง้างธนู</b> ของคุณอีกต่อไป คุณยังคงได้รับความเสียหายตามปกติ\n\nไม่ป้องกันการโจมตีของบอส การมึนงงระยะยาว หรือการถูกจับเหวี่ยง",
+        "machine": true
       }
     },
     "buff:second_wind:cooldown": {
       "name": {
         "en": "Cooldown: Second Wind",
-        "text": ""
+        "text": "คูลดาวน์: ลมหายใจที่สอง",
+        "machine": true
       },
       "description": {
         "en": "Second Wind can trigger again when this ends.",
-        "text": ""
+        "text": "ลมหายใจที่สองจะสามารถทำงานได้อีกครั้งเมื่อผลนี้สิ้นสุดลง",
+        "machine": true
       }
     },
     "buff:second_wind:proc": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "ลมหายใจที่สอง",
+        "machine": true
       },
       "description": {
         "en": "You caught your second wind.",
-        "text": ""
+        "text": "คุณกลับมามีเรี่ยวแรงอีกครั้ง",
+        "machine": true
       }
     },
     "node:second_wind": {
       "name": {
         "en": "Second Wind",
-        "text": ""
+        "text": "ลมหายใจที่สอง",
+        "machine": true
       },
       "description": {
         "en": "When a hit drops you below <b>20%%</b> Health, you instantly spend your <b>Stamina</b> and <b>Mana</b> down to <b>20%%</b> and regain <b>3 Health</b> for each point spent.\n\n<b>Cooldown:</b> 3 minutes.",
-        "text": ""
+        "text": "เมื่อถูกโจมตีจนพลังชีวิตลดลงต่ำกว่า <b>20%%</b> คุณจะใช้ <b>พลังกาย</b> และ <b>มานา</b> ลงไปจนถึง <b>20%%</b> ทันที และฟื้นฟู <b>3 พลังชีวิต</b> ต่อทุกหน่วยที่ใช้ไป\n\n<b>คูลดาวน์:</b> 3 นาที",
+        "machine": true
       }
     },
     "node:cornered_beast": {
       "name": {
         "en": "Cornered Beast",
-        "text": ""
+        "text": "สัตว์ร้ายจนตรอก",
+        "machine": true
       },
       "description": {
         "en": "Deal <b>1%%</b> more melee damage per <b>2%%</b> Health missing.\n\nMaximum: <b>+40%%</b> damage, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "สร้างความเสียหายระยะประชิดเพิ่มขึ้น <b>1%%</b> ต่อ <b>2%%</b> ของพลังชีวิตที่หายไป\n\nสูงสุด: <b>+40%%</b> ความเสียหาย เมื่อพลังชีวิตเหลือ <b>20%%</b> ของพลังชีวิตสูงสุด",
+        "machine": true
       }
     },
     "node:indomitable": {
       "name": {
         "en": "Indomitable",
-        "text": ""
+        "text": "ไม่ย่อท้อ",
+        "machine": true
       },
       "description": {
         "en": "Attack <b>1%%</b> faster per <b>4%%</b> Health missing: your melee attacks play faster.\n\nMaximum: <b>+20%%</b> attack speed, reached at <b>20%%</b> of your maximum Health.",
-        "text": ""
+        "text": "โจมตีเร็วขึ้น <b>1%%</b> ต่อ <b>4%%</b> ของพลังชีวิตที่หายไป: การโจมตีระยะประชิดของคุณจะออกท่าเร็วขึ้น\n\nสูงสุด: <b>+20%%</b> ความเร็วโจมตี เมื่อพลังชีวิตเหลือ <b>20%%</b> ของพลังชีวิตสูงสุด",
+        "machine": true
       }
     },
     "buff:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "ฟื้นฟู",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "คุณฟื้นฟูพลังชีวิตตามค่าร่างกายของคุณ",
+        "machine": true
       }
     },
     "node:recovery": {
       "name": {
         "en": "Recovery",
-        "text": ""
+        "text": "ฟื้นฟู",
+        "machine": true
       },
       "description": {
         "en": "You regenerate <b>1</b> Health every 2 seconds per <b>2</b> points of <b>Constitution</b> while injured.",
-        "text": ""
+        "text": "คุณฟื้นฟูพลังชีวิต <b>1</b> หน่วยทุก 2 วินาที ต่อค่า <b>ร่างกาย</b> ทุกๆ <b>2</b> หน่วย ขณะบาดเจ็บ",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr1": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "ฟื้นฟูฉับไว",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "คุณฟื้นฟูพลังชีวิตตามค่าร่างกายของคุณ",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr2": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "ฟื้นฟูฉับไว",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "คุณฟื้นฟูพลังชีวิตตามค่าร่างกายของคุณ",
+        "machine": true
       }
     },
     "buff:rapid_recovery:rr3": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "ฟื้นฟูฉับไว",
+        "machine": true
       },
       "description": {
         "en": "You regenerate Health based on your Constitution.",
-        "text": ""
+        "text": "คุณฟื้นฟูพลังชีวิตตามค่าร่างกายของคุณ",
+        "machine": true
       }
     },
     "node:rapid_recovery": {
       "name": {
         "en": "Rapid Recovery",
-        "text": ""
+        "text": "ฟื้นฟูฉับไว",
+        "machine": true
       },
       "description": {
         "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": ""
+        "text": "<b>ฟื้นฟู</b> รักษาคุณได้มากขึ้น: ทุก 2 วินาที คุณจะฟื้นฟูพลังชีวิต <b>2</b> / <b>3</b> / <b>4</b> หน่วย (เลเวล 1 / 2 / 3) แทนที่จะเป็น 1 หน่วย ต่อค่า <b>ร่างกาย</b> ทุกๆ <b>2</b> หน่วย",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> Health per 2 points of Constitution",
-        "text": ""
+        "text": "<b>+1</b> พลังชีวิตต่อค่าร่างกาย 2 หน่วย",
+        "machine": true
       }
     },
     "node:dagger_lunge": {
       "name": {
         "en": "Dagger Lunge",
-        "text": ""
+        "text": "พุ่งแทงมีดสั้น",
+        "machine": true
       },
       "description": {
         "en": "Your <b>dagger heavy attack</b> lunges <b>three times</b> as far forward.",
-        "text": ""
+        "text": "<b>การโจมตีหนักด้วยมีดสั้น</b> ของคุณจะพุ่งไปข้างหน้าไกลขึ้น <b>สามเท่า</b>",
+        "machine": true
       }
     },
     "node:vs_scavenger": {
       "name": {
         "en": "Scavenger Bane",
-        "text": ""
+        "text": "พิชิตนักกอบโกย",
+        "machine": true
       },
       "description": {
         "en": "Damage against Scavengers is increased by <b>%k</b>.",
-        "text": ""
+        "text": "ความเสียหายต่อนักกอบโกยเพิ่มขึ้น <b>%k</b>",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> damage against Scavengers",
-        "text": ""
+        "text": "<b>+%k</b> ความเสียหายต่อนักกอบโกย",
+        "machine": true
       }
     },
     "node:arrow_burst_simple": {
       "name": {
         "en": "Splinter Shot",
-        "text": ""
+        "text": "ลูกธนูแตกกระจาย",
+        "machine": true
       },
       "description": {
         "en": "Hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> with a <b>simple arrow</b> (wood, flint, scrap, bone, metal, obsidian, moonstone or celestium) causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "การยิงโดน <b>จุดอ่อน</b> หรือยิงศัตรู <b>จากด้านหลัง</b> ด้วย <b>ลูกธนูธรรมดา</b> (ไม้ หินเหล็กไฟ เศษเหล็ก กระดูก โลหะ ออบซิเดียน มูนสโตน หรือเซเลสเทียม) จะเกิดการระเบิดที่สร้างความเสียหาย <b>ครึ่งหนึ่ง</b> ของความเสียหายจากการยิงนั้น พร้อมโบนัสจุดอ่อนหรือการโจมตีจากด้านหลัง ให้กับศัตรูทุกตัวในระยะ <b>4 เมตร</b>",
+        "machine": true
       }
     },
     "node:arrow_burst": {
       "name": {
         "en": "Arrow Burst",
-        "text": ""
+        "text": "ระเบิดลูกธนู",
+        "machine": true
       },
       "description": {
         "en": "<b>Splinter Shot</b> also works with <b>Fire</b>, <b>Ice</b>, <b>Lightning</b> and <b>Poison Arrows</b>: hitting a <b>weak spot</b> or shooting an enemy <b>from behind</b> causes a burst that deals <b>half</b> of the hit's damage, with its weak spot or backstab bonus, to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "<b>ลูกธนูแตกกระจาย</b> ใช้ได้กับ <b>ลูกธนูไฟ</b> <b>น้ำแข็ง</b> <b>สายฟ้า</b> และ <b>ลูกธนูอาบยาพิษ</b> ด้วย: การยิงโดน <b>จุดอ่อน</b> หรือยิงศัตรู <b>จากด้านหลัง</b> จะเกิดการระเบิดที่สร้างความเสียหาย <b>ครึ่งหนึ่ง</b> ของความเสียหายจากการยิงนั้น พร้อมโบนัสจุดอ่อนหรือการโจมตีจากด้านหลัง ให้กับศัตรูทุกตัวในระยะ <b>4 เมตร</b>",
+        "machine": true
       }
     },
     "node:evasion_lunge": {
       "name": {
         "en": "Evasive Strike",
-        "text": ""
+        "text": "พุ่งโจมตีหลบหลีก",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Evasion Attack</b> with a <b>melee weapon</b> dashes further forward.",
-        "text": ""
+        "text": "<b>โจมตีแบบหลบหลีก</b> ด้วย <b>อาวุธระยะประชิด</b> ของคุณจะพุ่งไปข้างหน้าได้ไกลขึ้น",
+        "machine": true
       }
     },
     "node:persistent_caster": {
       "name": {
         "en": "Concentration",
-        "text": ""
+        "text": "ตั้งสมาธิ",
+        "machine": true
       },
       "description": {
         "en": "When you cancel a <b>staff</b> spell before it fires, you keep your casting progress for <b>5</b> seconds.",
-        "text": ""
+        "text": "เมื่อคุณยกเลิกเวทมนตร์ของ <b>ไม้เท้า</b> ก่อนที่จะยิงออกไป คุณจะเก็บความคืบหน้าการร่ายไว้เป็นเวลา <b>5</b> วินาที",
+        "machine": true
       }
     },
     "node:echoing_throwables": {
       "name": {
         "en": "Pocket Bombs",
-        "text": ""
+        "text": "ระเบิดพกพา",
+        "machine": true
       },
       "description": {
         "en": "Every enemy hit by the blast of an <b>explosive powder ball</b> has a <b>%k</b> chance to trigger a secondary explosion in a small radius for <b>%k</b> damage.",
-        "text": ""
+        "text": "ศัตรูทุกตัวที่โดนแรงระเบิดของ <b>ลูกบอลผงระเบิด</b> มีโอกาส <b>%k</b> ที่จะเกิดการระเบิดซ้ำในรัศมีแคบๆ สร้างความเสียหาย <b>%k</b>",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> chance and <b>+%k</b> damage",
-        "text": ""
+        "text": "โอกาส <b>+%k</b> และความเสียหาย <b>+%k</b>",
+        "machine": true
       }
     },
     "node:marshwalker": {
       "name": {
         "en": "Marshwalker",
-        "text": ""
+        "text": "นักเดินบึง",
+        "machine": true
       },
       "description": {
         "en": "Mud and tar slow you down <b>%k</b> less.",
-        "text": ""
+        "text": "โคลนและน้ำมันดินทำให้คุณช้าลงน้อยลง <b>%k</b>",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "ลดความหน่วงช้าลง <b>%k</b>",
+        "machine": true
       }
     },
     "node:far_shot": {
       "name": {
         "en": "Far Shot",
-        "text": ""
+        "text": "ยิงไกล",
+        "machine": true
       },
       "description": {
         "en": "Arrows leave your <b>bow</b> <b>%k</b> faster: they fly farther and drop less.",
-        "text": ""
+        "text": "ลูกธนูพุ่งออกจาก <b>ธนู</b> ของคุณเร็วขึ้น <b>%k</b>: บินได้ไกลขึ้นและตกน้อยลง",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> arrow speed",
-        "text": ""
+        "text": "ความเร็วลูกธนู <b>+%k</b>",
+        "machine": true
       }
     },
     "node:snowwalker": {
       "name": {
         "en": "Snowwalker",
-        "text": ""
+        "text": "นักเดินหิมะ",
+        "machine": true
       },
       "description": {
         "en": "Snow slows you down <b>%k</b> less.",
-        "text": ""
+        "text": "หิมะทำให้คุณช้าลงน้อยลง <b>%k</b>",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> less slowdown",
-        "text": ""
+        "text": "ลดความหน่วงช้าลง <b>%k</b>",
+        "machine": true
       }
     },
     "node:glider_turn": {
       "name": {
         "en": "Aerobatics",
-        "text": ""
+        "text": "ผาดโผนเวหา",
+        "machine": true
       },
       "description": {
         "en": "Your <b>glider</b> turns <b>%k</b> faster.",
-        "text": ""
+        "text": "<b>เครื่องร่อน</b> ของคุณเลี้ยวได้เร็วขึ้น <b>%k</b>",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> glider turn speed",
-        "text": ""
+        "text": "ความเร็วในการเลี้ยวเครื่องร่อน <b>+%k</b>",
+        "machine": true
+      }
+    },
+    "buff:grabbing_hook:rooted": {
+      "name": {
+        "en": "Rooted",
+        "text": "ตรึงอยู่กับที่",
+        "machine": true
+      },
+      "description": {
+        "en": "Rooted in place: cannot move.",
+        "text": "ถูกตรึงอยู่กับที่: ไม่สามารถเคลื่อนที่ได้",
+        "machine": true
+      }
+    },
+    "node:grabbing_hook": {
+      "name": {
+        "en": "Grabbing Hook",
+        "text": "ตะขอจับยึด",
+        "machine": true
+      },
+      "description": {
+        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
+        "text": "<b>ตะขอยึดพื้น</b> สามารถดึงศัตรู <b>ทุกชนิด</b> เข้าหาคุณได้ ไม่ใช่แค่ศัตรูที่บินได้ และดึงได้เร็วขึ้น ศัตรูที่ถูกดึงจะถูก <b>ตรึงอยู่กับที่</b> เป็นเวลา <b>2</b> วินาที\n\n<b>พุ่งด้วยตะขอ</b> จะทำงานก่อนสกิลนี้",
+        "machine": true
+      }
+    },
+    "node:feather_fall": {
+      "name": {
+        "en": "Levitation",
+        "text": "ลอยตัว",
+        "machine": true
+      },
+      "description": {
+        "en": "Casting a <b>staff</b> spell while airborne slows down your fall briefly. Every spell lifts you slightly and resets fall damage, and you keep moving while you cast.\n\n<b>Cost:</b> 10 Mana per second",
+        "text": "การร่ายเวทด้วย <b>ไม้เท้า</b> ขณะอยู่กลางอากาศจะชะลอการร่วงหล่นของคุณชั่วครู่ เวทแต่ละครั้งจะยกตัวคุณขึ้นเล็กน้อยและรีเซ็ตความเสียหายจากการตก และคุณยังเคลื่อนที่ได้ต่อเนื่องขณะร่าย\n\n<b>ใช้:</b> 10 มานาต่อวินาที",
+        "machine": true
       }
     },
     "node:hook_dash": {
       "name": {
         "en": "Hook Dash",
-        "text": ""
+        "text": "พุ่งด้วยตะขอ",
+        "machine": true
       },
       "description": {
         "en": "<b>Giant Slayer Hook</b> pulls you towards <b>any</b> ground enemy, not only large ones.",
-        "text": ""
+        "text": "<b>ตะขอฆ่ายักษ์</b> สามารถดึงคุณเข้าหาศัตรูบนพื้น <b>ทุกชนิด</b> ไม่ใช่แค่ศัตรูขนาดใหญ่เท่านั้น",
+        "machine": true
+      }
+    },
+    "node:rapid_blink": {
+      "name": {
+        "en": "Rapid Blink",
+        "text": "พริบตารวดเร็ว",
+        "machine": true
+      },
+      "description": {
+        "en": "You recover faster from <b>Blink</b>: you can move, jump, block and attack again <b>55%%</b> sooner, and chain Blinks faster while moving. Without enough Mana, Blink works as usual.\n\n<b>Cost:</b> 10 Mana per Blink\n\nRequires <b>Blink</b>.",
+        "text": "คุณฟื้นตัวจาก <b>เคลื่อนที่พริบตา</b> ได้เร็วขึ้น: คุณสามารถเคลื่อนที่ กระโดด บล็อก และโจมตีได้อีกครั้งเร็วขึ้น <b>55%%</b> และใช้เคลื่อนที่พริบตาต่อเนื่องได้เร็วขึ้นขณะเคลื่อนที่ หากมีมานาไม่พอ เคลื่อนที่พริบตาจะทำงานตามปกติ\n\n<b>ใช้:</b> 10 มานาต่อการใช้เคลื่อนที่พริบตา\n\nต้องการ <b>เคลื่อนที่พริบตา</b>",
+        "machine": true
       }
     },
     "buff:flurry:tier1": {
       "name": {
         "en": "Flurry I",
-        "text": ""
+        "text": "ฟันรัว I",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +1 Dexterity (+5%% bow and dagger damage).",
-        "text": ""
+        "text": "การโจมตีด้วยมีดสั้นล่าสุดของคุณมอบ +1 ความคล่องแคล่ว (+5%% ความเสียหายธนูและมีดสั้น)",
+        "machine": true
       }
     },
     "buff:flurry:tier2": {
       "name": {
         "en": "Flurry II",
-        "text": ""
+        "text": "ฟันรัว II",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +2 Dexterity (+10%% bow and dagger damage).",
-        "text": ""
+        "text": "การโจมตีด้วยมีดสั้นล่าสุดของคุณมอบ +2 ความคล่องแคล่ว (+10%% ความเสียหายธนูและมีดสั้น)",
+        "machine": true
       }
     },
     "buff:flurry:tier3": {
       "name": {
         "en": "Flurry III",
-        "text": ""
+        "text": "ฟันรัว III",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +3 Dexterity (+15%% bow and dagger damage).",
-        "text": ""
+        "text": "การโจมตีด้วยมีดสั้นล่าสุดของคุณมอบ +3 ความคล่องแคล่ว (+15%% ความเสียหายธนูและมีดสั้น)",
+        "machine": true
       }
     },
     "buff:flurry:tier4": {
       "name": {
         "en": "Flurry IV",
-        "text": ""
+        "text": "ฟันรัว IV",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +4 Dexterity (+20%% bow and dagger damage).",
-        "text": ""
+        "text": "การโจมตีด้วยมีดสั้นล่าสุดของคุณมอบ +4 ความคล่องแคล่ว (+20%% ความเสียหายธนูและมีดสั้น)",
+        "machine": true
       }
     },
     "buff:flurry:tier5": {
       "name": {
         "en": "Flurry V",
-        "text": ""
+        "text": "ฟันรัว V",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +5 Dexterity (+25%% bow and dagger damage).",
-        "text": ""
+        "text": "การโจมตีด้วยมีดสั้นล่าสุดของคุณมอบ +5 ความคล่องแคล่ว (+25%% ความเสียหายธนูและมีดสั้น)",
+        "machine": true
       }
     },
     "buff:flurry:tier6": {
       "name": {
         "en": "Flurry VI",
-        "text": ""
+        "text": "ฟันรัว VI",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +6 Dexterity (+30%% bow and dagger damage).",
-        "text": ""
+        "text": "การโจมตีด้วยมีดสั้นล่าสุดของคุณมอบ +6 ความคล่องแคล่ว (+30%% ความเสียหายธนูและมีดสั้น)",
+        "machine": true
       }
     },
     "buff:flurry:tier7": {
       "name": {
         "en": "Flurry VII",
-        "text": ""
+        "text": "ฟันรัว VII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +7 Dexterity (+35%% bow and dagger damage).",
-        "text": ""
+        "text": "การโจมตีด้วยมีดสั้นล่าสุดของคุณมอบ +7 ความคล่องแคล่ว (+35%% ความเสียหายธนูและมีดสั้น)",
+        "machine": true
       }
     },
     "buff:flurry:tier8": {
       "name": {
         "en": "Flurry VIII",
-        "text": ""
+        "text": "ฟันรัว VIII",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +8 Dexterity (+40%% bow and dagger damage).",
-        "text": ""
+        "text": "การโจมตีด้วยมีดสั้นล่าสุดของคุณมอบ +8 ความคล่องแคล่ว (+40%% ความเสียหายธนูและมีดสั้น)",
+        "machine": true
       }
     },
     "buff:flurry:tier9": {
       "name": {
         "en": "Flurry IX",
-        "text": ""
+        "text": "ฟันรัว IX",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +9 Dexterity (+45%% bow and dagger damage).",
-        "text": ""
+        "text": "การโจมตีด้วยมีดสั้นล่าสุดของคุณมอบ +9 ความคล่องแคล่ว (+45%% ความเสียหายธนูและมีดสั้น)",
+        "machine": true
       }
     },
     "buff:flurry:tier10": {
       "name": {
         "en": "Flurry X",
-        "text": ""
+        "text": "ฟันรัว X",
+        "machine": true
       },
       "description": {
         "en": "Your recent dagger hits grant +10 Dexterity (+50%% bow and dagger damage).",
-        "text": ""
+        "text": "การโจมตีด้วยมีดสั้นล่าสุดของคุณมอบ +10 ความคล่องแคล่ว (+50%% ความเสียหายธนูและมีดสั้น)",
+        "machine": true
       }
     },
     "node:flurry": {
       "name": {
         "en": "Flurry",
-        "text": ""
+        "text": "ฟันรัว",
+        "machine": true
       },
       "description": {
         "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": ""
+        "text": "การเหวี่ยง <b>มีดสั้น</b> แต่ละครั้งที่โดนศัตรูที่มีชีวิต จะมอบ <b>+1 ความคล่องแคล่ว</b> เป็นเวลาสั้นๆ สูงสุด <b>3 วินาที</b> ที่เลเวล 3 แต่ละสแต็กจะจางหายแยกกัน สูงสุด <b>+10 ความคล่องแคล่ว</b>\n\nความคล่องแคล่วเพิ่มความเสียหายของธนูและมีดสั้น 5%% ต่อหน่วย",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1 second</b> per stack",
-        "text": ""
+        "text": "<b>+1 วินาที</b> ต่อสแต็ก",
+        "machine": true
+      }
+    },
+    "node:sidestep": {
+      "name": {
+        "en": "Sidestep",
+        "text": "ก้าวหลบข้าง",
+        "machine": true
+      },
+      "description": {
+        "en": "Each <b>dodge</b> grants <b>1</b> stack of <b>Flurry</b>, which lasts as long as the stacks of your current Flurry level.\n\nRequires <b>Flurry</b>. Works with <b>Strategic Maneuver</b>, not with <b>Blink</b>.",
+        "text": "การ <b>หลบหลีก</b> แต่ละครั้งจะมอบ <b>ฟันรัว</b> <b>1</b> สแต็ก ซึ่งมีระยะเวลาเท่ากับสแต็กของเลเวลฟันรัวปัจจุบันของคุณ\n\nต้องการ <b>ฟันรัว</b> ใช้ร่วมกับ <b>โจมตีเชิงกลยุทธ์</b> ได้ ไม่สามารถใช้ร่วมกับ <b>เคลื่อนที่พริบตา</b>",
+        "machine": true
       }
     },
     "buff:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "สับแหลก",
+        "machine": true
       },
       "description": {
         "en": "Your next melee attack deals 50%% more damage.",
-        "text": ""
+        "text": "การโจมตีระยะประชิดครั้งถัดไปของคุณสร้างความเสียหายเพิ่มขึ้น 50%%",
+        "machine": true
       }
     },
     "node:dice_and_slice": {
       "name": {
         "en": "Dice and Slice",
-        "text": ""
+        "text": "สับแหลก",
+        "machine": true
       },
       "description": {
         "en": "After a <b>Critical Strike</b> with a <b>Bow</b>, the damage of your next <b>melee</b> attack within 10 seconds is increased by <b>50%%</b>.",
-        "text": ""
+        "text": "หลังจากโจมตีติด <b>คริติคอล</b> ด้วย <b>ธนู</b> ความเสียหายของการโจมตี <b>ระยะประชิด</b> ครั้งถัดไปของคุณภายใน 10 วินาทีจะเพิ่มขึ้น <b>50%%</b>",
+        "machine": true
       }
     },
     "buff:steady_aim:tier1": {
       "name": {
         "en": "Steady Aim I",
-        "text": ""
+        "text": "เล็งนิ่ง I",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 20%% more damage.",
-        "text": ""
+        "text": "การเล็งค้างไว้ทำให้ลูกธนูดอกถัดไปสร้างความเสียหายเพิ่มขึ้น 20%%",
+        "machine": true
       }
     },
     "buff:steady_aim:tier2": {
       "name": {
         "en": "Steady Aim II",
-        "text": ""
+        "text": "เล็งนิ่ง II",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 40%% more damage.",
-        "text": ""
+        "text": "การเล็งค้างไว้ทำให้ลูกธนูดอกถัดไปสร้างความเสียหายเพิ่มขึ้น 40%%",
+        "machine": true
       }
     },
     "buff:steady_aim:tier3": {
       "name": {
         "en": "Steady Aim III",
-        "text": ""
+        "text": "เล็งนิ่ง III",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 60%% more damage.",
-        "text": ""
+        "text": "การเล็งค้างไว้ทำให้ลูกธนูดอกถัดไปสร้างความเสียหายเพิ่มขึ้น 60%%",
+        "machine": true
       }
     },
     "buff:steady_aim:tier4": {
       "name": {
         "en": "Steady Aim IV",
-        "text": ""
+        "text": "เล็งนิ่ง IV",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 80%% more damage.",
-        "text": ""
+        "text": "การเล็งค้างไว้ทำให้ลูกธนูดอกถัดไปสร้างความเสียหายเพิ่มขึ้น 80%%",
+        "machine": true
       }
     },
     "buff:steady_aim:tier5": {
       "name": {
         "en": "Steady Aim V",
-        "text": ""
+        "text": "เล็งนิ่ง V",
+        "machine": true
       },
       "description": {
         "en": "Your held aim makes your next arrow deal 100%% more damage.",
-        "text": ""
+        "text": "การเล็งค้างไว้ทำให้ลูกธนูดอกถัดไปสร้างความเสียหายเพิ่มขึ้น 100%%",
+        "machine": true
       }
     },
     "node:steady_aim": {
       "name": {
         "en": "Steady Aim",
-        "text": ""
+        "text": "เล็งนิ่ง",
+        "machine": true
       },
       "description": {
         "en": "Holding your <b>Bow</b> at full draw increases the damage of your shot by <b>20%%</b>, and by another <b>20%%</b> for every second you hold your aim, up to <b>100%%</b>.",
-        "text": ""
+        "text": "การง้าง <b>ธนู</b> จนสุดค้างไว้จะเพิ่มความเสียหายของการยิงขึ้น <b>20%%</b> และเพิ่มขึ้นอีก <b>20%%</b> ในทุกวินาทีที่คุณเล็งค้างไว้ สูงสุด <b>100%%</b>",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier1": {
       "name": {
         "en": "Arcane Charge 1",
-        "text": ""
+        "text": "ชาร์จอาคม 1",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 1%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 1%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier2": {
       "name": {
         "en": "Arcane Charge 2",
-        "text": ""
+        "text": "ชาร์จอาคม 2",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 2%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 2%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier3": {
       "name": {
         "en": "Arcane Charge 3",
-        "text": ""
+        "text": "ชาร์จอาคม 3",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 3%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 3%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier4": {
       "name": {
         "en": "Arcane Charge 4",
-        "text": ""
+        "text": "ชาร์จอาคม 4",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 4%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 4%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier5": {
       "name": {
         "en": "Arcane Charge 5",
-        "text": ""
+        "text": "ชาร์จอาคม 5",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 5%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 5%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier6": {
       "name": {
         "en": "Arcane Charge 6",
-        "text": ""
+        "text": "ชาร์จอาคม 6",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 6%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 6%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier7": {
       "name": {
         "en": "Arcane Charge 7",
-        "text": ""
+        "text": "ชาร์จอาคม 7",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 7%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 7%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier8": {
       "name": {
         "en": "Arcane Charge 8",
-        "text": ""
+        "text": "ชาร์จอาคม 8",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 8%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 8%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier9": {
       "name": {
         "en": "Arcane Charge 9",
-        "text": ""
+        "text": "ชาร์จอาคม 9",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 9%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 9%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier10": {
       "name": {
         "en": "Arcane Charge 10",
-        "text": ""
+        "text": "ชาร์จอาคม 10",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 10%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 10%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier11": {
       "name": {
         "en": "Arcane Charge 11",
-        "text": ""
+        "text": "ชาร์จอาคม 11",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 11%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 11%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier12": {
       "name": {
         "en": "Arcane Charge 12",
-        "text": ""
+        "text": "ชาร์จอาคม 12",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 12%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 12%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier13": {
       "name": {
         "en": "Arcane Charge 13",
-        "text": ""
+        "text": "ชาร์จอาคม 13",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 13%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 13%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier14": {
       "name": {
         "en": "Arcane Charge 14",
-        "text": ""
+        "text": "ชาร์จอาคม 14",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 14%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 14%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier15": {
       "name": {
         "en": "Arcane Charge 15",
-        "text": ""
+        "text": "ชาร์จอาคม 15",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 15%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 15%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier16": {
       "name": {
         "en": "Arcane Charge 16",
-        "text": ""
+        "text": "ชาร์จอาคม 16",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 16%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 16%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier17": {
       "name": {
         "en": "Arcane Charge 17",
-        "text": ""
+        "text": "ชาร์จอาคม 17",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 17%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 17%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier18": {
       "name": {
         "en": "Arcane Charge 18",
-        "text": ""
+        "text": "ชาร์จอาคม 18",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 18%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 18%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier19": {
       "name": {
         "en": "Arcane Charge 19",
-        "text": ""
+        "text": "ชาร์จอาคม 19",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 19%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 19%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "buff:arcane_charge:tier20": {
       "name": {
         "en": "Arcane Charge 20",
-        "text": ""
+        "text": "ชาร์จอาคม 20",
+        "machine": true
       },
       "description": {
         "en": "Your next staff spell charges 20%% faster per level of Arcane Charge.",
-        "text": ""
+        "text": "เวทมนตร์ไม้เท้าครั้งถัดไปของคุณชาร์จเร็วขึ้น 20%% ต่อระดับของชาร์จอาคม",
+        "machine": true
       }
     },
     "node:arcane_charge": {
       "name": {
         "en": "Arcane Charge",
-        "text": ""
+        "text": "ชาร์จอาคม",
+        "machine": true
       },
       "description": {
         "en": "Each <b>melee</b> hit on an enemy reduces the <b>Charge Time</b> of your next <b>staff</b> spell by <b>%k</b>, stacking up to <b>20</b> times. The stacks last until a staff spell hits.",
-        "text": ""
+        "text": "การโจมตี <b>ระยะประชิด</b> โดนศัตรูแต่ละครั้งจะลด <b>เวลาชาร์จ</b> ของเวทมนตร์ <b>ไม้เท้า</b> ครั้งถัดไปลง <b>%k</b> ซ้อนทับได้สูงสุด <b>20</b> ครั้ง สแต็กจะคงอยู่จนกว่าเวทมนตร์ไม้เท้าจะโดนเป้าหมาย",
+        "machine": true
       },
       "per_level": {
         "en": "<b>-%k</b> Charge Time per stack",
-        "text": ""
+        "text": "ลดเวลาชาร์จ <b>-%k</b> ต่อสแต็ก",
+        "machine": true
       }
     },
     "node:combat_medicine": {
       "name": {
         "en": "Combat Medicine",
-        "text": ""
+        "text": "แพทย์สนาม",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Bandages</b> keep healing you in combat: being hit no longer interrupts them.",
-        "text": ""
+        "text": "<b>ผ้าพันแผล</b> ของคุณจะรักษาคุณอย่างต่อเนื่องในการต่อสู้: การถูกโจมตีจะไม่ขัดจังหวะการใช้ผ้าพันแผลอีกต่อไป",
+        "machine": true
       }
     },
     "node:death_from_above": {
       "name": {
         "en": "Crash Down: Impact",
-        "text": ""
+        "text": "ทุบทำลาย: กระแทก",
+        "machine": true
       },
       "description": {
         "en": "Your <b>Crash Down</b> with a <b>two-handed weapon</b> or <b>daggers</b> hits enemies within 4 m instead of 2.4 m.",
-        "text": ""
+        "text": "<b>การทุบทำลาย</b> ด้วย <b>อาวุธสองมือ</b> หรือ <b>มีดสั้น</b> ของคุณจะโจมตีศัตรูในระยะ 4 เมตร แทนที่จะเป็น 2.4 เมตร",
+        "machine": true
       }
     },
     "node:point_blank": {
       "name": {
         "en": "Point Blank",
-        "text": ""
+        "text": "ยิงเผาขน",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies within <b>10 m</b>, but <b>-25%%</b> beyond <b>15 m</b>. Does nothing if you also have <b>Artillery</b>.",
-        "text": ""
+        "text": "<b>ลูกธนู</b> ของคุณสร้างความเสียหาย <b>+25%%</b> ต่อศัตรูในระยะ <b>10 เมตร</b> แต่ <b>-25%%</b> หากไกลกว่า <b>15 เมตร</b> ไม่มีผลหากคุณมี <b>ปืนใหญ่</b> อยู่ด้วย",
+        "machine": true
       }
     },
     "node:artillery": {
       "name": {
         "en": "Artillery",
-        "text": ""
+        "text": "ปืนใหญ่",
+        "machine": true
       },
       "description": {
         "en": "Your <b>arrows</b> deal <b>+25%%</b> damage to enemies beyond <b>15 m</b>, but <b>-25%%</b> within <b>10 m</b>. Replaces <b>Point Blank</b> if you have both.",
-        "text": ""
+        "text": "<b>ลูกธนู</b> ของคุณสร้างความเสียหาย <b>+25%%</b> ต่อศัตรูที่อยู่ไกลกว่า <b>15 เมตร</b> แต่ <b>-25%%</b> ในระยะ <b>10 เมตร</b> แทนที่ <b>ยิงเผาขน</b> หากคุณมีทั้งคู่",
+        "machine": true
       }
     },
     "buff:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "ชักยิงไว",
+        "machine": true
       },
       "description": {
         "en": "After a dodge: your bow draws faster.",
-        "text": ""
+        "text": "หลังการหลบหลีก: คุณง้างธนูได้เร็วขึ้น",
+        "machine": true
       }
     },
     "node:quickdraw": {
       "name": {
         "en": "Quickdraw",
-        "text": ""
+        "text": "ชักยิงไว",
+        "machine": true
       },
       "description": {
         "en": "For <b>3</b> seconds after a <b>dodge</b>, your <b>bow</b> draws <b>%k</b> faster.",
-        "text": ""
+        "text": "เป็นเวลา <b>3</b> วินาทีหลังการ <b>หลบหลีก</b> <b>ธนู</b> ของคุณจะง้างได้เร็วขึ้น <b>%k</b>",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> bow draw speed after a dodge",
-        "text": ""
+        "text": "ความเร็วในการง้างธนู <b>+%k</b> หลังการหลบหลีก",
+        "machine": true
       }
     },
     "node:versatile_combatant": {
       "name": {
         "en": "Versatile Combatant",
-        "text": ""
+        "text": "นักสู้รอบด้าน",
+        "machine": true
       },
       "description": {
         "en": "A hit with a <b>Sword</b>, <b>Axe</b> or <b>Mace</b> whose specialization you know primes the other two weapon types for <b>5</b> seconds. Your next hit with one of them triggers its specialization for sure:\n\n<b>Cleave</b> strikes the two closest enemies, <b>Maim</b> slows and makes the enemy bleed, <b>Sunder</b> breaks armor and crushes with any attack, no stun needed.",
-        "text": ""
+        "text": "การโจมตีด้วย <b>ดาบ</b> <b>ขวาน</b> หรือ <b>กระบอง</b> ที่คุณมีความเชี่ยวชาญจะเตรียมความพร้อมให้อาวุธอีกสองประเภทเป็นเวลา <b>5</b> วินาที การโจมตีครั้งถัดไปด้วยอาวุธหนึ่งในนั้นจะเปิดใช้งานความเชี่ยวชาญของมันอย่างแน่นอน:\n\n<b>ฟันกวาด</b> โจมตีศัตรูที่ใกล้ที่สุดสองตัว <b>ทำให้พิการ</b> ลดความเร็วและทำให้ศัตรูเลือดออก <b>ทำลายเกราะ</b> ทำลายเกราะและบดขยี้ได้ด้วยการโจมตีใดๆ โดยไม่ต้องทำให้มึนงง",
+        "machine": true
       }
     },
     "buff:elemental_ice:encrusted": {
       "name": {
         "en": "Encrusted in Frost",
-        "text": ""
+        "text": "เกร็ดน้ำแข็งเกาะ",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 50 percent.",
-        "text": ""
+        "text": "ความเร็วเคลื่อนที่ลดลง 50 เปอร์เซ็นต์",
+        "machine": true
       }
     },
     "node:elemental_ice": {
       "name": {
         "en": "Cryomancy",
-        "text": ""
+        "text": "มนตราน้ำแข็ง",
+        "machine": true
       },
       "description": {
         "en": "Cryomancy makes your <b>Eternal Ice Arrows</b> and the <b>Ice Bolt</b> spell (and its frozen ground) apply <b>Encrusted in Frost</b> for 8 seconds: the enemy moves <b>50%%</b> slower. It replaces Ice Bolt's own slow. An <b>Arrow Burst</b> from an Eternal Ice Arrow encrusts every enemy it hits.\n\nWith the matching skill, Encrusted in Frost combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower, <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Scorched</b> (Pyromancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.",
-        "text": ""
+        "text": "มนตราน้ำแข็งทำให้ <b>ลูกธนูน้ำแข็งนิรันดร์</b> และเวทมนตร์ <b>กระสุนน้ำแข็ง</b> (รวมถึงพื้นน้ำแข็งของมัน) มอบสถานะ <b>เกร็ดน้ำแข็งเกาะ</b> เป็นเวลา 8 วินาที: ศัตรูเคลื่อนที่ช้าลง <b>50%%</b> โดยจะแทนที่ผลลดความเร็วเดิมของกระสุนน้ำแข็ง <b>ระเบิดลูกธนู</b> จากลูกธนูน้ำแข็งนิรันดร์จะทำให้ศัตรูทุกตัวที่โดนติดเกร็ดน้ำแข็งเกาะ\n\nเมื่อมีสกิลที่ตรงกัน เกร็ดน้ำแข็งเกาะจะผสานกับดีบัฟธาตุอื่นได้:\n\n<b>พิษร้ายแรง</b> (มนตราพิษ): <b>พิษเยือกแข็ง</b> เป็นเวลา 10 วินาที: ช้าลง <b>70%%</b> ได้รับความเสียหายกายภาพเพิ่มขึ้น <b>25%%</b> และพิษออกฤทธิ์ <b>เร็วขึ้นสองเท่า</b>\n\n<b>ไหม้เกรียม</b> (มนตราไฟ): <b>ช็อกความร้อน</b>: ศัตรูช้าลง <b>50%%</b> และหลังจาก <b>3 วินาที</b> การระเบิดน้ำแข็งจะสร้างความเสียหาย <b>100%%</b> ของการโจมตีนั้นต่อศัตรูทุกตัวในระยะ <b>3 เมตร</b> และทำให้ติดเกร็ดน้ำแข็งเกาะ\n\n<b>ติดประจุไฟฟ้า</b> (มนตราสายฟ้า): คุณได้รับ <b>เกราะสถิต</b>: การโจมตีครั้งถัดไปที่คุณได้รับจะไม่สร้างความเสียหายกายภาพหรือเวทมนตร์",
+        "machine": true
       }
     },
     "buff:elemental_poison:vile": {
       "name": {
         "en": "Vile Poison",
-        "text": ""
+        "text": "พิษร้ายแรง",
+        "machine": true
       },
       "description": {
         "en": "Poisoned: takes 15 percent more physical damage (not with Acid Bite's weakness: the highest applies).",
-        "text": ""
+        "text": "ติดพิษ: ได้รับความเสียหายกายภาพเพิ่มขึ้น 15 เปอร์เซ็นต์ (ไม่ซ้อนทับกับจุดอ่อนของคมเขี้ยวกรด: ใช้ค่าที่สูงกว่า)",
+        "machine": true
       }
     },
     "buff:elemental_poison:frozen": {
       "name": {
         "en": "Frozen Poison",
-        "text": ""
+        "text": "พิษเยือกแข็ง",
+        "machine": true
       },
       "description": {
         "en": "Movement speed reduced by 70 percent, takes 25 percent more physical damage, and poison damage every half second.",
-        "text": ""
+        "text": "ความเร็วเคลื่อนที่ลดลง 70 เปอร์เซ็นต์ ได้รับความเสียหายกายภาพเพิ่มขึ้น 25 เปอร์เซ็นต์ และได้รับความเสียหายพิษทุกครึ่งวินาที",
+        "machine": true
       }
     },
     "node:elemental_poison": {
       "name": {
         "en": "Venomancy",
-        "text": ""
+        "text": "มนตราพิษ",
+        "machine": true
       },
       "description": {
         "en": "Venomancy makes your <b>Poison Arrows</b> and the <b>Acid Bite</b> spell (its cone and its acid ground) apply <b>Vile Poison</b> for 8 seconds: the enemy takes <b>15%%</b> more physical damage and <b>12%%</b> of the hit's damage as poison every second. An <b>Arrow Burst</b> from a Poison Arrow poisons every enemy it hits. Acid Bite's own weakness does not stack with it: the highest applies.\n\nWith the matching skill, Vile Poison combines with the other elemental debuffs:\n\n<b>Scorched</b> (Pyromancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Frozen Poison</b> for 10 seconds: <b>70%%</b> slower (instead of 50%%), <b>25%%</b> more physical damage taken, and the poison ticks <b>twice as fast</b>.\n\n<b>Electrified</b> (Electromancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.",
-        "text": ""
+        "text": "มนตราพิษทำให้ <b>ลูกธนูอาบยาพิษ</b> และเวทมนตร์ <b>คมเขี้ยวกรด</b> (ทั้งรูปกรวยและพื้นกรด) มอบสถานะ <b>พิษร้ายแรง</b> เป็นเวลา 8 วินาที: ศัตรูได้รับความเสียหายกายภาพเพิ่มขึ้น <b>15%%</b> และได้รับความเสียหายพิษ <b>12%%</b> ของการโจมตีนั้นทุกวินาที <b>ระเบิดลูกธนู</b> จากลูกธนูอาบยาพิษจะทำให้ศัตรูทุกตัวที่โดนติดพิษ จุดอ่อนเดิมของคมเขี้ยวกรดไม่ซ้อนทับด้วย: ใช้ค่าที่สูงกว่า\n\nเมื่อมีสกิลที่ตรงกัน พิษร้ายแรงจะผสานกับดีบัฟธาตุอื่นได้:\n\n<b>ไหม้เกรียม</b> (มนตราไฟ): ศัตรู <b>ระเบิด</b> สร้างความเสียหาย <b>50%%</b> ของการโจมตีนั้นต่อศัตรูทุกตัวในระยะ <b>3 เมตร</b>\n\n<b>เกร็ดน้ำแข็งเกาะ</b> (มนตราน้ำแข็ง): <b>พิษเยือกแข็ง</b> เป็นเวลา 10 วินาที: ช้าลง <b>70%%</b> (แทน 50%%) ได้รับความเสียหายกายภาพเพิ่มขึ้น <b>25%%</b> และพิษออกฤทธิ์ <b>เร็วขึ้นสองเท่า</b>\n\n<b>ติดประจุไฟฟ้า</b> (มนตราสายฟ้า): <b>พิษสถิต</b> เป็นเวลา 10 วินาที: ความเสียหายพิษ <b>20%%</b> ของการโจมตีนั้นทุกวินาที และสูญเสียพลังกาย <b>4%%</b> การโจมตีของคุณจะแพร่กระจายไปยังศัตรูทุกตัวในระยะ <b>4 เมตร</b>",
+        "machine": true
       }
     },
     "buff:elemental_fire:scorched": {
       "name": {
         "en": "Scorched",
-        "text": ""
+        "text": "ไหม้เกรียม",
+        "machine": true
       },
       "description": {
         "en": "Takes fire damage every second and leaves a trail of fire.",
-        "text": ""
+        "text": "ได้รับความเสียหายไฟทุกวินาทีและทิ้งรอยไฟไว้",
+        "machine": true
       }
     },
     "buff:elemental_fire:fuse": {
       "name": {
         "en": "Thermal Shock",
-        "text": ""
+        "text": "ช็อกความร้อน",
+        "machine": true
       },
       "description": {
         "en": "Fire and ice collide: explodes in 3 seconds, dealing the damage of the hit that lit it to everything around it.",
-        "text": ""
+        "text": "ไฟและน้ำแข็งปะทะกัน: ระเบิดใน 3 วินาที สร้างความเสียหายของการโจมตีที่จุดชนวนให้แก่ทุกสิ่งรอบตัว",
+        "machine": true
       }
     },
     "buff:elemental_fire:trail_burn": {
       "name": {
         "en": "Burning Trail",
-        "text": ""
+        "text": "รอยไหม้ไฟ",
+        "machine": true
       },
       "description": {
         "en": "Burning in a trail of fire.",
-        "text": ""
+        "text": "กำลังถูกเผาไหม้ในรอยไฟ",
+        "machine": true
       }
     },
     "node:elemental_fire": {
       "name": {
         "en": "Pyromancy",
-        "text": ""
+        "text": "มนตราไฟ",
+        "machine": true
       },
       "description": {
         "en": "Pyromancy makes your <b>Eternal Fire Arrows</b> and the <b>Fire Bolt</b> and <b>Fire Ball</b> spells apply <b>Scorched</b> for 8 seconds: the enemy takes <b>10%%</b> of the hit's damage as fire every second, and the flames spread <b>5%%</b> a second to enemies within <b>2.5 m</b>. An <b>Arrow Burst</b> from an Eternal Fire Arrow scorches every enemy it hits.\n\nWith the matching skill, Scorched combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): the enemy <b>explodes</b> for <b>50%%</b> of the hit's damage to every enemy within <b>3 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): <b>Thermal Shock</b>: the enemy is <b>50%%</b> slower, and after <b>3 seconds</b> a frost blast deals <b>100%%</b> of the hit's damage to every enemy within <b>3 m</b> and encrusts them in frost.\n\n<b>Electrified</b> (Electromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "มนตราไฟทำให้ <b>ลูกธนูไฟนิรันดร์</b> และเวทมนตร์ <b>กระสุนเพลิง</b> กับ <b>ลูกไฟ</b> มอบสถานะ <b>ไหม้เกรียม</b> เป็นเวลา 8 วินาที: ศัตรูได้รับความเสียหายไฟ <b>10%%</b> ของการโจมตีนั้นทุกวินาที และเปลวไฟจะลุกลาม <b>5%%</b> ต่อวินาทีไปยังศัตรูในระยะ <b>2.5 เมตร</b> <b>ระเบิดลูกธนู</b> จากลูกธนูไฟนิรันดร์จะทำให้ศัตรูทุกตัวที่โดนไหม้เกรียม\n\nเมื่อมีสกิลที่ตรงกัน ไหม้เกรียมจะผสานกับดีบัฟธาตุอื่นได้:\n\n<b>พิษร้ายแรง</b> (มนตราพิษ): ศัตรู <b>ระเบิด</b> สร้างความเสียหาย <b>50%%</b> ของการโจมตีนั้นต่อศัตรูทุกตัวในระยะ <b>3 เมตร</b>\n\n<b>เกร็ดน้ำแข็งเกาะ</b> (มนตราน้ำแข็ง): <b>ช็อกความร้อน</b>: ศัตรูช้าลง <b>50%%</b> และหลังจาก <b>3 วินาที</b> การระเบิดน้ำแข็งจะสร้างความเสียหาย <b>100%%</b> ของการโจมตีนั้นต่อศัตรูทุกตัวในระยะ <b>3 เมตร</b> และทำให้ติดเกร็ดน้ำแข็งเกาะ\n\n<b>ติดประจุไฟฟ้า</b> (มนตราสายฟ้า): ศัตรูจะถูก <b>ไอออไนซ์</b>: ดึงดูดศัตรูทุกตัวในระยะ <b>3 เมตร</b> เข้าหาตัวเป็นเวลา 6 วินาที",
+        "machine": true
       }
     },
     "buff:elemental_lightning:drain": {
       "name": {
         "en": "Electrified",
-        "text": ""
+        "text": "ติดประจุไฟฟ้า",
+        "machine": true
       },
       "description": {
         "en": "Loses stamina every second.",
-        "text": ""
+        "text": "สูญเสียพลังกายทุกวินาที",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static": {
       "name": {
         "en": "Static Poison",
-        "text": ""
+        "text": "พิษสถิต",
+        "machine": true
       },
       "description": {
         "en": "Takes poison damage and loses stamina every second; hitting it spreads it to enemies nearby.",
-        "text": ""
+        "text": "ได้รับความเสียหายพิษและสูญเสียพลังกายทุกวินาที; การโจมตีมันจะแพร่กระจายไปยังศัตรูใกล้เคียง",
+        "machine": true
       }
     },
     "buff:elemental_lightning:static_shell": {
       "name": {
         "en": "Static Shell",
-        "text": ""
+        "text": "เกราะสถิต",
+        "machine": true
       },
       "description": {
         "en": "The next hit you take deals no physical or magical damage. Poison still gets through.",
-        "text": ""
+        "text": "การโจมตีครั้งถัดไปที่คุณได้รับจะไม่สร้างความเสียหายกายภาพหรือเวทมนตร์ พิษยังคงทะลุผ่านได้",
+        "machine": true
       }
     },
     "node:elemental_lightning": {
       "name": {
         "en": "Electromancy",
-        "text": ""
+        "text": "มนตราสายฟ้า",
+        "machine": true
       },
       "description": {
         "en": "Electromancy makes your <b>Eternal Voltaic Arrows</b> and the <b>Chain Lightning</b> spell apply <b>Electrified</b> for 8 seconds: the enemy loses <b>3%%</b> of its max stamina every second (+5%% per DEX and INT), and emptying it <b>stuns</b> the enemy. An <b>Arrow Burst</b> from a Voltaic Arrow electrifies every enemy it hits.\n\nWith the matching skill, Electrified combines with the other elemental debuffs:\n\n<b>Vile Poison</b> (Venomancy): <b>Static Poison</b> for 10 seconds: <b>20%%</b> of the hit's damage as poison every second and <b>4%%</b> stamina loss; your hits spread it to every enemy within <b>4 m</b>.\n\n<b>Encrusted in Frost</b> (Cryomancy): you gain <b>Static Shell</b>: the next hit you take deals no physical or magical damage.\n\n<b>Scorched</b> (Pyromancy): the enemy is <b>ionized</b>: it pulls every enemy within <b>3 m</b> toward it for 6 seconds.",
-        "text": ""
+        "text": "มนตราสายฟ้าทำให้ <b>ลูกธนูสายฟ้านิรันดร์</b> และเวทมนตร์ <b>สายฟ้าต่อเนื่อง</b> มอบสถานะ <b>ติดประจุไฟฟ้า</b> เป็นเวลา 8 วินาที: ศัตรูสูญเสียพลังกายสูงสุด <b>3%%</b> ทุกวินาที (+5%% ต่อความคล่องแคล่วและปัญญา) และเมื่อพลังกายหมดจะทำให้ศัตรู <b>มึนงง</b> <b>ระเบิดลูกธนู</b> จากลูกธนูสายฟ้านิรันดร์จะทำให้ศัตรูทุกตัวที่โดนติดประจุไฟฟ้า\n\nเมื่อมีสกิลที่ตรงกัน ติดประจุไฟฟ้าจะผสานกับดีบัฟธาตุอื่นได้:\n\n<b>พิษร้ายแรง</b> (มนตราพิษ): <b>พิษสถิต</b> เป็นเวลา 10 วินาที: ความเสียหายพิษ <b>20%%</b> ของการโจมตีนั้นทุกวินาที และสูญเสียพลังกาย <b>4%%</b> การโจมตีของคุณจะแพร่กระจายไปยังศัตรูทุกตัวในระยะ <b>4 เมตร</b>\n\n<b>เกร็ดน้ำแข็งเกาะ</b> (มนตราน้ำแข็ง): คุณได้รับ <b>เกราะสถิต</b>: การโจมตีครั้งถัดไปที่คุณได้รับจะไม่สร้างความเสียหายกายภาพหรือเวทมนตร์\n\n<b>ไหม้เกรียม</b> (มนตราไฟ): ศัตรูจะถูก <b>ไอออไนซ์</b>: ดึงดูดศัตรูทุกตัวในระยะ <b>3 เมตร</b> เข้าหาตัวเป็นเวลา 6 วินาที",
+        "machine": true
       }
     },
     "node:flame_protect_me": {
       "name": {
         "en": "Flame, protect me",
-        "text": ""
+        "text": "เปลวเพลิงปกปักรักษา",
+        "machine": true
       },
       "description": {
         "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": ""
+        "text": "คุณได้รับเกราะกายภาพและเวทมนตร์ต่อค่า <b>จิตใจ</b> ทุกๆ 1 หน่วย",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+1</b> physical and magical armor per point of Spirit",
-        "text": ""
+        "text": "<b>+1</b> เกราะกายภาพและเวทมนตร์ต่อค่าจิตใจ 1 หน่วย",
+        "machine": true
       }
     },
     "node:sapper": {
       "name": {
         "en": "Sapper",
-        "text": ""
+        "text": "ช่างระเบิด",
+        "machine": true
       },
       "description": {
         "en": "<b>Explosive powder balls</b> (all three tiers) deal <b>%k</b> more damage to terrain.",
-        "text": ""
+        "text": "<b>ลูกบอลผงระเบิด</b> (ทั้งสามระดับ) สร้างความเสียหายต่อภูมิประเทศเพิ่มขึ้น <b>%k</b>",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> terrain damage per level",
-        "text": ""
+        "text": "<b>+%k</b> ความเสียหายต่อภูมิประเทศต่อเลเวล",
+        "machine": true
       }
     },
     "buff:bards_melody:tier1": {
       "name": {
         "en": "Melody: Heartseeker I",
-        "text": ""
+        "text": "ทำนอง: ผู้แสวงหาหัวใจ I",
+        "machine": true
       },
       "description": {
         "en": "+2%% Critical Chance.",
-        "text": ""
+        "text": "+2%% โอกาสคริติคอล",
+        "machine": true
       }
     },
     "buff:bards_melody:tier2": {
       "name": {
         "en": "Melody: Heartseeker II",
-        "text": ""
+        "text": "ทำนอง: ผู้แสวงหาหัวใจ II",
+        "machine": true
       },
       "description": {
         "en": "+4%% Critical Chance and +5%% Critical Damage.",
-        "text": ""
+        "text": "+4%% โอกาสคริติคอล และ +5%% ความเสียหายคริติคอล",
+        "machine": true
       }
     },
     "buff:bards_melody:tier3": {
       "name": {
         "en": "Melody: Heartseeker III",
-        "text": ""
+        "text": "ทำนอง: ผู้แสวงหาหัวใจ III",
+        "machine": true
       },
       "description": {
         "en": "+6%% Critical Chance and +10%% Critical Damage.",
-        "text": ""
+        "text": "+6%% โอกาสคริติคอล และ +10%% ความเสียหายคริติคอล",
+        "machine": true
       }
     },
     "node:bards_melody": {
       "name": {
         "en": "Melody: Heartseeker",
-        "text": ""
+        "text": "ทำนอง: ผู้แสวงหาหัวใจ",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument for <b>10 seconds</b> grants a <b>30 minute</b> critical strike bonus based on instrument quality:\nCommon: <b>+2%%</b> Critical Chance.\nRare: <b>+4%%</b> Critical Chance, <b>+5%%</b> Critical Damage.\nEpic: <b>+6%%</b> Critical Chance, <b>+10%%</b> Critical Damage.",
-        "text": ""
+        "text": "เล่นเครื่องดนตรีเป็นเวลา <b>10 วินาที</b> เพื่อรับโบนัสคริติคอลนาน <b>30 นาที</b> ตามคุณภาพของเครื่องดนตรี:\nธรรมดา: โอกาสคริติคอล <b>+2%%</b>\nหายาก: โอกาสคริติคอล <b>+4%%</b>, ความเสียหายคริติคอล <b>+5%%</b>\nมหากาพย์: โอกาสคริติคอล <b>+6%%</b>, ความเสียหายคริติคอล <b>+10%%</b>",
+        "machine": true
       }
     },
     "node:night_song": {
       "name": {
         "en": "Melody of the Sun",
-        "text": ""
+        "text": "ทำนองแห่งสุริยัน",
+        "machine": true
       },
       "description": {
         "en": "Playing a musical instrument at <b>night</b> while <b>sheltered</b> and <b>warm</b> accelerates the passage of night just like sleeping in a bed.",
-        "text": ""
+        "text": "การเล่นเครื่องดนตรีในเวลา <b>กลางคืน</b> ขณะ <b>มีที่กำบัง</b> และ <b>อบอุ่น</b> จะเร่งให้กลางคืนผ่านไปเร็วขึ้นเช่นเดียวกับการนอนบนเตียง",
+        "machine": true
       }
     },
     "node:wandweaving": {
       "name": {
         "en": "Wandweaving",
-        "text": ""
+        "text": "ร่ายรำคทาเวท",
+        "machine": true
       },
       "description": {
         "en": "Your <b>wands</b> fire faster: the whole shot plays faster, casting motion included. <b>%k</b> more shots per second.",
-        "text": ""
+        "text": "<b>คทาเวท</b> ของคุณยิงได้เร็วขึ้น: การยิงทั้งหมดจะเล่นเร็วขึ้น รวมถึงท่าร่ายด้วย ยิงได้มากขึ้น <b>%k</b> นัดต่อวินาที",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> wand fire rate",
-        "text": ""
+        "text": "อัตราการยิงคทาเวท <b>+%k</b>",
+        "machine": true
       }
     },
     "node:long_throw": {
       "name": {
         "en": "Heater",
-        "text": ""
+        "text": "ขว้างไกล",
+        "machine": true
       },
       "description": {
         "en": "You throw <b>Explosive Powder Balls</b> of all tiers <b>%k</b> faster, so they fly farther.",
-        "text": ""
+        "text": "คุณขว้าง <b>ลูกบอลผงระเบิด</b> ทุกระดับได้เร็วขึ้น <b>%k</b> จึงลอยไปได้ไกลกว่าเดิม",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> explosive powder ball velocity",
-        "text": ""
+        "text": "ความเร็วลูกบอลผงระเบิด <b>+%k</b>",
+        "machine": true
       }
     },
     "node:fancy_footwork": {
       "name": {
         "en": "Fancy Footwork",
-        "text": ""
+        "text": "ก้าวเท้าพริ้วไหว",
+        "machine": true
       },
       "description": {
         "en": "You move <b>%k</b> faster while aiming, charging, or firing a <b>bow</b>, <b>staff</b>, or <b>wand</b>.",
-        "text": ""
+        "text": "คุณเคลื่อนที่เร็วขึ้น <b>%k</b> ขณะเล็ง ชาร์จ หรือยิง <b>ธนู</b> <b>ไม้เท้า</b> หรือ <b>คทาเวท</b>",
+        "machine": true
       },
       "per_level": {
         "en": "<b>+%k</b> movement speed while aiming or firing ranged weapons",
-        "text": ""
+        "text": "ความเร็วเคลื่อนที่ <b>+%k</b> ขณะเล็งหรือยิงอาวุธระยะไกล",
+        "machine": true
       }
     },
     "node:drenched_dog": {
       "name": {
         "en": "Drenched Dog",
-        "text": ""
+        "text": "หมาตกน้ำ",
+        "machine": true
       },
       "description": {
         "en": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>5%%</b> instead of <b>10%%</b>.\n<b>Wet</b> lasts <b>3</b> minutes shorter.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%%</b> but increases <b>Fire Resistance</b> by <b>30%%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
-        "text": ""
+        "text": "ลดทอนผลของดีบัฟ <b>เปียก</b> และ <b>เปียกโชก</b>\n\nพลังกายและการฟื้นฟูพลังกายลดลง <b>5%%</b> แทน <b>10%%</b>\n<b>เปียก</b> สั้นลง <b>3</b> นาที\n\n<b>เปียก</b> \nลดค่าพลังกายและการฟื้นฟูพลังกายลง <b>30%%</b> เป็นเวลา <b>15</b> นาที ความอบอุ่นช่วยร่นระยะเวลาที่เหลือให้สั้นลง\n\n<b>เปียกชุ่ม</b> \nลดค่าพลังกายและการฟื้นฟูพลังกายลง <b>30%%</b> เป็นเวลา <b>30</b> วินาที นอกจากนี้ยังลด<b>ความต้านทานน้ำแข็งและไฟฟ้า</b>ลง <b>30%%</b> แต่เพิ่ม<b>ความต้านทานไฟ</b>ขึ้น <b>30%%</b>\nสามารถทำให้ศัตรู<b>เปียกชุ่ม</b>ได้เช่นกัน\nระยะเวลาที่<b>เปียกชุ่ม</b>จะไม่ลดลงเมื่อใช้ความอบอุ่น แต่จะเปลี่ยนไปเป็นดีบัฟ<b>เปียก</b>เมื่อสิ้นสุดลง",
+        "machine": true
+      }
+    },
+    "node:breathing_technique": {
+      "name": {
+        "en": "Breathing Technique",
+        "text": "เทคนิคการหายใจ",
+        "machine": true
+      },
+      "description": {
+        "en": "Your Stamina Regeneration builds up to its full speed in <b>%k</b> less time.",
+        "text": "การฟื้นฟูพลังกายของคุณจะเร่งความเร็วถึงขีดสุดโดยใช้เวลาน้อยลง <b>%k</b>",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>-%k</b> build-up time",
+        "text": "ลดเวลาเร่งความเร็ว <b>-%k</b>",
+        "machine": true
       }
     },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
-        "text": ""
+        "text": "หมัดพลังเวทมนตร์ที่ผลักและทำให้ศัตรูมึนงง\n\nใช้แทนการโจมตีแบบมือเปล่าของคุณ ตราบใดที่คุณมีมานาเพียงพอ\nเมื่อถือคทาเวทหรือไม้เท้าอยู่ในมือ กดปุ่มสกิลเพื่อขว้างออกไป: เมื่อหมัดกระทบเป้าหมาย พลังของมันจะสะท้อนไปยังศัตรูทุกตัวในระยะ 3 เมตรจากเป้าหมาย\n\n<b>ใช้:</b> %k มานา",
+        "machine": true
       }
     },
     "vanilla:v_kick": {
       "description": {
         "en": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force, hurls it back and up into the air and fills its <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\nThis counts as a heavy attack.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "เมื่อสวมใส่อาวุธระยะประชิด คุณจะสามารถเตะได้โดยการโจมตีขณะป้องกัน\n\nการเตะสร้างความเสียหายเพียงเล็กน้อยก็จริง แต่จะกระแทกเป้าหมายด้วยแรงมหาศาล เหวี่ยงมันถอยหลังและลอยขึ้นกลางอากาศ แล้วทำให้ <i>แถบมึนงง</i> เพิ่มขึ้น\n\nโดย <i>แถบมึนงง</i> จะเพิ่มขึ้นตามระดับความคล่องแคล่ว\nระยะเวลามึนงงขึ้นอยู่กับขนาดของศัตรู\nนับเป็นการโจมตีหนัก\n\n<b>ทำให้หมดกำลัง</b> \nการโจมตีศัตรูที่กำลังป้องกันหรือป้องปัดการโจมตีจากศัตรูจะทำให้ <i>แถบมึนงง</i> เพิ่มขึ้นจนติดสถานะ <b>หมดกำลัง</b>\nศัตรูที่ <b>หมดกำลัง</b> จะตกเป็นเป้าของการโจมตีไร้เมตตา",
+        "machine": true
       }
     },
     "buff:v_sneak_attack:ambush": {
       "name": {
         "en": "Ambush",
-        "text": ""
+        "text": "ซุ่มโจมตี",
+        "machine": true
       },
       "description": {
         "en": "Entering combat: +100%% dagger damage and +50%% movement speed for 5 seconds.",
-        "text": ""
+        "text": "เข้าสู่การต่อสู้: ความเสียหายมีดสั้น +100%% และความเร็วเคลื่อนที่ +50%% เป็นเวลา 5 วินาที",
+        "machine": true
       }
     },
     "vanilla:v_sneak_attack": {
       "description": {
         "en": "Perform a <b>Sneak Attack</b> by sneaking up to an unaware enemy and pressing <b>%k</b>.\n\n<b>Sneak Attack</b> deals <b>+900%%</b> increased damage.\n\nWhen you enter combat, your <b>dagger</b> damage is increased by <b>100%%</b> and your movement speed by <b>50%%</b> for <b>5</b> seconds, no more than once every <b>45</b> seconds.\n\nWands, Staves and Bows cannot perform Sneak Attacks.",
-        "text": ""
+        "text": "ทำ <b>ลอบโจมตี</b> โดยย่องเข้าหาศัตรูที่ไม่รู้ตัวและกด <b>%k</b> \n\n<b>ลอบโจมตี</b> สร้างความเสียหายเพิ่มขึ้น <b>+900%%</b> \n\nเมื่อคุณเข้าสู่การต่อสู้ ความเสียหายของ <b>มีดสั้น</b> จะเพิ่มขึ้น <b>100%%</b> และความเร็วเคลื่อนที่เพิ่มขึ้น <b>50%%</b> เป็นเวลา <b>5</b> วินาที ไม่เกินหนึ่งครั้งทุกๆ <b>45</b> วินาที\n\nคทาเวท ไม้เท้า และธนูไม่สามารถทำ ลอบโจมตี ได้",
+        "machine": true
       }
     },
     "vanilla:v_power_parry": {
       "description": {
         "en": "Your parries fill the enemy's <i>Stun Bar</i> by <b>%k</b> more. The Parry value of your equipment stays the same.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
-        "text": ""
+        "text": "การป้องปัดของคุณเติม <i>แถบมึนงง</i> ของศัตรูเพิ่มขึ้นอีก <b>%k</b> ค่าป้องปัดของอุปกรณ์ยังคงเดิม\n\n<b>การปัดป้อง</b>\nคุณสามารถทำการป้องกันได้เมื่อติดตั้งอาวุธระยะประชิด โล่เวทมนตร์ หรือโล่ชนิดใดก็ได้ การป้องกันถูกจังหวะจะ <b>ปัดป้อง</b> การโจมตีและเพิ่มค่าใน <i>แถบสตัน</i> ของศัตรู\nรอให้เห็น <b>แสงวาบ</b> บนตัวศัตรูหรือกระสุนก่อนแล้วจึงค่อยทำการปัดป้อง\n\n<b>ทำให้หมดกำลัง</b> \nการโจมตีศัตรูที่กำลังป้องกันหรือป้องปัดการโจมตีจากศัตรูจะทำให้ <i>แถบมึนงง</i> เพิ่มขึ้นจนติดสถานะ <b>หมดกำลัง</b>\nศัตรูที่ <b>หมดกำลัง</b> จะตกเป็นเป้าของการโจมตีไร้เมตตา",
+        "machine": true
       },
       "per_level": {
         "en": "<b>%k</b> more <i>Stun Bar</i> fill per parry and level",
-        "text": ""
+        "text": "เติม <i>แถบมึนงง</i> เพิ่มขึ้น <b>%k</b> ต่อการป้องปัดและเลเวล",
+        "machine": true
+      }
+    },
+    "vanilla:v_ranger": {
+      "name": {
+        "en": "Wingfoot",
+        "text": "ฝีเท้าลมกรด",
+        "machine": true
+      },
+      "description": {
+        "en": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+        "text": "เพิ่มคุณสมบัติ ความคล่องแคล่ว และ ความอดทน ของคุณ <b>%k</b>\n\nการฟื้นฟูพลังกายพื้นฐานเพิ่มขึ้น <b>%k</b>"
+      },
+      "per_level": {
+        "en": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+        "text": "ความคล่องแคล่วและความอดทน <b>%k</b> หน่วยต่อเลเวล\nฟื้นพลังกาย <b>%k</b> หน่วยต่อเลเวล"
+      }
+    },
+    "vanilla:v_fishermans_resolve": {
+      "description": {
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
+        "text": "เพิ่มความอดทนในการตกปลาของคุณ <b>%k</b>\n\nทำให้สามารถต่อสู้กับปลาที่ตกได้เป็นเวลานานขึ้น\n\nคุณสามารถกลั้นหายใจใต้น้ำได้นานขึ้น <b>5</b> วินาทีต่อเลเวล",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level",
+        "text": "ความอึดในการตกปลา <b>%k</b> หน่วย และกลั้นหายใจนานขึ้น <b>5</b> วินาทีต่อเลเวล",
+        "machine": true
+      }
+    },
+    "vanilla:v_swiftshot_sustenance": {
+      "description": {
+        "en": "Defeating an enemy with a Bow or Dagger has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+        "text": "การกำจัดศัตรูด้วยธนูหรือมีดสั้นมีโอกาส <b>%k</b> ที่จะสร้างลูกแก้วพลังกาย\n\nการเก็บรวบรวมลูกแก้วจะฟื้นฟูค่าพลังที่เกี่ยวข้อง <b>10%%</b>",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> chance per level",
+        "text": "โอกาส <b>%k</b> ต่อเลเวล"
+      }
+    },
+    "vanilla:v_echoing_explosives": {
+      "description": {
+        "en": "Every enemy hit with an <b>Explosive Arrow</b> has a <b>20%%</b> chance to trigger a secondary explosion for <b>40%%</b> damage in a small radius.",
+        "text": "ศัตรูทุกตัวที่โดน<b>ลูกธนูระเบิด</b>จะมีโอกาส <b>20%%</b> ที่จะเกิดการระเบิดซ้ำในรัศมีแคบๆ สร้างความเสียหาย <b>40%%</b>",
+        "machine": true
+      }
+    },
+    "vanilla:v_barbarians_path": {
+      "description": {
+        "en": "Damage with Two-Handed Axes, Clubs, Hammers and Greatswords is increased by <b>%k</b>.",
+        "text": "ความเสียหายจากขวานสองมือ กระบอง ค้อน และดาบใหญ่เพิ่มขึ้น <b>%k</b>",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>%k</b> damage per level",
+        "text": "<b>%k</b> ความเสียหายต่อเลเวล"
+      }
+    },
+    "vanilla:v_titan_edge": {
+      "description": {
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
+        "text": "ขณะถืออาวุธระยะประชิดสองมือ โอกาสคริติคอลของคุณจะเพิ่มขึ้น <b>1 / 2 / 3%%</b> และความเสียหายคริติคอลเพิ่มขึ้น <b>5 / 10 / 15%%</b> ที่เลเวล 1 / 2 / 3",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level",
+        "text": "โอกาสคริติคอล <b>1%%</b> และความเสียหายคริติคอล <b>%k</b> ต่อเลเวล",
+        "machine": true
       }
     }
   }

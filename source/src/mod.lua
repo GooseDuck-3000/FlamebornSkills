@@ -51,7 +51,7 @@ do
     local ok, err = pcall(require("build.class_hints").run)
     if not ok then log.err("class labels: " .. tostring(err)) end
 end
--- Poison Spitter targetability for companions (build/spitter_targets.lua, docs/neon-research.md thread 8).
+-- Poison Spitter targetability for companions (build/spitter_targets.lua, docs/flameborn-skills/neon-research.md thread 8).
 do
     local ok, err = pcall(require("build.spitter_targets").run)
     if not ok then log.err("spitter targets: " .. tostring(err)) end

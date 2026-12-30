@@ -12,7 +12,7 @@
 -- enemy.
 -- Values: Vile +15 % physical damage taken, ticks of 0.12 of the hit's dealt damage once a second (8 ticks, 96 %); Frozen
 -- +25 % (tied with Acid Bite's 25 %: bow/melee and staff/melee builds on par), ticks of 0.1 every 0.5 s (20 ticks, 200 %).
--- Docs: docs/skills/elemental-effects.md
+-- Docs: docs/flameborn-skills/skills/elemental-effects.md
 -- All data, no DLL or Lua at runtime:
 --   * node: a clone of Echoing Explosives (530860338) used as a flag; id_guid so the programs can check it.
 --   * where it applies (lib/elemental_effects.lua M.code): the poison arrow copy "poison" of skills/arrow_burst.lua (then the

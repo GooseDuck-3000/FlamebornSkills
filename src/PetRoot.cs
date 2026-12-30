@@ -15,7 +15,7 @@
 // The pets are Pets.cs's (server or host, where the hits are decided); each hook first tests PetTurn.None.
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): with no pet
 // alive one volatile read per hook call; with pets, a compare against at most 8 ids.
-// Docs: docs/skills/wolf-companion.md (issue 16), docs/data/sigdb-fragment.md
+// Docs: docs/flameborn-skills/skills/wolf-companion.md (issue 16), docs/data/sigdb-fragment.md
 namespace FlamebornSkills;
 
 using Kiln;

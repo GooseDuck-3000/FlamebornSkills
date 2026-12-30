@@ -21,7 +21,7 @@
 -- toward it for 6 s (12 gentle pulls, 1 lightning damage each).
 -- The node's own program idles (it stays, so the cloned Rebound's own program does not run); the node keeps the hit watcher
 -- through the other elements.
--- Docs: docs/skills/elemental-effects.md
+-- Docs: docs/flameborn-skills/skills/elemental-effects.md
 local ids = require("lib.ids")
 local elemental = require("lib.elemental_effects")
 

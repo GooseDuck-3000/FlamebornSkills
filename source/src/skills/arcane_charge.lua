@@ -2,7 +2,7 @@
 -- your next staff spell (RangedCombat_Spell_ChargeDurationMod, the vanilla Quick Charge stat); the first staff spell that
 -- hits an enemy uses all stacks up. Cap 20 stacks (-20 / -40 / -60 % at level 1 / 2 / 3), no expiry, kept through death. Shown as the buff
 -- "Arcane Charge 1".."20". VERIFIED.
--- Docs: docs/skills/arcane-charge.md
+-- Docs: docs/flameborn-skills/skills/arcane-charge.md
 --
 -- How (all in the node program, per frame; no Lua at runtime, no DLL):
 --   * forEachHitEvent: a hit by the player (rootEntity = root) with a melee weapon (WeaponCategoryTypeMask 0x2F8F, every
