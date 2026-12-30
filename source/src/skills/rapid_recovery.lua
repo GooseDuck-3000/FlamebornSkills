@@ -65,9 +65,10 @@ return {
             { config_id = 168593383, scale_factor = 1.0 },   -- Value = the level (1.0 / 2.0 / 3.0), read by the program
         },
         name = { En_Us = "Rapid Recovery" },
-        description = { En_Us = "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> "
-            .. "Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>." },
+        description = { En_Us = "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> "
+            .. "Health instead of 1 for every <b>2</b> points of <b>Constitution</b>." },
         per_level = { En_Us = "<b>+1</b> Health per 2 points of Constitution" },
+        tooltip_values = { 1 },
         extra_buffs = buffs,
         patches = patches,
         program = {

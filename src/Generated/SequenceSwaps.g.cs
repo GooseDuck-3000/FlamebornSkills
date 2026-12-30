@@ -15,6 +15,7 @@ internal static class SequenceSwaps
         (530596604u, "evasion_lunge:daggers", new("fb000073-9651-4733-a182-5bede739d3a8"), new("c2351097-fded-4d90-81f6-2a8d4f21c586")),
         (530596604u, "evasion_lunge:greatsword", new("ffde435c-5ad0-4634-b0fd-59452e8b3c6a"), new("dc84dda2-89e0-41e7-8514-fcacb0945839")),
         (530596604u, "evasion_lunge:two_handed", new("d3bb886b-62a4-489d-9370-176893cd4ab1"), new("b5612ed9-1ebd-498c-b169-81cbd8f90a9e")),
+        (1751051686u, "gust:updraft", new("56f35356-aa4b-4cc1-b5c6-088ecce9aa45"), new("4b6da78e-9e2d-4cf7-b54e-595c3d842025")),
         (709522565u, "rapid_blink:blink", new("c83b2bcd-979d-4acc-8199-ef981b0f517d"), new("e4f4faf4-b6a7-4553-abce-5d76e37251c5")),
         (3408936759u, "v_begone:fists1", new("06cb777d-8ee2-4e2c-bb2b-c5626cc01b9e"), new("2d471a4c-f15d-44f7-9066-dd62b3b32295")),
         (3408936759u, "v_begone:fists2", new("ff6e0695-da01-4d82-80e9-fecbdf7c22f2"), new("4f971ad7-f8d4-4f6c-88ed-572101e953d6")),
@@ -27,6 +28,7 @@ internal static class SequenceCopies
 {
     public static readonly Guid BoarCompanionLunge = new("f2335f6d-5ea5-445c-a05c-5ee7a3aa1086");   // boar_companion:lunge
     public static readonly Guid GrabbingHookThrow = new("287d7761-fd7f-47fe-bb3c-564f9a941a0c");   // grabbing_hook:throw
+    public static readonly Guid GustSecond = new("d848dd54-039c-4e37-8e72-bbd68edc1889");   // gust:second
     public static readonly Guid MurderOfCrowsPeck = new("d838c77a-2b10-4bc7-8171-152405fadad9");   // murder_of_crows:peck
     public static readonly Guid MurderOfCrowsDive = new("62c2b0b3-72fb-4c82-a8fc-57d989b2f620");   // murder_of_crows:dive
     public static readonly Guid ThrownTrapsThrow = new("cf3270a4-65e9-408d-afff-3dca1f63270b");   // thrown_traps:throw

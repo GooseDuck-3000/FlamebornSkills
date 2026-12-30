@@ -38773,6 +38773,229 @@
       ]
     },
     {
+      "key": "gust:updraft",
+      "guid": "933c53cc-a3a9-4e8d-a43c-c7da445d8dcb",
+      "type": "keen::actor::ActorSequenceResource",
+      "source": "56f35356-aa4b-4cc1-b5c6-088ecce9aa45",
+      "sha256": "d8619721909f5d7f206e534d83bd0958a9528f8b6931d3e06c52dff82ec4de37",
+      "more": [
+        {
+          "guid": "9c7cee31-58bc-4ae7-b963-c779a0f94dfc",
+          "sha256": "72687a35d83cd6693e5c9817157907813b195bac47ecb0655a34cbdfa04014ed"
+        },
+        {
+          "guid": "9c7cee31-58bc-4ae7-b963-c779a0f94dfc",
+          "sha256": "72687a35d83cd6693e5c9817157907813b195bac47ecb0655a34cbdfa04014ed"
+        },
+        {
+          "guid": "9c7cee31-58bc-4ae7-b963-c779a0f94dfc",
+          "sha256": "72687a35d83cd6693e5c9817157907813b195bac47ecb0655a34cbdfa04014ed"
+        },
+        {
+          "guid": "9c7cee31-58bc-4ae7-b963-c779a0f94dfc",
+          "sha256": "72687a35d83cd6693e5c9817157907813b195bac47ecb0655a34cbdfa04014ed"
+        }
+      ],
+      "size": 3280,
+      "ops": [
+        {
+          "b": "zFM8k6mjjU6kPMfaRF2Nyw=="
+        },
+        {
+          "c": [
+            0,
+            16,
+            8
+          ]
+        },
+        {
+          "b": "+AsAABAAAAA="
+        },
+        {
+          "c": [
+            0,
+            32,
+            2166
+          ]
+        },
+        {
+          "b": "AAA="
+        },
+        {
+          "b": "AMqaOwAAAAA="
+        },
+        {
+          "c": [
+            1,
+            1600,
+            128
+          ]
+        },
+        {
+          "b": "AMqaOwAAAAA="
+        },
+        {
+          "c": [
+            1,
+            1736,
+            16
+          ]
+        },
+        {
+          "b": "AQ=="
+        },
+        {
+          "c": [
+            1,
+            1753,
+            7
+          ]
+        },
+        {
+          "b": "VN1I2JwDN06OcrvWjtwYiQ=="
+        },
+        {
+          "c": [
+            1,
+            1776,
+            32
+          ]
+        },
+        {
+          "b": "AAAAAAAAAAA="
+        },
+        {
+          "b": "AE5yUwAAAAA="
+        },
+        {
+          "c": [
+            2,
+            1600,
+            128
+          ]
+        },
+        {
+          "b": "AMqaOwAAAAA="
+        },
+        {
+          "c": [
+            2,
+            1736,
+            16
+          ]
+        },
+        {
+          "b": "AQ=="
+        },
+        {
+          "c": [
+            2,
+            1753,
+            7
+          ]
+        },
+        {
+          "b": "VN1I2JwDN06OcrvWjtwYiQ=="
+        },
+        {
+          "c": [
+            2,
+            1776,
+            32
+          ]
+        },
+        {
+          "b": "AAAAAAAAAAA="
+        },
+        {
+          "b": "ANJJawAAAAA="
+        },
+        {
+          "c": [
+            3,
+            1600,
+            128
+          ]
+        },
+        {
+          "b": "AMqaOwAAAAA="
+        },
+        {
+          "c": [
+            3,
+            1736,
+            16
+          ]
+        },
+        {
+          "b": "AQ=="
+        },
+        {
+          "c": [
+            3,
+            1753,
+            7
+          ]
+        },
+        {
+          "b": "VN1I2JwDN06OcrvWjtwYiQ=="
+        },
+        {
+          "c": [
+            3,
+            1776,
+            32
+          ]
+        },
+        {
+          "b": "AAAAAAAAAAA="
+        },
+        {
+          "b": "AFYhgwAAAAA="
+        },
+        {
+          "c": [
+            4,
+            1600,
+            128
+          ]
+        },
+        {
+          "b": "AMqaOwAAAAA="
+        },
+        {
+          "c": [
+            4,
+            1736,
+            16
+          ]
+        },
+        {
+          "b": "AQ=="
+        },
+        {
+          "c": [
+            4,
+            1753,
+            7
+          ]
+        },
+        {
+          "b": "VN1I2JwDN06OcrvWjtwYiQ=="
+        },
+        {
+          "c": [
+            4,
+            1776,
+            32
+          ]
+        },
+        {
+          "b": "Mlm6Rdz0//9oAAAApW2zxjj1//9wAAAAUvj2gZz1//+QAAAA8FPmCCD2//8AAQAA8FPmCBT3//8AAQAAmrwEDAj4//94AAAAt20u7XT4//9wAAAANwlcTtj4//94AAAAUvj2gaT5//+QAAAAdbhtMCj6//+oAAAAdbhtMMT6//+oAAAAuODD9gD8///YAAAAuODD9tT8///YAAAAmrwEDEj7//94AAAAuODD9pz9///YAAAAuODD9nD+///YAAAA"
+        }
+      ]
+    },
+    {
       "key": "rapid_blink:blink",
       "guid": "38056722-b2b0-4a91-bf04-37648a1723eb",
       "type": "keen::actor::ActorSequenceResource",

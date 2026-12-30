@@ -92,7 +92,13 @@ return {
     "long_throw",
     "fancy_footwork",
     "drenched_dog",          -- after vanilla Wet Dog / Soaked Dog
-    "fire_evocation",        -- Fire Ball empowers and burns the caster, Fire Bolt can fire extra bolts (test build only)
+    -- "fire_evocation",        -- Fire Ball empowers and burns the caster, Fire Bolt can fire extra bolts (test build only)
     "breathing_technique",   -- stamina regeneration builds up faster
-    "frost_evocation",       -- every second Ice Bolt that hits the same enemy shatters for extra damage (test build only)
+    "gust",                  -- A second Updraft in one flight, at half its strength
+    "zealous_reserves",      -- Zealotry: maximum Mana raised by 10 % per level of the equipped ward's parry value (half with a shield), also with a staff in hand
+    -- "frost_evocation",       -- every second Ice Bolt that hits the same enemy shatters for extra damage (test build only)
+    -- "standing_melody",       -- Prototype: play instruments while standing (test build only)
+    -- "moving_fireball",       -- You keep walking while you cast Fire Ball (test build only); parked
+    -- "moving_fireball_full",  -- You keep moving while you cast Fire Ball, with its full body animation (test build only); parked
+    -- "moving_fireball_early", -- Fire Ball as in the normal game, but you can move again once the shot is out (test build only); parked
 }

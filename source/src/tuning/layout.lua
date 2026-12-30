@@ -1,6 +1,6 @@
 -- EDITOR-OWNED (Better Skills editor: Ship view). The shipped tree: where each of our skills sits and what it links to,
 -- and the vanilla nodes' moves, links and unlinks. Plain data only. Built when "Load test skills" is off (build/compile.lua); a skill with no move here is not placed
--- and not built. A link naming an unplaced skill waits until both ends are placed. docs/flameborn-skills/editor.md#layers. Exported 2026-12-30 03:48, game 1326332.
+-- and not built. A link naming an unplaced skill waits until both ends are placed. docs/flameborn-skills/editor.md#layers. Exported 2026-12-30 23:44, game 1326332.
 return {
   ops = {
     { op = "move", node = 1003933989, x = 5567.666, y = 2797.087, expect = { x = 5620.716, y = 2868.555 } },   -- Shell Shock
@@ -144,6 +144,7 @@ return {
     { op = "move", node = "full_belly", x = 2639.935, y = 2057.626 },
     { op = "move", node = "glider_turn", x = 5166.579, y = 3256.807 },
     { op = "move", node = "grabbing_hook", x = 4187.634, y = 3948.293 },
+    { op = "move", node = "gust", x = 5226.913, y = 3361.309 },
     { op = "move", node = "heavily_fortified", x = 2328.851, y = 4608.249 },
     { op = "move", node = "hook_dash", x = 4278.703, y = 4278.215 },
     { op = "move", node = "indomitable", x = 2124.587, y = 4081.882 },
@@ -184,6 +185,7 @@ return {
     { op = "move", node = "vs_scavenger", x = 3425.543, y = 2421.692 },
     { op = "move", node = "wandweaving", x = 4729.932, y = 5402.187 },
     { op = "move", node = "wolf_companion", x = 3335.146, y = 1518.73 },
+    { op = "move", node = "zealous_reserves", x = 5618.644, y = 5133.387 },
     { op = "unlink", a = 1393481644, b = 1087433670 },   -- Mithridatist - Eagle Eye
     { op = "unlink", a = 1393481644, b = 232558175 },   -- Mithridatist - Snake Eater
     { op = "unlink", a = 1365862896, b = 882997635 },   -- Survival Instinct - Runner
@@ -469,5 +471,8 @@ return {
     { op = "unlink", a = 2238298807, b = 1012172970 },   -- Intelligence - Wizard
     { op = "link", a = 2238298807, b = "feather_fall" },   -- Intelligence
     { op = "link", a = "feather_fall", b = 1012172970 },   -- Wizard
+    { op = "set_class", node = "gust", value = "Ranger" },
+    { op = "link", a = 3088989644, b = "gust" },   -- Updraft
+    { op = "link", a = "flame_protect_me", b = "zealous_reserves" },
   },
 }

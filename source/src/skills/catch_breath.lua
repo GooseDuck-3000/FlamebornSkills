@@ -41,8 +41,9 @@ return {
         cost = 2, max_level = 3,
         name = { En_Us = "Fresh Air" },
         description = { En_Us = "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> "
-            .. "and you get <b>-0.1s</b> stamina recharge delay per level." },
+            .. "and you get <b>-%ks</b> stamina recharge delay." },
         per_level = { En_Us = "<b>%k</b> Base Stamina Regeneration, <b>-0.1s</b> stamina recharge delay" },
+        tooltip_values = { PER_LEVEL, "0.1" },   -- the seconds are the program's (100 ms per level); in quotes: with decimals
         configs = {
             { config_id = 921759303, attribute = STAMINA_RECHARGE_MOD },   -- Attribute (Rebound's own)
             { config_id = 168593383, scale_factor = PER_LEVEL },           -- Value: +15 % per level

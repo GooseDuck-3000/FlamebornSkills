@@ -115,6 +115,78 @@
         }
       ]
     },
+    "flameborn-skills/TreeEntryRecord": {
+      "find": [
+        {
+          "pattern": "49 8B 56 48 48 8D 4C 24 50 8B 52 0C",
+          "offset": 0
+        }
+      ]
+    },
+    "flameborn-skills/TreeRecordLevel": {
+      "find": [
+        {
+          "pattern": "80 78 43 00 B1 01 74 0B 80 78 40 00 76 05 0F B6 D1 EB 02 32 D2 38 0E 75 0B 84 D2 74 07 0F B6 48 42 02 48 41",
+          "offset": 0
+        }
+      ]
+    },
+    "flameborn-skills/UpdraftMarked": {
+      "find": [
+        {
+          "pattern": "66 83 88 F8 00 00 00 40 E9",
+          "offset": 8
+        }
+      ]
+    },
+    "flameborn-skills/UpdraftIconMana": {
+      "find": [
+        {
+          "pattern": "44 8B BB A4 05 00 00 44 0F B6 F0",
+          "offset": 7
+        }
+      ]
+    },
+    "flameborn-skills/UpdraftPromptMana": {
+      "find": [
+        {
+          "pattern": "A8 01 75 0E 83 BB A4 05 00 00 64 40 88 74 24 58 7D 05 C6 44 24 58 01 48 8B 05",
+          "offset": 23
+        }
+      ]
+    },
+    "flameborn-skills/UpdraftElapsed": {
+      "find": [
+        {
+          "pattern": "0F 57 C0 84 DB B9 80 93 DC 14 F2 48 0F 2A C0 B8 00 2F 68 59",
+          "offset": 0
+        }
+      ]
+    },
+    "flameborn-skills/UpdraftNow": {
+      "find": [
+        {
+          "pattern": "48 8B 4C 24 70 49 8D 46 28 48 85 F6 48 8D 96 A0 00 00 00",
+          "offset": 0
+        }
+      ]
+    },
+    "flameborn-skills/UpdraftActor": {
+      "find": [
+        {
+          "pattern": "48 8B 8D A8 00 00 00 B2 25 E8 ?? ?? ?? ?? 84 C0 0F 84 ?? ?? ?? ?? 48 8B 8D 40 03 00 00",
+          "offset": 0
+        }
+      ]
+    },
+    "flameborn-skills/ActorFollowUps": {
+      "find": [
+        {
+          "pattern": "F6 82 B1 01 00 00 01 45 0F B7 D0 74 2C 45 33 C9 48 8D 82 F0 01 00 00",
+          "offset": 0
+        }
+      ]
+    },
     "flameborn-skills/SequenceStart": {
       "find": [
         {

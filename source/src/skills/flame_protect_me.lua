@@ -36,8 +36,9 @@ return {
         clone_of = REBOUND, clone_expect = "Rebound",
         cost = 3, max_level = 2,
         name = { En_Us = "Flame, protect me" },
-        description = { En_Us = "You gain physical and magical armor for each point of <b>Spirit</b>." },
+        description = { En_Us = "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>." },
         per_level = { En_Us = "<b>+1</b> physical and magical armor per point of Spirit" },
+        tooltip_values = { 1 },
         configs = {
             { config_id = 168593383, scale_factor = 1.0 },   -- Value = the level (1.0 / 2.0), read by the program
         },

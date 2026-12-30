@@ -22,8 +22,8 @@
         "machine": true
       },
       "description": {
-        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": "Yarma baltaları ve kazmalarla vuruş başına kazanılan Odağı artırır.",
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes by <b>%k</b>.",
+        "text": "Yarma baltaları ve kazmalarla vuruş başına kazanılan Odağı <b>%k</b> artırır.",
         "machine": true
       },
       "per_level": {
@@ -294,8 +294,8 @@
         "machine": true
       },
       "description": {
-        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": "Çatışma dışında ve <b>Pus</b> dışındayken Temel Enerji Yenilemen <b>%k</b> artar ve seviye başına <b>-0.1 sn</b> enerji yenilenme gecikmesi kazanırsın.",
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-%ks</b> stamina recharge delay.",
+        "text": "Çatışma dışında ve <b>Pus</b> dışındayken Temel Enerji Yenilemen <b>%k</b> artar ve <b>-%k sn</b> enerji yenilenme gecikmesi kazanırsın.",
         "machine": true
       },
       "per_level": {
@@ -434,8 +434,8 @@
         "machine": true
       },
       "description": {
-        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
-        "text": "Çatışmaya girdiğinde, yetenek seviyesi başına bir <b>Karga</b> süzülüp iner ve çatışma bitene kadar senin için savaşır.",
+        "en": "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>.",
+        "text": "Çatışmaya girdiğinde <b>Kargalar</b> süzülüp iner ve çatışma bitene kadar senin için savaşır. Karga sayısı: <b>%k</b>.",
         "machine": true
       },
       "per_level": {
@@ -864,8 +864,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": "<b>İyileşme</b> seni daha fazla iyileştirir: her <b>2</b> <b>Bünye</b> puanı için 2 saniyede bir 1 yerine <b>2</b> / <b>3</b> / <b>4</b> Can (seviye 1 / 2 / 3) yenilersin.",
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> Health instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": "<b>İyileşme</b> seni daha fazla iyileştirir: her <b>2</b> <b>Bünye</b> puanı için 2 saniyede bir 1 yerine <b>(1 + %k)</b> Can yenilersin.",
         "machine": true
       },
       "per_level": {
@@ -1223,8 +1223,8 @@
         "machine": true
       },
       "description": {
-        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": "Canlı bir düşmana isabet eden her <b>hançer</b> savuruşu kısa süreliğine, 3. seviyede en fazla <b>3 saniye</b> boyunca <b>+1 Beceriklilik</b> kazandırır. Her birikim kendi başına sona erer ve en fazla <b>+10 Beceriklilik</b> birikir.\n\nBeceriklilik, yay ve hançer hasarını puan başına %%5 artırır.",
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for <b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": "Canlı bir düşmana isabet eden her <b>hançer</b> savuruşu <b>%k sn</b> boyunca <b>+1 Beceriklilik</b> kazandırır. Her birikim kendi başına sona erer ve en fazla <b>+10 Beceriklilik</b> birikir.\n\nBeceriklilik, yay ve hançer hasarını puan başına %%5 artırır.",
         "machine": true
       },
       "per_level": {
@@ -1850,8 +1850,8 @@
         "machine": true
       },
       "description": {
-        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": "Her <b>Ruh</b> puanı için fiziksel ve büyüsel zırh kazanırsın.",
+        "en": "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>.",
+        "text": "Her <b>Ruh</b> puanı için <b>%k</b> fiziksel ve büyüsel zırh kazanırsın.",
         "machine": true
       },
       "per_level": {
@@ -2017,6 +2017,35 @@
         "machine": true
       }
     },
+    "node:gust": {
+      "name": {
+        "en": "Gust",
+        "text": "Sert Rüzgâr",
+        "machine": true
+      },
+      "description": {
+        "en": "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>.",
+        "text": "Aynı uçuşta <b>Tırmanış</b> yeteneğini ikinci kez kullanabilirsin. İkincisi seni gücünün <b>%%50</b> kadarıyla yükseltir.\n\n<b>Maliyet:</b> İkinci <b>Tırmanış</b> için 50 Mana\n\n<b>Tırmanış</b> gerektirir.",
+        "machine": true
+      }
+    },
+    "node:zealous_reserves": {
+      "name": {
+        "en": "Zealotry",
+        "text": "Bağnazlık",
+        "machine": true
+      },
+      "description": {
+        "en": "Your maximum <b>Mana</b> is increased by <b>%k</b> of the <b>Parry</b> value of your equipped <b>Ward</b>, or by half as much with a <b>Shield</b>, even while you wield a <b>Staff</b>.",
+        "text": "Azami <b>Manan</b>, kuşandığın <b>Büyü Kalkanının</b> <b>Savuşturma Gücünün</b> <b>%k</b> kadarı artar; <b>Kalkan</b> ile bunun yarısı kadar artar. <b>Asa</b> kullanırken de geçerlidir.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of the Parry value as maximum Mana",
+        "text": "Savuşturma Gücünün <b>+%k</b> kadarı azami Mana olarak",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -2079,8 +2108,8 @@
     },
     "vanilla:v_fishermans_resolve": {
       "description": {
-        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
-        "text": "Balık Tutma Dayanıklılığını <b>%k</b> artırır.\n\nBöylece kancaya kapılan balıklara karşı uzun süre mücadele verebilirsin.\n\nSeviye başına su altında nefesini <b>5</b> saniye daha uzun tutabilirsin.",
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>%k</b> more seconds.",
+        "text": "Balık Tutma Dayanıklılığını <b>%k</b> artırır.\n\nBöylece kancaya kapılan balıklara karşı uzun süre mücadele verebilirsin.\n\nSu altında nefesini <b>%k</b> saniye daha uzun tutabilirsin.",
         "machine": true
       },
       "per_level": {
@@ -2127,8 +2156,8 @@
     },
     "vanilla:v_titan_edge": {
       "description": {
-        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
-        "text": "Çift Elli bir yakın dövüş silahı tutarken seviye 1 / 2 / 3'te Kritik Şansın <b>1 / 2 / 3%%</b> ve Kritik Hasarın <b>5 / 10 / 15%%</b> artar.",
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your Critical Damage by <b>%k</b>.",
+        "text": "Çift Elli bir yakın dövüş silahı tutarken Kritik Şansın <b>%k</b> ve Kritik Hasarın <b>%k</b> artar.",
         "machine": true
       },
       "per_level": {

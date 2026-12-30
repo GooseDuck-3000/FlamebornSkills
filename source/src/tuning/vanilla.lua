@@ -1,6 +1,6 @@
 -- EDITOR-OWNED (Better Skills editor). What both layouts share, applied with and without test skills (build/compile.lua):
 -- remove_node and set_class of vanilla nodes; class_hints (the class labels). Positions and links: the layout files.
--- Plain data only: no locals, no functions. docs/flameborn-skills/editor.md#layers. Exported 2026-12-30 03:48, game 1326332.
+-- Plain data only: no locals, no functions. docs/flameborn-skills/editor.md#layers. Exported 2026-12-30 23:44, game 1326332.
 return {
   ops = {
     { op = "set_class", node = 3126571237, value = "Ranger", expect = "Neutral" },   -- Fisherman’s Resolve

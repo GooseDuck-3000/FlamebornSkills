@@ -1,0 +1,71 @@
+# Gust (Mage node, shown in the Ranger colour by the layout): a second Updraft in one flight, at half its strength.
+#
+# How: Updraft is a follow-up window (Jump, needs the Updraft node) in the sequence that opens the glider; Updraft's own sequence has no
+# such window. Owners play the copy `updraft`: Updraft with that window added, leading to the copy `second`: Updraft with half the
+# impulses and no window, so there is no third. The game also marks the flight's Updraft as used, which greys it out and refuses the
+# jump; src/Gust.cs takes that mark back after an owner's first one. The second costs half of Updraft's Mana.
+# Docs: docs/flameborn-skills/skills/gust.md
+# **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
+class = "Mage"
+cost = 3
+name = "Gust"
+description = "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>."
+
+[[sequence]]
+name = "updraft"
+source = "56f35356-aa4b-4cc1-b5c6-088ecce9aa45"
+expect_name = "Movement_Tool_HangGlider_Updraft_Skill"
+
+# from Movement_Tool_HangGlider_Start, where it is open from 0.30 s and followed from 0.45 s. The game opens a window only when the Mana for
+# what it leads to is there at that moment, so it is offered again while the copy runs (2.25 s); `override`: in the same place.
+# followUp: the copy `second` below (its id comes from "gust:second"); followUpTime in nanoseconds
+[[sequence.add]]
+from = "9c7cee31-58bc-4ae7-b963-c779a0f94dfc"
+event_type = "keen::actor::SetActionOportunity"
+nth = 1
+time = 1.0
+set = { followUp = "d848dd54-039c-4e37-8e72-bbd68edc1889", followUpTime = { value = 1000000000 }, override = true }
+
+[[sequence.add]]
+from = "9c7cee31-58bc-4ae7-b963-c779a0f94dfc"
+event_type = "keen::actor::SetActionOportunity"
+nth = 1
+time = 1.4
+set = { followUp = "d848dd54-039c-4e37-8e72-bbd68edc1889", followUpTime = { value = 1000000000 }, override = true }
+
+[[sequence.add]]
+from = "9c7cee31-58bc-4ae7-b963-c779a0f94dfc"
+event_type = "keen::actor::SetActionOportunity"
+nth = 1
+time = 1.8
+set = { followUp = "d848dd54-039c-4e37-8e72-bbd68edc1889", followUpTime = { value = 1000000000 }, override = true }
+
+[[sequence.add]]
+from = "9c7cee31-58bc-4ae7-b963-c779a0f94dfc"
+event_type = "keen::actor::SetActionOportunity"
+nth = 1
+time = 2.2
+set = { followUp = "d848dd54-039c-4e37-8e72-bbd68edc1889", followUpTime = { value = 1000000000 }, override = true }
+
+[[copy]]
+name = "second"
+source = "56f35356-aa4b-4cc1-b5c6-088ecce9aa45"
+expect_name = "Movement_Tool_HangGlider_Updraft_Skill"
+
+# vanilla 3 for 1 s
+[[copy.set]]
+event_type = "keen::actor::ImpulseEvent"
+index = 0
+set = { uprightImpulse = { x = 0.0, y = 1.5, z = 0.0 } }
+
+# vanilla 22, scaled by the charge, for 2.25 s
+[[copy.set]]
+event_type = "keen::actor::ImpulseEvent"
+index = 1
+set = { uprightImpulse = { x = 0.0, y = 11.0, z = 0.0 } }
+
+# Mana (vanilla 100)
+[[copy.set]]
+event_type = "keen::actor::PayUsageCost"
+index = 0
+set = { impactValues = { 0xaf236ece = 50 } }

@@ -44,8 +44,9 @@ return {
         flag = true,   -- no program: Rebound's would add Stamina Regeneration
         cost = 2, max_level = 3,
         name = { En_Us = "Murder of Crows" },
-        description = { En_Us = "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends." },
+        description = { En_Us = "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>." },
         per_level = { En_Us = "<b>+1</b> crow" },
+        tooltip_values = { 1 },
         sequence_copies = {
             { name = "peck", source = "41fc6af2-4e0a-4f32-bc63-291ee4867f93", expect_name = "Enemy_Raven_Attack_Bite", set_events = PECK_HIT },
             { name = "dive", source = "84d06152-e5e3-4309-bdc8-23ab47da321a", expect_name = "Enemy_Raven_Attack_FlyIn", set_events = DIVE_HIT },

@@ -1,0 +1,36 @@
+# Moving Fireball: Early Move (Mage node, test build only): prototype D: Fire Ball's cast with a shorter full stop, later in the
+# animation: 0.65 to 0.92 s (vanilla: 0.40 to 0.97 s).
+#
+# How: owners play a copy of the cast. Vanilla's stop at 0.40 s keeps the movement factor 1, a copy of it stops the player at 0.65 s (added,
+# not moved: the events stay in time order). Vanilla's event that allows moving (0.97 s) is added a second time at 0.917 s: with a direction
+# held the game then ends the cast, and the rest of the throw blends into walking. The shot and its cost are at 0.65 s.
+# Own only one of the prototypes B, C and D: with more, one cast wins.
+# Docs: docs/flameborn-skills/skills/moving-fireball.md
+# **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): data only.
+class = "Mage"
+cost = 1
+name = "Moving Fireball: Early Move"
+description = "Prototype D: <b>Fire Ball</b> stops you only briefly, right after the shot.\nDo not learn it together with Prototype B or C."
+
+[[sequence]]
+name = "cast"
+source = "deff43ba-530a-4bee-be84-9b3c781e9556"
+expect_name = "Attack_Player_Staff_FixedAnim_Fireball_fast"
+
+[[sequence.set]]
+event_type = "keen::actor::LerpMovementFactorEvent"
+index = 1
+set = { desiredMovementFactors = { forward = 1.0, backward = 1.0, lateral = 1.0 } }
+
+[[sequence.add]]
+from = "deff43ba-530a-4bee-be84-9b3c781e9556"
+event_type = "keen::actor::LerpMovementFactorEvent"
+nth = 2
+time = 0.65
+
+# the fourth: jump, interact, sneak, climb, move, turn
+[[sequence.add]]
+from = "deff43ba-530a-4bee-be84-9b3c781e9556"
+event_type = "keen::actor::EnableAbilityEvent"
+nth = 4
+time = 0.917

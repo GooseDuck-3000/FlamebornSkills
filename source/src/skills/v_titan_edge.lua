@@ -11,10 +11,10 @@ local TITAN_EDGE = 2489448655
 return {
     slug = "v_titan_edge",
     ops = {
-        { op = "detach_text", node = TITAN_EDGE, field = "description", texts = { En_Us =
-            -- Kiln cannot show a level total on an edited game node, so the text names every level's
-            "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your "
-            .. "Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3." } },
+        -- tooltip_values: per level, one for each %k; the hover card shows the value at the player's level (src/LevelTexts.cs)
+        { op = "detach_text", node = TITAN_EDGE, field = "description", tooltip_values = { 0.01, 0.05 }, texts = { En_Us =
+            "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your "
+            .. "Critical Damage by <b>%k</b>." } },
         { op = "detach_text", node = TITAN_EDGE, field = "per_level", texts = { En_Us =
             "<b>1%%</b> Critical Chance and <b>%k</b> Critical Damage per level" } },
         { op = "vanilla_build", slug = "v_titan_edge", node = TITAN_EDGE,

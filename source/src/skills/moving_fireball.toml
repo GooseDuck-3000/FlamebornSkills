@@ -1,0 +1,30 @@
+# Moving Fireball (Mage node, test build only): a prototype (C): the owner keeps moving while casting Fire Ball, with its normal full body
+# animation, and the legs walk again 0.1 s sooner than in prototype B (moving_fireball_full).
+#
+# How: owners play a copy of the cast whose movement factor stays 1 (vanilla: 0 from 0.40 s, the full stop). The game ends the cast, and
+# with it the full body animation, when moving is allowed and a direction is held: vanilla allows it at 0.97 s, an added copy of that
+# event at 0.87 s. The shot is out at 0.65 s.
+# Own one of the two prototypes: with both, one cast wins.
+# Docs: docs/flameborn-skills/skills/moving-fireball.md
+# **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): data only.
+class = "Mage"
+cost = 1
+name = "Moving Fireball"
+description = "Prototype C: you keep moving while you cast <b>Fire Ball</b>. The full body animation, the legs walk again <b>0.1</b> seconds sooner than in B.\nDo not learn it together with Prototype B."
+
+[[sequence]]
+name = "cast"
+source = "deff43ba-530a-4bee-be84-9b3c781e9556"
+expect_name = "Attack_Player_Staff_FixedAnim_Fireball_fast"
+
+[[sequence.set]]
+event_type = "keen::actor::LerpMovementFactorEvent"
+index = 1
+set = { desiredMovementFactors = { forward = 1.0, backward = 1.0, lateral = 1.0 } }
+
+# the fourth: jump, interact, sneak, climb, move, turn
+[[sequence.add]]
+from = "deff43ba-530a-4bee-be84-9b3c781e9556"
+event_type = "keen::actor::EnableAbilityEvent"
+nth = 4
+time = 0.867

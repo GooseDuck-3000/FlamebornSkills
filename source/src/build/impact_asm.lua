@@ -82,6 +82,8 @@ M.NATIVES = {
     ["flameborn-skills.HoldsWard"] = { hash = 0x5bb0e96e, argc = 1 },
     -- (player); result 1 = a two-handed melee weapon in hand
     ["flameborn-skills.HoldsTwoHander"] = { hash = 0x099a1cc0, argc = 1 },
+    -- (out sint32 mana, player, float32 share): this share of the parry value of the player's shield (Zealotry)
+    ["flameborn-skills.ShieldMana"] = { hash = 0x23534234, argc = 3 },
     getRoot = { hash = 0xbf5ad13b, argc = 1 },     -- (out root)
     getSelf = { hash = 0x01d09759, argc = 1 },     -- (out self): the entity running the program
     isDaytime = { hash = 0x52de54cc, argc = 0 },   -- result 1 = day

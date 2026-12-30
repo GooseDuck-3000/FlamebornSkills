@@ -22,8 +22,8 @@
         "machine": true
       },
       "description": {
-        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": "提高使用伐木斧和镐每次击中获得的专注。",
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes by <b>%k</b>.",
+        "text": "提高使用伐木斧和镐每次击中获得的专注，增加 <b>%k</b> 点。",
         "machine": true
       },
       "per_level": {
@@ -294,8 +294,8 @@
         "machine": true
       },
       "description": {
-        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": "在非战斗且处于<b>瘴气</b>外时，你的基础体力恢复提高 <b>%k</b>，且每级体力恢复延迟缩短 <b>-0.1秒</b>。",
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-%ks</b> stamina recharge delay.",
+        "text": "在非战斗且处于<b>瘴气</b>外时，你的基础体力恢复提高 <b>%k</b>，且体力恢复延迟缩短 <b>-%k秒</b>。",
         "machine": true
       },
       "per_level": {
@@ -434,8 +434,8 @@
         "machine": true
       },
       "description": {
-        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
-        "text": "当你进入战斗时，每级技能会召唤一只<b>乌鸦</b>俯冲而下并为你而战，直到战斗结束。",
+        "en": "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>.",
+        "text": "当你进入战斗时，<b>乌鸦</b>会俯冲而下并为你而战，直到战斗结束。乌鸦数量：<b>%k</b>。",
         "machine": true
       },
       "per_level": {
@@ -864,8 +864,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": "<b>恢复</b>为你治疗更多生命值：每 <b>2</b> 点<b>体质</b>使你每 2 秒恢复 <b>2</b> / <b>3</b> / <b>4</b> 点生命值（1 / 2 / 3 级），而非 1 点。",
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> Health instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": "<b>恢复</b>为你治疗更多生命值：每 <b>2</b> 点<b>体质</b>使你每 2 秒恢复 <b>(1 + %k)</b> 点生命值，而非 1 点。",
         "machine": true
       },
       "per_level": {
@@ -1223,8 +1223,8 @@
         "machine": true
       },
       "description": {
-        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": "每次挥舞<b>匕首</b>击中活体敌人，都会获得持续一段时间的 <b>+1 敏捷</b>，3 级时最长持续 <b>3 秒</b>。每层效果独立消退，最多可叠加至 <b>+10 敏捷</b>。\n\n每点敏捷使弓和匕首伤害提高 5%%。",
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for <b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": "每次挥舞<b>匕首</b>击中活体敌人，都会获得持续 <b>%k 秒</b>的 <b>+1 敏捷</b>。每层效果独立消退，最多可叠加至 <b>+10 敏捷</b>。\n\n每点敏捷使弓和匕首伤害提高 5%%。",
         "machine": true
       },
       "per_level": {
@@ -1850,8 +1850,8 @@
         "machine": true
       },
       "description": {
-        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": "每点<b>精神</b>使你获得物理和魔法护甲。",
+        "en": "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>.",
+        "text": "每点<b>精神</b>使你获得 <b>%k</b> 点物理和魔法护甲。",
         "machine": true
       },
       "per_level": {
@@ -2017,6 +2017,35 @@
         "machine": true
       }
     },
+    "node:gust": {
+      "name": {
+        "en": "Gust",
+        "text": "阵风",
+        "machine": true
+      },
+      "description": {
+        "en": "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>.",
+        "text": "你可以在同一次飞行中第二次使用<b>上升气流</b>。第二次以 <b>50%%</b> 的强度将你抬升。\n\n<b>消耗：</b>第二次<b>上升气流</b> 50 点法力\n\n需要<b>上升气流</b>。",
+        "machine": true
+      }
+    },
+    "node:zealous_reserves": {
+      "name": {
+        "en": "Zealotry",
+        "text": "狂热",
+        "machine": true
+      },
+      "description": {
+        "en": "Your maximum <b>Mana</b> is increased by <b>%k</b> of the <b>Parry</b> value of your equipped <b>Ward</b>, or by half as much with a <b>Shield</b>, even while you wield a <b>Staff</b>.",
+        "text": "你的最大<b>法力</b>提高，数值相当于所装备<b>结界</b><b>招架能力</b>的 <b>%k</b>；使用<b>盾牌</b>时减半。手持<b>法杖</b>时同样有效。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of the Parry value as maximum Mana",
+        "text": "招架能力的 <b>+%k</b> 转为最大法力",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -2079,8 +2108,8 @@
     },
     "vanilla:v_fishermans_resolve": {
       "description": {
-        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
-        "text": "垂钓耐力提高<b>%k</b>。\n\n这将允许你与上钩的鱼进行长时间对抗。\n\n每级可在水下多憋气 <b>5</b> 秒。",
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>%k</b> more seconds.",
+        "text": "垂钓耐力提高<b>%k</b>。\n\n这将允许你与上钩的鱼进行长时间对抗。\n\n可在水下多憋气 <b>%k</b> 秒。",
         "machine": true
       },
       "per_level": {
@@ -2127,8 +2156,8 @@
     },
     "vanilla:v_titan_edge": {
       "description": {
-        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
-        "text": "手持双手近战武器时，在等级 1 / 2 / 3 时暴击几率提高 <b>1 / 2 / 3%%</b>，暴击伤害提高 <b>5 / 10 / 15%%</b>。",
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your Critical Damage by <b>%k</b>.",
+        "text": "手持双手近战武器时，暴击几率提高 <b>%k</b>，暴击伤害提高 <b>%k</b>。",
         "machine": true
       },
       "per_level": {

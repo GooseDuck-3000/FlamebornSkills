@@ -112,6 +112,9 @@ internal static unsafe class SequenceSwap
         if (!quiet) _log?.Info($"sequence swap: {next.Count} swaps for {next.Keys.Select(k => k >> 32).Distinct().Count()} players");
     }
 
+    /// <summary>Whether this entity plays a copy in place of this vanilla sequence. Any thread.</summary>
+    public static bool Swaps(uint entity, uint vanilla) => _table.ContainsKey(((ulong)entity << 32) | vanilla);
+
     /// <summary>Notes every start of this copy (one copy at a time; tick thread, at load).</summary>
     public static void Note(Guid copy) => _noteCopy = ReleaseEvent.SequenceIdOf(copy);
 

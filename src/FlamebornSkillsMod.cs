@@ -23,10 +23,12 @@
 //   * ConjurationTotems.cs: an owner's totems deal more damage and last longer (Kiln's spawn and damage events, a write to LifeTime);
 //   * FrostEvocation.cs: every second Ice Bolt that hits the same enemy shatters for extra damage;
 //   * FireEvocation.cs: Fire Ball empowers and burns the caster, Fire Bolt can fire extra bolts;
+//   * StandingMelody.cs: test build: the upper body states for playing the lute while standing;
 //   * Shots.cs: launch speed of arrows and powder balls through Kiln's Combat.OnRelease (Far Shot, Heater);
 //   * SkillKey.cs: the shared Skill key (client key, server routing by context; Barbarian Shout);
 //   * RuntimePatches.cs: our patched copies of vanilla programs, rebuilt from the game when the mod loads;
 //   * SequenceSwap.cs: skill-gated attack copies swapped in for their owners at the one sequence start (Evasive Strike);
+//   * Gust.cs: lets the second Updraft of a flight through, for owners of Gust;
 //   * SequenceProbe.cs: debug, off by default: logs the sequences actors start (the gated attack copies' swap point).
 // This class only routes Kiln's events to the parts. Server and host: the player events come from the server world.
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): wiring only; each part keeps its own costs.
@@ -37,11 +39,14 @@ using Kiln;
 
 public sealed class FlamebornSkillsMod : Mod
 {
-    // boot thread, once per process, before the game reads its data: the tree zoom (a client setting as a resource patch)
+    // boot thread, once per process, before the game reads its data: the tree zoom (a client setting as a resource patch),
+    // the standing lute's animation states (test build)
     public override void OnBoot(BootContext boot)
     {
         try { TreeView.Boot(boot, Log); }
         catch (Exception e) { Log.Error($"tree zoom: off: {e.GetType().Name}: {e.Message}"); }
+        // try { StandingMelody.Boot(Log); }
+        // catch (Exception e) { Log.Error($"standing melody: off: {e.GetType().Name}: {e.Message}"); }
     }
 
     public override void OnLoad()
@@ -70,18 +75,23 @@ public sealed class FlamebornSkillsMod : Mod
         Part("pet root", () => PetRoot.Load(Log));
         Part("pet bar", () => PetBar.Load(Log));
         Part("tree badges", () => TreeView.Load(Log));
+        Part("level texts", () => LevelTexts.Load(Log));
         Part("tree respec", () => TreeRespec.Load(Log));
         Part("sidestep", () => Sidestep.Load(Log));
         Part("off hand", () => OffHand.Load(Log));
         Part("two-hander", TwoHander.Load);
+        Part("zealotry", () => ZealousReserves.Load(Log));
         Part("thrown traps", () => ThrownTraps.Load(Log));
         Part("trap stun", () => TrapStun.Load(Log));
         Part("murder of crows", () => MurderOfCrows.Load(Log));
         Part("conjuration totems", () => ConjurationTotems.Load(Log));
-        Part("frost evocation", () => FrostEvocation.Load(Log));
-        Part("fire evocation", () => FireEvocation.Load(Log));
+        // Off for now, with their lines in source/src/skills/_list.lua and tuning/test_layout.lua (user 2026-12-30):
+        // Part("frost evocation", () => FrostEvocation.Load(Log));
+        // Part("fire evocation", () => FireEvocation.Load(Log));
+        // Part("standing melody", () => StandingMelody.Load(Log));
         Part("skill key", () => SkillKey.Load(Log));
         Part("sequence swap", () => SequenceSwap.Load(Log));
+        Part("gust", () => Gust.Load(Log));
         Part("blink mana", () => BlinkMana.Load(Log));
         Part("kick launch", () => KickLaunch.Load(Log));
         Part("sequence probe", () => SequenceProbe.Load(Log));
@@ -90,11 +100,13 @@ public sealed class FlamebornSkillsMod : Mod
         Context.Tick.Pre += OwnedNodes.OnTick;
         Context.Tick.Pre += Speed.OnTick;
         Context.Tick.Pre += TwoHander.OnTick;
+        Context.Tick.Pre += ZealousReserves.OnTick;
         Context.Tick.Pre += Fortify.OnTick;
         Context.Tick.Pre += FullBelly.OnTick;
         Context.Tick.Pre += SteadyAim.OnTick;
         Context.Tick.Pre += Cleave.OnTick;
         Context.Tick.Pre += Melody.OnTick;
+        Context.Tick.Pre += StandingMelody.OnTick;
         Context.Tick.Pre += Concentration.OnTick;
         Context.Tick.Pre += ConcentrationLook.OnTick;
         Context.Tick.Pre += FeatherFall.OnTick;
@@ -138,6 +150,7 @@ public sealed class FlamebornSkillsMod : Mod
         Sidestep.OnSequence(e);
         BlinkMana.OnSequence(e);
         FireEvocation.OnSequence(e);
+        StandingMelody.OnSequence(e);
     }
 
     [Subscribe]
@@ -159,12 +172,14 @@ public sealed class FlamebornSkillsMod : Mod
         Sidestep.Forget(e.Player.Entity);
         OffHand.Forget(e.Player.Entity);
         TwoHander.Forget(e.Player.Entity);
+        ZealousReserves.Forget(e.Player.Entity);
         Speed.Forget(e.Player.Entity);        // first: Kiln drops a leaving player's speeds itself, nothing to clear
         SkillKey.Forget(e.Player.Entity);
         Fortify.Forget(e.Player.Entity);
         SteadyAim.Forget(e.Player.Entity);
         Cleave.Forget(e.Player.Entity);
         Melody.Forget(e.Player.Entity);
+        StandingMelody.Forget(e.Player.Entity);
         Concentration.Forget(e.Player.Entity);
         Pets.Forget(e.Player.Entity);
         MurderOfCrows.Forget(e.Player.Entity);

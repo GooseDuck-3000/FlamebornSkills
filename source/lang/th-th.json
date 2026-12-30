@@ -22,8 +22,8 @@
         "machine": true
       },
       "description": {
-        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": "เพิ่มโฟกัสที่ได้รับต่อการโจมตีด้วยขวานตัดไม้และอีเต้อ",
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes by <b>%k</b>.",
+        "text": "เพิ่มโฟกัสที่ได้รับต่อการโจมตีด้วยขวานตัดไม้และอีเต้อขึ้น <b>%k</b>",
         "machine": true
       },
       "per_level": {
@@ -294,8 +294,8 @@
         "machine": true
       },
       "description": {
-        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": "เมื่ออยู่นอกการต่อสู้และอยู่นอก <b>ชราวด์</b> การฟื้นฟูพลังกายพื้นฐานของคุณจะเพิ่มขึ้น <b>%k</b> และลดหน่วงเวลาก่อนฟื้นฟูพลังกายลง <b>-0.1 วินาที</b> ต่อเลเวล",
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-%ks</b> stamina recharge delay.",
+        "text": "เมื่ออยู่นอกการต่อสู้และอยู่นอก <b>ชราวด์</b> การฟื้นฟูพลังกายพื้นฐานของคุณจะเพิ่มขึ้น <b>%k</b> และลดหน่วงเวลาก่อนฟื้นฟูพลังกายลง <b>-%k วินาที</b>",
         "machine": true
       },
       "per_level": {
@@ -434,8 +434,8 @@
         "machine": true
       },
       "description": {
-        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
-        "text": "เมื่อคุณเข้าสู่การต่อสู้ <b>อีกา</b> 1 ตัวต่อเลเวลสกิลจะโฉบลงมาและต่อสู้เคียงข้างคุณจนกว่าการต่อสู้จะจบลง",
+        "en": "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>.",
+        "text": "เมื่อคุณเข้าสู่การต่อสู้ <b>อีกา</b> จะโฉบลงมาและต่อสู้เคียงข้างคุณจนกว่าการต่อสู้จะจบลง จำนวนอีกา: <b>%k</b>",
         "machine": true
       },
       "per_level": {
@@ -864,8 +864,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": "<b>ฟื้นฟู</b> รักษาคุณได้มากขึ้น: ทุก 2 วินาที คุณจะฟื้นฟูพลังชีวิต <b>2</b> / <b>3</b> / <b>4</b> หน่วย (เลเวล 1 / 2 / 3) แทนที่จะเป็น 1 หน่วย ต่อค่า <b>ร่างกาย</b> ทุกๆ <b>2</b> หน่วย",
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> Health instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": "<b>ฟื้นฟู</b> รักษาคุณได้มากขึ้น: ทุก 2 วินาที คุณจะฟื้นฟูพลังชีวิต <b>(1 + %k)</b> หน่วย แทนที่จะเป็น 1 หน่วย ต่อค่า <b>ร่างกาย</b> ทุกๆ <b>2</b> หน่วย",
         "machine": true
       },
       "per_level": {
@@ -1223,8 +1223,8 @@
         "machine": true
       },
       "description": {
-        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": "การเหวี่ยง <b>มีดสั้น</b> แต่ละครั้งที่โดนศัตรูที่มีชีวิต จะมอบ <b>+1 ความคล่องแคล่ว</b> เป็นเวลาสั้นๆ สูงสุด <b>3 วินาที</b> ที่เลเวล 3 แต่ละสแต็กจะจางหายแยกกัน สูงสุด <b>+10 ความคล่องแคล่ว</b>\n\nความคล่องแคล่วเพิ่มความเสียหายของธนูและมีดสั้น 5%% ต่อหน่วย",
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for <b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": "การเหวี่ยง <b>มีดสั้น</b> แต่ละครั้งที่โดนศัตรูที่มีชีวิต จะมอบ <b>+1 ความคล่องแคล่ว</b> เป็นเวลา <b>%k วินาที</b> แต่ละสแต็กจะจางหายแยกกัน สูงสุด <b>+10 ความคล่องแคล่ว</b>\n\nความคล่องแคล่วเพิ่มความเสียหายของธนูและมีดสั้น 5%% ต่อหน่วย",
         "machine": true
       },
       "per_level": {
@@ -1850,8 +1850,8 @@
         "machine": true
       },
       "description": {
-        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": "คุณได้รับเกราะกายภาพและเวทมนตร์ต่อค่า <b>จิตใจ</b> ทุกๆ 1 หน่วย",
+        "en": "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>.",
+        "text": "คุณได้รับเกราะกายภาพและเวทมนตร์ <b>%k</b> หน่วยต่อค่า <b>จิตใจ</b> ทุกๆ 1 หน่วย",
         "machine": true
       },
       "per_level": {
@@ -2017,6 +2017,35 @@
         "machine": true
       }
     },
+    "node:gust": {
+      "name": {
+        "en": "Gust",
+        "text": "ลมกระโชก",
+        "machine": true
+      },
+      "description": {
+        "en": "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>.",
+        "text": "คุณสามารถใช้ <b>ลอยตัว</b> ได้เป็นครั้งที่สองในการบินเดียวกัน ครั้งที่สองจะยกตัวคุณขึ้นด้วยความแรง <b>50%%</b>\n\n<b>ใช้:</b> 50 มานาสำหรับ <b>ลอยตัว</b> ครั้งที่สอง\n\nต้องการ <b>ลอยตัว</b>",
+        "machine": true
+      }
+    },
+    "node:zealous_reserves": {
+      "name": {
+        "en": "Zealotry",
+        "text": "ศรัทธาแรงกล้า",
+        "machine": true
+      },
+      "description": {
+        "en": "Your maximum <b>Mana</b> is increased by <b>%k</b> of the <b>Parry</b> value of your equipped <b>Ward</b>, or by half as much with a <b>Shield</b>, even while you wield a <b>Staff</b>.",
+        "text": "<b>มานา</b> สูงสุดของคุณเพิ่มขึ้น <b>%k</b> ของ <b>พลังป้องปัด</b> ของ <b>โล่เวทมนตร์</b> ที่สวมใส่ หรือครึ่งหนึ่งเมื่อใช้ <b>โล่</b> แม้ขณะถือ <b>ไม้เท้า</b>",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of the Parry value as maximum Mana",
+        "text": "<b>+%k</b> ของพลังป้องปัดเป็นมานาสูงสุด",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -2079,8 +2108,8 @@
     },
     "vanilla:v_fishermans_resolve": {
       "description": {
-        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
-        "text": "เพิ่มความอดทนในการตกปลาของคุณ <b>%k</b>\n\nทำให้สามารถต่อสู้กับปลาที่ตกได้เป็นเวลานานขึ้น\n\nคุณสามารถกลั้นหายใจใต้น้ำได้นานขึ้น <b>5</b> วินาทีต่อเลเวล",
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>%k</b> more seconds.",
+        "text": "เพิ่มความอดทนในการตกปลาของคุณ <b>%k</b>\n\nทำให้สามารถต่อสู้กับปลาที่ตกได้เป็นเวลานานขึ้น\n\nคุณสามารถกลั้นหายใจใต้น้ำได้นานขึ้น <b>%k</b> วินาที",
         "machine": true
       },
       "per_level": {
@@ -2127,8 +2156,8 @@
     },
     "vanilla:v_titan_edge": {
       "description": {
-        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
-        "text": "ขณะถืออาวุธระยะประชิดสองมือ โอกาสคริติคอลของคุณจะเพิ่มขึ้น <b>1 / 2 / 3%%</b> และความเสียหายคริติคอลเพิ่มขึ้น <b>5 / 10 / 15%%</b> ที่เลเวล 1 / 2 / 3",
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your Critical Damage by <b>%k</b>.",
+        "text": "ขณะถืออาวุธระยะประชิดสองมือ โอกาสคริติคอลของคุณจะเพิ่มขึ้น <b>%k</b> และความเสียหายคริติคอลเพิ่มขึ้น <b>%k</b>",
         "machine": true
       },
       "per_level": {

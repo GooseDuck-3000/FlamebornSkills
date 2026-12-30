@@ -22,8 +22,8 @@
         "machine": true
       },
       "description": {
-        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": "Увеличивает получаемое за удар средоточие при использовании топоров лесоруба и кирок.",
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes by <b>%k</b>.",
+        "text": "Увеличивает на <b>%k</b> получаемое за удар средоточие при использовании топоров лесоруба и кирок.",
         "machine": true
       },
       "per_level": {
@@ -294,8 +294,8 @@
         "machine": true
       },
       "description": {
-        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": "Вне боя и за пределами <b>Пелены</b> ваше базовое восстановление выносливости увеличено на <b>%k</b>, а задержка перед восстановлением выносливости снижается на <b>-0.1с</b> за уровень.",
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-%ks</b> stamina recharge delay.",
+        "text": "Вне боя и за пределами <b>Пелены</b> ваше базовое восстановление выносливости увеличено на <b>%k</b>, а задержка перед восстановлением выносливости снижается на <b>-%kс</b>.",
         "machine": true
       },
       "per_level": {
@@ -434,8 +434,8 @@
         "machine": true
       },
       "description": {
-        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
-        "text": "Когда вы вступаете в бой, к вам слетается по <b>вороне</b> за каждый уровень навыка, и они сражаются за вас до конца боя.",
+        "en": "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>.",
+        "text": "Когда вы вступаете в бой, к вам слетаются <b>вороны</b> и сражаются за вас до конца боя. Число ворон: <b>%k</b>.",
         "machine": true
       },
       "per_level": {
@@ -864,8 +864,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": "<b>Восстановление</b> лечит сильнее: каждые 2 секунды вы восстанавливаете <b>2</b> / <b>3</b> / <b>4</b> ед. здоровья (уровень 1 / 2 / 3) вместо 1 за каждые <b>2</b> очка <b>Телосложения</b>.",
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> Health instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": "<b>Восстановление</b> лечит сильнее: каждые 2 секунды вы восстанавливаете <b>(1 + %k)</b> ед. здоровья вместо 1 за каждые <b>2</b> очка <b>Телосложения</b>.",
         "machine": true
       },
       "per_level": {
@@ -1223,8 +1223,8 @@
         "machine": true
       },
       "description": {
-        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": "Каждый взмах <b>кинжалами</b>, попавший по живому врагу, дает <b>+1 Ловкости</b> на короткое время, до <b>3 секунд</b> на 3-м уровне. Каждый заряд спадает отдельно, максимум <b>+10 Ловкости</b>.\n\nЛовкость увеличивает урон луков и кинжалов на 5%% за очко.",
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for <b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": "Каждый взмах <b>кинжалами</b>, попавший по живому врагу, дает <b>+1 Ловкости</b> на <b>%k с</b>. Каждый заряд спадает отдельно, максимум <b>+10 Ловкости</b>.\n\nЛовкость увеличивает урон луков и кинжалов на 5%% за очко.",
         "machine": true
       },
       "per_level": {
@@ -1850,8 +1850,8 @@
         "machine": true
       },
       "description": {
-        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": "Вы получаете физическую и магическую броню за каждое очко <b>Духа</b>.",
+        "en": "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>.",
+        "text": "Вы получаете <b>%k</b> физической и магической брони за каждое очко <b>Духа</b>.",
         "machine": true
       },
       "per_level": {
@@ -2017,6 +2017,35 @@
         "machine": true
       }
     },
+    "node:gust": {
+      "name": {
+        "en": "Gust",
+        "text": "Порыв ветра",
+        "machine": true
+      },
+      "description": {
+        "en": "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>.",
+        "text": "Вы можете использовать <b>Восходящий поток</b> второй раз за один полёт. Второй поднимает вас с <b>50%%</b> его силы.\n\n<b>Затраты:</b> 50 ед. маны за второй <b>Восходящий поток</b>\n\nТребуется <b>Восходящий поток</b>.",
+        "machine": true
+      }
+    },
+    "node:zealous_reserves": {
+      "name": {
+        "en": "Zealotry",
+        "text": "Религиозное рвение",
+        "machine": true
+      },
+      "description": {
+        "en": "Your maximum <b>Mana</b> is increased by <b>%k</b> of the <b>Parry</b> value of your equipped <b>Ward</b>, or by half as much with a <b>Shield</b>, even while you wield a <b>Staff</b>.",
+        "text": "Ваш максимальный запас <b>маны</b> увеличивается на <b>%k</b> от <b>силы парирования</b> вашего <b>Оберега</b>, а со <b>Щитом</b> — вдвое меньше, даже когда вы держите <b>посох</b>.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of the Parry value as maximum Mana",
+        "text": "<b>+%k</b> от силы парирования к максимальному запасу маны",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -2079,8 +2108,8 @@
     },
     "vanilla:v_fishermans_resolve": {
       "description": {
-        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
-        "text": "Выносливость при ловле рыбы увеличивается на <b>%k</b>.\n\nТеперь добычу можно дольше удерживать на крючке.\n\nВы можете задерживать дыхание под водой на <b>5</b> с дольше за уровень.",
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>%k</b> more seconds.",
+        "text": "Выносливость при ловле рыбы увеличивается на <b>%k</b>.\n\nТеперь добычу можно дольше удерживать на крючке.\n\nВы можете задерживать дыхание под водой на <b>%k</b> с дольше.",
         "machine": true
       },
       "per_level": {
@@ -2127,8 +2156,8 @@
     },
     "vanilla:v_titan_edge": {
       "description": {
-        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
-        "text": "Когда вы держите двуручное оружие ближнего боя, вероятность критического удара увеличивается на <b>1 / 2 / 3%%</b>, а урон от критического удара — на <b>5 / 10 / 15%%</b> на уровне 1 / 2 / 3.",
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your Critical Damage by <b>%k</b>.",
+        "text": "Когда вы держите двуручное оружие ближнего боя, вероятность критического удара увеличивается на <b>%k</b>, а урон от критического удара — на <b>%k</b>.",
         "machine": true
       },
       "per_level": {

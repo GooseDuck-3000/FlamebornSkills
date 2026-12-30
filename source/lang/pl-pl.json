@@ -22,8 +22,8 @@
         "machine": true
       },
       "description": {
-        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": "Zwiększa skupienie zdobywane przy trafieniu siekierami i kilofami.",
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes by <b>%k</b>.",
+        "text": "Zwiększa skupienie zdobywane przy trafieniu siekierami i kilofami o <b>%k</b>.",
         "machine": true
       },
       "per_level": {
@@ -294,8 +294,8 @@
         "machine": true
       },
       "description": {
-        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": "Poza walką i poza <b>Mgłą</b> twoje bazowe odzyskiwanie wytrzymałości wzrasta o <b>%k</b>, a opóźnienie odnowienia wytrzymałości skraca się o <b>-0.1s</b> na poziom.",
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-%ks</b> stamina recharge delay.",
+        "text": "Poza walką i poza <b>Mgłą</b> twoje bazowe odzyskiwanie wytrzymałości wzrasta o <b>%k</b>, a opóźnienie odnowienia wytrzymałości skraca się o <b>-%ks</b>.",
         "machine": true
       },
       "per_level": {
@@ -434,8 +434,8 @@
         "machine": true
       },
       "description": {
-        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
-        "text": "Gdy wchodzisz do walki, przylatuje jeden <b>kruk</b> na poziom umiejętności i walczy po twojej stronie aż do końca starcia.",
+        "en": "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>.",
+        "text": "Gdy wchodzisz do walki, przylatują <b>kruki</b> i walczą po twojej stronie aż do końca starcia. Liczba kruków: <b>%k</b>.",
         "machine": true
       },
       "per_level": {
@@ -864,8 +864,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": "<b>Regeneracja</b> leczy cię mocniej: co 2 sekundy odzyskujesz <b>2</b> / <b>3</b> / <b>4</b> pkt. Zdrowia (poziom 1 / 2 / 3) zamiast 1 za każde <b>2</b> punkty <b>Krzepy</b>.",
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> Health instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": "<b>Regeneracja</b> leczy cię mocniej: co 2 sekundy odzyskujesz <b>(1 + %k)</b> pkt. Zdrowia zamiast 1 za każde <b>2</b> punkty <b>Krzepy</b>.",
         "machine": true
       },
       "per_level": {
@@ -1223,8 +1223,8 @@
         "machine": true
       },
       "description": {
-        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": "Każde machnięcie <b>sztyletami</b>, które trafi żywego wroga, daje <b>+1 Zręczności</b> na krótki czas, do <b>3 sekund</b> na 3. poziomie. Każdy ładunek wygasa osobno, maksymalnie <b>+10 Zręczności</b>.\n\nZręczność zwiększa obrażenia łuków i sztyletów o 5%% za punkt.",
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for <b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": "Każde machnięcie <b>sztyletami</b>, które trafi żywego wroga, daje <b>+1 Zręczności</b> na <b>%k s</b>. Każdy ładunek wygasa osobno, maksymalnie <b>+10 Zręczności</b>.\n\nZręczność zwiększa obrażenia łuków i sztyletów o 5%% za punkt.",
         "machine": true
       },
       "per_level": {
@@ -1850,8 +1850,8 @@
         "machine": true
       },
       "description": {
-        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": "Zyskujesz pancerz fizyczny i magiczny za każdy punkt <b>Duszy</b>.",
+        "en": "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>.",
+        "text": "Zyskujesz <b>%k</b> pancerza fizycznego i magicznego za każdy punkt <b>Duszy</b>.",
         "machine": true
       },
       "per_level": {
@@ -2017,6 +2017,35 @@
         "machine": true
       }
     },
+    "node:gust": {
+      "name": {
+        "en": "Gust",
+        "text": "Podmuch",
+        "machine": true
+      },
+      "description": {
+        "en": "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>.",
+        "text": "Możesz użyć <b>Prądu wstępującego</b> drugi raz podczas tego samego lotu. Drugi unosi cię z <b>50%%</b> jego siły.\n\n<b>Koszt:</b> 50 pkt. many za drugi <b>Prąd wstępujący</b>\n\nWymaga <b>Prądu wstępującego</b>.",
+        "machine": true
+      }
+    },
+    "node:zealous_reserves": {
+      "name": {
+        "en": "Zealotry",
+        "text": "Żarliwość",
+        "machine": true
+      },
+      "description": {
+        "en": "Your maximum <b>Mana</b> is increased by <b>%k</b> of the <b>Parry</b> value of your equipped <b>Ward</b>, or by half as much with a <b>Shield</b>, even while you wield a <b>Staff</b>.",
+        "text": "Twoja maksymalna <b>mana</b> wzrasta o <b>%k</b> <b>siły parowania</b> twojej <b>Magicznej bariery</b>, a z <b>Tarczą</b> o połowę tej wartości, nawet gdy dzierżysz <b>kostur</b>.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of the Parry value as maximum Mana",
+        "text": "<b>+%k</b> siły parowania jako maksymalna mana",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -2079,8 +2108,8 @@
     },
     "vanilla:v_fishermans_resolve": {
       "description": {
-        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
-        "text": "Zwiększa twoją kondycję przy łowieniu o <b>%k</b>.\n\nDzięki temu możesz dłużej zmagać się ze złapanymi na haczyk rybami.\n\nMożesz wstrzymywać oddech pod wodą o <b>5</b> sekund dłużej na poziom.",
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>%k</b> more seconds.",
+        "text": "Zwiększa twoją kondycję przy łowieniu o <b>%k</b>.\n\nDzięki temu możesz dłużej zmagać się ze złapanymi na haczyk rybami.\n\nMożesz wstrzymywać oddech pod wodą o <b>%k</b> sekund dłużej.",
         "machine": true
       },
       "per_level": {
@@ -2127,8 +2156,8 @@
     },
     "vanilla:v_titan_edge": {
       "description": {
-        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
-        "text": "Gdy trzymasz dwuręczną broń do walki w zwarciu, twoja szansa na trafienie krytyczne jest zwiększona o <b>1 / 2 / 3%%</b>, a obrażenia krytyczne o <b>5 / 10 / 15%%</b> na poziomie 1 / 2 / 3.",
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your Critical Damage by <b>%k</b>.",
+        "text": "Gdy trzymasz dwuręczną broń do walki w zwarciu, twoja szansa na trafienie krytyczne jest zwiększona o <b>%k</b>, a obrażenia krytyczne o <b>%k</b>.",
         "machine": true
       },
       "per_level": {

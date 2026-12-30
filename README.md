@@ -1,6 +1,6 @@
 ![Flameborn Skills](source/assets/icons/banner_split_1.png)
 # Flameborn Skills
-A skill tree overhaul for **Enshrouded**: 76 new skills placed into the game's own skill tree, a few vanilla skills
+A skill tree overhaul for **Enshrouded**: 78 new skills placed into the game's own skill tree, a few vanilla skills
 reworked, and some bugfixes thrown in for good measure. More to come, actively maintained and developed. Balanced around more enemy density and more boss health world options. Needs **Kiln**, just install the mod via the launcher!
 
 <div align="center">
@@ -108,6 +108,7 @@ Not really a full-fledged tree in vanilla, in my opinion. Like Trickster, its pr
 | Combat Medicine | Being hit no longer interrupts your bandages. |
 | Conjuration: Totems | Your Totems deal 7%/14%/21% more damage and last 3/4/5 s longer. |
 | Flame, protect me | +1/+2 physical and magical armor per point of Spirit. |
+| Zealotry | Your maximum Mana is increased by 10%/20%/30% of the Parry value of your equipped Ward, or half as much with a Shield. Also counts while you hold a staff. |
 
 ### ![alt text](source/assets/icons/label_battlemage_32_nodes-1.png)
 >"And you call it a 'Battlemage' despite the fact it's obviously a wander?"  
@@ -173,6 +174,7 @@ A lacklustre tree with a couple of non-negotiables for melee builds. It has had 
 | Focus Gain: Tools (inner neutral ring) | +1/+2/+3 Focus per hit with felling axes and pickaxes. |
 | Quick Roll | Your dodges move you 20%/40%/60% faster, so they cover more ground. Does not work with Blink. |
 | Aerobatics | Your glider turns 10%/20%/30% faster. |
+| Gust | Requires Updraft: you can use Updraft a second time in the same flight, with half the lift (50 Mana). |
 | Veil of Night | At night you move 5%/10%/15% faster and enemies notice you 5%/10%/15% less. |
 | Hook Dash (linked to Giant Slayer) | The Giant Slayer Hook pulls you to any ground enemy, not only large ones. |
 | Grabbing Hook (linked to Grounding Hook) | The Grounding Hook pulls any enemy to you, not only flying ones, and faster. Pulled enemies are rooted for 2 s. Hook Dash takes precedence. |

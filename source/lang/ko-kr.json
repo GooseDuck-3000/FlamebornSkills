@@ -22,8 +22,8 @@
         "machine": true
       },
       "description": {
-        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": "벌목용 도끼와 곡괭이로 적중할 때마다 얻는 집중력이 증가합니다.",
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes by <b>%k</b>.",
+        "text": "벌목용 도끼와 곡괭이로 적중할 때마다 얻는 집중력이 <b>%k</b> 증가합니다.",
         "machine": true
       },
       "per_level": {
@@ -294,8 +294,8 @@
         "machine": true
       },
       "description": {
-        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": "비전투 상태이고 <b>어둠의 장막</b> 밖에 있을 때 기본 기력 재생이 <b>%k</b> 증가하고, 레벨당 기력 재생 지연 시간이 <b>-0.1초</b> 감소합니다.",
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-%ks</b> stamina recharge delay.",
+        "text": "비전투 상태이고 <b>어둠의 장막</b> 밖에 있을 때 기본 기력 재생이 <b>%k</b> 증가하고, 기력 재생 지연 시간이 <b>-%k초</b> 감소합니다.",
         "machine": true
       },
       "per_level": {
@@ -434,8 +434,8 @@
         "machine": true
       },
       "description": {
-        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
-        "text": "전투에 돌입하면 스킬 레벨당 <b>까마귀</b> 1마리가 날아와 전투가 끝날 때까지 함께 싸웁니다.",
+        "en": "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>.",
+        "text": "전투에 돌입하면 <b>까마귀</b>가 날아와 전투가 끝날 때까지 함께 싸웁니다. 까마귀 수: <b>%k</b>.",
         "machine": true
       },
       "per_level": {
@@ -864,8 +864,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": "<b>회복</b>의 치유량이 증가합니다. <b>체질</b> <b>2</b>포인트당 2초마다 1 대신 <b>2</b> / <b>3</b> / <b>4</b>(레벨 1 / 2 / 3)의 체력을 회복합니다.",
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> Health instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": "<b>회복</b>의 치유량이 증가합니다. <b>체질</b> <b>2</b>포인트당 2초마다 1 대신 <b>(1 + %k)</b>의 체력을 회복합니다.",
         "machine": true
       },
       "per_level": {
@@ -1223,8 +1223,8 @@
         "machine": true
       },
       "description": {
-        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": "<b>단검</b>을 휘둘러 살아 있는 적을 맞힐 때마다 잠시 동안(레벨 3 기준 최대 <b>3초</b>) <b>민첩 +1</b>을 얻습니다. 각 중첩은 개별적으로 사라지며 최대 <b>민첩 +10</b>까지 쌓입니다.\n\n민첩은 포인트당 활과 단검 피해를 5%% 증가시킵니다.",
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for <b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": "<b>단검</b>을 휘둘러 살아 있는 적을 맞힐 때마다 <b>%k초</b> 동안 <b>민첩 +1</b>을 얻습니다. 각 중첩은 개별적으로 사라지며 최대 <b>민첩 +10</b>까지 쌓입니다.\n\n민첩은 포인트당 활과 단검 피해를 5%% 증가시킵니다.",
         "machine": true
       },
       "per_level": {
@@ -1850,8 +1850,8 @@
         "machine": true
       },
       "description": {
-        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": "<b>정신</b> 1포인트당 물리 및 마법 방어력을 얻습니다.",
+        "en": "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>.",
+        "text": "<b>정신</b> 1포인트당 물리 및 마법 방어력을 <b>%k</b> 얻습니다.",
         "machine": true
       },
       "per_level": {
@@ -2017,6 +2017,35 @@
         "machine": true
       }
     },
+    "node:gust": {
+      "name": {
+        "en": "Gust",
+        "text": "돌풍",
+        "machine": true
+      },
+      "description": {
+        "en": "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>.",
+        "text": "같은 비행 중에 <b>상승 기류</b>를 한 번 더 사용할 수 있습니다. 두 번째는 <b>50%%</b>의 힘으로 솟아오릅니다.\n\n<b>비용:</b> 두 번째 <b>상승 기류</b>에 마나 50\n\n<b>상승 기류</b>가 필요합니다.",
+        "machine": true
+      }
+    },
+    "node:zealous_reserves": {
+      "name": {
+        "en": "Zealotry",
+        "text": "열성",
+        "machine": true
+      },
+      "description": {
+        "en": "Your maximum <b>Mana</b> is increased by <b>%k</b> of the <b>Parry</b> value of your equipped <b>Ward</b>, or by half as much with a <b>Shield</b>, even while you wield a <b>Staff</b>.",
+        "text": "장착한 <b>와드</b>의 <b>패리 위력</b>의 <b>%k</b>만큼 최대 <b>마나</b>가 증가합니다. <b>방패</b>는 그 절반만 적용되며, <b>지팡이</b>를 들고 있을 때에도 유지됩니다.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of the Parry value as maximum Mana",
+        "text": "패리 위력의 <b>+%k</b>만큼 최대 마나 증가",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -2079,8 +2108,8 @@
     },
     "vanilla:v_fishermans_resolve": {
       "description": {
-        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
-        "text": "낚시 인내력이 <b>%k</b> 증가합니다.\n\n낚인 물고기와의 장시간 전투를 가능하게 합니다.\n\n레벨당 물속에서 숨을 참을 수 있는 시간이 <b>5</b>초 증가합니다.",
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>%k</b> more seconds.",
+        "text": "낚시 인내력이 <b>%k</b> 증가합니다.\n\n낚인 물고기와의 장시간 전투를 가능하게 합니다.\n\n물속에서 숨을 참을 수 있는 시간이 <b>%k</b>초 증가합니다.",
         "machine": true
       },
       "per_level": {
@@ -2127,8 +2156,8 @@
     },
     "vanilla:v_titan_edge": {
       "description": {
-        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
-        "text": "양손 근접 무기를 들고 있는 동안 레벨 1 / 2 / 3 에서 치명타 확률이 <b>1 / 2 / 3%%</b>, 치명타 피해가 <b>5 / 10 / 15%%</b> 증가합니다.",
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your Critical Damage by <b>%k</b>.",
+        "text": "양손 근접 무기를 들고 있는 동안 치명타 확률이 <b>%k</b>, 치명타 피해가 <b>%k</b> 증가합니다.",
         "machine": true
       },
       "per_level": {

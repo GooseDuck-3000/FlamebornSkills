@@ -22,8 +22,8 @@
         "machine": true
       },
       "description": {
-        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": "Erhöht den pro Treffer gewonnenen Fokus mit Holzfälleräxten und Spitzhacken.",
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes by <b>%k</b>.",
+        "text": "Erhöht den pro Treffer gewonnenen Fokus mit Holzfälleräxten und Spitzhacken um <b>%k</b>.",
         "machine": true
       },
       "per_level": {
@@ -294,8 +294,8 @@
         "machine": true
       },
       "description": {
-        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": "Außerhalb des Kampfes und außerhalb des <b>Miasmas</b> wird deine Basis-Ausdauerregeneration um <b>%k</b> erhöht und du erhältst <b>-0.1s</b> Ausdauer-Regenerationsverzögerung pro Stufe.",
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-%ks</b> stamina recharge delay.",
+        "text": "Außerhalb des Kampfes und außerhalb des <b>Miasmas</b> wird deine Basis-Ausdauerregeneration um <b>%k</b> erhöht und du erhältst <b>-%ks</b> Ausdauer-Regenerationsverzögerung.",
         "machine": true
       },
       "per_level": {
@@ -434,8 +434,8 @@
         "machine": true
       },
       "description": {
-        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
-        "text": "Wenn du den Kampf betrittst, stürzt eine <b>Krähe</b> pro Fähigkeitsstufe herab und kämpft für dich, bis der Kampf endet.",
+        "en": "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>.",
+        "text": "Wenn du den Kampf betrittst, stürzen <b>Krähen</b> herab und kämpfen für dich, bis der Kampf endet. Anzahl der Krähen: <b>%k</b>.",
         "machine": true
       },
       "per_level": {
@@ -864,8 +864,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": "<b>Erholung</b> heilt dich stärker: Alle 2 Sekunden erhältst du <b>2</b> / <b>3</b> / <b>4</b> Lebenspunkte (Stufe 1 / 2 / 3) statt 1 für je <b>2</b> Punkte <b>Konstitution</b> zurück.",
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> Health instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": "<b>Erholung</b> heilt dich stärker: Alle 2 Sekunden erhältst du <b>(1 + %k)</b> Lebenspunkte statt 1 für je <b>2</b> Punkte <b>Konstitution</b> zurück.",
         "machine": true
       },
       "per_level": {
@@ -1223,8 +1223,8 @@
         "machine": true
       },
       "description": {
-        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": "Jeder <b>Dolch</b>-Schwung, der einen lebenden Gegner trifft, gewährt für kurze Zeit <b>+1 Geschick</b>, bis zu <b>3 Sekunden</b> auf Stufe 3. Jeder Stapel läuft einzeln ab, bis zu <b>+10 Geschick</b>.\n\nGeschick erhöht den Bogen- und Dolchschaden um 5%% pro Punkt.",
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for <b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": "Jeder <b>Dolch</b>-Schwung, der einen lebenden Gegner trifft, gewährt für <b>%k s</b> <b>+1 Geschick</b>. Jeder Stapel läuft einzeln ab, bis zu <b>+10 Geschick</b>.\n\nGeschick erhöht den Bogen- und Dolchschaden um 5%% pro Punkt.",
         "machine": true
       },
       "per_level": {
@@ -1850,8 +1850,8 @@
         "machine": true
       },
       "description": {
-        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": "Du erhältst physische und magische Rüstung für jeden Punkt <b>Willenskraft</b>.",
+        "en": "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>.",
+        "text": "Du erhältst <b>%k</b> physische und magische Rüstung für jeden Punkt <b>Willenskraft</b>.",
         "machine": true
       },
       "per_level": {
@@ -2017,6 +2017,35 @@
         "machine": true
       }
     },
+    "node:gust": {
+      "name": {
+        "en": "Gust",
+        "text": "Windstoß",
+        "machine": true
+      },
+      "description": {
+        "en": "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>.",
+        "text": "Du kannst <b>Aufwind</b> im selben Flug ein zweites Mal einsetzen. Der zweite hebt dich mit <b>50%%</b> seiner Stärke an.\n\n<b>Kosten:</b> 50 Mana für den zweiten <b>Aufwind</b>\n\nErfordert <b>Aufwind</b>.",
+        "machine": true
+      }
+    },
+    "node:zealous_reserves": {
+      "name": {
+        "en": "Zealotry",
+        "text": "Glaubenseifer",
+        "machine": true
+      },
+      "description": {
+        "en": "Your maximum <b>Mana</b> is increased by <b>%k</b> of the <b>Parry</b> value of your equipped <b>Ward</b>, or by half as much with a <b>Shield</b>, even while you wield a <b>Staff</b>.",
+        "text": "Dein maximales <b>Mana</b> erhöht sich um <b>%k</b> der <b>Parierkraft</b> deines ausgerüsteten <b>Magieschilds</b>, mit einem <b>Schild</b> um die Hälfte davon, auch während du einen <b>Magierstab</b> führst.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of the Parry value as maximum Mana",
+        "text": "<b>+%k</b> der Parierkraft als maximales Mana",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -2079,8 +2108,8 @@
     },
     "vanilla:v_fishermans_resolve": {
       "description": {
-        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
-        "text": "Erhöht deine Angelausdauer um <b>%k</b>.\n\nErmöglicht längere Kämpfe mit angebissenen Fischen.\n\nDu kannst unter Wasser pro Stufe <b>5</b> Sekunden länger die Luft anhalten.",
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>%k</b> more seconds.",
+        "text": "Erhöht deine Angelausdauer um <b>%k</b>.\n\nErmöglicht längere Kämpfe mit angebissenen Fischen.\n\nDu kannst unter Wasser <b>%k</b> Sekunden länger die Luft anhalten.",
         "machine": true
       },
       "per_level": {
@@ -2127,8 +2156,8 @@
     },
     "vanilla:v_titan_edge": {
       "description": {
-        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
-        "text": "Solange du eine zweihändige Nahkampfwaffe hältst, wird deine Chance auf einen kritischen Treffer auf Stufe 1 / 2 / 3 um <b>1 / 2 / 3%%</b> und der Schaden eines kritischen Treffers um <b>5 / 10 / 15%%</b> erhöht.",
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your Critical Damage by <b>%k</b>.",
+        "text": "Solange du eine zweihändige Nahkampfwaffe hältst, wird deine Chance auf einen kritischen Treffer um <b>%k</b> und der Schaden eines kritischen Treffers um <b>%k</b> erhöht.",
         "machine": true
       },
       "per_level": {

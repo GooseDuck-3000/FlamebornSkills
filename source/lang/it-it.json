@@ -22,8 +22,8 @@
         "machine": true
       },
       "description": {
-        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": "Aumenta la concentrazione ottenuta per colpo con asce da boscaiolo e picconi.",
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes by <b>%k</b>.",
+        "text": "Aumenta di <b>%k</b> la concentrazione ottenuta per colpo con asce da boscaiolo e picconi.",
         "machine": true
       },
       "per_level": {
@@ -294,8 +294,8 @@
         "machine": true
       },
       "description": {
-        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": "Fuori dal combattimento e fuori dal <b>Manto</b>, la tua rigenerazione base del vigore aumenta del <b>%k</b> e ottieni <b>-0.1s</b> di ritardo alla ricarica del vigore per livello.",
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-%ks</b> stamina recharge delay.",
+        "text": "Fuori dal combattimento e fuori dal <b>Manto</b>, la tua rigenerazione base del vigore aumenta del <b>%k</b> e ottieni <b>-%ks</b> di ritardo alla ricarica del vigore.",
         "machine": true
       },
       "per_level": {
@@ -434,8 +434,8 @@
         "machine": true
       },
       "description": {
-        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
-        "text": "Quando entri in combattimento, un <b>Corvo</b> per livello di abilità si lancia in picchiata e combatte per te fino alla fine dello scontro.",
+        "en": "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>.",
+        "text": "Quando entri in combattimento, dei <b>Corvi</b> si lanciano in picchiata e combattono per te fino alla fine dello scontro. Numero di corvi: <b>%k</b>.",
         "machine": true
       },
       "per_level": {
@@ -864,8 +864,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": "<b>Recupero</b> ti cura di più: ogni 2 secondi recuperi <b>2</b> / <b>3</b> / <b>4</b> punti Salute (livello 1 / 2 / 3) invece di 1 per ogni <b>2</b> punti di <b>Costituzione</b>.",
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> Health instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": "<b>Recupero</b> ti cura di più: ogni 2 secondi recuperi <b>(1 + %k)</b> punti Salute invece di 1 per ogni <b>2</b> punti di <b>Costituzione</b>.",
         "machine": true
       },
       "per_level": {
@@ -1223,8 +1223,8 @@
         "machine": true
       },
       "description": {
-        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": "Ogni colpo di <b>pugnale</b> che raggiunge un nemico vivo conferisce <b>+1 Destrezza</b> per breve tempo, fino a <b>3 secondi</b> al livello 3. Ogni accumulo svanisce singolarmente, fino a <b>+10 Destrezza</b>.\n\nLa Destrezza aumenta i danni di arco e pugnali del 5%% per punto.",
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for <b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": "Ogni colpo di <b>pugnale</b> che raggiunge un nemico vivo conferisce <b>+1 Destrezza</b> per <b>%k s</b>. Ogni accumulo svanisce singolarmente, fino a <b>+10 Destrezza</b>.\n\nLa Destrezza aumenta i danni di arco e pugnali del 5%% per punto.",
         "machine": true
       },
       "per_level": {
@@ -1850,8 +1850,8 @@
         "machine": true
       },
       "description": {
-        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": "Ottieni armatura fisica e magica per ogni punto di <b>Spirito</b>.",
+        "en": "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>.",
+        "text": "Ottieni <b>%k</b> di armatura fisica e magica per ogni punto di <b>Spirito</b>.",
         "machine": true
       },
       "per_level": {
@@ -2017,6 +2017,35 @@
         "machine": true
       }
     },
+    "node:gust": {
+      "name": {
+        "en": "Gust",
+        "text": "Raffica",
+        "machine": true
+      },
+      "description": {
+        "en": "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>.",
+        "text": "Puoi usare <b>Corrente ascensionale</b> una seconda volta nello stesso volo. La seconda ti solleva con il <b>50%%</b> della sua forza.\n\n<b>Costo:</b> 50 mana per la seconda <b>Corrente ascensionale</b>\n\nRichiede <b>Corrente ascensionale</b>.",
+        "machine": true
+      }
+    },
+    "node:zealous_reserves": {
+      "name": {
+        "en": "Zealotry",
+        "text": "Zelo",
+        "machine": true
+      },
+      "description": {
+        "en": "Your maximum <b>Mana</b> is increased by <b>%k</b> of the <b>Parry</b> value of your equipped <b>Ward</b>, or by half as much with a <b>Shield</b>, even while you wield a <b>Staff</b>.",
+        "text": "Il tuo <b>mana</b> massimo aumenta del <b>%k</b> della <b>potenza di parata</b> della tua <b>Barriera</b> equipaggiata, o della metà con uno <b>Scudo</b>, anche mentre impugni un <b>bastone</b>.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of the Parry value as maximum Mana",
+        "text": "<b>+%k</b> della potenza di parata come mana massimo",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -2079,8 +2108,8 @@
     },
     "vanilla:v_fishermans_resolve": {
       "description": {
-        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
-        "text": "Aumenta la tua tempra nella pesca di <b>%k</b>.\n\nQuesto ti permette di ingaggiare per più tempo le battaglie con i pesci presi all'amo.\n\nPuoi trattenere il respiro sott'acqua per <b>5</b> secondi aggiuntivi per livello.",
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>%k</b> more seconds.",
+        "text": "Aumenta la tua tempra nella pesca di <b>%k</b>.\n\nQuesto ti permette di ingaggiare per più tempo le battaglie con i pesci presi all'amo.\n\nPuoi trattenere il respiro sott'acqua per <b>%k</b> secondi aggiuntivi.",
         "machine": true
       },
       "per_level": {
@@ -2127,8 +2156,8 @@
     },
     "vanilla:v_titan_edge": {
       "description": {
-        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
-        "text": "Mentre impugni un'arma da mischia a due mani, le tue probabilità di colpo critico sono aumentate di <b>1 / 2 / 3%%</b> e il tuo danno da colpo critico di <b>5 / 10 / 15%%</b> al livello 1 / 2 / 3.",
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your Critical Damage by <b>%k</b>.",
+        "text": "Mentre impugni un'arma da mischia a due mani, le tue probabilità di colpo critico sono aumentate di <b>%k</b> e il tuo danno da colpo critico di <b>%k</b>.",
         "machine": true
       },
       "per_level": {

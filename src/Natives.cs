@@ -8,6 +8,7 @@
 // stamina watcher). A target Kiln cannot rank (null: a prop, a dummy, or the game's reads off) is no boss.
 // HoldsWard(player): 1 when the player's off-hand slot has a ward, not a shield (src/OffHand.cs keeps it). Used by Spiked Shell.
 // HoldsTwoHander(player): 1 while the player holds a two-handed melee weapon (src/TwoHander.cs keeps it). Used by Titan Edge.
+// ShieldMana(out mana, player, share): this share of the parry value of the player's ward, half of it for a shield (src/ZealousReserves.cs). Used by Zealotry.
 // Built to the performance best practice (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): IsBoss cached per template by Kiln (CreatureRanks), any thread.
 // Docs: docs/flameborn-skills/kiln-port.md "Batch 3, rest of point 1"
 using Kiln;
@@ -30,4 +31,14 @@ public static class TwoHanderNatives
 {
     [ImpactNative("HoldsTwoHander")]
     public static bool HoldsTwoHander(EntityId player) => TwoHander.IsHeld(player);
+}
+
+public static class ShieldManaNatives
+{
+    [ImpactNative("ShieldMana")]
+    public static bool ShieldMana(out int mana, EntityId player, float share)
+    {
+        mana = ZealousReserves.ManaOf(player, share);
+        return true;
+    }
 }

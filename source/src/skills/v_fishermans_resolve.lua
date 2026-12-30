@@ -11,9 +11,9 @@ return {
     slug = "v_fishermans_resolve",
     ops = {
         { op = "set_config", node = FISHERMANS_RESOLVE, config_id = level_attributes.VALUE, scale_factor = ENDURANCE, expect = 5 },
-        { op = "detach_text", node = FISHERMANS_RESOLVE, field = "description", texts = { En_Us =
+        { op = "detach_text", node = FISHERMANS_RESOLVE, field = "description", tooltip_values = { ENDURANCE, 5 }, texts = { En_Us =
             "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\n"
-            .. "You can hold your breath under water for <b>5</b> more seconds per level." } },
+            .. "You can hold your breath under water for <b>%k</b> more seconds." } },
         { op = "detach_text", node = FISHERMANS_RESOLVE, field = "per_level", texts = { En_Us =
             "<b>%k</b> Fishing Endurance and <b>5</b> seconds of breath per level" } },
         { op = "vanilla_build", slug = "v_fishermans_resolve", node = FISHERMANS_RESOLVE,

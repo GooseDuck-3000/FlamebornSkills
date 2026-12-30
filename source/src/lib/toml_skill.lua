@@ -11,6 +11,7 @@
 --   icon = "assets/icons/x.png"    110 x 110; without one Rebound's
 --   [[sequence]]                   a copy of an action sequence that owners play in its place (src/SequenceSwap.cs)
 --   name, source, expect_name      our name for the copy; GUID and name of the vanilla sequence
+--   replaces                       GUID of the sequence it is played for, when that is not `source`
 --   [[sequence.add]]               an event copied from another sequence: from, event_type, nth or match, time (seconds), set
 --   [[sequence.set]]               fields of the copy's own events: event_type, match or index, set
 --   [[copy]]                       the same, but played by our C# or an arsenal, not swapped in
@@ -127,7 +128,7 @@ local function known(t, keys, where)
     for k in pairs(t) do if not keys[k] then error(where .. ": unknown key " .. k, 0) end end
 end
 local TOP = { class = 1, cost = 1, levels = 1, name = 1, description = 1, per_level = 1, values = 1, icon = 1, sequence = 1, copy = 1 }
-local SEQ = { name = 1, source = 1, expect_name = 1, add = 1, set = 1 }
+local SEQ = { name = 1, source = 1, replaces = 1, expect_name = 1, add = 1, set = 1 }
 local ADD = { from = 1, event_type = 1, nth = 1, match = 1, time = 1, set = 1 }
 local SET = { event_type = 1, match = 1, index = 1, set = 1 }
 
@@ -137,7 +138,7 @@ local function sequences(list, where)
     for n, s in ipairs(list) do
         known(s, SEQ, where)
         for _, k in ipairs({ "name", "source", "expect_name" }) do if not s[k] then error(where .. ": a sequence without " .. k, 0) end end
-        out[n] = { name = s.name, source = s.source, expect_name = s.expect_name }
+        out[n] = { name = s.name, source = s.source, expect_name = s.expect_name, replaces = s.replaces }
         for _, a in ipairs(s.add or {}) do
             known(a, ADD, where)
             if not (a.from and a.event_type and a.time) then error(where .. ": an added event needs from, event_type and time", 0) end

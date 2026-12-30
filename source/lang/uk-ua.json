@@ -22,8 +22,8 @@
         "machine": true
       },
       "description": {
-        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": "Збільшує кількість фокусу за удар рубальними сокирами та кирками.",
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes by <b>%k</b>.",
+        "text": "Збільшує на <b>%k</b> кількість фокусу за удар рубальними сокирами та кирками.",
         "machine": true
       },
       "per_level": {
@@ -294,8 +294,8 @@
         "machine": true
       },
       "description": {
-        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": "Поза боєм і за межами <b>Савану</b> ваша базова регенерація витривалості збільшується на <b>%k</b>, а затримка перед її відновленням зменшується на <b>-0.1с</b> за рівень.",
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-%ks</b> stamina recharge delay.",
+        "text": "Поза боєм і за межами <b>Савану</b> ваша базова регенерація витривалості збільшується на <b>%k</b>, а затримка перед її відновленням зменшується на <b>-%kс</b>.",
         "machine": true
       },
       "per_level": {
@@ -434,8 +434,8 @@
         "machine": true
       },
       "description": {
-        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
-        "text": "Коли ви вступаєте в бій, на ваш бік злітається по <b>вороні</b> за кожен рівень навички, і вони б'ються за вас до завершення бою.",
+        "en": "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>.",
+        "text": "Коли ви вступаєте в бій, до вас злітаються <b>ворони</b> і б'ються за вас до завершення бою. Кількість ворон: <b>%k</b>.",
         "machine": true
       },
       "per_level": {
@@ -864,8 +864,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": "<b>Відновлення</b> лікує сильніше: кожні 2 секунди ви відновлюєте <b>2</b> / <b>3</b> / <b>4</b> од. Здоров'я (рівень 1 / 2 / 3) замість 1 за кожні <b>2</b> очки <b>Комплекції</b>.",
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> Health instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": "<b>Відновлення</b> лікує сильніше: кожні 2 секунди ви відновлюєте <b>(1 + %k)</b> од. Здоров'я замість 1 за кожні <b>2</b> очки <b>Комплекції</b>.",
         "machine": true
       },
       "per_level": {
@@ -1223,8 +1223,8 @@
         "machine": true
       },
       "description": {
-        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": "Кожен замах <b>кинджалами</b>, що влучив по живому ворогу, дає <b>+1 Спритності</b> на короткий час, до <b>3 секунд</b> на 3-му рівні. Кожен заряд зникає окремо, максимум <b>+10 Спритності</b>.\n\nСпритність збільшує ушкодження луків і кинджалів на 5%% за очко.",
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for <b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": "Кожен замах <b>кинджалами</b>, що влучив по живому ворогу, дає <b>+1 Спритності</b> на <b>%k с</b>. Кожен заряд зникає окремо, максимум <b>+10 Спритності</b>.\n\nСпритність збільшує ушкодження луків і кинджалів на 5%% за очко.",
         "machine": true
       },
       "per_level": {
@@ -1850,8 +1850,8 @@
         "machine": true
       },
       "description": {
-        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": "Ви отримуєте фізичну та магічну броню за кожне очко <b>Духу</b>.",
+        "en": "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>.",
+        "text": "Ви отримуєте <b>%k</b> фізичної та магічної броні за кожне очко <b>Духу</b>.",
         "machine": true
       },
       "per_level": {
@@ -2017,6 +2017,35 @@
         "machine": true
       }
     },
+    "node:gust": {
+      "name": {
+        "en": "Gust",
+        "text": "Порив вітру",
+        "machine": true
+      },
+      "description": {
+        "en": "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>.",
+        "text": "Ви можете використати <b>Висхідний потік</b> вдруге за один політ. Другий піднімає вас із <b>50%%</b> його сили.\n\n<b>Витрати:</b> 50 оч. мани за другий <b>Висхідний потік</b>\n\nПотрібен <b>Висхідний потік</b>.",
+        "machine": true
+      }
+    },
+    "node:zealous_reserves": {
+      "name": {
+        "en": "Zealotry",
+        "text": "Релігійний запал",
+        "machine": true
+      },
+      "description": {
+        "en": "Your maximum <b>Mana</b> is increased by <b>%k</b> of the <b>Parry</b> value of your equipped <b>Ward</b>, or by half as much with a <b>Shield</b>, even while you wield a <b>Staff</b>.",
+        "text": "Ваш максимальний запас <b>мани</b> збільшується на <b>%k</b> від <b>сили парирування</b> вашого <b>Оберега</b>, а зі <b>Щитом</b> — удвічі менше, навіть коли ви тримаєте <b>посох</b>.",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of the Parry value as maximum Mana",
+        "text": "<b>+%k</b> від сили парирування до максимального запасу мани",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -2079,8 +2108,8 @@
     },
     "vanilla:v_fishermans_resolve": {
       "description": {
-        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
-        "text": "Збільшує вашу стійкість рибалки на <b>%k</b>.\n\nЦе дозволяє довше не давати рибі зірватися з гачка.\n\nВи можете затримувати дихання під водою на <b>5</b> секунд довше за рівень.",
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>%k</b> more seconds.",
+        "text": "Збільшує вашу стійкість рибалки на <b>%k</b>.\n\nЦе дозволяє довше не давати рибі зірватися з гачка.\n\nВи можете затримувати дихання під водою на <b>%k</b> секунд довше.",
         "machine": true
       },
       "per_level": {
@@ -2127,8 +2156,8 @@
     },
     "vanilla:v_titan_edge": {
       "description": {
-        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
-        "text": "Коли ви тримаєте дворучну зброю ближнього бою, ваш шанс критичного влучання збільшується на <b>1 / 2 / 3%%</b>, а ушкодження від критичного влучання — на <b>5 / 10 / 15%%</b> на рівні 1 / 2 / 3.",
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your Critical Damage by <b>%k</b>.",
+        "text": "Коли ви тримаєте дворучну зброю ближнього бою, ваш шанс критичного влучання збільшується на <b>%k</b>, а ушкодження від критичного влучання — на <b>%k</b>.",
         "machine": true
       },
       "per_level": {

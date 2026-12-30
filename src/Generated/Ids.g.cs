@@ -39,6 +39,7 @@ internal static class NodeIds
     public const uint FullBelly = 0x6283e114;   // full_belly
     public const uint GliderTurn = 0x6eb080ab;   // glider_turn
     public const uint GrabbingHook = 0xa10105c0;   // grabbing_hook
+    public const uint Gust = 0x685eeda6;   // gust
     public const uint HeavilyFortified = 0xa7eab285;   // heavily_fortified
     public const uint HookDash = 0xb87c8db6;   // hook_dash
     public const uint Indomitable = 0x35a825ba;   // indomitable
@@ -79,9 +80,11 @@ internal static class NodeIds
     public const uint VsScavenger = 0xf21e5c12;   // vs_scavenger
     public const uint Wandweaving = 0x7118c139;   // wandweaving
     public const uint WolfCompanion = 0x52d01443;   // wolf_companion
+    public const uint ZealousReserves = 0xbcb5ea7d;   // zealous_reserves
     public const uint DebugVitality = 0x1ec56834;   // debug_vitality (test build only)
     public const uint FireEvocation = 0x454de2df;   // fire_evocation (test build only)
     public const uint FrostEvocation = 0x5fc874b9;   // frost_evocation (test build only)
+    public const uint StandingMelody = 0x0c0a4e17;   // standing_melody (test build only)
 }
 
 internal static class BuffIds

@@ -187,10 +187,11 @@ return {
         clone_of = REBOUND, clone_expect = "Rebound",
         cost = 1, max_level = 3,
         name = { En_Us = "Flurry" },
-        description = { En_Us = "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a "
-            .. "short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\n"
+        description = { En_Us = "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for "
+            .. "<b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\n"
             .. "Dexterity increases bow and dagger damage by 5%% per point." },
         per_level = { En_Us = "<b>+1 second</b> per stack" },
+        tooltip_values = { 1 },   -- SECOND_NS per level
         configs = { LEVEL_CONFIG },
         extra_buffs = extra,
         program = {

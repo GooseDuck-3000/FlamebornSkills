@@ -1,0 +1,20 @@
+# Moving Fireball: Full Body (Mage node, test build only): prototype B, the comparison to moving_fireball (C): Fire Ball's cast as it is, legs included, only
+# without the full stop at 0.40 s. Own one of the two: with both, one cast wins.
+#
+# How: owners play a copy of the cast whose movement factor stays 1.
+# Docs: docs/flameborn-skills/skills/moving-fireball.md
+# **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): data only.
+class = "Mage"
+cost = 1
+name = "Moving Fireball: Full Body"
+description = "Prototype B: you keep moving while you cast <b>Fire Ball</b>. The normal full body animation, legs included.\nDo not learn it together with Prototype C."
+
+[[sequence]]
+name = "cast"
+source = "deff43ba-530a-4bee-be84-9b3c781e9556"
+expect_name = "Attack_Player_Staff_FixedAnim_Fireball_fast"
+
+[[sequence.set]]
+event_type = "keen::actor::LerpMovementFactorEvent"
+index = 1
+set = { desiredMovementFactors = { forward = 1.0, backward = 1.0, lateral = 1.0 } }

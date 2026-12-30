@@ -22,8 +22,8 @@
         "machine": true
       },
       "description": {
-        "en": "Increases the Focus gained per hit with felling axes and pickaxes.",
-        "text": "伐採斧とつるはしでのヒットごとの集中獲得量が増加する。",
+        "en": "Increases the Focus gained per hit with felling axes and pickaxes by <b>%k</b>.",
+        "text": "伐採斧とつるはしでのヒットごとの集中獲得量が<b>%k</b>増加する。",
         "machine": true
       },
       "per_level": {
@@ -294,8 +294,8 @@
         "machine": true
       },
       "description": {
-        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-0.1s</b> stamina recharge delay per level.",
-        "text": "非戦闘時かつ<b>シュラウド</b>の外にいる間、基本スタミナ回復速度が<b>%k</b>上昇し、レベルごとにスタミナ回復遅延が<b>-0.1秒</b>短縮される。",
+        "en": "While out of combat and out of the <b>Shroud</b>, your Base Stamina Regeneration is increased by <b>%k</b> and you get <b>-%ks</b> stamina recharge delay.",
+        "text": "非戦闘時かつ<b>シュラウド</b>の外にいる間、基本スタミナ回復速度が<b>%k</b>上昇し、スタミナ回復遅延が<b>-%k秒</b>短縮される。",
         "machine": true
       },
       "per_level": {
@@ -434,8 +434,8 @@
         "machine": true
       },
       "description": {
-        "en": "When you enter combat, a <b>Crow</b> per skill level swoops in and fights for you until combat ends.",
-        "text": "戦闘に入ると、スキルレベルごとに1羽の<b>カラス</b>が急降下し、戦闘終了まで共に戦う。",
+        "en": "When you enter combat, <b>Crows</b> swoop in and fight for you until combat ends. Number of crows: <b>%k</b>.",
+        "text": "戦闘に入ると、<b>カラス</b>が急降下し、戦闘終了まで共に戦う。カラスの数：<b>%k</b>。",
         "machine": true
       },
       "per_level": {
@@ -864,8 +864,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>2</b> / <b>3</b> / <b>4</b> Health (level 1 / 2 / 3) instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
-        "text": "<b>自然治癒</b>の回復量が増加する：<b>体質</b><b>2</b>ポイントにつき2秒ごとに1ではなく<b>2</b> / <b>3</b> / <b>4</b> HP（レベル1 / 2 / 3）を回復する。",
+        "en": "<b>Recovery</b> heals you for more: every 2 seconds you regain <b>(1 + %k)</b> Health instead of 1 for every <b>2</b> points of <b>Constitution</b>.",
+        "text": "<b>自然治癒</b>の回復量が増加する：<b>体質</b><b>2</b>ポイントにつき2秒ごとに1ではなく<b>(1 + %k)</b> HPを回復する。",
         "machine": true
       },
       "per_level": {
@@ -1223,8 +1223,8 @@
         "machine": true
       },
       "description": {
-        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for a short time, up to <b>3 seconds</b> at level 3. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
-        "text": "<b>短剣</b>で生存している敵に攻撃をヒットさせるたび、短時間（レベル3で最大<b>3秒間</b>）<b>器用さ+1</b>を獲得する。各スタックは個別に減衰し、最大<b>器用さ+10</b>まで重複する。\n\n器用さは1ポイントにつき弓と短剣のダメージを5%%増加させる。",
+        "en": "Each <b>dagger</b> swing that hits a living enemy grants <b>+1 Dexterity</b> for <b>%k s</b>. Each stack fades on its own, up to <b>+10 Dexterity</b>.\n\nDexterity increases bow and dagger damage by 5%% per point.",
+        "text": "<b>短剣</b>で生存している敵に攻撃をヒットさせるたび、<b>%k秒間</b>、<b>器用さ+1</b>を獲得する。各スタックは個別に減衰し、最大<b>器用さ+10</b>まで重複する。\n\n器用さは1ポイントにつき弓と短剣のダメージを5%%増加させる。",
         "machine": true
       },
       "per_level": {
@@ -1850,8 +1850,8 @@
         "machine": true
       },
       "description": {
-        "en": "You gain physical and magical armor for each point of <b>Spirit</b>.",
-        "text": "<b>気力</b>1ポイントごとに物理防御と魔法防御を獲得する。",
+        "en": "You gain <b>%k</b> physical and magical armor for each point of <b>Spirit</b>.",
+        "text": "<b>気力</b>1ポイントごとに物理防御と魔法防御を<b>%k</b>獲得する。",
         "machine": true
       },
       "per_level": {
@@ -2017,6 +2017,35 @@
         "machine": true
       }
     },
+    "node:gust": {
+      "name": {
+        "en": "Gust",
+        "text": "突風",
+        "machine": true
+      },
+      "description": {
+        "en": "You can use <b>Updraft</b> a second time in the same flight. The second one lifts you with <b>50%%</b> of its strength.\n\n<b>Cost:</b> 50 Mana for the second <b>Updraft</b>\n\nRequires <b>Updraft</b>.",
+        "text": "同じ飛行中に<b>上昇気流</b>をもう一度使用できる。2回目は<b>50%%</b>の強さで上昇する。\n\n<b>コスト：</b>2回目の<b>上昇気流</b>に50 MP\n\n<b>上昇気流</b>が必要。",
+        "machine": true
+      }
+    },
+    "node:zealous_reserves": {
+      "name": {
+        "en": "Zealotry",
+        "text": "狂信",
+        "machine": true
+      },
+      "description": {
+        "en": "Your maximum <b>Mana</b> is increased by <b>%k</b> of the <b>Parry</b> value of your equipped <b>Ward</b>, or by half as much with a <b>Shield</b>, even while you wield a <b>Staff</b>.",
+        "text": "装備中の<b>結界</b>の<b>パリィ力</b>の<b>%k</b>だけ、最大<b>MP</b>が増加する。<b>盾</b>の場合は半分になる。<b>杖</b>を構えている間も有効。",
+        "machine": true
+      },
+      "per_level": {
+        "en": "<b>+%k</b> of the Parry value as maximum Mana",
+        "text": "パリィ力の<b>+%k</b>を最大MPに加算",
+        "machine": true
+      }
+    },
     "vanilla:v_begone": {
       "description": {
         "en": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\nWith a wand or staff in hand, press the Skill key to throw it: when that punch connects, its force echoes to every enemy within 3 m of the target.\n\n<b>Cost:</b> %k Mana",
@@ -2079,8 +2108,8 @@
     },
     "vanilla:v_fishermans_resolve": {
       "description": {
-        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>5</b> more seconds per level.",
-        "text": "釣りの持久力が<b>%k</b>増加する。\n\nフックにかかった魚との長時間のバトルが可能となる。\n\nレベルごとに水中で息を止められる時間が<b>5</b>秒延長される。",
+        "en": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish.\n\nYou can hold your breath under water for <b>%k</b> more seconds.",
+        "text": "釣りの持久力が<b>%k</b>増加する。\n\nフックにかかった魚との長時間のバトルが可能となる。\n\n水中で息を止められる時間が<b>%k</b>秒延長される。",
         "machine": true
       },
       "per_level": {
@@ -2127,8 +2156,8 @@
     },
     "vanilla:v_titan_edge": {
       "description": {
-        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>1 / 2 / 3%%</b> and your Critical Damage by <b>5 / 10 / 15%%</b> at level 1 / 2 / 3.",
-        "text": "両手近接武器を装備している間、レベル 1 / 2 / 3 ごとにクリティカル率が <b>1 / 2 / 3%%</b>、クリティカルダメージが <b>5 / 10 / 15%%</b> 増加する。",
+        "en": "While you hold a Two-Handed melee weapon, your Critical Chance is increased by <b>%k</b> and your Critical Damage by <b>%k</b>.",
+        "text": "両手近接武器を装備している間、クリティカル率が <b>%k</b>、クリティカルダメージが <b>%k</b> 増加する。",
         "machine": true
       },
       "per_level": {
