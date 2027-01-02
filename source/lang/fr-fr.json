@@ -902,8 +902,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
-        "text": "Le <b>Grappin de mise à la terre</b> attire <b>tout</b> ennemi vers vous, pas seulement les ennemis volants, et plus rapidement. Les ennemis attirés sont <b>enracinés</b> sur place pendant <b>2</b> secondes.\n\n<b>Élan au grappin</b> a la priorité sur cette compétence.",
+        "en": "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.",
+        "text": "Lorsque vous <b>bloquez</b>, le <b>Grappin de mise à la terre</b> attire <b>tout</b> ennemi vers vous, pas seulement les ennemis volants, et plus rapidement. Les ennemis attirés sont <b>enracinés</b> sur place pendant <b>2</b> secondes.",
         "machine": true
       }
     },

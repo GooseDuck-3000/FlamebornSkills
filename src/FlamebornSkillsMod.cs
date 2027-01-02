@@ -77,6 +77,7 @@ public sealed class FlamebornSkillsMod : Mod
         Part("tree badges", () => TreeView.Load(Log));
         Part("level texts", () => LevelTexts.Load(Log));
         Part("tree respec", () => TreeRespec.Load(Log));
+        Part("tree focus", () => TreeFocus.Load(Log));
         Part("sidestep", () => Sidestep.Load(Log));
         Part("off hand", () => OffHand.Load(Log));
         Part("two-hander", TwoHander.Load);
@@ -123,6 +124,7 @@ public sealed class FlamebornSkillsMod : Mod
         Context.Tick.Pre += FireEvocation.OnTick;
         Context.Tick.Pre += BlinkMana.OnTick;   // before the swap: who has the Mana
         Context.Tick.Pre += SequenceSwap.OnTick;
+        Context.Tick.Pre += TreeFocus.OnTick;
         Context.Tick.Pre += SequenceProbe.OnTick;
     }
 

@@ -1055,8 +1055,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
-        "text": "<b>ตะขอยึดพื้น</b> สามารถดึงศัตรู <b>ทุกชนิด</b> เข้าหาคุณได้ ไม่ใช่แค่ศัตรูที่บินได้ และดึงได้เร็วขึ้น ศัตรูที่ถูกดึงจะถูก <b>ตรึงอยู่กับที่</b> เป็นเวลา <b>2</b> วินาที\n\n<b>พุ่งด้วยตะขอ</b> จะทำงานก่อนสกิลนี้",
+        "en": "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.",
+        "text": "ขณะที่คุณ <b>บล็อก</b> <b>ตะขอยึดพื้น</b> สามารถดึงศัตรู <b>ทุกชนิด</b> เข้าหาคุณได้ ไม่ใช่แค่ศัตรูที่บินได้ และดึงได้เร็วขึ้น ศัตรูที่ถูกดึงจะถูก <b>ตรึงอยู่กับที่</b> เป็นเวลา <b>2</b> วินาที",
         "machine": true
       }
     },

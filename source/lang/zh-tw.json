@@ -1055,8 +1055,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
-        "text": "<b>接地鉤</b>可以將<b>任意</b>敵人拉向你，而不僅僅是飛行敵人，且速度更快。被拉過來的敵人會被<b>定身</b>在原地，持續 <b>2</b> 秒。\n\n<b>鉤爪突進</b>的優先級高於此技能。",
+        "en": "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.",
+        "text": "<b>抵擋</b>時，<b>接地鉤</b>可以將<b>任意</b>敵人拉向你，而不僅僅是飛行敵人，且速度更快。被拉過來的敵人會被<b>定身</b>在原地，持續 <b>2</b> 秒。",
         "machine": true
       }
     },

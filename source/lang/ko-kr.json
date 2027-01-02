@@ -1055,8 +1055,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
-        "text": "<b>접지 갈고리</b>가 비행 중인 적뿐만 아니라 <b>모든</b> 적을 더 빠르게 끌어당깁니다. 끌어당겨진 적은 <b>2</b>초 동안 제자리에 <b>속박</b>됩니다.\n\n<b>갈고리 돌진</b>이 이 스킬보다 우선 적용됩니다.",
+        "en": "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.",
+        "text": "<b>방어</b>하는 동안 <b>접지 갈고리</b>가 비행 중인 적뿐만 아니라 <b>모든</b> 적을 더 빠르게 끌어당깁니다. 끌어당겨진 적은 <b>2</b>초 동안 제자리에 <b>속박</b>됩니다.",
         "machine": true
       }
     },

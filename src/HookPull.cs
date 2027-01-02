@@ -30,6 +30,7 @@ internal static class HookPull
     private static readonly Guid Throw = new("287d7761-fd7f-47fe-bb3c-564f9a941a0c");
     // grabbing_hook:rooted (the same file), written out for the same reason
     private static readonly Guid Rooted = new("86ebcafe-8dac-439f-b5e4-2e803fd218e9");
+    private const long GrabMs = 3000;                   // a throw and its pull take under 2 s
     private const int MaxTries = 30, LogCap = 60;
 
     private static volatile uint _throwId;              // the copy's sequence id once Kiln holds it, else 0 (vanilla throw)
@@ -38,6 +39,9 @@ internal static class HookPull
 
     // server: per pulled enemy the end time of the impulse seen or written, and how many steps it has run
     private static readonly ConcurrentDictionary<uint, (long End, int Steps, bool Done)> Pulls = new();
+
+    // server: players whose last throw was Grabbing Hook's, and when it started
+    private static readonly ConcurrentDictionary<uint, long> Grabbers = new();
 
     // tick thread: pulled enemies that have not arrived yet, with the seconds left and who pulls
     private static readonly List<(EntityId Enemy, EntityId Player, float Left)> Arriving = new();
@@ -103,7 +107,7 @@ internal static class HookPull
     {
         var now = v.View.Read<Ecs.HookShot>("HookShot");
         if (now.hookShotState != Ecs.HookShotState.Update) return;
-        var decided = HookDash.Decided(now.anchorEntityId);
+        var decided = HookDash.Thrown(now.anchorEntityId);
         if (now.hookShotType == Ecs.HookShotType.PullSelf && decided == HookDash.Decision.Dash)
         {
             ref var hook = ref v.View.WriteUnmarked<Ecs.HookShot>("HookShot");
@@ -111,12 +115,15 @@ internal static class HookPull
             hook.triggerTime.value -= SkipWaitNs;
             Note($"player {v.Entity.Value} dashes {LowerBy:0.0} m lower");
         }
-        else if (now.hookShotType == Ecs.HookShotType.PullTarget && decided == HookDash.Decision.Grab && _throwId != 0)
+        else if (now.hookShotType == Ecs.HookShotType.PullTarget && decided == HookDash.Decision.Grab)
         {
+            Grabbers[v.Entity.Value] = Environment.TickCount64;
+            if (_throwId == 0) return;
             v.View.WriteUnmarked<Ecs.HookShot>("HookShot").sequenceResourceId = _throwId;
             v.View.WriteUnmarked<Ecs.ActorInput>("ActorInput").triggerContext.sequenceRuntimeId.sequenceId = _throwId;
             Note($"player {v.Entity.Value} throws, grab at 0.1 s");
         }
+        else Grabbers.TryRemove(v.Entity.Value, out _);   // a vanilla pull: no speed-up, no root
     }
 
     // a game job thread, after the game moved a pulled enemy
@@ -131,7 +138,7 @@ internal static class HookPull
         else Pulls[id] = (end, 1, false);
     }
 
-    // tick thread, before the step: speeds up each new pull of a Grabbing Hook owner, once
+    // tick thread, before the step: speeds up each new pull of a Grabbing Hook throw, once
     private static void Hasten()
     {
         foreach (var (id, p) in Pulls)
@@ -142,7 +149,7 @@ internal static class HookPull
             if (pull.impulseData.endTime.value != p.End) continue;   // a newer pull: the stage notes it
             Pulls[id] = (p.End, p.Steps, true);
             uint player = pull.pullingEntityId;
-            if (OwnedNodes.Level(new EntityId(player), NodeIds.GrabbingHook) == 0) continue;
+            if (!Grabbers.TryGetValue(player, out long thrown) || Environment.TickCount64 - thrown > GrabMs) continue;
             ref var impulse = ref pull.impulseData;
             long start = impulse.startTime.value, duration = p.End - start;
             long flown = Math.Min((long)(p.Steps * _stepSeconds * 1e9), duration);

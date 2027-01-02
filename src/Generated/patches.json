@@ -38773,6 +38773,110 @@
       ]
     },
     {
+      "key": "grabbing_hook:block",
+      "guid": "5c5bef88-cc00-4083-a42a-9d02220d8815",
+      "type": "keen::actor::ActorSequenceResource",
+      "source": "b9cb2fed-4c44-426e-902d-57b5c54b402d",
+      "sha256": "be52bb628f3a713d13a39573791dc2bccc383cd17c85f78f1735f4bf51fd5bdd",
+      "more": [
+        {
+          "guid": "2b856cb6-c2d2-4e93-88d4-d07ee44c613d",
+          "sha256": "bb53666a71c30d02d514119fa4bcf7fb37f910a918b9e11acd272edda8d9af6a"
+        }
+      ],
+      "size": 5732,
+      "ops": [
+        {
+          "b": "iO9bXADMg0CkKp0CIg2IFQ=="
+        },
+        {
+          "c": [
+            0,
+            16,
+            8
+          ]
+        },
+        {
+          "b": "8BQAAB0AAAA="
+        },
+        {
+          "c": [
+            0,
+            32,
+            5221
+          ]
+        },
+        {
+          "b": "AAAAAAAAAAAAAAA="
+        },
+        {
+          "b": "gPD6AgAAAAA="
+        },
+        {
+          "c": [
+            1,
+            3464,
+            112
+          ]
+        },
+        {
+          "b": "Mlm6RaTs//9oAAAAdbhtMADt//+oAAAAH0Gsu5zt//94AAAAmrwEDAju//94AAAAdbhtMHTu//+oAAAAdbhtMBDv//+oAAAAuODD9qzv///YAAAAIDerZXjw//94AAAAxVvPQ+Tw//9oAAAAdbhtMEDx//+oAAAAdbhtMNzx//+oAAAAjdTqyXjy//9oAAAAdbhtMNTy//+oAAAAJ6qUTXDz//94AAAAdbhtMNzz//+oAAAAt20u7Xj0//9wAAAA8FPmCNz0//8AAQAA8FPmCND1//8AAQAA8FPmCMT2//8AAQAA8FPmCLj3//8AAQAA1nIqWaz4//+oAAAA8FPmCEj5//8AAQAA8FPmCDz6//8AAQAA8FPmCDD7//8AAQAAmrwEDGT+//94AAAAuODD9hj8///YAAAAmrwEDOT8//94AAAAP+8utVD9//94AAAA1uQw/Lz9//9gAAAA"
+        }
+      ]
+    },
+    {
+      "key": "grabbing_hook:block_daggers",
+      "guid": "4191d1f0-a84d-4dd7-b837-2efe8e863f45",
+      "type": "keen::actor::ActorSequenceResource",
+      "source": "b4dcfbd0-3d1d-436b-a9ac-30977fb81036",
+      "sha256": "f89c911ea3ff5384b2183d64a67da7152e8e413195c862a7cc52c208feef1df7",
+      "more": [
+        {
+          "guid": "2b856cb6-c2d2-4e93-88d4-d07ee44c613d",
+          "sha256": "bb53666a71c30d02d514119fa4bcf7fb37f910a918b9e11acd272edda8d9af6a"
+        }
+      ],
+      "size": 3348,
+      "ops": [
+        {
+          "b": "8NGRQU2o1024Ny7+joY/RQ=="
+        },
+        {
+          "c": [
+            0,
+            16,
+            8
+          ]
+        },
+        {
+          "b": "MAwAABEAAAA="
+        },
+        {
+          "c": [
+            0,
+            32,
+            2980
+          ]
+        },
+        {
+          "b": "AAAAAAAAAAAAAAAA"
+        },
+        {
+          "b": "gPD6AgAAAAA="
+        },
+        {
+          "c": [
+            1,
+            3464,
+            112
+          ]
+        },
+        {
+          "b": "Mlm6RdT0//9oAAAAmrwEDDD1//94AAAAjdTqyZz1//9oAAAAH0Gsu/j1//94AAAAxVvPQ2T2//9oAAAAuODD9sD2///YAAAAJ6qUTYz3//94AAAAIDerZfj3//94AAAAINy1ZGT4///oAQAAdbhtMAj7//+oAAAAt20u7aT7//9wAAAA1nIqWQj8//+oAAAAmrwEDPT+//94AAAAuODD9pj8///YAAAAmrwEDGT9//94AAAAP+8utdD9//94AAAA1uQw/Dz+//9gAAAA"
+        }
+      ]
+    },
+    {
       "key": "gust:updraft",
       "guid": "933c53cc-a3a9-4e8d-a43c-c7da445d8dcb",
       "type": "keen::actor::ActorSequenceResource",

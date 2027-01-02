@@ -15,7 +15,10 @@
 --     default, SetAbortByMovement turns it off; OBSERVED in the client's code and in game), so that player never gets there;
 --   * goes to the idle animation at IDLE_AT, while the player is invisible: the animation graph blends the teleport pose out over
 --     0.3 s, and seen in full that looks like a landing. Not before the teleport clip's 0.2 s are over: it moves the player (2.09 m,
---     OBSERVED), and from 0.10 s the Blink itself was cut (VERIFIED).
+--     OBSERVED), and from 0.10 s the Blink itself was cut (VERIFIED);
+--   * starts the evasion attacks at ATTACK_AT. The Blink has two Primary windows, one for Evasion Attack (every melee weapon), one for
+--     the wands' node; an attack pressed in them waits for followUpTime (vanilla 0.325 s). The end by movement throws a waiting
+--     attack away, so it must start before FREE_AT. The windows open at WINDOW_AT, since that end also closes them early.
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24): data only.
 local REBOUND = 2166505620
 local BLINK_SEQ = "c83b2bcd-979d-4acc-8199-ef981b0f517d"   -- Ability_Movement_Skill_Blink
@@ -27,6 +30,10 @@ local PRESERVE_FROM = 0.05                                 -- s: vanilla start o
 local FREE_AT = 0.30                                       -- s: control back (vanilla 0.667); visible again at 0.267
 local LAND_AT = 0.45                                       -- s: landing animation (vanilla 0.30); after FREE_AT, so the end by movement comes first
 local IDLE_AT = 0.2333                                     -- s: out of the teleport pose, two frames after its clip ends
+local WINDOW_AT = 0.05                                     -- s: an evasion attack can be pressed from here (vanilla 0.20)
+-- s: a pressed evasion attack starts (vanilla 0.325). After 0.267 (visible again, gravity back); 0.03 s before FREE_AT, because the game
+-- checks for movement before it starts a waiting attack, so one whole simulation step has to fit in between
+local ATTACK_AT = 0.27
 
 -- the roll's nth EnableAbilityEvent, at FREE_AT
 local function enable(nth)
@@ -63,6 +70,9 @@ return {
                 event_type = "keen::actor::SetAnimationEvent",
                 match = { animationName = LANDING },
                 set = { time = LAND_AT },
+            }, {
+                event_type = "keen::actor::SetActionOportunity",   -- both windows: melee and wands
+                set = { time = WINDOW_AT, followUpTime = ATTACK_AT },
             } },
         } },
     },

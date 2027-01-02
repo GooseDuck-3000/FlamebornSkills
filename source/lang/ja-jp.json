@@ -1055,8 +1055,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
-        "text": "<b>グラウンドフック</b>が飛行中の敵だけでなく<b>あらゆる</b>敵をより速く手元に引き寄せるようになる。引き寄せられた敵は<b>2</b>秒間その場に<b>固定</b>される。\n\n<b>フックダッシュ</b>がこのスキルより優先される。",
+        "en": "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.",
+        "text": "<b>ブロック</b>中、<b>グラウンドフック</b>が飛行中の敵だけでなく<b>あらゆる</b>敵をより速く手元に引き寄せるようになる。引き寄せられた敵は<b>2</b>秒間その場に<b>固定</b>される。",
         "machine": true
       }
     },

@@ -1055,8 +1055,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
-        "text": "<b>Заземлюючий гак</b> притягує до вас <b>будь-якого</b> ворога, а не лише летючих, і робить це швидше. Притягнуті вороги <b>знерухомлюються</b> на місці на <b>2</b> секунди.\n\n<b>Ривок гаком</b> має пріоритет над цією навичкою.",
+        "en": "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.",
+        "text": "Поки ви <b>блокуєте</b>, <b>Заземлюючий гак</b> притягує до вас <b>будь-якого</b> ворога, а не лише летючих, і робить це швидше. Притягнуті вороги <b>знерухомлюються</b> на місці на <b>2</b> секунди.",
         "machine": true
       }
     },

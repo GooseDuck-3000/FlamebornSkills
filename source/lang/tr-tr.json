@@ -1055,8 +1055,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
-        "text": "<b>Oturtan Kanca</b> sadece uçanları değil <b>herhangi</b> bir düşmanı daha hızlı bir şekilde sana doğru çeker. Çekilen düşmanlar <b>2</b> saniye boyunca olduğu yere <b>köklenir</b>.\n\n<b>Kanca Atılışı</b> bu yetenekten önce gelir.",
+        "en": "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.",
+        "text": "<b>Engelleme</b> yaparken <b>Oturtan Kanca</b> sadece uçanları değil <b>herhangi</b> bir düşmanı daha hızlı bir şekilde sana doğru çeker. Çekilen düşmanlar <b>2</b> saniye boyunca olduğu yere <b>köklenir</b>.",
         "machine": true
       }
     },

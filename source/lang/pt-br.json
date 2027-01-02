@@ -1055,8 +1055,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
-        "text": "<b>Arpéu de Aterrissagem</b> puxa <b>qualquer</b> inimigo na sua direção, não apenas os voadores, e mais rápido. Inimigos puxados ficam <b>enraizados</b> no lugar por <b>2</b> segundos.\n\n<b>Avanço com Gancho</b> tem prioridade sobre esta habilidade.",
+        "en": "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.",
+        "text": "Enquanto você <b>bloqueia</b>, <b>Arpéu de Aterrissagem</b> puxa <b>qualquer</b> inimigo na sua direção, não apenas os voadores, e mais rápido. Inimigos puxados ficam <b>enraizados</b> no lugar por <b>2</b> segundos.",
         "machine": true
       }
     },

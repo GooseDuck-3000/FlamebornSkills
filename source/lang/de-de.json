@@ -1055,8 +1055,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
-        "text": "<b>Bruchlandungs-Haken</b> zieht <b>jeden</b> Gegner zu dir heran, nicht nur fliegende, und zwar schneller. Herangezogene Gegner werden <b>2</b> Sekunden lang an Ort und Stelle <b>verwurzelt</b>.\n\n<b>Hakensprung</b> hat Vorrang vor dieser Fähigkeit.",
+        "en": "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.",
+        "text": "Während du <b>blockst</b>, zieht der <b>Bruchlandungs-Haken</b> <b>jeden</b> Gegner zu dir heran, nicht nur fliegende, und zwar schneller. Herangezogene Gegner werden <b>2</b> Sekunden lang an Ort und Stelle <b>verwurzelt</b>.",
         "machine": true
       }
     },

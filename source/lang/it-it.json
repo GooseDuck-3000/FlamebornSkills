@@ -1055,8 +1055,8 @@
         "machine": true
       },
       "description": {
-        "en": "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n<b>Hook Dash</b> takes precedence over this skill.",
-        "text": "<b>Gancio da atterramento</b> attira <b>qualsiasi</b> nemico verso di te, non solo quelli volanti, e più velocemente. I nemici attirati vengono <b>radicati</b> sul posto per <b>2</b> secondi.\n\n<b>Scatto con rampino</b> ha la precedenza su questa abilità.",
+        "en": "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.",
+        "text": "Mentre <b>blocchi</b>, <b>Gancio da atterramento</b> attira <b>qualsiasi</b> nemico verso di te, non solo quelli volanti, e più velocemente. I nemici attirati vengono <b>radicati</b> sul posto per <b>2</b> secondi.",
         "machine": true
       }
     },

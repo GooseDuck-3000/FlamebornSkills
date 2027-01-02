@@ -1,7 +1,8 @@
 -- Grabbing Hook (Neutral node)
--- Upgrades Grounding Hook: the grappling hook pulls ANY enemy to you, large ones included, not only flying ones. Hook Dash
--- (skills/hook_dash.lua) takes precedence when both are owned (vanilla style, as Blink over Strategic Maneuver; no buy
--- prevention).
+-- Upgrades Grounding Hook: thrown while the player blocks, the grappling hook pulls ANY enemy to you, large ones included, not only
+-- flying ones. Without blocking the hook is vanilla's or Hook Dash's (skills/hook_dash.lua), so both can be owned.
+-- The game offers no hook in the held block: its two block loops switch CanInteract off. Owners play copies of them (`gated_sequences`
+-- below) with the parry's own event that switches it on again. Other interactions work while blocking too, then, as in a parry.
 -- How: a flag node. The hook code of the Kiln mod (aa-better-skills-kiln/src/HookDash.cs) changes the hook type for the
 -- owner at the game's skill gate (PullTarget, gated as for a flying enemy: needs Grounding Hook) and again at the hook
 -- attach, where the pull direction is decided. Nothing vanilla is written. Enemies without a hook anchor cannot be
@@ -14,7 +15,14 @@
 -- Docs: docs/flameborn-skills/skills/grabbing-hook.md, docs/mechanics/hookshot.md
 -- **Built to the performance best practice** (docs/mechanics/core-architecture.md#performance-design, 2026-11-24).
 local REBOUND = 2166505620
+local PARRY = "2b856cb6-c2d2-4e93-88d4-d07ee44c613d"   -- Ability_Player_Parry_AllWeapons
 local ENTANGLE_DEBUFF = 2202972840   -- 89eed9d4-b36f-4f43-84bc-e414b207b42c, vanilla 6 s
+
+-- a block loop with CanInteract, CanChangeVisceralTarget and CanChangeInteractionTarget on from 0.05 s, as in the parry (its 2nd event)
+local function block(name, source, expect_name)
+    return { name = name, source = source, expect_name = expect_name,
+        add_events = { { from = PARRY, event_type = "keen::actor::EnableAbilityEvent", nth = 2, time_ns = 50000000 } } }
+end
 
 return {
     slug = "grabbing_hook",
@@ -25,9 +33,12 @@ return {
         flag = true,   -- no program: Rebound's would add Stamina Regeneration
         cost = 2, max_level = 0,   -- no levels (Rebound has 3 and a per-level text)
         name = { En_Us = "Grabbing Hook" },
-        description = { En_Us = "<b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. "
-            .. "Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds.\n\n"
-            .. "<b>Hook Dash</b> takes precedence over this skill." },
+        description = { En_Us = "While you <b>block</b>, <b>Grounding Hook</b> pulls <b>any</b> enemy towards you, not only flying ones, and faster. "
+            .. "Pulled enemies are <b>rooted</b> in place for <b>2</b> seconds." },
+        gated_sequences = {
+            block("block", "b9cb2fed-4c44-426e-902d-57b5c54b402d", "Ability_Block"),
+            block("block_daggers", "b4dcfbd0-3d1d-436b-a9ac-30977fb81036", "Ability_Block_Double_Daggers"),
+        },
         -- Only the grab moves (times in seconds; the events must stay in time order). The length stays vanilla: the player's hook
         -- animation lasts as long as the throw and breaks on the ground when it is shorter.
         sequence_copies = { {

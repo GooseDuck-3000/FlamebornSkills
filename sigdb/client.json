@@ -115,6 +115,14 @@
         }
       ]
     },
+    "flameborn-skills/TreeFocusRequest": {
+      "find": [
+        {
+          "pattern": "45 8B 4D 00 45 85 C9 74 ?? 45 0F B7 86 80 50 00 00",
+          "offset": 0
+        }
+      ]
+    },
     "flameborn-skills/TreeEntryRecord": {
       "find": [
         {

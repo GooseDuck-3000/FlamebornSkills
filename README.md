@@ -177,7 +177,7 @@ A lacklustre tree with a couple of non-negotiables for melee builds. It has had 
 | Gust | Requires Updraft: you can use Updraft a second time in the same flight, with half the lift (50 Mana). |
 | Veil of Night | At night you move 5%/10%/15% faster and enemies notice you 5%/10%/15% less. |
 | Hook Dash (linked to Giant Slayer) | The Giant Slayer Hook pulls you to any ground enemy, not only large ones. |
-| Grabbing Hook (linked to Grounding Hook) | The Grounding Hook pulls any enemy to you, not only flying ones, and faster. Pulled enemies are rooted for 2 s. Hook Dash takes precedence. |
+| Grabbing Hook (linked to Grounding Hook) | While you block, the Grounding Hook pulls any enemy to you, not only flying ones, and faster. Pulled enemies are rooted for 2 s. Works together with Hook Dash. |
 | Melody of the Sun | Playing an instrument at night, sheltered and warm, passes the night like sleeping. |
 | Melody: Heartseeker | Playing an instrument for 10 s grants a 30 min bonus: +2 / 4 / 6% critical chance with a Common / Rare / Epic instrument, and +5 / 10% critical damage with a Rare / Epic one. |
 
@@ -216,6 +216,12 @@ More to come as i find them.
 1. Install Kiln.
 2. Download the zip of the latest release and add it via the Kiln launcher.
 3. Start the game.
+#### On a rented server
+1. Stop the server in your host's panel.
+2. In Kiln Launcher open Servers > Link a rented server and enter the SFTP or FTP details from your host. The game folder is the server's folder as the host's file manager shows it (often /). Then press Install Kiln on that server's page.
+3. On the same page press Add mods, then Write to the server, and start it from the host panel. Players usually need the same mods on their own PC.  
+The host has to allow a custom DLL (Nitrado doesn't). For more details please see the [Kiln server install page](https://github.com/Kiln-Team/kiln/blob/main/docs/kiln/dedicated-servers.md#rented-server).
+
 **Always take backups when modding.** Kiln does this automatically for characters AND worlds. But I still recommend this (you never know).
 To uninstall, delete the mod via the Kiln launcher. To play with the vanilla tree without uninstalling, switch the mod off in Kiln, you won't lose skill points as the vanilla game will simply give you a full respec (for free!).
 ### Compatibility
